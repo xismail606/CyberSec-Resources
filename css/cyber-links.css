@@ -125,6 +125,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -1550,15 +1551,15 @@ button.theme-toggle.pill-cta:focus-visible {
     margin-top: 48px;
   }
   .footer-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 32px 16px;
+    grid-template-columns: 1fr;
+    gap: 32px;
     text-align: left;
     margin-bottom: 32px;
   }
   .brand-col {
-    grid-column: span 2;
-    align-items: center;
-    text-align: center;
+    grid-column: 1 / -1;
+    align-items: flex-start;
+    text-align: left;
     margin-bottom: 8px;
   }
   .footer-desc {

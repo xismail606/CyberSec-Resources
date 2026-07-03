@@ -593,6 +593,11 @@
   
   .hero-glow-box {
     transform: none !important;
+    text-align: left;
+  }
+  
+  .terminal-header {
+    justify-content: flex-start;
   }
   
   .home-grid {
