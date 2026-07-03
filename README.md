@@ -57,7 +57,7 @@ Live Demo →
 | **💻 Free Labs**           | 648 free TryHackMe rooms across 26 categories (Intro → Insane difficulty)         |
 | **🐛 Bug Bounty Writeups** | 1,254 real-world writeups across 43 categories (XSS, SSRF, IDOR, RCE, CSRF, etc.) |
 | **🤖 AI Tools**            | 46 AI & coding tools across 6 categories (AI Models, Coding Agents, Skills, etc.) |
-| **🕵️ OSINT Arsenal**        | 1,406 OSINT tools across 71 categories (Breaches, Dorks, Domain Lookup, etc.)     |
+| **🕵️ OSINT Arsenal**       | 1,406 OSINT tools across 71 categories (Breaches, Dorks, Domain Lookup, etc.)     |
 
 <hr>
 
@@ -181,6 +181,8 @@ CyberSec-Resources/
 | **Logic**     | Vanilla JavaScript (no frameworks)        |
 | **Hosting**   | GitHub Pages                              |
 | **Icons**     | Google Favicons API + Emoji               |
+
+<hr>
 
 ## Acknowledgements
 
