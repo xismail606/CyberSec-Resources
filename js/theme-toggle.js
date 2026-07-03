@@ -46,17 +46,13 @@
   }
 
   // ===== Smooth transition helper =====
-  function transitionTheme(theme) {
+  function transitionTheme(theme, persist) {
     html.classList.add("theme-transitioning");
-    applyTheme(theme);
-    // Remove class after transitions finish (+50ms buffer)
-    setTimeout(() => html.classList.remove("theme-transitioning"), TRANSITION_MS + 50);
-  }
-
-  function transitionThemeAndPersist(theme) {
-    html.classList.add("theme-transitioning");
-    applyThemeAndPersist(theme);
-    // Remove class after transitions finish (+50ms buffer)
+    if (persist) {
+      applyThemeAndPersist(theme);
+    } else {
+      applyTheme(theme);
+    }
     setTimeout(() => html.classList.remove("theme-transitioning"), TRANSITION_MS + 50);
   }
 
@@ -64,11 +60,9 @@
   function updateToggleUI(theme) {
     document.querySelectorAll(".theme-toggle").forEach((btn) => {
       if (theme === "light") {
-        btn.textContent = "☀️";
         btn.setAttribute("aria-label", "Switch to dark mode");
         btn.setAttribute("title", "Switch to dark mode");
       } else {
-        btn.textContent = "🌙";
         btn.setAttribute("aria-label", "Switch to light mode");
         btn.setAttribute("title", "Switch to light mode");
       }
@@ -86,7 +80,7 @@
 
     const current = html.getAttribute("data-theme") || "dark";
     const next    = current === "dark" ? "light" : "dark";
-    transitionThemeAndPersist(next); // Save user preference
+    transitionTheme(next, true);
   });
 
   // ===== Respond to system preference changes =====

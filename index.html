@@ -7,20 +7,38 @@
         var theme = localStorage.getItem("theme") ||
           (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
         document.documentElement.setAttribute("data-theme", theme);
+        document.documentElement.classList.add("js-enabled");
       })();
     </script>
+    <style>
+      /* FOUC Prevention for animated home layout elements */
+      @media (prefers-reduced-motion: no-preference) {
+        html.js-enabled .navbar,
+        html.js-enabled .hero-badge,
+        html.js-enabled .hero-content h1,
+        html.js-enabled .hero-content p,
+        html.js-enabled .hero-actions,
+        html.js-enabled .hero-visual,
+        html.js-enabled .home-grid-cell-large,
+        html.js-enabled .home-grid-cell-small,
+        html.js-enabled .home-grid-cell-full,
+        html.js-enabled .about-title,
+        html.js-enabled .about-card-shell,
+        html.js-enabled .footer-col,
+        html.js-enabled .footer-bottom {
+          opacity: 0;
+        }
+      }
+    </style>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CyberSec</title>
     <meta
       name="description"
       content="A curated collection of essential cybersecurity tools, platforms, and resources for penetration testing, OSINT, and threat analysis."
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Englebert&family=Outfit:wght@400;500;600;700&family=Playpen+Sans:wght@400;700&family=Playwrite+DE+Grund:wght@400&family=JetBrains+Mono:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Englebert&family=Outfit:wght@100..900&family=Playpen+Sans:wght@100..800&family=Playwrite+DE+Grund:wght@100..400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./css/cyber-links.css" />
     <link rel="stylesheet" href="./css/sidebar.css" />
     <link rel="stylesheet" href="./css/main.css" />
@@ -56,7 +74,14 @@
           <a href="https://www.linkedin.com/in/ismailabdelhameed" class="pill-link" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn Profile">
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           </a>
-          <button class="theme-toggle pill-cta" id="themeToggle" type="button" aria-label="Switch to light mode" title="Toggle theme">🌙</button>
+          <button class="theme-toggle pill-cta" id="themeToggle" type="button" aria-label="Switch to light mode" title="Toggle theme">
+            <svg class="theme-sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
+            </svg>
+            <svg class="theme-moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+          </button>
         </nav>
       </div>
     </header>
@@ -91,11 +116,7 @@
                 <span class="terminal-dot green"></span>
                 <span class="terminal-title">cybersec ~ bash</span>
               </div>
-              <div class="terminal-body">
-                <div class="terminal-line"><span class="terminal-prompt">$</span> npx cybersec-resources init</div>
-                <div class="terminal-line success"><span class="terminal-prompt">></span> Loading security modules... [OK]</div>
-                <div class="terminal-line"><span class="terminal-prompt">></span> 1,200+ vulnerability reports active</div>
-                <div class="terminal-line"><span class="terminal-prompt">></span> OSINT & PenTest tools loaded</div>
+              <div class="terminal-body" id="heroTerminal">
                 <div class="terminal-line blink"><span class="terminal-prompt">$</span> <span class="cursor">_</span></div>
               </div>
             </div>
@@ -190,16 +211,34 @@
             </svg>
             About This Project
           </h2>
-          <div class="about-content">
-            <div class="about-content-left">
-              <p>
-                <strong>CyberSec</strong> is a free and open-source platform designed to bring together the most valuable cybersecurity resources in one place. From tools and learning labs to bug bounty writeups, courses, and reference materials, everything is organized to help learners, security researchers, and professionals find what they need quickly and efficiently.
-              </p>
+          
+          <div class="about-grid">
+            <div class="about-card-shell">
+              <div class="about-card">
+                <div class="about-card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                  </svg>
+                </div>
+                <h3 class="about-card-title">Platform Overview</h3>
+                <p>
+                  <strong>CyberSec</strong> is a free and open-source platform designed to bring together the most valuable cybersecurity resources in one place. From tools and learning labs to bug bounty writeups, courses, and reference materials, everything is organized to help learners, security researchers, and professionals find what they need quickly and efficiently.
+                </p>
+              </div>
             </div>
-            <div class="about-content-right">
-              <p>
-                The platform is continuously updated with new resources and community contributions to ensure access to relevant and high-quality content. Built and curated by <strong>x606</strong>, this project is continually evolving. Feel free to explore the sections above, or contribute on GitHub to help expand the arsenal!
-              </p>
+
+            <div class="about-card-shell">
+              <div class="about-card">
+                <div class="about-card-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                  </svg>
+                </div>
+                <h3 class="about-card-title">Community &amp; Growth</h3>
+                <p>
+                  The platform is continuously updated with new resources and community contributions to ensure access to relevant and high-quality content. Built and curated by <strong>x606</strong>, this project is continually evolving. Feel free to explore the sections, or contribute on GitHub to help expand the arsenal!
+                </p>
+              </div>
             </div>
           </div>
         </section>
@@ -207,20 +246,57 @@
 
       <!-- Footer -->
       <footer class="footer">
-        <div class="footer-content">
-          <p class="footer-author">Made by <a href="https://github.com/xismail606" target="_blank" rel="noopener noreferrer">x606</a></p>
-          <p class="footer-role">Penetration Testing Enthusiast</p>
-          <p class="footer-role">Offensive Security | Red Team </p>
-          <p style="margin-top:8px;font-size:0.8rem;opacity:0.85;">Stay safe, stay curious · Built for security professionals</p>
-          <div class="footer-links"> 
-            <a href="https://github.com/xismail606/CyberSec-Resources" target="_blank" rel="noopener noreferrer">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:6px;stroke-width:2;"><path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499c-.105-.347-.492-.576-.85-.576s-.745.229-.85.576L7.92 7.734l-4.57.447c-.378.037-.698.291-.795.656-.098.364.072.752.417.957l3.435 2.046-1.045 4.481c-.087.37.075.753.398.948.324.195.738.163 1.03-.078l3.87-3.195 3.87 3.195c.292.241.706.273 1.03.078.323-.195.485-.578.398-.948l-1.045-4.481 3.435-2.046c.345-.205.515-.593.417-.957-.097-.365-.417-.619-.795-.656l-4.57-.447-1.86-4.235z" /></svg>
-              Star on GitHub
+        <div class="footer-grid">
+          <!-- Column 1: Brand -->
+          <div class="footer-col brand-col">
+            <a href="./index.html" class="footer-logo">
+              <img src="./assets/x606-logo1.webp" alt="CyberSec Logo" class="footer-logo-img" loading="lazy">
+              <span>CyberSec</span>
             </a>
-            <a href="https://www.linkedin.com/in/ismailabdelhameed" target="_blank" rel="noopener noreferrer">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:6px;stroke-width:2;"><path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" /></svg>
-              LinkedIn
-            </a>
+            <p class="footer-desc">
+              Your ultimate curated arsenal for Penetration Testing, OSINT, Vulnerability Analysis, and Threat Intelligence.
+            </p>
+            <div class="footer-social-row">
+              <a href="https://github.com/xismail606" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/ismailabdelhameed" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Column 2: Navigation -->
+          <div class="footer-col">
+            <h4 class="footer-heading">Arsenal</h4>
+            <ul class="footer-links-list">
+              <li><a href="./resources.html">Resources</a></li>
+              <li><a href="./free-labs.html">Free Labs</a></li>
+              <li><a href="./bug-bounty-writeups.html">Writeups</a></li>
+              <li><a href="./osint.html">OSINT Arsenal</a></li>
+              <li><a href="./ai-tools.html">AI Tools</a></li>
+            </ul>
+          </div>
+          
+          <!-- Column 3: Community -->
+          <div class="footer-col">
+            <h4 class="footer-heading">Support</h4>
+            <ul class="footer-links-list">
+              <li><a href="https://forms.gle/xkkFSNq6WN5U3S3AA" target="_blank" rel="noopener noreferrer">Support Form</a></li>
+              <li><a href="https://forms.gle/xkkFSNq6WN5U3S3AA" target="_blank" rel="noopener noreferrer">Submit Resource</a></li>
+              <li><a href="https://github.com/xismail606/CyberSec-Resources/issues" target="_blank" rel="noopener noreferrer">Report Bug</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+          <div class="footer-author-info">
+            <span class="pulse-dot"></span>
+            Made by <a href="https://github.com/xismail606" target="_blank" rel="noopener noreferrer" class="footer-author-link">x606</a>  Penetration Testing Enthusiast | Red Team
+          </div>
+          <div class="footer-copyright">
+            &copy; 2026 CyberSec. All rights reserved.
           </div>
         </div>
       </footer>
@@ -262,5 +338,246 @@
     <script src="./js/theme-toggle.js" defer></script>
     <script>window.__cyberConfig = { pageType: 'home' };</script>
     <script src="./js/main.js" defer></script>
+    
+    <!-- Load GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        function triggerTerminalIfReady() {
+          if (typeof window.startTerminalTyping === "function") {
+            window.startTerminalTyping();
+          }
+        }
+
+        if (typeof gsap === "undefined" || typeof ScrollTrigger === "undefined") {
+          console.warn("GSAP CDN failed to load. Falling back to default layout.");
+          document.documentElement.classList.remove("js-enabled");
+          triggerTerminalIfReady();
+          return;
+        }
+
+        gsap.registerPlugin(ScrollTrigger);
+
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          document.documentElement.classList.remove("js-enabled");
+          triggerTerminalIfReady();
+          return;
+        }
+
+        const heroTimeline = gsap.timeline({ defaults: { ease: "power3.out", duration: 0.7 } });
+        
+        heroTimeline
+          .fromTo(".navbar", { y: -15, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, delay: 0.1 })
+          .fromTo(".hero-badge", { y: 15, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6 }, "-=0.6")
+          .fromTo(".hero-content h1", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8 }, "-=0.5")
+          .fromTo(".hero-content p", { y: 15, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7 }, "-=0.5")
+          .fromTo(".hero-actions", { y: 12, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6 }, "-=0.4")
+          .fromTo(".hero-visual", { scale: 0.96, opacity: 0, rotateY: 8 }, { 
+            scale: 1.0, 
+            opacity: 1, 
+            rotateY: 0, 
+            duration: 0.9,
+            ease: "power4.out",
+            onComplete: triggerTerminalIfReady
+          }, "-=0.4");
+
+        // Bento Grid Scroll Animation
+        const bentoCells = document.querySelectorAll(".home-grid-cell-large, .home-grid-cell-small, .home-grid-cell-full");
+        bentoCells.forEach((cell, index) => {
+          gsap.fromTo(cell, 
+            { y: 40, opacity: 0, scale: 0.95 },
+            {
+              scrollTrigger: {
+                trigger: cell,
+                start: "top 90%",
+                toggleActions: "play none none none"
+              },
+              y: 0,
+              opacity: 1,
+              scale: 1.0,
+              duration: 1.0,
+              ease: "power3.out",
+              delay: (index % 2) * 0.15
+            }
+          );
+        });
+
+        // About Section Scroll Animation
+        gsap.fromTo(".about-title", 
+          { y: 20, opacity: 0 },
+          {
+            scrollTrigger: {
+              trigger: ".about-section",
+              start: "top 85%"
+            },
+            y: 0,
+            opacity: 1,
+            duration: 0.8,
+            ease: "power3.out"
+          }
+        );
+
+        const aboutCards = document.querySelectorAll(".about-card-shell");
+        aboutCards.forEach((card, index) => {
+          gsap.fromTo(card, 
+            { x: index === 0 ? -40 : 40, opacity: 0 },
+            {
+              scrollTrigger: {
+                trigger: card,
+                start: "top 90%"
+              },
+              x: 0,
+              opacity: 1,
+              duration: 1.2,
+              ease: "power4.out"
+            }
+          );
+        });
+
+        // Footer Column Scroll Animations
+        gsap.fromTo(".footer-col", 
+          { y: 30, opacity: 0 },
+          {
+            scrollTrigger: {
+              trigger: ".footer",
+              start: "top 92%"
+            },
+            y: 0,
+            opacity: 1,
+            duration: 0.8,
+            stagger: 0.15,
+            ease: "power3.out"
+          }
+        );
+
+        gsap.fromTo(".footer-bottom", 
+          { opacity: 0 },
+          {
+            scrollTrigger: {
+              trigger: ".footer-bottom",
+              start: "top 98%"
+            },
+            opacity: 1,
+            duration: 1.0,
+            ease: "power2.out"
+          }
+        );
+
+        // 3D-Tilt Hover Physics for Bento & About Card Shells
+        const interactiveCards = document.querySelectorAll(".home-card-shell, .about-card-shell");
+        interactiveCards.forEach((card) => {
+          card.addEventListener("mousemove", (e) => {
+            if (window.innerWidth < 768) return; // Disable 3D tilt on mobile viewports
+            const rect = card.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            const factorX = y / (rect.height / 2);
+            const factorY = -x / (rect.width / 2);
+            
+            gsap.to(card, {
+              rotateX: factorX * 6,
+              rotateY: factorY * 6,
+              transformPerspective: 1000,
+              ease: "power2.out",
+              duration: 0.5
+            });
+          });
+
+          card.addEventListener("mouseleave", () => {
+            if (window.innerWidth < 768) return;
+            gsap.to(card, {
+              rotateX: 0,
+              rotateY: 0,
+              ease: "power3.out",
+              duration: 0.8
+            });
+          });
+        });
+      });
+    </script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        const terminal = document.getElementById("heroTerminal");
+        if (!terminal) return;
+
+        // Accessibility: If reduced motion is preferred, show static content instantly
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          terminal.innerHTML = `
+            <div class="terminal-line"><span class="terminal-prompt">$</span> npx cybersec-resources init</div>
+            <div class="terminal-line success"><span class="terminal-prompt">&gt;</span> Loading security modules... [OK]</div>
+            <div class="terminal-line"><span class="terminal-prompt">&gt;</span> 1,200+ vulnerability reports active</div>
+            <div class="terminal-line"><span class="terminal-prompt">&gt;</span> OSINT & PenTest tools loaded</div>
+            <div class="terminal-line blink"><span class="terminal-prompt">$</span> <span class="cursor">_</span></div>
+          `;
+          return;
+        }
+
+        const lines = [
+          { text: "npx cybersec-resources init", isCommand: true },
+          { text: "Loading security modules... [OK]", isCommand: false, delay: 600, className: "success" },
+          { text: "Indexed 1,200+ vulnerability writeups", isCommand: false, delay: 400 },
+          { text: "Loaded 42 PenTest & OSINT modules", isCommand: false, delay: 300 },
+          { text: "Monitoring active threat vectors...", isCommand: false, delay: 500, className: "pulse-text" },
+          { text: "System initialized. Ready.", isCommand: false, delay: 400, className: "success" }
+        ];
+
+        let lineIdx = 0;
+        let charIdx = 0;
+        
+        terminal.innerHTML = "";
+
+        function createLineElement(className) {
+          const div = document.createElement("div");
+          div.className = "terminal-line" + (className ? " " + className : "");
+          return div;
+        }
+
+        function typeNextLine() {
+          if (lineIdx >= lines.length) {
+            const finalPrompt = createLineElement("blink");
+            finalPrompt.innerHTML = `<span class="terminal-prompt">$</span> <span class="cursor">_</span>`;
+            terminal.appendChild(finalPrompt);
+            return;
+          }
+
+          const currentLine = lines[lineIdx];
+          const lineEl = createLineElement(currentLine.className);
+          
+          if (currentLine.isCommand) {
+            lineEl.innerHTML = `<span class="terminal-prompt">$</span> <span class="typed-text"></span><span class="cursor">_</span>`;
+            terminal.appendChild(lineEl);
+            const textSpan = lineEl.querySelector(".typed-text");
+            const cursorSpan = lineEl.querySelector(".cursor");
+            
+            function typeChar() {
+              if (charIdx < currentLine.text.length) {
+                textSpan.textContent += currentLine.text.charAt(charIdx);
+                charIdx++;
+                setTimeout(typeChar, 40 + Math.random() * 40);
+              } else {
+                cursorSpan.remove();
+                charIdx = 0;
+                lineIdx++;
+                setTimeout(typeNextLine, currentLine.delay || 500);
+              }
+            }
+            typeChar();
+          } else {
+            lineEl.innerHTML = `<span class="terminal-prompt">&gt;</span> ${currentLine.text}`;
+            terminal.appendChild(lineEl);
+            lineIdx++;
+            setTimeout(typeNextLine, currentLine.delay || 400);
+          }
+        }
+
+        // Expose trigger globally so GSAP can call it when the terminal finishes fading/sliding in
+        window.startTerminalTyping = function() {
+          if (lineIdx === 0 && charIdx === 0) {
+            typeNextLine();
+          }
+        };
+      });
+    </script>
   </body>
 </html>

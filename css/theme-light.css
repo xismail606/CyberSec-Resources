@@ -36,12 +36,13 @@ html.theme-transitioning .active-filters-bar {
 
 /* ===== Light Mode Variable Overrides ===== */
 html[data-theme="light"] {
-  --bg-primary: #dbdbe0;
-  --bg-secondary: #eeeef2;
-  --bg-card: rgba(255, 255, 255, 0.45);
-  --bg-card-hover: rgba(255, 255, 255, 0.65);
-  --border-color: rgba(5, 150, 105, 0.12);
-  --border-hover: rgba(5, 150, 105, 0.35);
+  --bg-primary: #f5f2eb;
+  --bg-secondary: #ede9df;
+  --bg-card: rgba(250, 248, 244, 0.75);
+  --bg-card-hover: rgba(250, 248, 244, 0.92);
+  --surface-elevated: rgba(250, 248, 244, 0.85);
+  --border-color: rgba(5, 150, 105, 0.08);
+  --border-hover: rgba(5, 150, 105, 0.25);
   --text-primary: #18181b;
   --text-secondary: #52525b;
   --text-muted: #a1a1aa;
@@ -51,6 +52,10 @@ html[data-theme="light"] {
   --accent-red-dark: #047857;
   --accent-red-light: #10b981;
   --accent-red-deep: #065f46;
+  --accent-emerald: #059669;
+  --accent-emerald-dark: #047857;
+  --accent-emerald-light: #10b981;
+  --accent-emerald-deep: #065f46;
   --accent-rose: #ec4899;
   --accent-amber: #f59e0b;
 
@@ -69,24 +74,23 @@ html[data-theme="light"] {
   --nav-link-active-border: rgba(255, 255, 255, 0.25);
   --nav-social-hover-bg: rgba(255, 255, 255, 0.1);
   --nav-social-hover-border: rgba(255, 255, 255, 0.2);
-  --nav-mobile-bg: rgba(9, 9, 11, 0.98);
+  --nav-mobile-bg: rgba(245, 242, 235, 0.98);
 
-  --search-bg: rgba(255, 255, 255, 0.65);
+  --search-bg: rgba(250, 248, 244, 0.75);
   --search-focus-ring: rgba(5, 150, 105, 0.15);
   --search-focus-shadow: 0 0 0 4px rgba(5, 150, 105, 0.06);
 
-
   --card-gradient: rgba(5, 150, 105, 0.02);
-  --card-shadow-hover: 0 10px 30px rgba(0, 0, 0, 0.06), 0 0 0 1px rgba(5, 150, 105, 0.1);
+  --card-shadow-hover: 0 16px 36px rgba(0, 0, 0, 0.04), 0 0 0 1px rgba(5, 150, 105, 0.12);
   --favicon-bg: rgba(0, 0, 0, 0.04);
 
-  --page-btn-bg: #eeeef2;
-  --page-btn-hover-border: rgba(5, 150, 105, 0.3);
-  --page-btn-hover-bg: rgba(5, 150, 105, 0.04);
+  --page-btn-bg: rgba(250, 248, 244, 0.75);
+  --page-btn-hover-border: rgba(5, 150, 105, 0.25);
+  --page-btn-hover-bg: rgba(5, 150, 105, 0.05);
   --page-btn-hover-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
-  --page-btn-active-bg: linear-gradient(135deg, rgba(5, 150, 105, 0.12), rgba(4, 120, 87, 0.08));
-  --page-btn-active-border: rgba(5, 150, 105, 0.4);
-  --page-btn-active-shadow: 0 4px 15px rgba(5, 150, 105, 0.1);
+  --page-btn-active-bg: linear-gradient(135deg, var(--accent-red), var(--accent-red-dark));
+  --page-btn-active-border: var(--accent-red-dark);
+  --page-btn-active-shadow: 0 4px 15px rgba(5, 150, 105, 0.15);
 
   --category-count-bg: rgba(5, 150, 105, 0.06);
   --category-count-border: rgba(5, 150, 105, 0.15);
@@ -94,15 +98,15 @@ html[data-theme="light"] {
   --hero-badge-bg: rgba(5, 150, 105, 0.06);
   --hero-badge-border: rgba(5, 150, 105, 0.18);
 
-  --scroll-top-bg: #eeeef2;
+  --scroll-top-bg: #ede9df;
   --scroll-top-border: rgba(5, 150, 105, 0.2);
   --scroll-top-hover-bg: rgba(5, 150, 105, 0.08);
 
-  --scroll-track: #f4f4f5;
+  --scroll-track: #f5f2eb;
   --scroll-thumb: linear-gradient(#059669, #10b981);
 
   --modal-overlay-bg: rgba(15, 23, 42, 0.45);
-  --modal-shadow: 0 25px 60px rgba(0, 0, 0, 0.12), 0 0 0 1px rgba(5, 150, 105, 0.15);
+  --modal-shadow: 0 30px 60px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(5, 150, 105, 0.1);
   --modal-close-hover-bg: rgba(5, 150, 105, 0.08);
   --modal-close-hover-border: rgba(5, 150, 105, 0.2);
   --modal-tag-bg: rgba(5, 150, 105, 0.06);
@@ -121,7 +125,7 @@ html[data-theme="light"] {
   --orb3-bg: rgba(52, 211, 153, 0.04);
 
   /* Sidebar */
-  --sidebar-bg: rgba(238, 238, 242, 0.92);
+  --sidebar-bg: rgba(237, 233, 223, 0.92);
   --sidebar-shadow: 0 4px 6px rgba(0, 0, 0, 0.04);
   --sidebar-hover-bg: rgba(5, 150, 105, 0.03);
   --sidebar-hover-shadow: 0 8px 20px rgba(5, 150, 105, 0.08);
@@ -131,7 +135,7 @@ html[data-theme="light"] {
   --sidebar-icon-hover-shadow: 0 0 15px rgba(5, 150, 105, 0.15);
   --sidebar-icon-hover-border: rgba(5, 150, 105, 0.35);
   --sidebar-mobile-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  --sidebar-mobile-icon-bg: rgba(238, 238, 242, 0.95);
+  --sidebar-mobile-icon-bg: rgba(245, 242, 235, 0.95);
   --sidebar-mobile-icon-active: rgba(5, 150, 105, 0.4);
 }
 
@@ -184,14 +188,47 @@ html[data-theme="light"] .hero-content h1 {
   color: transparent;
 }
 html[data-theme="light"] .hero-glow-box {
-  background: #0f172a;
-  border-color: rgba(15, 23, 42, 0.08);
+  background: rgba(250, 248, 244, 0.95);
+  border-color: rgba(5, 150, 105, 0.15);
   box-shadow: 
-    0 30px 60px -15px rgba(15, 23, 42, 0.3),
-    0 0 50px -10px rgba(5, 150, 105, 0.15);
+    0 30px 60px -15px rgba(5, 150, 105, 0.08),
+    0 0 50px -10px rgba(5, 150, 105, 0.05);
+}
+
+html[data-theme="light"] .terminal-header {
+  background: rgba(0, 0, 0, 0.03);
+  border-bottom: 1px solid rgba(5, 150, 105, 0.1);
+}
+
+html[data-theme="light"] .terminal-title {
+  color: var(--text-secondary);
+}
+
+html[data-theme="light"] .terminal-body {
+  color: var(--text-primary);
+}
+
+html[data-theme="light"] .terminal-line.success {
+  color: var(--accent-red-dark);
+}
+
+html[data-theme="light"] .terminal-prompt {
+  color: var(--accent-red);
+}
+
+html[data-theme="light"] .terminal-line.blink .cursor {
+  color: var(--text-primary);
+  border-left-color: var(--text-primary);
 }
 html[data-theme="light"] .search-input {
   color: var(--text-primary);
+}
+html[data-theme="light"] .search-wrapper:focus-within {
+  border-color: rgba(5, 150, 105, 0.4);
+  box-shadow:
+    0 0 0 4px rgba(5, 150, 105, 0.08),
+    0 8px 32px rgba(15, 23, 42, 0.04),
+    inset 0 1px 1px rgba(255, 255, 255, 0.8);
 }
 html[data-theme="light"] .page-nav-btn.active {
   color: #fff;
@@ -215,7 +252,7 @@ html[data-theme="light"] .modal-btn {
 
 /* Light mode — Advanced Search */
 html[data-theme="light"] .adv-search-toggle {
-  background: rgba(255, 255, 255, 0.45);
+  background: rgba(250, 248, 244, 0.45);
 }
 html[data-theme="light"] .adv-search-toggle:hover {
   background: rgba(5, 150, 105, 0.04);
@@ -224,10 +261,10 @@ html[data-theme="light"] .adv-search-toggle[aria-expanded="true"] {
   background: rgba(5, 150, 105, 0.08);
 }
 html[data-theme="light"] .adv-search-inner {
-  background: rgba(238, 238, 242, 0.92);
+  background: rgba(237, 233, 223, 0.92);
 }
 html[data-theme="light"] .filter-chip {
-  background: rgba(255, 255, 255, 0.55);
+  background: rgba(250, 248, 244, 0.55);
 }
 html[data-theme="light"] .filter-chip:hover {
   background: rgba(5, 150, 105, 0.04);
@@ -251,4 +288,129 @@ html[data-theme="light"] .active-filters-clear {
 }
 html[data-theme="light"] .active-filters-clear:hover {
   background: rgba(5, 150, 105, 0.06);
+}
+
+/* Light mode overrides for home bento cards and about cards */
+html[data-theme="light"] .home-card-shell,
+html[data-theme="light"] .about-card-shell {
+  background: rgba(0, 0, 0, 0.01);
+  border-color: rgba(0, 0, 0, 0.04);
+}
+
+html[data-theme="light"] .home-card-shell:hover,
+html[data-theme="light"] .about-card-shell:hover {
+  border-color: rgba(5, 150, 105, 0.2);
+  background: rgba(5, 150, 105, 0.01);
+  box-shadow: 
+    0 16px 36px rgba(0, 0, 0, 0.04), 
+    0 0 0 1px rgba(5, 150, 105, 0.12);
+}
+
+html[data-theme="light"] .home-card,
+html[data-theme="light"] .about-card {
+  background: rgba(250, 248, 244, 0.85);
+  border-color: rgba(0, 0, 0, 0.04);
+  color: var(--text-primary);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.8);
+}
+
+html[data-theme="light"] .home-card-shell:hover .home-card,
+html[data-theme="light"] .about-card-shell:hover .about-card {
+  border-color: rgba(5, 150, 105, 0.15);
+}
+
+html[data-theme="light"] .home-card-title,
+html[data-theme="light"] .about-card-title {
+  color: var(--text-primary);
+}
+
+html[data-theme="light"] .home-card-desc,
+html[data-theme="light"] .about-card p {
+  color: var(--text-secondary);
+}
+
+/* Light mode image-backed home-card overlay tweaks */
+html[data-theme="light"] .home-card.has-bg::before {
+  background: linear-gradient(135deg, rgba(250, 248, 244, 0.75) 0%, rgba(5, 150, 105, 0.02) 50%, rgba(250, 248, 244, 0.9) 100%);
+}
+
+html[data-theme="light"] .home-card.has-bg::after {
+  background: rgba(250, 248, 244, 0.55);
+}
+
+/* Light mode overrides for toast notification */
+html[data-theme="light"] .writeup-toast {
+  background: rgba(250, 248, 244, 0.95);
+  border-color: rgba(5, 150, 105, 0.2);
+  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.06), 0 0 15px rgba(5, 150, 105, 0.05);
+}
+
+html[data-theme="light"] .writeup-toast-content {
+  color: var(--text-primary);
+}
+
+html[data-theme="light"] .writeup-toast-content strong {
+  color: var(--accent-red-dark);
+}
+
+html[data-theme="light"] .writeup-toast-content p {
+  color: var(--text-secondary);
+}
+
+html[data-theme="light"] .writeup-toast-close {
+  color: var(--text-muted);
+}
+
+html[data-theme="light"] .writeup-toast-close:hover {
+  color: var(--text-primary);
+}
+
+/* Light mode Hero buttons styling */
+html[data-theme="light"] .hero-cta-primary {
+  color: #ffffff;
+  background: var(--accent-emerald);
+  border-color: var(--accent-emerald);
+  box-shadow: 0 12px 30px -10px rgba(5, 150, 105, 0.3);
+}
+
+html[data-theme="light"] .hero-cta-primary:hover {
+  background: var(--accent-emerald-dark);
+  box-shadow: 0 16px 36px -8px rgba(5, 150, 105, 0.4);
+}
+
+html[data-theme="light"] .hero-cta-secondary {
+  background: rgba(250, 248, 244, 0.65);
+  border-color: rgba(5, 150, 105, 0.15);
+  color: var(--text-secondary);
+}
+
+html[data-theme="light"] .hero-cta-secondary:hover {
+  background: rgba(5, 150, 105, 0.05);
+  border-color: rgba(5, 150, 105, 0.35);
+  color: var(--text-primary);
+}
+
+/* Light mode overrides for content cards (.link-card) */
+html[data-theme="light"] .link-card {
+  background: rgba(0, 0, 0, 0.01);
+  border-color: rgba(0, 0, 0, 0.04);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+html[data-theme="light"] .link-card::before {
+  background: rgba(250, 248, 244, 0.85);
+  border-color: rgba(0, 0, 0, 0.04);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.8);
+}
+
+html[data-theme="light"] .link-card:hover {
+  border-color: rgba(5, 150, 105, 0.2);
+  box-shadow: 
+    0 16px 36px rgba(0, 0, 0, 0.04), 
+    0 0 0 1px rgba(5, 150, 105, 0.12);
+}
+
+html[data-theme="light"] .link-card:hover::before {
+  background: rgba(250, 248, 244, 0.95);
+  border-color: rgba(5, 150, 105, 0.18);
 }

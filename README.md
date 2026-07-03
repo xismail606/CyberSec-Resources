@@ -150,11 +150,12 @@ CyberSec-Resources/
 ├── css/
 │   ├── cyber-links.css         # Shared styles
 │   ├── sidebar.css             # Sidebar styles
-│   ├── theme-light.css         # Light theme overrides
+│   ├── main.css                # Home page specific styles & layout overrides
+│   ├── theme-light.css         # Light mode theme variables & contrast overrides
 │   └── writeup-toast.css       # Writeup broken link toast styles
 ├── js/
-│   ├── main.js                 # Shared render engine
-│   └── theme-toggle.js         # Dark / Light theme switcher
+│   ├── main.js                 # Shared render engine (lazy favicons, search & filter)
+│   └── theme-toggle.js         # Theme switching with localStorage persistence & transitions
 ├── data/
 │   ├── resources.data.js       # Tools data (311 tools)
 │   ├── osint.data.js           # OSINT links & categories (1,406 resources)

@@ -625,11 +625,18 @@
   (() => {
     const root = document.documentElement;
     const body = document.body;
+
+    // Accessibility: Disable glow if reduced motion is preferred
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      body.classList.add("no-glow");
+      return;
+    }
+
     let mouseX = 0, mouseY = 0;
     let glowX = 0, glowY = 0;
     let isOnPage = false;
     let rafId = null;
-    const LERP = 0.12;
+    const LERP = 0.08; // Slightly heavier lag LERP for cinematic weight
 
     document.addEventListener("mousemove", (e) => {
       if (body.classList.contains("no-glow")) return;
@@ -689,6 +696,12 @@
     const elements = document.querySelectorAll(".reveal-on-scroll");
     if (elements.length === 0) return;
 
+    // Accessibility: Disable animations and instantly reveal if reduced motion is preferred
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      elements.forEach((el) => el.classList.add("revealed"));
+      return;
+    }
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -699,8 +712,8 @@
         });
       },
       {
-        threshold: 0.1,
-        rootMargin: "0px 0px -40px 0px"
+        threshold: 0.15,
+        rootMargin: "0px 0px -50px 0px"
       }
     );
 

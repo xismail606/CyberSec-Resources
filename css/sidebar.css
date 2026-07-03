@@ -21,7 +21,7 @@
   text-align: right;
   padding: 10px;
   border-radius: 0 30px 30px 0;
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
   border: 1px solid var(--border-color);
   box-shadow: var(--sidebar-shadow, 0 4px 6px rgba(0, 0, 0, 0.3));
 }
@@ -70,6 +70,7 @@
     top: auto;
     bottom: 32px;
     left: 20px;
+    right: auto;
     transform: none;
   }
   .social ul {
