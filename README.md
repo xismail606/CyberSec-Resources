@@ -25,7 +25,7 @@ A curated collection of <strong>311 cybersecurity tools</strong>, <strong>648 fr
 
 <p>
 🔗 <strong>
-<a href="https://xismail606.github.io/CyberSec-Resources/" target="_blank">
+<a href="https://x606.me/" target="_blank">
 Live Demo →
 </a>
 </strong>
