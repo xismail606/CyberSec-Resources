@@ -284,34 +284,14 @@ window.__cyberData = [
         "desc": "Liberate your search. Free of ads. Free of surveillance. Your time respected. You are the customer, never the product."
       },
       {
-        "name": "Mojeek",
-        "url": "https://www.mojeek.com/",
-        "desc": "Mojeek is a growing independent search engine which does not track you."
-      },
-      {
         "name": "Presearch",
         "url": "https://presearch.com/",
         "desc": "Presearch is a decentralized, community-driven search engine that protects your privacy and rewards you when you search."
       },
       {
-        "name": "Qwant",
-        "url": "https://www.qwant.com/",
-        "desc": "The search engine that respects your privacy."
-      },
-      {
         "name": "Startpage",
         "url": "https://www.startpage.com/",
         "desc": "The world’s most private search engine."
-      },
-      {
-        "name": "SearXNG",
-        "url": "https://searxng.org/",
-        "desc": "A privacy-respecting, open-source metasearch engine."
-      },
-      {
-        "name": "swisscows",
-        "url": "https://swisscows.com/en",
-        "desc": "Anonymous search engine, a family-friendly, privacy-focused search engine based in Switzerland."
       }
     ]
   },
@@ -785,16 +765,6 @@ window.__cyberData = [
         "desc": "Explore the top cyber threats of 2025, including ransomware, infostealers, and cloud vulnerabilities."
       },
       {
-        "name": "Cisco Talos Intelligence",
-        "url": "https://talosintelligence.com/ebc_spam",
-        "desc": "A live interactive cyber threat map visualizing active attacks globally."
-      },
-      {
-        "name": "Fortiguard Labs",
-        "url": "https://fortiguard.fortinet.com/threat-map",
-        "desc": "FortiGuard Outbreak Alerts provides key information about on-going cybersecurity attack with significant ramifications affecting numerous companies, organizations and industries."
-      },
-      {
         "name": "HCL Threat Map",
         "url": "https://www.hcltech.com/hcl-threat-map",
         "desc": "Cyber Threat Map by HCLTech."
@@ -1072,11 +1042,6 @@ window.__cyberData = [
         "name": "Paste.Cash",
         "url": "https://www.paste.cash/",
         "desc": "Paste.CASH Is a privacy respected and encrypted pastebin hosted by Cash Hosting. Every paste are encrypted using 256 bits AES."
-      },
-      {
-        "name": "paste.centos",
-        "url": "https://paste.centos.org",
-        "desc": "A pastebin directory and temporary clipboard sharing service."
       },
       {
         "name": "paste.debian",
@@ -1544,11 +1509,6 @@ window.__cyberData = [
       {
         "name": "TweetMap",
         "url": "http://mapd.csail.mit.edu/tweetmap",
-        "desc": "A Twitter OSINT tool for profile mapping, analytics, and tweet extraction."
-      },
-      {
-        "name": "TweetMap",
-        "url": "http://worldmap.harvard.edu/tweetmap",
         "desc": "A Twitter OSINT tool for profile mapping, analytics, and tweet extraction."
       },
       {
@@ -2052,11 +2012,6 @@ window.__cyberData = [
         "desc": "Finds creator of any Telegram sticker pack."
       },
       {
-        "name": "Фари",
-        "url": "https://telegram.me/faribybot",
-        "desc": "VIN-history lookup from getcar.by."
-      },
-      {
         "name": "GeoMacFinder",
         "url": "https://t.me/geomacbot",
         "desc": "Finds Wi-Fi AP location by MAC/BSSID."
@@ -2289,6 +2244,11 @@ window.__cyberData = [
         "name": "Shotstars",
         "url": "https://github.com/snooppr/shotstars",
         "desc": "An advanced tool for checking GitHub repositories, with star statistics, including fake star analysis and data visualization."
+      },
+      {
+        "name": "SearchDiggity",
+        "url": "http://www.bishopfox.com/resources/tools/google-hacking-diggity/attack-tools/",
+        "desc": "SearchDiggity 3.1 is the primary attack tool of the Google Hacking Diggity Project ![](svg/Windows.svg)"
       }
     ]
   },
@@ -2335,18 +2295,8 @@ window.__cyberData = [
         "desc": "A discussion board crawler for searching forums and boards."
       },
       {
-        "name": "Facebook Groups",
-        "url": "https://www.facebook.com",
-        "desc": "A discussion board crawler for searching forums and boards."
-      },
-      {
         "name": "Google Groups",
         "url": "https://groups.google.com",
-        "desc": "A discussion board crawler for searching forums and boards."
-      },
-      {
-        "name": "Linkedin Groups",
-        "url": "http://www.linkedin.com",
         "desc": "A discussion board crawler for searching forums and boards."
       },
       {
@@ -2392,11 +2342,6 @@ window.__cyberData = [
         "desc": "Check for registered username on 100s of sites for free."
       },
       {
-        "name": "IDCrawl",
-        "url": "https://www.idcrawl.com/username",
-        "desc": "Search for a username in popular social networks."
-      },
-      {
         "name": "Maigret",
         "url": "https://github.com/soxoj/maigret",
         "desc": "Collect a dossier on a person by username."
@@ -2425,11 +2370,6 @@ window.__cyberData = [
         "name": "NexFil",
         "url": "https://github.com/thewhiteh4t/nexfil",
         "desc": "checks username from almost all social network sites."
-      },
-      {
-        "name": "Sherlock",
-        "url": "https://github.com/sherlock-project/sherlock",
-        "desc": "Search for a username in multiple platforms/websites."
       },
       {
         "name": "SherlockEye",
@@ -2691,11 +2631,6 @@ window.__cyberData = [
     "theme": "cat-tools",
     "links": [
       {
-        "name": "Blackbird",
-        "url": "https://github.com/p1ngul1n0/blackbird",
-        "desc": "Search for accounts associated with a given email across various platforms."
-      },
-      {
         "name": "Blacklist Checker",
         "url": "https://blacklistchecker.com/",
         "desc": "Blacklist Checker is an email blacklist checker, monitor and API that checks 100+ blacklists in seconds"
@@ -2836,11 +2771,6 @@ window.__cyberData = [
         "desc": "Real-time email verification API, written in Rust, 100% open-source."
       },
       {
-        "name": "SherlockEye",
-        "url": "https://sherlockeye.io/",
-        "desc": "Search for publicly available data linked to an email address across multiple sources on the internet."
-      },
-      {
         "name": "Snov.io",
         "url": "https://snov.io/email-finder",
         "desc": "Find email addresses on any website."
@@ -2861,11 +2791,6 @@ window.__cyberData = [
         "desc": "Find Anyone’s Email Address in Seconds."
       },
       {
-        "name": "user-scanner",
-        "url": "https://github.com/kaifcodec/user-scanner.git",
-        "desc": "Takes an email, scan on various popular sites, games and retrieve info if the email is registered there or not."
-      },
-      {
         "name": "Verify Email",
         "url": "http://verify-email.org",
         "desc": "The fastest and most accurate email verification tool."
@@ -2874,6 +2799,11 @@ window.__cyberData = [
         "name": "VoilaNorbert",
         "url": "https://www.voilanorbert.com",
         "desc": "Find anyone's contact information for lead research or talent acquisition."
+      },
+      {
+        "name": "FOCA (Fingerprinting Organizations with Collected Archives)",
+        "url": "https://www.elevenpaths.com/labstools/foca/",
+        "desc": "Automated document harvester that searches Google, Bing, and DuckDuckGo to find and extrapolate internal company organizational structures."
       }
     ]
   },
@@ -3164,11 +3094,6 @@ window.__cyberData = [
         "desc": "A company research portal and corporate registry intelligence database."
       },
       {
-        "name": "CrunchBase",
-        "url": "https://www.crunchbase.com",
-        "desc": "Detailed information on startup businesses, with a specific focus on funding sources and funding procedures used by specific businesses."
-      },
-      {
         "name": "Data.com Connect",
         "url": "https://connect.data.com",
         "desc": "A company research portal and corporate registry intelligence database."
@@ -3239,19 +3164,9 @@ window.__cyberData = [
         "desc": "A company research portal and corporate registry intelligence database."
       },
       {
-        "name": "Judyrecords",
-        "url": "https://www.judyrecords.com/",
-        "desc": "Free. Nationwide search of 400 million+ United States court cases."
-      },
-      {
         "name": "Knowledge guide to international company registration",
         "url": "http://www.icaew.com/en/library/subject-gateways/business-management/company-administration/knowledge-guide-international-company-registration",
         "desc": "A company research portal and corporate registry intelligence database."
-      },
-      {
-        "name": "Linkedin",
-        "url": "https://www.linkedin.com",
-        "desc": "Commonly used social-media platform with a focus on professional profiles and recruitment. Spans a wide variety of industries. Very useful for gathering information on what specific individuals are active within an entity."
       },
       {
         "name": "Mergent Intellect",
@@ -3329,19 +3244,9 @@ window.__cyberData = [
         "desc": "Search information about a company such as aquisitions, investors, people, research, etc"
       },
       {
-        "name": "UniCourt",
-        "url": "https://unicourt.com/",
-        "desc": "Limited free searches, premium data upsell. Nationwide search of 100 million+ United States court cases."
-      },
-      {
         "name": "Vault",
         "url": "http://www.vault.com",
         "desc": "Well-known ranking of largest United States Corporations."
-      },
-      {
-        "name": "Xing",
-        "url": "http://www.xing.com",
-        "desc": "A company research portal and corporate registry intelligence database."
       },
       {
         "name": "YouControl",
@@ -3406,11 +3311,6 @@ window.__cyberData = [
         "desc": "A job search engine and employment registry useful for organizational intelligence."
       },
       {
-        "name": "Glassdoor",
-        "url": "https://www.glassdoor.com",
-        "desc": "A job search engine and employment registry useful for organizational intelligence."
-      },
-      {
         "name": "Headhunter",
         "url": "http://www.headhunter.com",
         "desc": "A job search engine and employment registry useful for organizational intelligence."
@@ -3428,11 +3328,6 @@ window.__cyberData = [
       {
         "name": "Jobsite (UK)",
         "url": "http://www.jobsite.co.uk",
-        "desc": "A job search engine and employment registry useful for organizational intelligence."
-      },
-      {
-        "name": "Linkedin",
-        "url": "https://www.linkedin.com",
         "desc": "A job search engine and employment registry useful for organizational intelligence."
       },
       {
@@ -3463,11 +3358,6 @@ window.__cyberData = [
       {
         "name": "SimplyHired",
         "url": "http://www.simplyhired.com",
-        "desc": "A job search engine and employment registry useful for organizational intelligence."
-      },
-      {
-        "name": "Xing",
-        "url": "http://www.xing.com",
         "desc": "A job search engine and employment registry useful for organizational intelligence."
       },
       {
@@ -3510,11 +3400,6 @@ window.__cyberData = [
       {
         "name": "Yahoo Answers",
         "url": "http://answers.yahoo.com",
-        "desc": "A Q&A platform for knowledge sharing and community research."
-      },
-      {
-        "name": "Ответы",
-        "url": "https://otvet.mail.ru/",
         "desc": "A Q&A platform for knowledge sharing and community research."
       }
     ]
@@ -3653,11 +3538,6 @@ window.__cyberData = [
         "name": "Follow.net",
         "url": "http://follow.net",
         "desc": "A lookup and reconnaissance tool for domain and IP address intelligence."
-      },
-      {
-        "name": "Fullhunt",
-        "url": "https://fullhunt.io/",
-        "desc": "FullHunt is an OSINT tool focused on identifying and protecting internet-exposed assets."
       },
       {
         "name": "GraphyStories",
@@ -3860,11 +3740,6 @@ window.__cyberData = [
         "desc": "Fast subdomain finder with multiple search modes and the most extensive data sources, offering real-time notifications."
       },
       {
-        "name": "SEMrush",
-        "url": "https://www.semrush.com",
-        "desc": "A lookup and reconnaissance tool for domain and IP address intelligence."
-      },
-      {
         "name": "SEO Chat Tools",
         "url": "http://tools.seochat.com",
         "desc": "A lookup and reconnaissance tool for domain and IP address intelligence."
@@ -4028,6 +3903,16 @@ window.__cyberData = [
         "name": "You Get Signal",
         "url": "http://www.yougetsignal.com",
         "desc": "A lookup and reconnaissance tool for domain and IP address intelligence."
+      },
+      {
+        "name": "dnstracer",
+        "url": "http://www.mavetju.org/unix/dnstracer.php",
+        "desc": "Determines where a given DNS server gets its information from, and follows the chain of DNS servers."
+      },
+      {
+        "name": "domains",
+        "url": "https://weakpass.com/generate/domains",
+        "desc": "Generate subdomains and wordlists Online."
       }
     ]
   },
@@ -4171,11 +4056,6 @@ window.__cyberData = [
         "desc": "You can search for an image by uploading + with URL or typing the keyword or any word you want to explore related to images."
       },
       {
-        "name": "FaceCheck.ID",
-        "url": "https://facecheck.id",
-        "desc": "Facial recognition search engine."
-      },
-      {
         "name": "Faceagle",
         "url": "https://faceagle.com/",
         "desc": "Faceagle is a face recognition search engine."
@@ -4236,11 +4116,6 @@ window.__cyberData = [
         "desc": "a face search engine."
       },
       {
-        "name": "PimEyes",
-        "url": "https://pimeyes.com",
-        "desc": "an online face search engine that goes through the Internet to find pictures containing given faces."
-      },
-      {
         "name": "Pixsy",
         "url": "https://www.pixsy.com/",
         "desc": "Take back control of your images. See where & how your images are being used online!"
@@ -4249,11 +4124,6 @@ window.__cyberData = [
         "name": "Search4faces",
         "url": "https://search4faces.com/",
         "desc": "a service for searching people on the Internet by photo."
-      },
-      {
-        "name": "Surfface",
-        "url": "https://surfface.com",
-        "desc": "face search and people finder indexing social profiles and public images from social media and the web."
       },
       {
         "name": "TinEye",
@@ -4375,11 +4245,6 @@ window.__cyberData = [
         "desc": "A video search tool and media player for open source intelligence research."
       },
       {
-        "name": "Clarify",
-        "url": "http://clarify.io",
-        "desc": "A video search tool and media player for open source intelligence research."
-      },
-      {
         "name": "Clip Blast",
         "url": "http://www.clipblast.com",
         "desc": "A video search tool and media player for open source intelligence research."
@@ -4496,11 +4361,6 @@ window.__cyberData = [
     "icon": "📚",
     "theme": "cat-notes",
     "links": [
-      {
-        "name": "Academia",
-        "url": "https://www.academia.edu",
-        "desc": "An academic search engine and literature registry for research."
-      },
       {
         "name": "Academic Journals",
         "url": "http://www.academicjournals.org",
@@ -4679,11 +4539,6 @@ window.__cyberData = [
       {
         "name": "World Digital Library",
         "url": "http://www.wdl.org",
-        "desc": "An academic search engine and literature registry for research."
-      },
-      {
-        "name": "World Science",
-        "url": "http://worldwidescience.org",
         "desc": "An academic search engine and literature registry for research."
       },
       {
@@ -5077,6 +4932,16 @@ window.__cyberData = [
         "name": "Zoom Earth",
         "url": "https://zoom.earth/",
         "desc": "A geospatial research and mapping tool for tracking and analysis."
+      },
+      {
+        "name": "CrackMapExec Cheatsheet",
+        "url": "https://cheatsheet.haax.fr/windows-systems/exploitation/crackmapexec/",
+        "desc": "Cheat sheet for CrackMapExec (CME)."
+      },
+      {
+        "name": "zmap",
+        "url": "https://zmap.io/",
+        "desc": "Open source network scanner that enables researchers to easily perform Internet-wide network studies."
       }
     ]
   },
@@ -5143,11 +5008,6 @@ window.__cyberData = [
       {
         "name": "Euronews",
         "url": "http://www.euronews.com",
-        "desc": "A news and media source for open source intelligence research."
-      },
-      {
-        "name": "Factiva",
-        "url": "http://www.dowjones.com/factiva",
         "desc": "A news and media source for open source intelligence research."
       },
       {
@@ -5241,11 +5101,6 @@ window.__cyberData = [
         "desc": "A news and media source for open source intelligence research."
       },
       {
-        "name": "PR Newswire",
-        "url": "http://www.prnewswire.com",
-        "desc": "A news and media source for open source intelligence research."
-      },
-      {
         "name": "Press Reader",
         "url": "http://www.pressreader.com",
         "desc": "A news and media source for open source intelligence research."
@@ -5310,11 +5165,6 @@ window.__cyberData = [
       {
         "name": "Reeder",
         "url": "http://reederapp.com",
-        "desc": "A news digest aggregator and discovery feed."
-      },
-      {
-        "name": "Spike",
-        "url": "http://www.newswhip.com",
         "desc": "A news digest aggregator and discovery feed."
       },
       {
@@ -5712,11 +5562,6 @@ window.__cyberData = [
         "desc": "A data and statistics platform for OSINT research and analysis."
       },
       {
-        "name": "World Bank Data",
-        "url": "http://datatopics.worldbank.org/consumption/home",
-        "desc": "A data and statistics platform for OSINT research and analysis."
-      },
-      {
         "name": "World Bank Doing Business",
         "url": "http://www.doingbusiness.org",
         "desc": "A data and statistics platform for OSINT research and analysis."
@@ -5739,11 +5584,6 @@ window.__cyberData = [
       {
         "name": "WTO Statistics",
         "url": "https://www.wto.org/english/res_e/statis_e/statis_e.htm",
-        "desc": "A data and statistics platform for OSINT research and analysis."
-      },
-      {
-        "name": "Zanran",
-        "url": "http://zanran.com",
         "desc": "A data and statistics platform for OSINT research and analysis."
       }
     ]
@@ -5839,11 +5679,6 @@ window.__cyberData = [
         "desc": "A website monitoring tool to track changes, uptime, and updates in real-time."
       },
       {
-        "name": "Flipboard",
-        "url": "http://flipboard.com",
-        "desc": "A website monitoring tool to track changes, uptime, and updates in real-time."
-      },
-      {
         "name": "FollowThatPage",
         "url": "http://www.followthatpage.com",
         "desc": "A website monitoring tool to track changes, uptime, and updates in real-time."
@@ -5864,11 +5699,6 @@ window.__cyberData = [
         "desc": "A website monitoring tool to track changes, uptime, and updates in real-time."
       },
       {
-        "name": "Netvibes",
-        "url": "http://www.netvibes.com",
-        "desc": "A website monitoring tool to track changes, uptime, and updates in real-time."
-      },
-      {
         "name": "Newsblur",
         "url": "http://newsblur.com",
         "desc": "A website monitoring tool to track changes, uptime, and updates in real-time."
@@ -5881,16 +5711,6 @@ window.__cyberData = [
       {
         "name": "OnWebChange",
         "url": "http://onwebchange.com",
-        "desc": "A website monitoring tool to track changes, uptime, and updates in real-time."
-      },
-      {
-        "name": "Reeder",
-        "url": "http://reederapp.com",
-        "desc": "A website monitoring tool to track changes, uptime, and updates in real-time."
-      },
-      {
-        "name": "RSS Bridge",
-        "url": "https://bridge.suumitsu.eu",
         "desc": "A website monitoring tool to track changes, uptime, and updates in real-time."
       },
       {
@@ -5921,11 +5741,6 @@ window.__cyberData = [
       {
         "name": "Selfoss",
         "url": "http://selfoss.aditu.de",
-        "desc": "A website monitoring tool to track changes, uptime, and updates in real-time."
-      },
-      {
-        "name": "Silobreaker",
-        "url": "http://www.silobreaker.com",
         "desc": "A website monitoring tool to track changes, uptime, and updates in real-time."
       },
       {
@@ -5979,11 +5794,6 @@ window.__cyberData = [
         "name": "Atom",
         "url": "https://browser.ru/",
         "desc": "A web browser customized for privacy or specialized investigations."
-      },
-      {
-        "name": "Brave",
-        "url": "https://brave.com",
-        "desc": "is an open-source web browser that allows you to completely block ads and website trackers."
       },
       {
         "name": "Bromite",
@@ -6337,16 +6147,6 @@ window.__cyberData = [
         "desc": "A Versatile and Expandable jQuery Plotting Plugin."
       },
       {
-        "name": "Knoema",
-        "url": "https://knoema.com",
-        "desc": "A data visualization and infographic tool for mapping complex intelligence."
-      },
-      {
-        "name": "Leaflet",
-        "url": "http://leafletjs.com",
-        "desc": "an open-source JavaScript library for mobile-friendly interactive maps."
-      },
-      {
         "name": "Linkuroius",
         "url": "http://linkurio.us",
         "desc": "A data visualization and infographic tool for mapping complex intelligence."
@@ -6367,11 +6167,6 @@ window.__cyberData = [
         "desc": "the intelligent diagramming application that brings teams together to make better decisions and build the future."
       },
       {
-        "name": "Mapline",
-        "url": "https://mapline.com",
-        "desc": "A data visualization and infographic tool for mapping complex intelligence."
-      },
-      {
         "name": "Nodebox",
         "url": "https://www.nodebox.net",
         "desc": "a family of tools gives you the leverage to create generative design the way you want."
@@ -6380,11 +6175,6 @@ window.__cyberData = [
         "name": "Observable",
         "url": "https://observablehq.com/",
         "desc": "a modern way to create powerful, performant, polyglot data apps built on open source."
-      },
-      {
-        "name": "OpenLayers",
-        "url": "http://openlayers.org",
-        "desc": "A high-performance, feature-packed library for all your mapping needs."
       },
       {
         "name": "Palladio",
@@ -6457,11 +6247,6 @@ window.__cyberData = [
         "desc": "A data visualization and infographic tool for mapping complex intelligence."
       },
       {
-        "name": "Tableau",
-        "url": "http://www.tableau.com",
-        "desc": "A data visualization and infographic tool for mapping complex intelligence."
-      },
-      {
         "name": "Tagul",
         "url": "https://tagul.com",
         "desc": "A data visualization and infographic tool for mapping complex intelligence."
@@ -6489,11 +6274,6 @@ window.__cyberData = [
       {
         "name": "Timeline",
         "url": "http://timeline.knightlab.com",
-        "desc": "A data visualization and infographic tool for mapping complex intelligence."
-      },
-      {
-        "name": "Timeline",
-        "url": "http://www.simile-widgets.org/timeline",
         "desc": "A data visualization and infographic tool for mapping complex intelligence."
       },
       {
@@ -6618,11 +6398,6 @@ window.__cyberData = [
       {
         "name": "Do Not Track",
         "url": "http://donottrack.us",
-        "desc": "A privacy and encryption tool designed to secure communications and data."
-      },
-      {
-        "name": "Duck Duck Go Search Engine",
-        "url": "https://duckduckgo.com",
         "desc": "A privacy and encryption tool designed to secure communications and data."
       },
       {
@@ -6972,11 +6747,6 @@ window.__cyberData = [
         "desc": "Command-line tool for searching breach databases via DeHashed API."
       },
       {
-        "name": "Dorkgpt",
-        "url": "https://www.dorkgpt.com",
-        "desc": "Artificial intelligence that generates advanced search queries to find specific or hidden information on the internet."
-      },
-      {
         "name": "DuckDuckGo URL scraper",
         "url": "https://github.com/its0x08/duckduckgo",
         "desc": "A simple DuckDuckGo URL scraper."
@@ -7000,11 +6770,6 @@ window.__cyberData = [
         "name": "Glit",
         "url": "https://github.com/shadawck/glit",
         "desc": "Retrieve all mails of users related to a git repository, a git user or a git organization."
-      },
-      {
-        "name": "Greynoise",
-        "url": "https://greynoise.io/",
-        "desc": "\"Anti-Threat Intelligence\" Greynoise characterizes the background noise of the internet, so the user can focus on what is actually important."
       },
       {
         "name": "IntelHub",
@@ -7157,11 +6922,6 @@ window.__cyberData = [
         "desc": "SpiderFoot Github repository."
       },
       {
-        "name": "SpiderFoot",
-        "url": "https://www.spiderfoot.net",
-        "desc": "SpiderFoot is an open source intelligence (OSINT) automation platform with over 200 modules for threat intelligence, attack surface monitoring, security assessments and asset discovery."
-      },
-      {
         "name": "SpiderSuite",
         "url": "https://github.com/3nock/SpiderSuite",
         "desc": "An advance, cross-platform, GUI web security crawler."
@@ -7190,6 +6950,36 @@ window.__cyberData = [
         "name": "Zen",
         "url": "https://github.com/s0md3v/Zen",
         "desc": "Find email addresses of Github users urls and other data effortlessly"
+      },
+      {
+        "name": "0xdf - SMB Enumeration",
+        "url": "https://0xdf.gitlab.io/2024/03/21/smb-cheat-sheet.html",
+        "desc": "0xdf's SMB Enumeration Cheat Sheet."
+      },
+      {
+        "name": "DotDotPwn",
+        "url": "https://dotdotpwn.blogspot.com/",
+        "desc": "Directory traversal fuzzer."
+      },
+      {
+        "name": "GhostProject",
+        "url": "https://ghostproject.fr/",
+        "desc": "Searchable database of billions of cleartext passwords, partially visible for free."
+      },
+      {
+        "name": "Intrigue",
+        "url": "http://intrigue.io",
+        "desc": "Automated OSINT & Attack Surface discovery framework with powerful API, UI and CLI."
+      },
+      {
+        "name": "NetBootcamp OSINT Tools",
+        "url": "http://netbootcamp.org/osinttools/",
+        "desc": "Collection of OSINT links and custom Web interfaces to other services."
+      },
+      {
+        "name": "PacketTotal",
+        "url": "https://packettotal.com/",
+        "desc": "Simple, free, high-quality packet capture file analysis facilitating the quick detection of network-borne malware (using Zeek and Suricata IDS signatures under the hood)."
       }
     ]
   },
@@ -7262,11 +7052,6 @@ window.__cyberData = [
         "name": "Taranis AI",
         "url": "https://github.com/taranis-ai/taranis-ai",
         "desc": "Open-source OSINT platform for collecting, enriching, analyzing, and publishing intelligence from web, RSS, email, and other sources with AI/NLP-assisted workflows."
-      },
-      {
-        "name": "Threat Actor Usernames Scrape",
-        "url": "https://github.com/spmedia/Threat-Actor-Usernames-Scrape",
-        "desc": "A collection of fresh intel and 450k+ threat actor usernames scraped from various cybercrime sources & forums."
       },
       {
         "name": "VoidAccess",
@@ -7519,6 +7304,123 @@ window.__cyberData = [
         "name": "OSINT Updates - a free weekly newsletter for OSINTers",
         "url": "https://osintupdates.com/",
         "desc": "A collection of references and guides for threat intelligence."
+      }
+    ]
+  },
+  {
+    "name": "OSINT & Reconnaissance",
+    "icon": "🕵️",
+    "theme": "cat-tools",
+    "links": [
+      {
+        "name": "ShrewdEye",
+        "url": "https://shrewdeye.app/search",
+        "desc": "Discover subdomains of any target domain"
+      },
+      {
+        "name": "Subdomain Finder",
+        "url": "https://subdomainfinder.c99.nl/",
+        "desc": "Enumerate & find hidden subdomains"
+      },
+      {
+        "name": "Pentest-Tools Subdomains",
+        "url": "https://pentest-tools.com/information-gathering/find-subdomains-of-domain",
+        "desc": "Scan & enumerate subdomains for pentesting"
+      },
+      {
+        "name": "Instant Username",
+        "url": "https://instantusername.com/#/",
+        "desc": "Check username availability across 100+ platforms"
+      },
+      {
+        "name": "OCCRP",
+        "url": "https://www.occrp.org/en",
+        "desc": "Investigative journalism on organized crime & corruption"
+      },
+      {
+        "name": "SocRadar",
+        "url": "https://socradar.io/",
+        "desc": "Monitor digital assets & detect external threats"
+      },
+      {
+        "name": "Pastebin Archives",
+        "url": "https://deepweblinks.net/pastebin/",
+        "desc": "Browse archived deep web paste site content"
+      },
+      {
+        "name": "OSINT Gist — sundowndev",
+        "url": "https://gist.github.com/sundowndev/283efaddbcf896ab405488330d1bbc06",
+        "desc": "Curated list of OSINT techniques & resources"
+      },
+      {
+        "name": "PeopleFinder",
+        "url": "https://www.peoplefinder.com/",
+        "desc": "Search for public records, contact information, and background details"
+      },
+      {
+        "name": "Recon-ng",
+        "url": "https://www.kali.org/tools/recon-ng/",
+        "desc": "Full-featured open source web reconnaissance framework written in Python"
+      },
+      {
+        "name": "IntelTechniques Search Tool",
+        "url": "https://inteltechniques.com/tools/Search.html",
+        "desc": "Multi-engine OSINT search aggregator for deep investigations across people, domains & more"
+      },
+      {
+        "name": "EyeWitness",
+        "url": "https://github.com/ChrisTruncer/EyeWitness",
+        "desc": "Take screenshots of websites, provide server headers & identify default credentials"
+      },
+      {
+        "name": "Gitrob",
+        "url": "https://github.com/michenriksen/gitrob",
+        "desc": "Reconnaissance tool for GitHub organizations to find sensitive files pushed to repos"
+      },
+      {
+        "name": "GoogD0rker",
+        "url": "https://github.com/ZephrFish/GoogD0rker/",
+        "desc": "Automated Google dorking tool for finding vulnerable pages & sensitive data"
+      },
+      {
+        "name": "XRay",
+        "url": "https://github.com/evilsocket/xray",
+        "desc": "Automatic web app reconnaissance & OSINT information gathering tool"
+      },
+      {
+        "name": "Waymore",
+        "url": "https://github.com/xnl-h4ck3r/waymore",
+        "desc": "Find way more from the Wayback Machine!"
+      },
+      {
+        "name": "Shodan Dorks",
+        "url": "https://shahjerry33.medium.com/shodan-dorks-the-gods-eye-f224f9b3984f",
+        "desc": "The H4CK3R God’s Eye"
+      },
+      {
+        "name": "Go Dork",
+        "url": "https://github.com/dwisiswant0/go-dork",
+        "desc": "The fastest dork scanner written in Go"
+      },
+      {
+        "name": "Gorks",
+        "url": "https://github.com/carlospolop/Gorks",
+        "desc": "Google Dorks finally made easy to run without hiding."
+      },
+      {
+        "name": "GooFuzz",
+        "url": "https://github.com/m3n0sd0n4ld/GooFuzz",
+        "desc": "GooFuzz is a tool to perform fuzzing with an OSINT approach, managing to enumerate directories, files, subdomains or parameters without leaving evidence on the target's server and by means of advanced Google searches (Google Dorking)."
+      },
+      {
+        "name": "UDON",
+        "url": "https://github.com/dhn/udon",
+        "desc": "A simple tool that helps to find assets/domains based on the Google Analytics ID."
+      },
+      {
+        "name": "Pastos",
+        "url": "https://github.com/carlospolop/Pastos",
+        "desc": "Search pastes in tens of webs in seconds with GCSE."
       }
     ]
   }

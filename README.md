@@ -10,7 +10,7 @@
 <h1 align="center">🛡️ CyberSec Resources</h1>
 
 <p align="center">
-A curated collection of <strong>311 cybersecurity tools</strong>, <strong>648 free TryHackMe labs</strong>, <strong>1,254 bug bounty writeups</strong>, <strong>46 AI & coding tools</strong>, and <strong>1,406 OSINT resources</strong> — organized, searchable, and ready to use.
+A curated collection of <strong>571 cybersecurity tools</strong>, <strong>648 free TryHackMe labs</strong>, <strong>1,254 bug bounty writeups</strong>, <strong>46 AI & coding tools</strong>, and <strong>1,384 OSINT resources</strong> — organized, searchable, and ready to use.
 </p>
 
 <p align="center">
@@ -33,11 +33,11 @@ Live Demo →
 
 <p>
 <img src="https://img.shields.io/badge/Theme-Emerald_%26_Slate-10b981?style=for-the-badge">
-<img src="https://img.shields.io/badge/Tools-311-38bdf8?style=for-the-badge">
+<img src="https://img.shields.io/badge/Tools-571-38bdf8?style=for-the-badge">
 <img src="https://img.shields.io/badge/Free_Labs-648-34d399?style=for-the-badge">
 <img src="https://img.shields.io/badge/Writeups-1254-c084fc?style=for-the-badge">
 <img src="https://img.shields.io/badge/AI_Tools-46-ffb86c?style=for-the-badge">
-<img src="https://img.shields.io/badge/OSINT-1406-ff6b6b?style=for-the-badge">
+<img src="https://img.shields.io/badge/OSINT-1384-ff6b6b?style=for-the-badge">
 <img src="https://img.shields.io/badge/Categories-162-a78bfa?style=for-the-badge">
 <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge">
 </p>
@@ -53,11 +53,11 @@ Live Demo →
 | Page                       | Description                                                                       |
 | -------------------------- | --------------------------------------------------------------------------------- |
 | **🏠 Home**                | Landing page and overview of the project and its features                         |
-| **🛡️ CyberSec Resources**  | 311 tools across 16 categories (hashing, networking, pentesting, etc.)            |
+| **🛡️ CyberSec Resources**  | 571 tools across 15 categories (hashing, networking, pentesting, etc.)            |
 | **💻 Free Labs**           | 648 free TryHackMe rooms across 26 categories (Intro → Insane difficulty)         |
 | **🐛 Bug Bounty Writeups** | 1,254 real-world writeups across 43 categories (XSS, SSRF, IDOR, RCE, CSRF, etc.) |
 | **🤖 AI Tools**            | 46 AI & coding tools across 6 categories (AI Models, Coding Agents, Skills, etc.) |
-| **🕵️ OSINT Arsenal**       | 1,406 OSINT tools across 71 categories (Breaches, Dorks, Domain Lookup, etc.)     |
+| **🕵️ OSINT Arsenal**       | 1,384 OSINT tools across 72 categories (Breaches, Dorks, Domain Lookup, etc.)     |
 
 <hr>
 
@@ -157,8 +157,8 @@ CyberSec-Resources/
 │   ├── main.js                 # Shared render engine (lazy favicons, search & filter)
 │   └── theme-toggle.js         # Theme switching with localStorage persistence & transitions
 ├── data/
-│   ├── resources.data.js       # Tools data (311 tools)
-│   ├── osint.data.js           # OSINT links & categories (1,406 resources)
+│   ├── resources.data.js       # Tools data (571 tools)
+│   ├── osint.data.js           # OSINT links & categories (1,384 resources)
 │   ├── rooms.data.js           # TryHackMe rooms (Intro + Easy)
 │   ├── rooms.medium-hard.js    # TryHackMe rooms (Medium → Insane)
 │   ├── free-labs.data.js       # Category grouper for labs
