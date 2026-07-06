@@ -627,7 +627,11 @@
     const body = document.body;
 
     // Accessibility: Disable glow if reduced motion is preferred
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    // Keep glow only on home page
+    if (
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      !window.__cyberConfig || window.__cyberConfig.pageType !== 'home'
+    ) {
       body.classList.add("no-glow");
       return;
     }

@@ -21,11 +21,11 @@ document.addEventListener("DOMContentLoaded", function () {
     } else {
       lines = [
         { text: "npx cybersec-resources init", isCommand: true },
-        { text: "Loading security modules... [OK]", isCommand: false, delay: 600, className: "success" },
-        { text: "Indexed 1,200+ vulnerability writeups", isCommand: false, delay: 400 },
-        { text: "Loaded 42 PenTest & OSINT modules", isCommand: false, delay: 300 },
-        { text: "Monitoring active threat vectors...", isCommand: false, delay: 500, className: "pulse-text" },
-        { text: "System initialized. Ready.", isCommand: false, delay: 400, className: "success" }
+        { text: "Loading security modules... [OK]", isCommand: false, delay: 300, className: "success" },
+        { text: "Indexed 1,200+ vulnerability writeups", isCommand: false, delay: 200 },
+        { text: "Loaded 42 PenTest & OSINT modules", isCommand: false, delay: 150 },
+        { text: "Monitoring active threat vectors...", isCommand: false, delay: 250, className: "pulse-text" },
+        { text: "System initialized. Ready.", isCommand: false, delay: 200, className: "success" }
       ];
       terminal.innerHTML = "";
     }
@@ -60,12 +60,12 @@ document.addEventListener("DOMContentLoaded", function () {
         if (charIdx < currentLine.text.length) {
           textSpan.textContent += currentLine.text.charAt(charIdx);
           charIdx++;
-          setTimeout(typeChar, 40 + Math.random() * 40);
+          setTimeout(typeChar, 15 + Math.random() * 20);
         } else {
           cursorSpan.remove();
           charIdx = 0;
           lineIdx++;
-          setTimeout(typeNextLine, currentLine.delay || 500);
+          setTimeout(typeNextLine, currentLine.delay || 250);
         }
       }
       typeChar();
@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", function () {
       lineEl.innerHTML = `<span class="terminal-prompt">&gt;</span> ${currentLine.text}`;
       terminal.appendChild(lineEl);
       lineIdx++;
-      setTimeout(typeNextLine, currentLine.delay || 400);
+      setTimeout(typeNextLine, currentLine.delay || 200);
     }
   }
 
