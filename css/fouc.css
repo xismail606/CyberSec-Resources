@@ -1,0 +1,18 @@
+/* FOUC Prevention for animated home layout elements */
+@media (prefers-reduced-motion: no-preference) {
+  html.js-enabled .navbar,
+  html.js-enabled .hero-badge,
+  html.js-enabled .hero-content h1,
+  html.js-enabled .hero-content p,
+  html.js-enabled .hero-actions,
+  html.js-enabled .hero-visual,
+  html.js-enabled .home-grid-cell-large,
+  html.js-enabled .home-grid-cell-small,
+  html.js-enabled .home-grid-cell-full,
+  html.js-enabled .about-title,
+  html.js-enabled .about-card-shell,
+  html.js-enabled .footer-col,
+  html.js-enabled .footer-bottom {
+    opacity: 0;
+  }
+}
