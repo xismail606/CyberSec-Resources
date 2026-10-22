@@ -24,34 +24,61 @@
         modal = document.createElement("div");
         modal.className = "changelog-modal-overlay";
         modal.id = "changelogModal";
-        
-        let sectionsHtml = "";
-        data.sections.forEach(sec => {
-          sectionsHtml += `
-            <h4 style="color: ${sec.color}; margin: 0 0 8px 0; font-size: 13px; font-weight: 600;">${sec.icon} ${sec.title}</h4>
-            <ul style="margin: 0 0 16px 0; padding-left: 20px; list-style-type: square; font-size: 13px;">
-              ${sec.items.map(item => `<li style="margin-bottom: 8px; line-height: 1.5;">${item}</li>`).join("")}
-            </ul>
-          `;
-        });
-
+        const releases = data.releases?.length ? data.releases : [{
+          version: data.release, date: data.date, dateAr: data.dateAr,
+          summary: "", summaryAr: "", sections: data.sections || []
+        }];
         modal.innerHTML = `
-          <div class="changelog-modal" role="dialog" aria-modal="true">
+          <div class="changelog-modal" role="dialog" aria-modal="true" aria-labelledby="changelogTitle">
             <div class="changelog-header">
-              <div class="changelog-title">Changelog</div>
+              <div class="changelog-title" id="changelogTitle">Changelog</div>
+              <div class="changelog-actions">
+                <button class="changelog-language" id="changelogLanguageBtn" type="button">العربية</button>
               <button class="changelog-close" id="changelogCloseBtn" type="button" aria-label="Close changelog">&times;</button>
-            </div>
-            <div class="changelog-body" style="text-align: left; direction: ltr;">
-              <h3 style="color: #34d399; font-weight: 700; margin-bottom: 16px; border-bottom: 1px solid rgba(16, 185, 129, 0.2); padding-bottom: 8px;">🚀 Platform Update • ${data.release}</h3>
-              <div style="max-height: 320px; overflow-y: auto; padding-right: 8px;">
-                ${sectionsHtml}
               </div>
-              <p style="font-size: 11px; color: #64748b; margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 12px; text-align: center; direction: ltr;">🔒 Stay safe, stay curious — Built with 💚 for security professionals</p>
+            </div>
+            <div class="changelog-body">
+              <label class="changelog-search-wrap" for="changelogSearch"><span class="changelog-search-label">Search releases</span><input id="changelogSearch" class="changelog-search" type="search" placeholder="Search releases and updates…"></label>
+              <div class="changelog-release-list" id="changelogReleaseList"></div>
             </div>
           </div>
         `;
         document.body.appendChild(modal);
 
+        let language = "en";
+        const list = modal.querySelector("#changelogReleaseList");
+        const search = modal.querySelector("#changelogSearch");
+        const renderReleases = () => {
+          const query = search.value.trim().toLocaleLowerCase();
+          const visible = releases.filter(release => {
+            const content = [release.version, release.date, release.dateAr, release.summary, release.summaryAr,
+              ...release.sections.flatMap(section => [section.title, section.titleAr, ...section.items, ...(section.itemsAr || [])])]
+              .join(" ").replace(/<[^>]*>/g, " ").toLocaleLowerCase();
+            return !query || content.includes(query);
+          });
+          list.dir = language === "ar" ? "rtl" : "ltr";
+          list.innerHTML = visible.length ? visible.map((release, index) => {
+            const title = language === "ar" ? (release.summaryAr || release.summary || "سجل التغييرات") : (release.summary || "Release updates");
+            const date = language === "ar" ? (release.dateAr || release.date || "") : (release.date || release.dateAr || "");
+            const sections = release.sections.map(section => {
+              const sectionTitle = language === "ar" ? (section.titleAr || section.title) : section.title;
+              const items = language === "ar" ? (section.itemsAr || section.items) : section.items;
+              return `<section class="changelog-section"><h4 style="--section-color:${section.color || "#10b981"}">${section.icon || "•"} ${sectionTitle}</h4><ul>${items.map(item => `<li>${item}</li>`).join("")}</ul></section>`;
+            }).join("");
+            return `<article class="changelog-release"><div class="changelog-release-meta"><span class="changelog-version">${release.version}</span><time>${date}</time>${release === releases[0] ? `<span class="changelog-latest">${language === "ar" ? "الأحدث" : "Latest"}</span>` : ""}</div><p class="changelog-summary">${title}</p>${sections}</article>`;
+          }).join("") : `<p class="changelog-empty">${language === "ar" ? "لا توجد نتائج مطابقة." : "No matching releases found."}</p>`;
+        };
+        renderReleases();
+        search.addEventListener("input", renderReleases);
+        modal.querySelector("#changelogLanguageBtn").addEventListener("click", event => {
+          language = language === "en" ? "ar" : "en";
+          event.currentTarget.textContent = language === "en" ? "العربية" : "English";
+          modal.querySelector("#changelogTitle").textContent = language === "en" ? "Changelog" : "سجل التغييرات";
+          modal.querySelector(".changelog-search-label").textContent = language === "en" ? "Search releases" : "ابحث في الإصدارات";
+          search.placeholder = language === "en" ? "Search releases and updates…" : "ابحث في الإصدارات والتحديثات…";
+          search.dir = language === "ar" ? "rtl" : "ltr";
+          renderReleases();
+        });
         const closeBtn = document.getElementById("changelogCloseBtn");
         closeBtn.addEventListener("click", () => {
           modal.classList.remove("show");
@@ -80,14 +107,14 @@
         toast = document.createElement("div");
         toast.className = "writeup-toast platform-update-toast";
         toast.id = "platformUpdateToast";
-        toast.style.top = "90px"; 
+      toast.style.top = "90px";
         
         toast.innerHTML = `
           <div class="writeup-toast-icon">🚀</div>
-          <div class="writeup-toast-content" style="text-align: left; direction: ltr;">
-            <strong>Platform Updated!</strong>
-            <p style="margin-bottom: 8px; font-size: 12px; line-height: 1.5;">All duplicate tools have been filtered out and categories reorganized.</p>
-            <button id="toastChangelogBtn" style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 11px; padding: 4px 10px; border-radius: 6px; cursor: pointer; transition: all 0.2s; font-family: inherit;" type="button">View Changelog</button>
+          <div class="writeup-toast-content">
+            <strong>Platform updated</strong>
+            <p class="platform-update-message">Explore the latest additions and improvements.</p>
+            <button id="toastChangelogBtn" class="platform-update-link" type="button">View changelog</button>
           </div>
           <button class="writeup-toast-close" id="platformUpdateToastClose" type="button" aria-label="Close">&times;</button>
         `;

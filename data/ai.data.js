@@ -48,6 +48,38 @@ window.__cyberData = [
     ],
   },
   {
+    name: "AI APIs & Model Routers",
+    icon: "⚡",
+    theme: "cat-tools",
+    links: [
+      {
+        name: "OpenRouter",
+        url: "https://openrouter.ai/",
+        desc: "Unified API gateway and router to access 200+ frontier and open AI models through a single endpoint",
+      },
+      {
+        name: "Google AI Studio",
+        url: "https://aistudio.google.com/app/apikey",
+        desc: "Fast developer environment and API key management for Google Gemini models with generous free-tier limits",
+      },
+      {
+        name: "Groq Console",
+        url: "https://console.groq.com/keys",
+        desc: "Ultra-low-latency LPU inference engine and API keys for open-weights models like Llama 3 and DeepSeek",
+      },
+      {
+        name: "AgentRouter",
+        url: "https://agentrouter.org/login",
+        desc: "Specialized model routing and API key management platform tailored for agentic coding tools and autonomous workflows",
+      },
+      {
+        name: "OpenCode",
+        url: "https://opencode.ai/",
+        desc: "Open source AI coding agent supporting Claude, GPT, Gemini & more",
+      },
+    ],
+  },
+  {
     name: "AI Coding Agents & IDEs",
     icon: "🤖",
     theme: "cat-tools",
@@ -86,6 +118,21 @@ window.__cyberData = [
         name: "Google Stitch",
         url: "https://stitch.withgoogle.com/",
         desc: "Google's internal AI coding tool & agentic development environment",
+      },
+      {
+        name: "Hermes Agent",
+        url: "https://hermes-agent.nousresearch.com/",
+        desc: "Open-source autonomous AI agent by Nous Research that grows, adapts, and evolves with your workflows",
+      },
+      {
+        name: "ZadLoop",
+        url: "https://zadloop.com/en",
+        desc: "Agentic AI platform that transforms ideas and requirements into complete code and automated projects",
+      },
+      {
+        name: "DeepSeek Harness",
+        url: "https://deepseek.com/en/harness/",
+        desc: "Evaluation and test harness platform exploring the limits of AI reasoning, intelligence, and agent capability",
       },
     ],
   },
@@ -133,6 +180,11 @@ window.__cyberData = [
         name: "Impeccable",
         url: "https://github.com/pbakaus/impeccable",
         desc: "Design language framework that makes your AI harness better at generating UI/UX designs",
+      },
+      {
+        name: "Skills.sh",
+        url: "https://www.skills.sh/",
+        desc: "Open registry & directory for AI agent skills to extend coding agent capabilities",
       },
       {
         name: "SkillUI",
@@ -240,8 +292,23 @@ window.__cyberData = [
     links: [
       {
         name: "PentesterFlow",
-        url: "https://pentesterflow.com/",
+        url: "https://github.com/PentesterFlow/agent",
         desc: "Human-in-the-loop Agentic AI CLI for recon, enumeration, validation & reporting",
+      },
+      {
+        name: "Shannon",
+        url: "https://github.com/KeygraphHQ/shannon",
+        desc: "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      },
+      {
+        name: "Claude BugHunter",
+        url: "https://github.com/elementalsouls/Claude-BugHunter",
+        desc: "Claude Code skill bundle for bug hunting and external red-team work across 24 core vulnerability classes",
+      },
+      {
+        name: "Burp Suite MCP Server",
+        url: "https://github.com/portswigger/mcp-server",
+        desc: "Official PortSwigger Model Context Protocol (MCP) server enabling AI coding agents to control and query Burp Suite",
       },
     ],
   },
@@ -269,6 +336,21 @@ window.__cyberData = [
         name: "What is OpenCode? Practical Explanation",
         url: "https://youtu.be/BstWOHHj5bA?si=UUevgn5OKkgUOct-",
         desc: "Arabic tutorial explaining OpenCode practically, including OpenCode Go & Zen",
+      },
+      {
+        name: "How to Build & Use AI Agents for Bug Bounty - Ep. 1",
+        url: "https://youtu.be/3JDXq7sMrr8?si=ITj-BZe5mHIGMQ_L",
+        desc: "In-depth tutorial by Momen Samer (0xMannaf) on building and deploying AI agents for real bug bounty hunting experiments",
+      },
+      {
+        name: "How to Build & Use AI Agents for Bug Bounty - Ep. 2",
+        url: "https://youtu.be/TjX44NDvbkY?si=hvEbbHNYROeOrH1T",
+        desc: "Practical lesson by Momen Samer on building and executing autonomous AI agent workflows for bug bounty hunting",
+      },
+      {
+        name: "AI Agents Roadmap For Bug Hunters",
+        url: "https://www.facebook.com/share/p/19cirWHrGn/",
+        desc: "Detailed roadmap and curated guide by Mones Goda Mohamed for security researchers to understand, build, and customize AI agents",
       },
     ],
   },

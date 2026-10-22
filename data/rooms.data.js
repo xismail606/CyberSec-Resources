@@ -42,6 +42,7 @@ const roomsData = [
     { name: 'Google Dorking', slug: 'googledorking', category: 'Recon', difficulty: 'Easy', description: 'Learn how to use Google dorks to find information.', tags: ['osint', 'google dorking'] },
     { name: 'Sakura Room', slug: 'sakura', category: 'Recon', difficulty: 'Easy', description: 'A room to practice your OSINT skills.', tags: ['osint', 'recon'] },
     { name: 'Python Basics', slug: 'pythonbasics', category: 'Scripting', difficulty: 'Easy', description: 'Learn the basics of Python.', tags: ['python', 'scripting'] },
+    { name: 'Python: Core Concepts', slug: 'pythoncoreconcepts', category: 'Scripting', difficulty: 'Easy', description: 'Build a foundational knowledge of Python core concepts.', tags: ['python', 'scripting', 'basics'] },
     { name: 'Python Playground', slug: 'pythonplayground', category: 'Scripting', difficulty: 'Easy', description: 'A playground to practice your Python skills.', tags: ['python', 'scripting'] },
     { name: 'JavaScript Essentials', slug: 'javascriptessentials', category: 'Scripting', difficulty: 'Easy', description: 'Learn the basics of JavaScript.', tags: ['javascript', 'scripting'] },
     { name: 'Bash Scripting', slug: 'bashscripting', category: 'Scripting', difficulty: 'Easy', description: 'Learn how to write bash scripts.', tags: ['bash', 'scripting', 'linux'] },
@@ -304,6 +305,7 @@ const roomsData = [
     // --- Missing Windows rooms ---
     { name: 'Blue', slug: 'blue', category: 'Windows', difficulty: 'Easy', description: 'Deploy & hack into a Windows machine, leveraging common misconfigurations.', tags: ['windows', 'eternal blue', 'ctf'] },
     // --- Missing Active Directory rooms ---
+    { name: 'Active Directory Basics', slug: 'winadbasicsrevamp', category: 'Active Directory', difficulty: 'Easy', description: 'Explore the basic concepts and functionality provided by Active Directory.', tags: ['active directory', 'windows', 'basics'] },
     { name: 'Attacktive Directory', slug: 'attacktivedirectory', category: 'Active Directory', difficulty: 'Easy', description: 'Learn the basics of attacking Active Directory.', tags: ['active directory', 'kerberos'] },
     // --- Missing Misc rooms ---
     { name: 'Intrusion Detection', slug: 'idsevasion', category: 'Misc', difficulty: 'Easy', description: 'Learn about intrusion detection systems and evasion techniques.', tags: ['blue team', 'ids'] },
@@ -372,4 +374,14 @@ const roomsData = [
     { name: 'AI Threat Modelling Assessment', slug: 'aithreatmodellingassessment', category: 'AI', difficulty: 'Medium', description: 'Put your AI threat modelling skills to the test using an interactive assessment application.', tags: ['ai', 'threat modelling', 'assessment'] },
     { name: 'Introduction to the World of OT/ICS', slug: 'introductiontotheworldofotics', category: 'Misc', difficulty: 'Easy', description: 'Learn what Operational Technology (OT) and Industrial Control Systems (ICS) are, and how they function.', tags: ['ics', 'ot', 'basics'] },
     { name: 'Letter', slug: 'letter', category: 'CTF', difficulty: 'Easy', description: 'Can you help us find out more about this letter?', tags: ['ctf', 'osint', 'forensics'] },
+    // --- New rooms (July 2026) ---
+    { name: 'CVE-2026-42945: Nginx Rift', slug: 'cve202642945', category: 'Web', difficulty: 'Medium', description: 'Exploit NGINX Rift, an unauthenticated heap overflow RCE in NGINX\'s rewrite module since 2008.', tags: ['cve', 'nginx', 'rce', 'heap overflow', 'web'] },
+    { name: 'CVE-2026-31431: Copy-Fail', slug: 'cve202631341', category: 'Privilege Escalation', difficulty: 'Medium', description: 'Exploit copy-fail, a kernel LPE that corrupts any file\'s page cache to gain root in seconds.', tags: ['cve', 'kernel', 'lpe', 'privesc', 'linux'] },
+    { name: 'Cache Me Outside', slug: 'cachemeoutside', category: 'Recon', difficulty: 'Easy', description: 'Can you find this ex hacker turned outdoorsman?', tags: ['osint', 'recon', 'ctf'] },
+    { name: 'Senior Security Analyst Intro', slug: 'seniorsecanalystintro', category: 'Intro', difficulty: 'Intro', description: 'Explore the duties and exciting opportunities of a SOC Level 2 analyst.', tags: ['career', 'blue team', 'soc'] },
+    { name: 'Re-Testing', slug: 'retesting', category: 'Basics', difficulty: 'Easy', description: 'Verify vulnerability remediations, spot incomplete fixes, and produce re-test reports for auditors.', tags: ['pentesting', 'remediation', 'reporting'] },
+    { name: 'Guided Pentest: Web', slug: 'guidedpentestweb', category: 'Web', difficulty: 'Easy', description: 'Learn web app pentesting by chaining vulnerabilities from recon to full server compromise.', tags: ['web', 'pentesting', 'recon', 'exploitation'] },
+    { name: 'Host-Server Configuration Reviews', slug: 'hostserverconfigurationreviews', category: 'Basics', difficulty: 'Easy', description: 'Learn the basics of host-server configuration reviews.', tags: ['configuration', 'hardening', 'basics'] },
+    { name: 'Wireless Security', slug: 'wirelesssecurity', category: 'Wi-Fi Hacking', difficulty: 'Easy', description: 'Learn how wireless technologies work, the risks they introduce, and how to defend against them.', tags: ['wifi', 'wireless', 'networking'] },
 ];
+

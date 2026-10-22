@@ -1,4 +1,4 @@
-// ===== OSINT Resources Data =====
+// ===== OSINT Tools & Resources Data =====
 window.__cyberData = [
   {
     "name": "General Search",
@@ -2375,6 +2375,11 @@ window.__cyberData = [
         "name": "SherlockEye",
         "url": "https://sherlockeye.io/",
         "desc": "Search for publicly available information connected to a username, uncovering associated profiles and activities across the web."
+      },
+      {
+        "name": "Sherlock",
+        "url": "https://github.com/sherlock-project/sherlock",
+        "desc": "Hunt down social media accounts by username across social networks"
       },
       {
         "name": "Trace",
@@ -6591,11 +6596,6 @@ window.__cyberData = [
         "desc": "End-to-end encrypted messaging and calls."
       },
       {
-        "name": "Snort",
-        "url": "https://www.snort.org",
-        "desc": "A privacy and encryption tool designed to secure communications and data."
-      },
-      {
         "name": "Spideroak",
         "url": "https://spideroak.com",
         "desc": "A privacy and encryption tool designed to secure communications and data."
@@ -6810,11 +6810,6 @@ window.__cyberData = [
         "name": "Mozilla HTTP Observatory",
         "url": "https://developer.mozilla.org/en-US/observatory",
         "desc": "Observatory⁩ enhances web security by analyzing compliance with best security practices."
-      },
-      {
-        "name": "Obsidian",
-        "url": "https://obsidian.md",
-        "desc": "Knowledge base and note-taking tool ideal for OSINT case management."
       },
       {
         "name": "OpenGraph Intel (OGI)",

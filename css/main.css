@@ -21,6 +21,10 @@
   grid-column: span 12;
 }
 
+.home-grid-cell-third {
+  grid-column: span 4;
+}
+
 /* Double-Bezel Card Shell */
 .home-card-shell {
   background: rgba(255, 255, 255, 0.01);
@@ -112,6 +116,16 @@
 .home-card.has-bg > * {
   position: relative;
   z-index: 2;
+}
+
+.home-card.has-bg > .home-card-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 /* Icons & Labels */
@@ -609,6 +623,7 @@
   
   .home-grid-cell-large,
   .home-grid-cell-small,
+  .home-grid-cell-third,
   .home-grid-cell-full {
     grid-column: 1 / -1 !important;
   }

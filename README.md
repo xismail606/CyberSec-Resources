@@ -58,6 +58,9 @@ Live Demo →
 | **🐛 Bug Bounty Writeups** | 1,254 real-world writeups across 43 categories (XSS, SSRF, IDOR, RCE, CSRF, etc.) |
 | **🤖 AI Tools**            | 46 AI & coding tools across 6 categories (AI Models, Coding Agents, Skills, etc.) |
 | **🕵️ OSINT Arsenal**       | 1,384 OSINT tools across 72 categories (Breaches, Dorks, Domain Lookup, etc.)     |
+| **🏆 Top 100 Tools**       | A focused collection of 100 essential cybersecurity tools                        |
+| **🧪 HTB & AD Labs**       | Hack The Box machines and Active Directory practice resources                     |
+| **🎯 Bounty Platforms**    | Bug bounty programs, VDPs, and security research platforms                        |
 
 <hr>
 
@@ -144,6 +147,9 @@ CyberSec-Resources/
 ├── osint.html                  # OSINT Arsenal page
 ├── free-labs.html              # Free Labs page
 ├── bug-bounty-writeups.html    # Bug Bounty Writeups page
+├── top-100-tools.html          # Top 100 cybersecurity tools
+├── htb-labs.html               # Hack The Box & Active Directory labs
+├── bounty-platforms.html       # Bug bounty platforms and programs
 ├── ai-tools.html               # AI & Coding Tools page
 ├── assets/
 │   └── x606-logo1.webp        # Site logo

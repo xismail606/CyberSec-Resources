@@ -125,6 +125,8 @@ roomsData.push(
     { name: 'Intro PoC Scripting', category: 'Scripting', difficulty: 'Medium', description: 'Learn how to write proof-of-concept scripts.', tags: ['scripting', 'exploit dev'] },
     { name: 'Peak Hill', category: 'Scripting', difficulty: 'Medium', description: 'A room to practice your scripting skills.', tags: ['scripting', 'ctf'] },
     { name: 'TShark', category: 'Tooling', difficulty: 'Medium', description: 'Learn how to use the TShark command-line network protocol analyzer.', tags: ['tshark', 'networking', 'forensics'] },
+    { name: 'Metasploit: The Basics', slug: 'metasploitthebasics', category: 'Tooling', difficulty: 'Medium', description: 'Navigate msfconsole, search for modules, configure exploits, and manage sessions on target systems.', tags: ['metasploit', 'exploit', 'tooling', 'msfconsole'] },
+    { name: 'DevSecOps Basics', slug: 'devsecopsbasics', category: 'Tooling', difficulty: 'Medium', description: 'Learn about the story of DevSecOps, Software Development Models & Shifting Left.', tags: ['devsecops', 'tooling', 'devops', 'basics'] },
     { name: 'K8s Runtime Security', category: 'Container Security', difficulty: 'Medium', description: 'Learn about Kubernetes runtime security.', tags: ['kubernetes', 'cloud', 'security'] },
     { name: 'K8s Best Security Practices', category: 'Container Security', difficulty: 'Medium', description: 'Learn about Kubernetes security best practices.', tags: ['kubernetes', 'cloud', 'security'] },
     { name: 'Crack The Hash Level 2', category: 'Cryptography', difficulty: 'Medium', description: 'A room to practice your hash cracking skills.', tags: ['crypto', 'hash cracking'] },

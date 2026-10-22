@@ -13,9 +13,10 @@
   const categories = window.__cyberData || [];
   const container = $("categoriesContainer");
   const pageType = window.__cyberConfig?.pageType ?? 'default';
-  const isLabsPage = pageType === 'labs';
+  const isLabsPage = pageType === 'labs' || pageType === 'htb';
   const isWriteupsPage = pageType === 'writeups';
-  const itemLabel = isLabsPage ? "lab" : isWriteupsPage ? "writeup" : "tool";
+  const isBountyPage = pageType === 'bounty';
+  const itemLabel = isLabsPage ? "lab" : isWriteupsPage ? "writeup" : isBountyPage ? "platform" : "tool";
 
   let totalTools = 0;
   let currentDiffFilter = "all";

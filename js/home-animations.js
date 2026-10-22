@@ -124,7 +124,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }, "-=0.4");
 
   // Bento Grid Scroll Animation
-  const bentoCells = document.querySelectorAll(".home-grid-cell-large, .home-grid-cell-small, .home-grid-cell-full");
+  const bentoCells = document.querySelectorAll(".home-grid-cell-large, .home-grid-cell-small, .home-grid-cell-third, .home-grid-cell-full");
   bentoCells.forEach((cell, index) => {
     gsap.fromTo(cell, 
       { y: 40, opacity: 0, scale: 0.95 },

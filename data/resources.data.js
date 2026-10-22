@@ -1,4 +1,4 @@
-// ===== CyberSec Resources Data =====
+// ===== Curated Cybersecurity Resources & Tools =====
 window.__cyberData = [
   {
     "name": "CTF & Learning Platforms",
@@ -21,6 +21,21 @@ window.__cyberData = [
         "desc": "Structured cybersecurity courses with hands-on exercises"
       },
       {
+        "name": "Hack The Box Writeups Collection (momenbasel)",
+        "url": "https://github.com/momenbasel/htb-writeups",
+        "desc": "The most comprehensive Hack The Box writeup collection - 500+ machines, 400+ challenges, interactive knowledge graph, skill trees, attack path diagrams, ProLabs, Sherlocks, OSCP/CPTS/CRTO prep."
+      },
+      {
+        "name": "HackTheBox Boot2Root Writeups (hackplayers)",
+        "url": "https://github.com/hackplayers/hackthebox-writeups",
+        "desc": "Writeups for HacktheBox 'boot2root' machines"
+      },
+      {
+        "name": "INE Security Training",
+        "url": "https://ine.com/",
+        "desc": "Hands-on cybersecurity, networking, and cloud training & certifications (eJPT, eWPT, etc.)"
+      },
+      {
         "name": "picoCTF",
         "url": "https://picoctf.org/",
         "desc": "Free beginner-friendly CTF challenges for learning security"
@@ -39,6 +54,11 @@ window.__cyberData = [
         "name": "PortSwigger Labs Solutions",
         "url": "https://github.com/furious-05/PortSwigger-Labs",
         "desc": "Web exploitation lab solutions & study notes using PortSwigger resources & Burp Suite"
+      },
+      {
+        "name": "TryHackMe Rooms Walkthroughs",
+        "url": "https://github.com/djalilayed/tryhackme/tree/main",
+        "desc": "Comprehensive repository of TryHackMe CTF room write-ups, step-by-step walkthroughs, notes, and exploitation guides"
       },
       {
         "name": "Vim Basics",
@@ -179,6 +199,76 @@ window.__cyberData = [
         "name": "SANS Security Training",
         "url": "http://www.sans.org/",
         "desc": "Computer Security Training & Certification."
+      },
+      {
+        "name": "Cyber Security University",
+        "url": "https://github.com/brootware/awesome-cyber-security-university",
+        "desc": "Free educational resources focusing on learning cybersecurity through hands-on practice."
+      },
+      {
+        "name": "Hacker101",
+        "url": "https://github.com/Hacker0x01/hacker101",
+        "desc": "Free web security learning platform and video lessons created by HackerOne."
+      },
+      {
+        "name": "Vulhub",
+        "url": "https://github.com/vulhub/vulhub",
+        "desc": "Pre-built vulnerable environments based on Docker-Compose for security testing and learning."
+      },
+      {
+        "name": "Web Technologies Crash Course (Arabic)",
+        "url": "https://youtube.com/playlist?list=PLDRMxi70CdSCnfKDKYGNhkZB0iq0QVJ8D&si=V5cEznn8u3tXOhJ-",
+        "desc": "Comprehensive Arabic video playlist covering fundamental web technologies, client-server architecture, and web protocols"
+      },
+      {
+        "name": "HTML & CSS Crash Course [Arabic]",
+        "url": "https://www.youtube.com/watch?v=aHzw_8wWl48",
+        "desc": "Complete Arabic crash course by Codezilla teaching core HTML and CSS fundamentals essential for web security"
+      },
+      {
+        "name": "Vanilla JavaScript DOM Course in 60 Mins [Arabic]",
+        "url": "https://youtu.be/NKY0Fx68OlE?si=PvmH9wqdAzyiXMvX",
+        "desc": "Fast-paced Arabic crash course by Yehia Tech mastering JavaScript DOM manipulation and front-end scripting"
+      },
+      {
+        "name": "W3Schools PHP Tutorial & Reference",
+        "url": "https://www.w3schools.com/php/default.asp",
+        "desc": "Comprehensive interactive guide and reference for server-side PHP development, forms, cookies, and database operations"
+      },
+      {
+        "name": "PHP Complete Course Step-by-Step [Arabic]",
+        "url": "https://www.youtube.com/watch?v=pszZMzI9a7A",
+        "desc": "Full step-by-step Arabic tutorial by Nour Homsi covering back-end PHP programming from beginner to advanced"
+      },
+      {
+        "name": "SQL Crash Course (Arabic)",
+        "url": "https://youtube.com/playlist?list=PLDRMxi70CdSAhaQZzkR1uyNsMOezEChMA&si=ZXmg1ZQeCXmCU7As",
+        "desc": "Arabic playlist covering relational databases, SQL queries, table structures, and data manipulation essential for understanding web backends and SQLi"
+      },
+      {
+        "name": "Full Stack Web Project (Front-End, Back-End & DB) [Arabic]",
+        "url": "https://youtu.be/6hgBFDTTwEk",
+        "desc": "Hands-on Arabic project tutorial by Nour Homsi building a complete web application integrating front-end, PHP back-end, and database"
+      },
+      {
+        "name": "Burpsuite Crash Course (Arabic)",
+        "url": "https://youtube.com/playlist?list=PLDRMxi70CdSBzjCKsC0clrioNmlAPvASK&si=9FCXcdye2gTtJHvq",
+        "desc": "Complete Arabic video crash course on mastering Burp Suite for web penetration testing and HTTP proxy analysis"
+      },
+      {
+        "name": "OSCP+ Tutorial Arabic",
+        "url": "https://youtube.com/playlist?list=PLBdyyeW_Z41BDd5Ktx351oAM_FecvMtgn&si=OatRxs7Z_ZD_IPq-",
+        "desc": "Comprehensive Arabic video course preparing candidates for the Offensive Security Certified Professional (OSCP+) certification"
+      },
+      {
+        "name": "Offensive Security Certified Professional (Ahmed | @Limbo0x01)",
+        "url": "https://www.youtube.com/playlist?list=PL_yseowcuqYJc7wXtGIsshYp1B_W0M-ZK",
+        "desc": "Detailed Arabic OSCP exam preparation, methodology, lab walkthroughs, and practical penetration testing guidance"
+      },
+      {
+        "name": "OSCP Study Guide (PEN-200 Official Book)",
+        "url": "https://drive.google.com/file/d/1lDTrxMKU25jX7PnJQFmsdMklUjdnNVv0/view",
+        "desc": "Official Penetration Testing with Kali Linux (PEN-200) course book for OSCP certification preparation"
       }
     ]
   },
@@ -187,6 +277,61 @@ window.__cyberData = [
     "icon": "📚",
     "theme": "cat-resources",
     "links": [
+      {
+        "name": "NetExec - SMB Vulnerability Scanning",
+        "url": "https://www.netexec.wiki/smb-protocol/scan-for-vulnerabilities",
+        "desc": "Comprehensive guide to scanning SMB vulnerabilities, signing misconfigurations, and relay vectors with NetExec (NXC)"
+      },
+      {
+        "name": "How Kerberos Works (Tarlogic)",
+        "url": "https://www.tarlogic.com/blog/how-kerberos-works/",
+        "desc": "In-depth technical breakdown of the Kerberos authentication protocol, AS/TGS exchanges, tickets, session keys, and PAC validation"
+      },
+      {
+        "name": "Active Directory DACL Exploitation (The Red Windows)",
+        "url": "https://theredwindows.net/index.php/2021/02/12/exploitation-dacl-en-active-directory/",
+        "desc": "Detailed exploitation guide for Active Directory Discretionary Access Control Lists (DACLs) and ACE abuse primitives"
+      },
+      {
+        "name": "Windows Authentication, UAC & EFS Hardening (HackTricks)",
+        "url": "https://hacktricks.wiki/en/windows-hardening/authentication-credentials-uac-and-efs.html",
+        "desc": "Deep dive into Windows authentication mechanisms, User Account Control (UAC) bypasses, and Encrypting File System (EFS) extraction"
+      },
+      {
+        "name": "Kerberoasting: Requesting RC4 TGS with AES Enabled (ired.team)",
+        "url": "https://www.ired.team/offensive-security-experiments/active-directory-kerberos-abuse/kerberoasting-requesting-rc4-encrypted-tgs-when-aes-is-enabled",
+        "desc": "Active Directory Kerberos abuse technique to force RC4 encryption downgrade on TGS requests for faster Hashcat cracking"
+      },
+      {
+        "name": "T1187 Forced Authentication & Coercion (ired.team)",
+        "url": "https://www.ired.team/offensive-security/initial-access/t1187-forced-authentication",
+        "desc": "Offensive security guide to coerced authentication methods (PetitPotam, PrinterBug, WebDAV) for NTLM relay and credential harvesting"
+      },
+      {
+        "name": "CRTP Methodology & Active Directory Notes (dev-angelist)",
+        "url": "https://dev-angelist.gitbook.io/crtp-notes/readme/network-security-4/2.1-1",
+        "desc": "Certified Red Team Professional (CRTP) notes covering Active Directory reconnaissance, delegation, ACLs, and trust hopping"
+      },
+      {
+        "name": "Active Directory for Pentesters: Part 1 - Basics (WHHacker)",
+        "url": "https://medium.com/@WHHacker/active-directory-for-pentesters-part-1-understanding-the-basics-608ac28ebe7d",
+        "desc": "Essential Active Directory concepts for penetration testers: Forests, Trees, Domains, Trusts, Domain Controllers, and LDAP fundamentals"
+      },
+      {
+        "name": "Awesome Cybersecurity Handbooks",
+        "url": "https://github.com/0xsyr0/Awesome-Cybersecurity-Handbooks",
+        "desc": "A curated list of awesome cybersecurity handbooks, methodology guides, and cheat sheets"
+      },
+      {
+        "name": "Awesome Privilege Escalation",
+        "url": "https://github.com/m0nad/awesome-privilege-escalation",
+        "desc": "A curated list of awesome privilege escalation vectors, tools, guides, and writeups"
+      },
+      {
+        "name": "Security Books Notion Library",
+        "url": "https://security-books.notion.site/",
+        "desc": "A curated Notion library of cybersecurity and information security books & resources"
+      },
       {
         "name": "SecLists",
         "url": "https://github.com/danielmiessler/SecLists",
@@ -336,6 +481,336 @@ window.__cyberData = [
         "name": "Z-Library",
         "url": "https://z-library.sk/",
         "desc": "An online library dedicated to enhancing global education through easy access to books. Accessible for everyone."
+      },
+      {
+        "name": "Prelude",
+        "url": "https://www.prelude-siem.org/",
+        "desc": "Prelude is a Universal \"Security Information & Event Management\" (SIEM) system. Prelude collects, normalizes, sorts, aggregates, correlates and reports all security-related events independently of the product brand or license giving rise to such events; Prelude is \"agentless\"."
+      },
+      {
+        "name": "OSSIM",
+        "url": "https://www.alienvault.com/open-threat-exchange/projects",
+        "desc": "OSSIM provides all of the features that a security professional needs from a SIEM offering – event collection, normalization, and correlation."
+      },
+      {
+        "name": "FIR",
+        "url": "https://github.com/certsocietegenerale/FIR",
+        "desc": "Fast Incident Response, a cybersecurity incident management platform."
+      },
+      {
+        "name": "LogESP",
+        "url": "https://github.com/dogoncouch/LogESP",
+        "desc": "Open Source SIEM (Security Information and Event Management system)."
+      },
+      {
+        "name": "DPDK",
+        "url": "http://dpdk.org/",
+        "desc": "DPDK is a set of libraries and drivers for fast packet processing."
+      },
+      {
+        "name": "PFQ",
+        "url": "https://github.com/pfq/PFQ",
+        "desc": "PFQ is a functional networking framework designed for the Linux operating system that allows efficient packets capture/transmission (10G and beyond), in-kernel functional processing and packets steering across sockets/end-points."
+      },
+      {
+        "name": "PF_RING",
+        "url": "http://www.ntop.org/products/packet-capture/pf_ring/",
+        "desc": "PF_RING is a new type of network socket that dramatically improves the packet capture speed."
+      },
+      {
+        "name": "PF_RING ZC (Zero Copy)",
+        "url": "http://www.ntop.org/products/packet-capture/pf_ring/pf_ring-zc-zero-copy/",
+        "desc": "PF_RING ZC (Zero Copy) is a flexible packet processing framework that  allows you to achieve 1/10 Gbit line rate packet processing (both RX and TX) at any packet size. It implements zero copy operations including patterns for inter-process and inter-VM (KVM) communications."
+      },
+      {
+        "name": "PACKET_MMAP/TPACKET/AF_PACKET",
+        "url": "https://elixir.bootlin.com/linux/latest/source/Documentation/networking/packet_mmap.rst",
+        "desc": "It's fine to use PACKET_MMAP to improve the performance of the capture and transmission process in Linux."
+      },
+      {
+        "name": "netmap",
+        "url": "http://info.iet.unipi.it/~luigi/netmap/",
+        "desc": "netmap is a framework for high speed packet I/O. Together with its companion VALE software switch, it is implemented as a single kernel module and available for FreeBSD, Linux and now also Windows."
+      },
+      {
+        "name": "Spam Scanner",
+        "url": "https://github.com/spamscanner",
+        "desc": "Anti-Spam Scanning Service and Anti-Spam API by @niftylettuce."
+      },
+      {
+        "name": "rspamd",
+        "url": "https://github.com/rspamd/rspamd",
+        "desc": "Fast, free and open-source spam filtering system."
+      },
+      {
+        "name": "SpamAssassin",
+        "url": "https://spamassassin.apache.org/",
+        "desc": "A powerful and popular email spam filter employing a variety of detection technique."
+      },
+      {
+        "name": "Scammer-List",
+        "url": "https://scammerlist.now.sh/",
+        "desc": "A free open source AI based Scam and Spam Finder with a free API"
+      },
+      {
+        "name": "DocBleach",
+        "url": "https://github.com/docbleach/DocBleach",
+        "desc": "An open-source Content Disarm & Reconstruct software sanitizing Office, PDF and RTF Documents."
+      },
+      {
+        "name": "Fleet device management",
+        "url": "https://github.com/fleetdm/fleet",
+        "desc": "Fleet is the lightweight, programmable telemetry platform for servers and workstations. Get comprehensive, customizable data from all your devices and operating systems."
+      },
+      {
+        "name": "Rudder",
+        "url": "http://www.rudder-project.org/",
+        "desc": "Rudder is an easy to use, web-driven, role-based solution for IT Infrastructure Automation & Compliance. Automate common system administration tasks (installation, configuration); Enforce configuration over time (configuring once is good, ensuring that configuration is valid and automatically fixing it is better); Inventory of all managed nodes; Web interface to configure and manage nodes and their configuration; Compliance reporting, by configuration and/or by node."
+      },
+      {
+        "name": "google-authenticator",
+        "url": "https://github.com/google/google-authenticator",
+        "desc": "The Google Authenticator project includes implementations of one-time passcode generators for several mobile platforms, as well as a pluggable authentication module (PAM). One-time passcodes are generated using open standards developed by the Initiative for Open Authentication (OATH) (which is unrelated to OAuth). These implementations support the HMAC-Based One-time Password (HOTP) algorithm specified in RFC 4226 and the Time-based One-time Password (TOTP) algorithm specified in RFC 6238. Tutorials: How to set up two-factor authentication for SSH login on Linux"
+      },
+      {
+        "name": "Stegcloak",
+        "url": "https://github.com/kurolabs/stegcloak",
+        "desc": "Securely assign Digital Authenticity to any written text"
+      },
+      {
+        "name": "OWASP",
+        "url": "http://www.owasp.org",
+        "desc": "The Open Web Application Security Project (OWASP) is a 501(c)(3) worldwide not-for-profit charitable organization focused on improving the security of software."
+      },
+      {
+        "name": "Portswigger",
+        "url": "https://portswigger.net",
+        "desc": "PortSwigger offers tools for web application security, testing & scanning. Choose from a wide range of security tools & identify the very latest vulnerabilities."
+      },
+      {
+        "name": "Postman",
+        "url": "https://www.postman.com/",
+        "desc": "API platform for building, testing, and documenting APIs, widely used in API security testing and pentesting"
+      },
+      {
+        "name": "API Security in Action",
+        "url": "https://www.manning.com/books/api-security-in-action",
+        "desc": "Book covering API security including secure development, token-based authentication, JSON Web Tokens, OAuth 2, and Macaroons. (early access, published continuously, final release summer 2020)"
+      },
+      {
+        "name": "Secure by Design",
+        "url": "https://www.manning.com/books/secure-by-design?a_aid=danbjson&a_bid=0b3fac80",
+        "desc": "Book that identifies design patterns and coding styles that make lots of security vulnerabilities less likely. (early access, published continuously, final release fall 2017)"
+      },
+      {
+        "name": "Understanding API Security",
+        "url": "https://www.manning.com/books/understanding-api-security",
+        "desc": "Free eBook sampler that gives some context for how API security works in the real world by showing how APIs are put together and how the OAuth protocol can be used to protect them."
+      },
+      {
+        "name": "OAuth 2 in Action",
+        "url": "https://www.manning.com/books/oauth-2-in-action",
+        "desc": "Book that teaches you practical use and deployment of OAuth 2 from the perspectives of a client, an authorization server, and a resource server."
+      },
+      {
+        "name": "OWASP ZAP Node API",
+        "url": "https://github.com/zaproxy/zap-api-nodejs",
+        "desc": "Leverage the OWASP Zed Attack Proxy (ZAP) within your NodeJS applications with this official API."
+      },
+      {
+        "name": "GuardRails",
+        "url": "https://github.com/apps/guardrails",
+        "desc": "A GitHub App that provides security feedback in Pull Requests."
+      },
+      {
+        "name": "Bearer",
+        "url": "https://github.com/Bearer/bearer",
+        "desc": "Scan code for security risks and vulnerabilities leading to sensitive data exposures."
+      },
+      {
+        "name": "Checkov",
+        "url": "https://github.com/bridgecrewio/checkov/",
+        "desc": "A static analysis tool for infrastucture as code (Terraform)."
+      },
+      {
+        "name": "TFSec",
+        "url": "https://github.com/tfsec/tfsec/",
+        "desc": "A static analysis tool for infrastucture as code (Terraform)."
+      },
+      {
+        "name": "KICS",
+        "url": "https://github.com/Checkmarx/kics",
+        "desc": "Scans IaC projects for security vulnerabilities, compliance issues, and infrastructure misconfiguration. Currently working with Terraform projects, Kubernetes manifests, Dockerfiles, AWS CloudFormation Templates, and Ansible playbooks."
+      },
+      {
+        "name": "Insider CLI",
+        "url": "https://github.com/insidersec/insider",
+        "desc": "A open source Static Application Security Testing tool (SAST) written in GoLang for Java (Maven and Android), Kotlin (Android), Swift (iOS), .NET Full Framework, C# and Javascript (Node.js)."
+      },
+      {
+        "name": "Full Stack Python Security",
+        "url": "https://www.manning.com/books/full-stack-python-security",
+        "desc": "A comprehensive look at cybersecurity for Python developers"
+      },
+      {
+        "name": "Making Sense of Cyber Security",
+        "url": "https://www.manning.com/books/making-sense-of-cyber-security",
+        "desc": "A jargon-free, practical guide to the key concepts, terminology, and technologies of cybersecurity perfect for anyone planning or implementing a security strategy. (early access, published continuously, final release early 2022)"
+      },
+      {
+        "name": "Security Checklist by OWASP",
+        "url": "https://owasp.org/www-project-application-security-verification-standard/",
+        "desc": "A checklist by OWASP for testing web applications based on assurance level. Covers multiple topics like Architecture, IAM, Sanitization, Cryptography and Secure Configuration."
+      },
+      {
+        "name": "Pompelmi",
+        "url": "https://github.com/pompelmi/pompelmi",
+        "desc": "Node.js file-upload malware scanner with MIME sniffing, ZIP-bomb protection and optional YARA rules."
+      },
+      {
+        "name": "MutableSecurity",
+        "url": "https://github.com/MutableSecurity/mutablesecurity",
+        "desc": "CLI program for automating the setup, configuration, and use of cybersecurity solutions."
+      },
+      {
+        "name": "Usable Security Course",
+        "url": "https://pt.coursera.org/learn/usable-security",
+        "desc": "Usable Security course at coursera. Quite good for those looking for how security and usability intersects."
+      },
+      {
+        "name": "shellfirm",
+        "url": "https://github.com/kaplanelad/shellfirm",
+        "desc": "It is a handy utility to help avoid running dangerous commands with an extra approval step. You will immediately get a small prompt challenge that will double verify your action when risky patterns are detected."
+      },
+      {
+        "name": "shellclear",
+        "url": "https://github.com/rusty-ferris-club/shellclear",
+        "desc": "It helps you to Secure your shell history commands by finding sensitive commands in your all history commands and allowing you to clean them."
+      },
+      {
+        "name": "Whonix",
+        "url": "https://www.whonix.org",
+        "desc": "Operating System designed for anonymity."
+      },
+      {
+        "name": "Security related Operating Systems @ Rawsec",
+        "url": "https://inventory.raw.pm/operating_systems.html",
+        "desc": "Complete list of security related operating systems"
+      },
+      {
+        "name": "Best Linux Penetration Testing Distributions @ CyberPunk",
+        "url": "https://www.cyberpunk.rs/category/pentest-linux-distros",
+        "desc": "Description of main penetration testing distributions"
+      },
+      {
+        "name": "Security @ Distrowatch",
+        "url": "http://distrowatch.com/search.php?category=Security",
+        "desc": "Website dedicated to talking about, reviewing and keeping up to date with open source operating systems"
+      },
+      {
+        "name": "Hardening Windows 10",
+        "url": "https://www.hardenwindows10forsecurity.com/",
+        "desc": "Guide for hardening Windows 10"
+      },
+      {
+        "name": "databunker",
+        "url": "https://databunker.org/",
+        "desc": "Databunker is an address book on steroids for storing personal data. GDPR and encryption are out of the box."
+      },
+      {
+        "name": "acra",
+        "url": "https://github.com/cossacklabs/acra",
+        "desc": "Database security suite: proxy for data protection with transparent \"on the fly\" data encryption, data masking and tokenization, SQL firewall (SQL injections prevention), intrusion detection system."
+      },
+      {
+        "name": "blackbox",
+        "url": "https://github.com/StackExchange/blackbox",
+        "desc": "Safely store secrets in a VCS repo using GPG"
+      },
+      {
+        "name": "confidant",
+        "url": "https://github.com/lyft/confidant",
+        "desc": "Stores secrets in AWS DynamoDB, encrypted at rest and integrates with IAM"
+      },
+      {
+        "name": "dotgpg",
+        "url": "https://github.com/ConradIrwin/dotgpg",
+        "desc": "A tool for backing up and versioning your production secrets or shared passwords securely and easily."
+      },
+      {
+        "name": "redoctober",
+        "url": "https://github.com/cloudflare/redoctober",
+        "desc": "Server for two-man rule style file encryption and decryption."
+      },
+      {
+        "name": "aws-vault",
+        "url": "https://github.com/99designs/aws-vault",
+        "desc": "Store AWS credentials in the OSX Keychain or an encrypted file"
+      },
+      {
+        "name": "credstash",
+        "url": "https://github.com/fugue/credstash",
+        "desc": "Store secrets using AWS KMS and DynamoDB"
+      },
+      {
+        "name": "chamber",
+        "url": "https://github.com/segmentio/chamber",
+        "desc": "Store secrets using AWS KMS and SSM Parameter Store"
+      },
+      {
+        "name": "Safe",
+        "url": "https://github.com/starkandwayne/safe",
+        "desc": "A Vault CLI that makes reading from and writing to the Vault easier to do."
+      },
+      {
+        "name": "Sops",
+        "url": "https://github.com/mozilla/sops",
+        "desc": "An editor of encrypted files that supports YAML, JSON and BINARY formats and encrypts with AWS KMS and PGP."
+      },
+      {
+        "name": "passbolt",
+        "url": "https://www.passbolt.com/",
+        "desc": "The password manager your team was waiting for. Free, open source, extensible, based on OpenPGP."
+      },
+      {
+        "name": "passpie",
+        "url": "https://github.com/marcwebbie/passpie",
+        "desc": "Multiplatform command-line password manager"
+      },
+      {
+        "name": "Vault",
+        "url": "https://www.vaultproject.io/",
+        "desc": "An encrypted datastore secure enough to hold environment and application secrets."
+      },
+      {
+        "name": "LunaSec",
+        "url": "https://github.com/lunasec-io/lunasec",
+        "desc": "Database for PII with automatic encryption/tokenization, sandboxed components for handling data, and centralized authorization controls."
+      },
+      {
+        "name": "FingerprintJS",
+        "url": "https://github.com/fingerprintjs/fingerprintjs",
+        "desc": "Identifies browser and hybrid mobile application users even when they purge data storage. Allows you to detect account takeovers, account sharing and repeated malicious activity."
+      },
+      {
+        "name": "FingerprintJS Android",
+        "url": "https://github.com/fingerprintjs/fingerprint-android",
+        "desc": "Identifies Android application users even when they purge data storage. Allows you to detect account takeovers, account sharing and repeated malicious activity."
+      },
+      {
+        "name": "Pentest Wiki",
+        "url": "https://github.com/nixawk/pentest-wiki",
+        "desc": "Free online security knowledge library for penetration testers and researchers."
+      },
+      {
+        "name": "Probable Wordlists",
+        "url": "https://github.com/berzerk0/Probable-Wordlists",
+        "desc": "Wordlists sorted by probability originally created for password generation and testing."
+      },
+      {
+        "name": "canarytokens",
+        "url": "https://canarytokens.org/",
+        "desc": "Quick, free token generator to deploy honeypot tokens and receive alerts upon trigger."
       }
     ]
   },
@@ -344,11 +819,6 @@ window.__cyberData = [
     "icon": "📧",
     "theme": "cat-email",
     "links": [
-      {
-        "name": "Hunter.io",
-        "url": "https://hunter.io/",
-        "desc": "Find & verify professional email addresses by domain"
-      },
       {
         "name": "Snov.io",
         "url": "https://app.snov.io/",
@@ -392,29 +862,9 @@ window.__cyberData = [
     "theme": "cat-network",
     "links": [
       {
-        "name": "Shodan",
-        "url": "https://www.shodan.io/",
-        "desc": "Search for internet-connected devices & exposed services"
-      },
-      {
-        "name": "Censys",
-        "url": "https://search.censys.io/",
-        "desc": "Discover & monitor internet-facing assets & certificates"
-      },
-      {
         "name": "Netlas",
         "url": "https://netlas.io/",
         "desc": "Search & analyze internet attack surfaces"
-      },
-      {
-        "name": "FOFA",
-        "url": "https://en.fofa.info/",
-        "desc": "Map global cyberspace assets & network fingerprints"
-      },
-      {
-        "name": "BGP Hurricane Electric",
-        "url": "https://bgp.he.net/",
-        "desc": "Explore BGP routing, ASN & network peering data"
       },
       {
         "name": "Security Headers",
@@ -440,11 +890,6 @@ window.__cyberData = [
         "name": "httpx",
         "url": "https://github.com/projectdiscovery/httpx",
         "desc": "Fast & multi-purpose HTTP toolkit for reconnaissance and probing"
-      },
-      {
-        "name": "WiGLE",
-        "url": "https://wigle.net/",
-        "desc": "Map & search wireless networks by location worldwide"
       },
       {
         "name": "Wireshark",
@@ -480,16 +925,6 @@ window.__cyberData = [
         "name": "SecurityTrails",
         "url": "https://securitytrails.com/",
         "desc": "Comprehensive current and historical DNS and domain data"
-      },
-      {
-        "name": "DNSDumpster",
-        "url": "https://dnsdumpster.com/",
-        "desc": "DNS recon & research, find & lookup dns records"
-      },
-      {
-        "name": "Amass",
-        "url": "https://github.com/owasp-amass/amass",
-        "desc": "In-depth Attack Surface Mapping and Asset Discovery"
       },
       {
         "name": "Subfinder",
@@ -630,6 +1065,51 @@ window.__cyberData = [
         "name": "WireEdit",
         "url": "https://wireedit.com/",
         "desc": "Full stack WYSIWYG pcap editor (requires a free license to edit packets)."
+      },
+      {
+        "name": "Network-segmentation-cheat-sheet",
+        "url": "https://github.com/sergiomarotco/Network-segmentation-cheat-sheet",
+        "desc": "This project was created to publish the best practices for segmentation of the corporate network of any company. In general, the schemes in this project are suitable for any company."
+      },
+      {
+        "name": "netsniff-ng",
+        "url": "http://netsniff-ng.org/",
+        "desc": "netsniff-ng is a free Linux networking toolkit, a Swiss army knife for your daily Linux network plumbing if you will. Its gain of performance is reached by zero-copy mechanisms, so that on packet reception and transmission the kernel does not need to copy packets from kernel space to user space and vice versa."
+      },
+      {
+        "name": "Firezone",
+        "url": "https://github.com/firezone/firezone",
+        "desc": "Open-source VPN server and egress firewall for Linux built on WireGuard that makes it simple to manage secure remote access to your company’s private networks. Firezone is easy to set up (all dependencies are bundled thanks to Chef Omnibus), secure, performant, and self hostable."
+      },
+      {
+        "name": "TorForge",
+        "url": "https://github.com/jery0843/torforge",
+        "desc": "Advanced transparent Tor proxy with kernel-level iptables routing, post-quantum encryption (Kyber768), kill switch, steganography mode, and AI-powered circuit selection."
+      },
+      {
+        "name": "pfSense",
+        "url": "https://www.pfsense.org/",
+        "desc": "Firewall and Router FreeBSD distribution."
+      },
+      {
+        "name": "OPNsense",
+        "url": "https://opnsense.org/",
+        "desc": "is an open source, easy-to-use and easy-to-build FreeBSD based firewall and routing platform. OPNsense includes most of the features available in expensive commercial firewalls, and more in many cases. It brings the rich feature set of commercial offerings with the benefits of open and verifiable sources."
+      },
+      {
+        "name": "fwknop",
+        "url": "https://www.cipherdyne.org/fwknop/",
+        "desc": "Protects ports via Single Packet Authorization in your firewall."
+      },
+      {
+        "name": "dnsgen",
+        "url": "https://github.com/ProjectDiscovery/dnsgen",
+        "desc": "Generates a combination of domain names from provided input for subdomain discovery."
+      },
+      {
+        "name": "Recon Pi",
+        "url": "https://github.com/x1mdev/ReconPi",
+        "desc": "Lightweight recon framework running extensive automated reconnaissance tools using a Raspberry Pi."
       }
     ]
   },
@@ -851,6 +1331,11 @@ window.__cyberData = [
         "desc": "Fast and customizable vulnerability scanner based on simple YAML based DSL"
       },
       {
+        "name": "Penelope Shell Handler",
+        "url": "https://github.com/brightio/penelope",
+        "desc": "Modern shell handler for penetration testers & CTF players with automatic PTY upgrades, session management, and file transfers"
+      },
+      {
         "name": "GTFOBins",
         "url": "https://gtfobins.org/",
         "desc": "Curated list of Unix binaries that can be used to bypass local security restrictions"
@@ -924,6 +1409,11 @@ window.__cyberData = [
         "name": "GitTools",
         "url": "https://github.com/internetwache/GitTools",
         "desc": "Find, download & extract exposed .git repositories from websites"
+      },
+      {
+        "name": "git-dumper",
+        "url": "https://github.com/arthaud/git-dumper",
+        "desc": "A tool to dump a git repository from a website with directory indexing disabled or improperly configured .git access"
       },
       {
         "name": "dvcs-ripper",
@@ -1076,6 +1566,11 @@ window.__cyberData = [
         "desc": "An Ai-Powered Web App & API Vulnerability Scanning and Pentesting Platform."
       },
       {
+        "name": "Shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+      },
+      {
         "name": "360finger-p",
         "url": "https://fp.shuziguanxing.com/",
         "desc": "Fingerprinter Tool from 360 Team ![](svg/chrome.svg)"
@@ -1097,7 +1592,7 @@ window.__cyberData = [
       },
       {
         "name": "Dirb",
-        "url": "https://dirb.sourceforge.net/",
+        "url": "https://www.kali.org/tools/dirb/",
         "desc": "DIRB is a Web Content Scanner. It looks for existing (and/or hidden) Web Objects. It basically works by launching a dictionary based attack against a web server and analyzing the responses. ![](svg/Windows.svg)![](svg/linux.svg)![](svg/mac.svg)"
       },
       {
@@ -1256,14 +1751,44 @@ window.__cyberData = [
         "desc": "Linux Privilege Escalation by [@g0tmi1k](https://twitter.com/g0tmi1k)."
       },
       {
+        "name": "PEASS-ng - Privilege Escalation Awesome Scripts SUITE new generation",
+        "url": "https://github.com/peass-ng/PEASS-ng",
+        "desc": "Privilege Escalation Awesome Scripts Suite new generation (LinPEAS, WinPEAS, MacPEAS) for local privilege escalation checks."
+      },
+      {
+        "name": "LinPEAS",
+        "url": "https://github.com/peass-ng/PEASS-ng/tree/master/linPEAS",
+        "desc": "Linux Privilege Escalation Awesome Script (.sh) to search for possible paths to escalate privileges on Linux/Unix*/MacOS hosts."
+      },
+      {
+        "name": "winPEAS - Windows Privilege Escalation Awesome Scripts",
+        "url": "https://github.com/peass-ng/PEASS-ng/tree/master/winPEAS",
+        "desc": "Windows Privilege Escalation Awesome Scripts (winPEAS.exe, winPEAS.bat) to search for possible paths to escalate privileges on Windows hosts."
+      },
+      {
+        "name": "LinEnum",
+        "url": "https://github.com/rebootuser/LinEnum",
+        "desc": "Scripted local Linux enumeration and privilege escalation checks."
+      },
+      {
+        "name": "LES (Linux Exploit Suggester)",
+        "url": "https://github.com/mzet-/linux-exploit-suggester",
+        "desc": "Linux privilege escalation auditing tool based on OS release number, suggesting potential kernel vulnerabilities and exploits."
+      },
+      {
+        "name": "Linux Smart Enumeration",
+        "url": "https://github.com/diego-treitos/linux-smart-enumeration",
+        "desc": "Linux enumeration tool for pentesting and CTFs with 3 verbosity levels to find privilege escalation vectors."
+      },
+      {
+        "name": "Linux Priv Checker",
+        "url": "https://github.com/linted/linuxprivchecker",
+        "desc": "Linux Privilege Escalation Check Script in Python to discover misconfigurations, writable files, and privilege escalation vectors."
+      },
+      {
         "name": "HijackLibs",
         "url": "https://hijacklibs.net/",
         "desc": "DLL Hijacking is, in the broadest sense, tricking a legitimate/trusted application into loading an arbitrary DLL."
-      },
-      {
-        "name": "linuxprivchecker.py",
-        "url": "http://www.securitysift.com/download/linuxprivchecker.py",
-        "desc": "This script is intended to be executed locally on a Linux box to enumerate basic system info and search for common privilege escalation vectors such as world writable files, misconfigurations, clear-text passwords and applicable exploits (@SecuritySift)."
       },
       {
         "name": "LOLBAS",
@@ -1459,6 +1984,246 @@ window.__cyberData = [
         "name": "tgcd",
         "url": "http://tgcd.sourceforge.net/",
         "desc": "Simple Unix network utility to extend the accessibility of TCP/IP based network services beyond firewalls."
+      },
+      {
+        "name": "Metasploit Framework",
+        "url": "https://github.com/rapid7/metasploit-framework",
+        "desc": "A tool for developing and executing exploit code against a remote target machine. Other important sub-projects include the Opcode Database, shellcode archive and related research."
+      },
+      {
+        "name": "Kali",
+        "url": "https://www.kali.org/",
+        "desc": "Kali Linux is a Debian-derived Linux distribution designed for digital forensics and penetration testing. Kali Linux is preinstalled with numerous penetration-testing programs, including nmap (a port scanner), Wireshark (a packet analyzer), John the Ripper (a password cracker), and Aircrack-ng (a software suite for penetration-testing wireless LANs)."
+      },
+      {
+        "name": "tsurugi",
+        "url": "https://tsurugi-linux.org/",
+        "desc": "heavily customized Linux distribution that designed to support DFIR investigations, malware analysis and OSINT activities. It is based on Ubuntu 20.04(64-bit with a 5.15.12 custom kernel)"
+      },
+      {
+        "name": "pig",
+        "url": "https://github.com/rafael-santiago/pig",
+        "desc": "A Linux packet crafting tool."
+      },
+      {
+        "name": "scapy",
+        "url": "https://github.com/gpotter2/awesome-scapy",
+        "desc": "Scapy: the python-based interactive packet manipulation program & library."
+      },
+      {
+        "name": "Pompem",
+        "url": "https://github.com/rfunix/Pompem",
+        "desc": "Pompem is an open source tool, which is designed to automate the search for exploits in major databases. Developed in Python, has a system of advanced search, thus facilitating the work of pentesters and ethical hackers. In its current version, performs searches in databases: Exploit-db, 1337day, Packetstorm Security..."
+      },
+      {
+        "name": "Anevicon",
+        "url": "https://github.com/rozgo/anevicon",
+        "desc": "The most powerful UDP-based load generator, written in Rust."
+      },
+      {
+        "name": "Finshir",
+        "url": "https://github.com/isgasho/finshir",
+        "desc": "A coroutines-driven Low & Slow traffic generator, written in Rust."
+      },
+      {
+        "name": "Legion",
+        "url": "https://github.com/GoVanguard/legion",
+        "desc": "Open source semi-automated discovery and reconnaissance network penetration testing framework."
+      },
+      {
+        "name": "Lonkero",
+        "url": "https://github.com/bountyyfi/lonkero",
+        "desc": "Enterprise-grade web vulnerability scanner with 60+ attack modules, built in Rust for penetration testing and security assessments."
+      },
+      {
+        "name": "RustScan",
+        "url": "https://github.com/RustScan/RustScan",
+        "desc": "Faster Nmap scanning with Rust. Take a 17 minute Nmap scan down to 19 seconds."
+      },
+      {
+        "name": "Boofuzz",
+        "url": "https://github.com/jtpereyda/boofuzz",
+        "desc": "Fuzzing engine and fuzz testing framework."
+      },
+      {
+        "name": "monsoon",
+        "url": "https://github.com/RedTeamPentesting/monsoon",
+        "desc": "Very flexible and fast interactive HTTP enumeration/fuzzing."
+      },
+      {
+        "name": "Netz",
+        "url": "https://github.com/spectralops/netz",
+        "desc": "Discover internet-wide misconfigurations, using zgrab2 and others."
+      },
+      {
+        "name": "Deepfence ThreatMapper",
+        "url": "https://github.com/deepfence/ThreatMapper",
+        "desc": "Apache v2, powerful runtime vulnerability scanner for kubernetes, virtual machines and serverless."
+      },
+      {
+        "name": "Deepfence SecretScanner",
+        "url": "https://github.com/deepfence/SecretScanner",
+        "desc": "Find secrets and passwords in container images and file systems."
+      },
+      {
+        "name": "Cognito Scanner",
+        "url": "https://github.com/padok-team/cognito-scanner",
+        "desc": "CLI tool to pentest Cognito AWS instance. It implements three attacks: unwanted account creation, account oracle and identity pool escalation"
+      },
+      {
+        "name": "Spyse",
+        "url": "https://spyse.com/",
+        "desc": "Spyse is an OSINT search engine that provides fresh data about the entire web. All the data is stored in its own DB for instant access and interconnected with each other for flexible search."
+      },
+      {
+        "name": "sqlmap",
+        "url": "http://sqlmap.org/",
+        "desc": "sqlmap is an open source penetration testing tool that automates the process of detecting and exploiting SQL injection flaws and taking over of database servers. It comes with a powerful detection engine, many niche features for the ultimate penetration tester and a broad range of switches lasting from database fingerprinting, over data fetching from the database, to accessing the underlying file system and executing commands on the operating system via out-of-band connections."
+      },
+      {
+        "name": "ZAP",
+        "url": "https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project",
+        "desc": "The Zed Attack Proxy (ZAP) is an easy to use integrated penetration testing tool for finding vulnerabilities in web applications. It is designed to be used by people with a wide range of security experience and as such is ideal for developers and functional testers who are new to penetration testing. ZAP provides automated scanners as well as a set of tools that allow you to find security vulnerabilities manually."
+      },
+      {
+        "name": "OWASP Testing Checklist v4",
+        "url": "https://www.owasp.org/index.php/Testing_Checklist",
+        "desc": "List of some controls to test during a web vulnerability assessment. Markdown version may be found here."
+      },
+      {
+        "name": "w3af",
+        "url": "http://w3af.org/",
+        "desc": "w3af is a Web Application Attack and Audit Framework. The project’s goal is to create a framework to help you secure your web applications by finding and exploiting all web application vulnerabilities."
+      },
+      {
+        "name": "Recon-ng",
+        "url": "https://github.com/lanmaster53/recon-ng",
+        "desc": "Recon-ng is a full-featured Web Reconnaissance framework written in Python. Recon-ng has a look and feel similar to the Metasploit Framework."
+      },
+      {
+        "name": "PTF",
+        "url": "https://github.com/trustedsec/ptf",
+        "desc": "The Penetration Testers Framework (PTF) is a way for modular support for up-to-date tools."
+      },
+      {
+        "name": "Infection Monkey",
+        "url": "https://github.com/guardicore/monkey",
+        "desc": "A semi automatic pen testing tool for mapping/pen-testing networks. Simulates a human attacker."
+      },
+      {
+        "name": "ACSTIS",
+        "url": "https://github.com/tijme/angularjs-csti-scanner",
+        "desc": "ACSTIS helps you to scan certain web applications for AngularJS Client-Side Template Injection (sometimes referred to as CSTI, sandbox escape or sandbox bypass). It supports scanning a single request but also crawling the entire web application for the AngularJS CSTI vulnerability."
+      },
+      {
+        "name": "padding-oracle-attacker",
+        "url": "https://github.com/KishanBagaria/padding-oracle-attacker",
+        "desc": "padding-oracle-attacker is a CLI tool and library to execute padding oracle attacks (which decrypts data encrypted in CBC mode) easily, with support for concurrent network requests and an elegant UI."
+      },
+      {
+        "name": "is-website-vulnerable",
+        "url": "https://github.com/lirantal/is-website-vulnerable",
+        "desc": "finds publicly known security vulnerabilities in a website's frontend JavaScript libraries."
+      },
+      {
+        "name": "PhpSploit",
+        "url": "https://github.com/nil0x42/phpsploit",
+        "desc": "Full-featured C2 framework which silently persists on webserver via evil PHP oneliner. Built for stealth persistence, with many privilege-escalation & post-exploitation features."
+      },
+      {
+        "name": "Keyscope",
+        "url": "https://github.com/SpectralOps/keyscope",
+        "desc": "Keyscope is an extensible key and secret validation for checking active secrets against multiple SaaS vendors built in Rust"
+      },
+      {
+        "name": "Cyclops",
+        "url": "https://github.com/v8blink/Chromium-based-XSS-Taint-Tracking",
+        "desc": "The Cyclops is a web browser with XSS detection feature, it is chromium-based xss detection that used to find the flows from a source to a sink."
+      },
+      {
+        "name": "Scanmycode CE (Community Edition)",
+        "url": "https://github.com/marcinguy/scanmycode-ce",
+        "desc": "Code Scanning/SAST/Static Analysis/Linting using many tools/Scanners with One Report. Currently supports: PHP, Java, Scala, Python, Ruby, Javascript, GO, Secret Scanning, Dependency Confusion, Trojan Source, Open Source and Proprietary Checks (total ca. 1000 checks)"
+      },
+      {
+        "name": "recon",
+        "url": "https://github.com/rusty-ferris-club/recon",
+        "desc": "a fast Rust based CLI that uses SQL to query over files, code, or malware with content classification and processing for security experts"
+      },
+      {
+        "name": "CakeFuzzer",
+        "url": "https://github.com/Zigrin-Security/CakeFuzzer",
+        "desc": "The ultimate web application security testing tool for CakePHP-based web applications. CakeFuzzer employs a predefined set of attacks that are randomly modified before execution. Leveraging its deep understanding of the Cake PHP framework, Cake Fuzzer launches attacks on all potential application entry points."
+      },
+      {
+        "name": "Artemis",
+        "url": "https://github.com/CERT-Polska/Artemis/",
+        "desc": "A modular vulnerability scanner with automatic report generation capabilities."
+      },
+      {
+        "name": "Trust Scan",
+        "url": "https://github.com/undeadlist/trust-scan",
+        "desc": "URL security scanner with WHOIS, SSL, threat intelligence (URLhaus, PhishTank, Spamhaus), and 40+ scam/phishing pattern detection. Includes optional AI analysis via Ollama. (Demo)"
+      },
+      {
+        "name": "react2shell-scanner",
+        "url": "https://github.com/nxgn-kd01/react2shell-scanner",
+        "desc": "Detect CVE-2025-55182 (React2Shell) RCE vulnerability in React Server Components. Scans React 19.x and Next.js projects for critical remote code execution flaws."
+      },
+      {
+        "name": "shai-hulud-scanner",
+        "url": "https://github.com/nxgn-kd01/shai-hulud-scanner",
+        "desc": "Detect indicators of compromise from the Shai Hulud 2.0 npm supply chain attack that compromised 796+ packages. Performs comprehensive security checks for malicious files, hashes, and patterns."
+      },
+      {
+        "name": "PayloadsAllTheThings",
+        "url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+        "desc": "A list of useful payloads and bypass for Web Application Security and Pentest/CTF"
+      },
+      {
+        "name": "Redcloud",
+        "url": "https://github.com/khast3x/Redcloud",
+        "desc": "A automated Red Team Infrastructure deployement using Docker."
+      },
+      {
+        "name": "Axiom",
+        "url": "https://github.com/pry0cc/axiom",
+        "desc": "Axiom is a dynamic infrastructure framework to efficiently work with multi-cloud environments, build and deploy repeatable infrastructure focussed on offensive and defensive security."
+      },
+      {
+        "name": "FeroxBuster",
+        "url": "https://github.com/epi052/feroxbuster",
+        "desc": "Simple, fast, recursive content discovery and directory brute-forcing tool written in Rust."
+      },
+      {
+        "name": "hakrawler",
+        "url": "https://github.com/hakluke/hakrawler",
+        "desc": "Fast Go web crawler for discovering endpoints, assets, forms, subdomains, and JS files in web applications."
+      },
+      {
+        "name": "AutoRecon",
+        "url": "https://github.com/Tib3rius/AutoRecon",
+        "desc": "Multi-threaded network reconnaissance tool performing automated service enumeration."
+      },
+      {
+        "name": "Osmedeus",
+        "url": "https://github.com/j3ssie/osmedeus",
+        "desc": "Workflow engine for offensive security allowing automated reconnaissance on large targets."
+      },
+      {
+        "name": "KeyHacks",
+        "url": "https://github.com/streaak/keyhacks",
+        "desc": "Quick ways to check if API keys leaked by bug bounty programs are valid and active."
+      },
+      {
+        "name": "Nmap Command Helper",
+        "url": "https://competent-goldberg-e5eefe.netlify.app/",
+        "desc": "Interactive tool to generate Nmap commands with built-in training features."
+      },
+      {
+        "name": "Updog",
+        "url": "https://github.com/sc0tfree/updog",
+        "desc": "Replacement for Python SimpleHTTPServer with HTTP/S upload, download, and basic auth."
       }
     ]
   },
@@ -1467,11 +2232,6 @@ window.__cyberData = [
     "icon": "🔓",
     "theme": "cat-breach",
     "links": [
-      {
-        "name": "DeHashed",
-        "url": "https://dehashed.com/",
-        "desc": "Search leaked databases for compromised credentials"
-      },
       {
         "name": "Password Checker & Generator",
         "url": "https://0xqenawy.github.io/password-checker/generator.html",
@@ -2063,6 +2823,31 @@ window.__cyberData = [
         "name": "User-Agent Switcher (Firefox)",
         "url": "https://addons.mozilla.org/en-US/firefox/addon/user-agent-string-switcher/",
         "desc": "Quickly and easily switch between popular user agents"
+      },
+      {
+        "name": "Logger++",
+        "url": "https://portswigger.net/bappstore/470b7057b86f41c396a97903377f3d81",
+        "desc": "Burp Suite extension to log requests and responses made by all Burp tools into a sortable table."
+      },
+      {
+        "name": "AuthMatrix",
+        "url": "https://portswigger.net/bappstore/30d8ee9f40c041b0bfec67441aad158e",
+        "desc": "Burp Suite extension to test authorization in web applications and web services via access control matrix."
+      },
+      {
+        "name": "Autorize",
+        "url": "https://portswigger.net/bappstore/f9bbac8c4acf4aefa4d7dc92a991af2f",
+        "desc": "Burp Suite extension aimed at helping penetration testers automatically detect authorization vulnerabilities."
+      },
+      {
+        "name": "Burp Bounty",
+        "url": "https://portswigger.net/bappstore/618f0b2489564607825e93eeed8b9e0a",
+        "desc": "Helps Burp Suite Professional users quickly and easily build custom passive and active scan checks."
+      },
+      {
+        "name": "Param Miner",
+        "url": "https://portswigger.net/bappstore/17d2949a985c4b7ca092728dba871943",
+        "desc": "Built to identify hidden, unlinked parameters, useful for web cache poisoning and parameter discovery."
       }
     ]
   },
@@ -2115,6 +2900,21 @@ window.__cyberData = [
         "name": "Web Application Security Assessment Report Template",
         "url": "http://lucideus.com/pdf/stw.pdf",
         "desc": "Sample Web application security assessment reporting template provided by Lucideus."
+      },
+      {
+        "name": "Reconness",
+        "url": "https://github.com/reconness/reconness",
+        "desc": "Recon management platform to run and organize all recon results in one central interface."
+      },
+      {
+        "name": "Joplin",
+        "url": "https://joplinapp.org/",
+        "desc": "Free open-source Markdown note-taking and to-do application with search and tagging."
+      },
+      {
+        "name": "PenTest.ws",
+        "url": "https://pentest.ws/features",
+        "desc": "Penetration testing web app for organizing hosts, services, vulnerabilities, credentials, and reporting."
       }
     ]
   },
@@ -2332,6 +3132,11 @@ window.__cyberData = [
         "name": "hakoriginfinder",
         "url": "https://github.com/hakluke/hakoriginfinder",
         "desc": "A tool for discovering the origin host behind a reverse proxy. Useful for bypassing WAFs and other reverse proxies"
+      },
+      {
+        "name": "originiphunter",
+        "url": "https://github.com/rix4uni/originiphunter",
+        "desc": "A powerful Go tool for finding origin IPs of domains by querying multiple security APIs and validating results with built-in HTTP client"
       },
       {
         "name": "PurplePanda",
@@ -2607,11 +3412,6 @@ window.__cyberData = [
         "name": "ArchStrike",
         "url": "https://archstrike.org/",
         "desc": "Arch GNU/Linux repository for security professionals and enthusiasts."
-      },
-      {
-        "name": "DistroWatch.com's Security Category",
-        "url": "https://distrowatch.com/search.php?category=Security",
-        "desc": "Website dedicated to talking about, reviewing, and keeping up to date with open source operating systems."
       },
       {
         "name": "Network Security Toolkit (NST)",
@@ -2962,6 +3762,1098 @@ window.__cyberData = [
         "name": "XSS'OR Encoder/Decoder",
         "url": "http://xssor.io/#ende",
         "desc": "Online Decoder/Encoder for testing purposes (@evilcos)."
+      }
+    ]
+  },
+  {
+    "name": "Threat Intelligence & SIEM",
+    "icon": "🛡️",
+    "theme": "cat-resources",
+    "links": [
+      {
+        "name": "BoxyHQ",
+        "url": "https://github.com/retracedhq/retraced",
+        "desc": "Open source API for security and compliance audit logging."
+      },
+      {
+        "name": "justniffer",
+        "url": "http://justniffer.sourceforge.net/",
+        "desc": "Justniffer is a network protocol analyzer that captures network traffic and produces logs in a customized way, can emulate Apache web server log files, track response times and extract all \"intercepted\" files from the HTTP traffic."
+      },
+      {
+        "name": "httpry",
+        "url": "http://dumpsterventures.com/jason/httpry/",
+        "desc": "httpry is a specialized packet sniffer designed for displaying and logging HTTP traffic. It is not intended to perform analysis itself, but to capture, parse, and log the traffic for later analysis. It can be run in real-time displaying the traffic as it is parsed, or as a daemon process that logs to an output file. It is written to be as lightweight and flexible as possible, so that it can be easily adaptable to different applications."
+      },
+      {
+        "name": "ngrep",
+        "url": "http://ngrep.sourceforge.net/",
+        "desc": "ngrep strives to provide most of GNU grep's common features, applying them to the network layer. ngrep is a pcap-aware tool that will allow you to specify extended regular or hexadecimal expressions to match against data payloads of packets. It currently recognizes IPv4/6, TCP, UDP, ICMPv4/6, IGMP and Raw across Ethernet, PPP, SLIP, FDDI, Token Ring and null interfaces, and understands BPF filter logic in the same fashion as more common packet sniffing tools, such as tcpdump and snoop."
+      },
+      {
+        "name": "passivedns",
+        "url": "https://github.com/gamelinux/passivedns",
+        "desc": "A tool to collect DNS records passively to aid Incident handling, Network Security Monitoring (NSM) and general digital forensics. PassiveDNS sniffs traffic from an interface or reads a pcap-file and outputs the DNS-server answers to a log file. PassiveDNS can cache/aggregate duplicate DNS answers in-memory, limiting the amount of data in the logfile without loosing the essens in the DNS answer."
+      },
+      {
+        "name": "sagan",
+        "url": "http://sagan.quadrantsec.com/",
+        "desc": "Sagan uses a 'Snort like' engine and rules to analyze logs (syslog/event log/snmptrap/netflow/etc)."
+      },
+      {
+        "name": "ntopng",
+        "url": "http://www.ntop.org/products/traffic-analysis/ntop/",
+        "desc": "Ntopng is a network traffic probe that shows the network usage, similar to what the popular top Unix command does."
+      },
+      {
+        "name": "Fibratus",
+        "url": "https://github.com/rabbitstack/fibratus",
+        "desc": "Fibratus is a tool for exploration and tracing of the Windows kernel. It is able to capture the most of the Windows kernel activity - process/thread creation and termination, file system I/O, registry, network activity, DLL loading/unloading and much more. Fibratus has a very simple CLI which encapsulates the machinery to start the kernel event stream collector, set kernel event filters or run the lightweight Python modules called filaments."
+      },
+      {
+        "name": "opensnitch",
+        "url": "https://github.com/evilsocket/opensnitch",
+        "desc": "OpenSnitch is a GNU/Linux port of the Little Snitch application firewall"
+      },
+      {
+        "name": "wazuh",
+        "url": "https://github.com/wazuh/wazuh",
+        "desc": "Wazuh is a free and open source platform used for threat prevention, detection, and response. It is capable of monitoring file system  changes, system calls and inventory changes."
+      },
+      {
+        "name": "Matano",
+        "url": "https://github.com/matanolabs/matano",
+        "desc": "Open source serverless security lake platform on AWS that lets you ingest, store, and analyze petabytes of security data into an Apache Iceberg data lake and run realtime Python detections as code."
+      },
+      {
+        "name": "Falco",
+        "url": "https://falco.org/",
+        "desc": "The cloud-native runtime security project and de facto Kubernetes threat detection engine now part of the CNCF."
+      },
+      {
+        "name": "VAST",
+        "url": "https://github.com/tenzir/vast",
+        "desc": "Open source security data pipeline engine for structured event data, supporting high-volume telemetry ingestion, compaction, and retrieval; purpose-built for security content execution, guided threat hunting, and large-scale investigation."
+      },
+      {
+        "name": "Substation",
+        "url": "https://github.com/brexhq/substation",
+        "desc": "Substation is a cloud native data pipeline and transformation toolkit written in Go."
+      },
+      {
+        "name": "Sigma2KQL",
+        "url": "https://github.com/Khadinxc/Sigma2KQL",
+        "desc": "A repository of all SIGMA rules converted to KQL that runs on a weekly schedule to update the repository and align with the up to date version of the SIGMA rules repository."
+      },
+      {
+        "name": "Sigma2SPL",
+        "url": "https://github.com/Khadinxc/Sigma2SPL",
+        "desc": "A repository of all SIGMA rules converted to SPL that runs on a weekly schedule to update the repository and align with the up to date version of the SIGMA rules repository."
+      },
+      {
+        "name": "TerraSigma",
+        "url": "https://github.com/Khadinxc/TerraSigma",
+        "desc": "A repository of all SIGMA rules converted to Microsoft Sentinel Terraform Scheduled analytic resources. The repository runs on a weekly schedule to update the repository and align with the up to date version of the SIGMA rules repository. Proper entity mapping is completed for the rules to ensure the repo is plug-and-play."
+      },
+      {
+        "name": "Zeek",
+        "url": "https://zeek.org/",
+        "desc": "Zeek is a powerful network analysis framework that is much different from the typical IDS you may know."
+      },
+      {
+        "name": "zeek2es",
+        "url": "https://github.com/corelight/zeek2es",
+        "desc": "An open source tool to convert Zeek logs to Elastic/OpenSearch.  You can also output pure JSON from Zeek's TSV logs!"
+      },
+      {
+        "name": "DrKeithJones.com",
+        "url": "https://drkeithjones.com",
+        "desc": "A blog on cyber security and network security monitoring."
+      },
+      {
+        "name": "Suricata",
+        "url": "http://suricata-ids.org/",
+        "desc": "Suricata is a high performance Network IDS, IPS and Network Security Monitoring engine. Open Source and owned by a community run non-profit foundation, the Open Information Security Foundation (OISF). Suricata is developed by the OISF and its supporting vendors."
+      },
+      {
+        "name": "Security Onion",
+        "url": "http://blog.securityonion.net/",
+        "desc": "Security Onion is a Linux distro for intrusion detection, network security monitoring, and log management. It's based on Ubuntu and contains Snort, Suricata, Zeek, OSSEC, Sguil, Squert, Snorby, ELSA, Xplico, NetworkMiner, and many other security tools. The easy-to-use Setup wizard allows you to build an army of distributed sensors for your enterprise in minutes!"
+      },
+      {
+        "name": "sshwatch",
+        "url": "https://github.com/marshyski/sshwatch",
+        "desc": "IPS for SSH similar to DenyHosts written in Python.  It also can gather information about attacker during the attack in a log."
+      },
+      {
+        "name": "Stealth",
+        "url": "https://fbb-git.gitlab.io/stealth/",
+        "desc": "File integrity checker that leaves virtually no sediment. Controller runs from another machine, which makes it hard for an attacker to know that the file system is being checked at defined pseudo random intervals over SSH. Highly recommended for small to medium deployments."
+      },
+      {
+        "name": "AIEngine",
+        "url": "https://bitbucket.org/camp0/aiengine",
+        "desc": "AIEngine is a next generation interactive/programmable Python/Ruby/Java/Lua packet inspection engine with capabilities of learning without any human intervention, NIDS(Network Intrusion Detection System) functionality, DNS domain classification, network collector, network forensics and many others."
+      },
+      {
+        "name": "Denyhosts",
+        "url": "http://denyhosts.sourceforge.net/",
+        "desc": "Thwart SSH dictionary based attacks and brute force attacks."
+      },
+      {
+        "name": "Fail2Ban",
+        "url": "http://www.fail2ban.org/wiki/index.php/Main_Page",
+        "desc": "Scans log files and takes action on IPs that show malicious behavior."
+      },
+      {
+        "name": "SSHGuard",
+        "url": "http://www.sshguard.net/",
+        "desc": "A software to protect services in addition to SSH, written in C"
+      },
+      {
+        "name": "awesome-honeypots",
+        "url": "https://github.com/paralax/awesome-honeypots",
+        "desc": "The canonical awesome honeypot list."
+      },
+      {
+        "name": "HoneyPy",
+        "url": "https://github.com/foospidy/HoneyPy",
+        "desc": "HoneyPy is a low to medium interaction honeypot. It is intended to be easy to: deploy, extend functionality with plugins, and apply custom configurations."
+      },
+      {
+        "name": "Conpot",
+        "url": "http://conpot.org/",
+        "desc": "ICS/SCADA Honeypot. Conpot is a low interactive server side Industrial Control Systems honeypot designed to be easy to deploy, modify and extend. By providing a range of common industrial control protocols we created the basics to build your own system, capable to emulate complex infrastructures to convince an adversary that he just found a huge industrial complex. To improve the deceptive capabilities, we also provided the possibility to server a custom human machine interface to increase the honeypots attack surface. The response times of the services can be artificially delayed to mimic the behaviour of a system under constant load. Because we are providing complete stacks of the protocols, Conpot can be accessed with productive HMI's or extended with real hardware. Conpot is developed under the umbrella of the Honeynet Project and on the shoulders of a couple of very big giants."
+      },
+      {
+        "name": "Amun",
+        "url": "https://github.com/zeroq/amun",
+        "desc": "Amun Python-based low-interaction Honeypot."
+      },
+      {
+        "name": "Glastopf",
+        "url": "http://glastopf.org/",
+        "desc": "Glastopf is a Honeypot which emulates thousands of vulnerabilities to gather data from attacks targeting web applications. The principle behind it is very simple: Reply the correct response to the attacker exploiting the web application."
+      },
+      {
+        "name": "Kippo",
+        "url": "https://github.com/desaster/kippo",
+        "desc": "Kippo is a medium interaction SSH honeypot designed to log brute force attacks and, most importantly, the entire shell interaction performed by the attacker."
+      },
+      {
+        "name": "Kojoney",
+        "url": "http://kojoney.sourceforge.net/",
+        "desc": "Kojoney is a low level interaction honeypot that emulates an SSH server. The daemon is written in Python using the Twisted Conch libraries."
+      },
+      {
+        "name": "HonSSH",
+        "url": "https://github.com/tnich/honssh",
+        "desc": "HonSSH is a high-interaction Honey Pot solution. HonSSH will sit between an attacker and a honey pot, creating two separate SSH connections between them."
+      },
+      {
+        "name": "Bifrozt",
+        "url": "http://sourceforge.net/projects/bifrozt/",
+        "desc": "Bifrozt is a NAT device with a DHCP server that is usually deployed with one NIC connected directly to the Internet and one NIC connected to the internal network. What differentiates Bifrozt from other standard NAT devices is its ability to work as a transparent SSHv2 proxy between an attacker and your honeypot. If you deployed an SSH server on Bifrozt’s internal network it would log all the interaction to a TTY file in plain text that could be viewed later and capture a copy of any files that were downloaded. You would not have to install any additional software, compile any kernel modules or use a specific version or type of operating system on the internal SSH server for this to work. It will limit outbound traffic to a set number of ports and will start to drop outbound packets on these ports when certain limits are exceeded."
+      },
+      {
+        "name": "HoneyDrive",
+        "url": "http://bruteforce.gr/honeydrive",
+        "desc": "HoneyDrive is the premier honeypot Linux distro. It is a virtual appliance (OVA) with Xubuntu Desktop 12.04.4 LTS edition installed. It contains over 10 pre-installed and pre-configured honeypot software packages such as Kippo SSH honeypot, Dionaea and Amun malware honeypots, Honeyd low-interaction honeypot, Glastopf web honeypot and Wordpot, Conpot SCADA/ICS honeypot, Thug and PhoneyC honeyclients and more. Additionally it includes many useful pre-configured scripts and utilities to analyze, visualize and process the data it can capture, such as Kippo-Graph, Honeyd-Viz, DionaeaFR, an ELK stack and much more. Lastly, almost 90 well-known malware analysis, forensics and network monitoring related tools are also present in the distribution."
+      },
+      {
+        "name": "Cuckoo Sandbox",
+        "url": "http://www.cuckoosandbox.org/",
+        "desc": "Cuckoo Sandbox is an Open Source software for automating analysis of suspicious files. To do so it makes use of custom components that monitor the behavior of the malicious processes while running in an isolated environment."
+      },
+      {
+        "name": "T-Pot Honeypot Distro",
+        "url": "http://dtag-dev-sec.github.io/mediator/feature/2017/11/07/t-pot-17.10.html",
+        "desc": "T-Pot is based on the network installer of Ubuntu Server 16/17.x LTS. The honeypot daemons as well as other support components being used have been containerized using docker. This allows us to run multiple honeypot daemons on the same network interface while maintaining a small footprint and constrain each honeypot within its own environment. Installation over vanilla Ubuntu - T-Pot Autoinstall - This script will install T-Pot 16.04/17.10 on a fresh Ubuntu 16.04.x LTS (64bit). It is intended to be used on hosted servers, where an Ubuntu base image is given and there is no ability to install custom ISO images. Successfully tested on vanilla Ubuntu 16.04.3 in VMware."
+      },
+      {
+        "name": "abuse.ch",
+        "url": "https://www.abuse.ch/",
+        "desc": "ZeuS Tracker / SpyEye Tracker / Palevo Tracker / Feodo Tracker tracks Command&Control servers (hosts) around the world and provides you a domain- and an IP-blocklist."
+      },
+      {
+        "name": "Cyware Threat Intelligence Feeds",
+        "url": "https://cyware.com/community/ctix-feeds",
+        "desc": "Cyware’s Threat Intelligence feeds brings to you the valuable threat data from a wide range of open and trusted sources to deliver a consolidated stream of valuable and actionable threat intelligence. Our threat intel feeds are fully compatible with STIX 1.x and 2.0, giving you the latest information on malicious malware hashes, IPs and domains uncovered across the globe in real-time."
+      },
+      {
+        "name": "Emerging Threats - Open Source",
+        "url": "http://doc.emergingthreats.net/bin/view/Main/EmergingFAQ",
+        "desc": "Emerging Threats began 10 years ago as an open source community for collecting Suricata and SNORT® rules, firewall rules, and other IDS rulesets. The open source community still plays an active role in Internet security, with more than 200,000 active users downloading the ruleset daily. The ETOpen Ruleset is open to any user or organization, as long as you follow some basic guidelines. Our ETOpen Ruleset is available for download any time."
+      },
+      {
+        "name": "PhishTank",
+        "url": "http://www.phishtank.com/",
+        "desc": "PhishTank is a collaborative clearing house for data and information about phishing on the Internet. Also, PhishTank provides an open API for developers and researchers to integrate anti-phishing data into their applications at no charge."
+      },
+      {
+        "name": "SBL / XBL / PBL / DBL / DROP / ROKSO",
+        "url": "http://www.spamhaus.org/",
+        "desc": "The Spamhaus Project is an international nonprofit organization whose mission is to track the Internet's spam operations and sources, to provide dependable realtime anti-spam protection for Internet networks, to work with Law Enforcement Agencies to identify and pursue spam and malware gangs worldwide, and to lobby governments for effective anti-spam legislation."
+      },
+      {
+        "name": "Internet Storm Center",
+        "url": "https://www.dshield.org/reports.html",
+        "desc": "The ISC was created in 2001 following the successful detection, analysis, and widespread warning of the Li0n worm. Today, the ISC provides a free analysis and warning service to thousands of Internet users and organizations, and is actively working with Internet Service Providers to fight back against the most malicious attackers."
+      },
+      {
+        "name": "AutoShun",
+        "url": "https://www.autoshun.org/",
+        "desc": "AutoShun is a Snort plugin that allows you to send your Snort IDS logs to a centralized server that will correlate attacks from your sensor logs with other snort sensors, honeypots, and mail filters from around the world."
+      },
+      {
+        "name": "DNS-BH",
+        "url": "http://www.malwaredomains.com/",
+        "desc": "The DNS-BH project creates and maintains a listing of domains that are known to be used to propagate malware and spyware. This project creates the Bind and Windows zone files required to serve fake replies to localhost for any requests to these, thus preventing many spyware installs and reporting."
+      },
+      {
+        "name": "AlienVault Open Threat Exchange",
+        "url": "http://www.alienvault.com/open-threat-exchange/dashboard",
+        "desc": "AlienVault Open Threat Exchange (OTX), to help you secure your networks from data loss, service disruption and system compromise caused by malicious IP addresses."
+      },
+      {
+        "name": "Tor Bulk Exit List",
+        "url": "https://metrics.torproject.org/collector.html",
+        "desc": "CollecTor, your friendly data-collecting service in the Tor network. CollecTor fetches data from various nodes and services in the public Tor network and makes it available to the world. If you're doing research on the Tor network, or if you're developing an application that uses Tor network data, this is your place to start. TOR Node List /  DNS Blacklists / Tor Node List"
+      },
+      {
+        "name": "leakedin.com",
+        "url": "http://www.leakedin.com/",
+        "desc": "The primary purpose of leakedin.com is to make visitors aware about the risks of loosing data. This blog just compiles samples of data lost or disclosed on sites like pastebin.com."
+      },
+      {
+        "name": "FireEye OpenIOCs",
+        "url": "https://github.com/fireeye/iocs",
+        "desc": "FireEye Publicly Shared Indicators of Compromise (IOCs)"
+      },
+      {
+        "name": "OpenVAS NVT Feed",
+        "url": "http://www.openvas.org/openvas-nvt-feed.html",
+        "desc": "The public feed of Network Vulnerability Tests (NVTs). It contains more than 35,000 NVTs (as of April 2014), growing on a daily basis. This feed is configured as the default for OpenVAS."
+      },
+      {
+        "name": "Project Honey Pot",
+        "url": "http://www.projecthoneypot.org/",
+        "desc": "Project Honey Pot is the first and only distributed system for identifying spammers and the spambots they use to scrape addresses from your website. Using the Project Honey Pot system you can install addresses that are custom-tagged to the time and IP address of a visitor to your site. If one of these addresses begins receiving email we not only can tell that the messages are spam, but also the exact moment when the address was harvested and the IP address that gathered it."
+      },
+      {
+        "name": "IntelMQ",
+        "url": "https://github.com/certtools/intelmq/",
+        "desc": "IntelMQ is a solution for CERTs for collecting and processing security feeds, pastebins, tweets using a message queue protocol. It's a community driven initiative called IHAP (Incident Handling Automation Project) which was conceptually designed by European CERTs during several InfoSec events. Its main goal is to give to incident responders an easy way to collect & process threat intelligence thus improving the incident handling processes of CERTs. ENSIA Homepage."
+      },
+      {
+        "name": "CIFv2",
+        "url": "https://github.com/csirtgadgets/massive-octo-spice",
+        "desc": "CIF is a cyber threat intelligence management system. CIF allows you to combine known malicious threat information from many sources and use that information for identification (incident response), detection (IDS) and mitigation (null route)."
+      },
+      {
+        "name": "MISP - Open Source Threat Intelligence Platform",
+        "url": "https://www.misp-project.org/",
+        "desc": "MISP threat sharing platform is a free and open source software helping information sharing of threat intelligence including cyber security indicators.  A threat intelligence platform for gathering, sharing, storing and correlating Indicators of Compromise of targeted attacks, threat intelligence, financial fraud information, vulnerability information or even counter-terrorism information. The MISP project includes software, common libraries (taxonomies, threat-actors and various malware), an extensive data model to share new information using objects and default feeds."
+      },
+      {
+        "name": "Threat Jammer",
+        "url": "https://threatjammer.com",
+        "desc": "REST API service that allows developers, security engineers, and other IT professionals to access curated threat intelligence data from a variety of sources."
+      },
+      {
+        "name": "Cyberowl",
+        "url": "https://github.com/karimhabush/cyberowl",
+        "desc": "A daily updated summary of the most frequent types of security incidents currently being reported from different sources."
+      },
+      {
+        "name": "Detection Lab",
+        "url": "https://github.com/clong/DetectionLab",
+        "desc": "Vagrant & Packer scripts to build a lab environment with security tooling and logging best practices."
+      },
+      {
+        "name": "ThreatHunter-Playbook",
+        "url": "https://github.com/OTRF/ThreatHunter-Playbook",
+        "desc": "Threat hunter playbook aiding development of techniques and hypotheses for hunting campaigns."
+      }
+    ]
+  },
+  {
+    "name": "Endpoint, Mobile & Forensics",
+    "icon": "💻",
+    "theme": "cat-system",
+    "links": [
+      {
+        "name": "tcpflow",
+        "url": "https://github.com/simsong/tcpflow",
+        "desc": "tcpflow is a program that captures data transmitted as part of TCP connections (flows), and stores the data in a way that is convenient for protocol analysis and debugging. Each TCP flow is stored in its own file. Thus, the typical TCP flow will be stored in two files, one for each direction. tcpflow can also process stored 'tcpdump' packet flows."
+      },
+      {
+        "name": "Deepfence PacketStreamer",
+        "url": "https://github.com/deepfence/PacketStreamer",
+        "desc": "High-performance remote packet capture and collection tool, distributed tcpdump for cloud native environments."
+      },
+      {
+        "name": "Xplico",
+        "url": "http://www.xplico.org/",
+        "desc": "The goal of Xplico is extract from an internet traffic capture the applications data contained. For example, from a pcap file Xplico extracts each email (POP, IMAP, and SMTP protocols), all HTTP contents, each VoIP call (SIP), FTP, TFTP, and so on. Xplico isn’t a network protocol analyzer. Xplico is an open source Network Forensic Analysis Tool (NFAT)."
+      },
+      {
+        "name": "Moloch",
+        "url": "https://github.com/aol/moloch",
+        "desc": "Moloch is an open source, large scale IPv4 packet capturing (PCAP), indexing and database system. A simple web interface is provided for PCAP browsing, searching, and exporting. APIs are exposed that allow PCAP data and JSON-formatted session data to be downloaded directly. Simple security is implemented by using HTTPS and HTTP digest password support or by using apache in front. Moloch is not meant to replace IDS engines but instead work along side them to store and index all the network traffic in standard PCAP format, providing fast access. Moloch is built to be deployed across many systems and can scale to handle multiple gigabits/sec of traffic."
+      },
+      {
+        "name": "OpenFPC",
+        "url": "http://www.openfpc.org",
+        "desc": "OpenFPC is a set of tools that combine to provide a lightweight full-packet network traffic recorder & buffering system. It's design goal is to allow non-expert users to deploy a distributed network traffic recorder on COTS hardware while integrating into existing alert and log management tools."
+      },
+      {
+        "name": "Dshell",
+        "url": "https://github.com/USArmyResearchLab/Dshell",
+        "desc": "Dshell is a network forensic analysis framework. Enables rapid development of plugins to support the dissection of network packet captures."
+      },
+      {
+        "name": "stenographer",
+        "url": "https://github.com/google/stenographer",
+        "desc": "Stenographer is a packet capture solution which aims to quickly spool all packets to disk, then provide simple, fast access to subsets of those packets."
+      },
+      {
+        "name": "Fastfinder",
+        "url": "https://github.com/codeyourweb/fastfinder",
+        "desc": "Fast customisable cross-platform suspicious file finder. Supports md5/sha1/sha256 hashs, litteral/wildcard strings, regular expressions and YARA rules. Can easily be packed to be deployed on any windows / linux host."
+      },
+      {
+        "name": "Linux Malware Detect",
+        "url": "https://www.rfxn.com/projects/linux-malware-detect/",
+        "desc": "A malware scanner for Linux designed around the threats faced in shared hosted environments."
+      },
+      {
+        "name": "LOKI",
+        "url": "https://github.com/Neo23x0/Loki",
+        "desc": "Simple Indicators of Compromise and Incident Response Scanner"
+      },
+      {
+        "name": "rkhunter",
+        "url": "http://rkhunter.sourceforge.net/",
+        "desc": "A Rootkit Hunter for Linux"
+      },
+      {
+        "name": "ClamAv",
+        "url": "http://www.clamav.net/",
+        "desc": "ClamAV® is an open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats."
+      },
+      {
+        "name": "android-security-awesome",
+        "url": "https://github.com/ashishb/android-security-awesome",
+        "desc": "A collection of android security related resources. A lot of work is happening in academia and industry on tools to perform dynamic analysis, static analysis and reverse engineering of android apps."
+      },
+      {
+        "name": "SecMobi Wiki",
+        "url": "http://wiki.secmobi.com/",
+        "desc": "A collection of mobile security resources which including articles, blogs, books, groups, projects, tools and conferences. *"
+      },
+      {
+        "name": "OWASP Mobile Security Testing Guide",
+        "url": "https://github.com/OWASP/owasp-mstg",
+        "desc": "A comprehensive manual for mobile app security testing and reverse engineering."
+      },
+      {
+        "name": "OSX Security Awesome",
+        "url": "https://github.com/kai5263499/osx-security-awesome",
+        "desc": "A collection of OSX and iOS security resources"
+      },
+      {
+        "name": "Themis",
+        "url": "https://github.com/cossacklabs/themis",
+        "desc": "High-level multi-platform cryptographic framework for protecting sensitive data: secure messaging with forward secrecy and secure data storage (AES256GCM), suits for building end-to-end encrypted applications."
+      },
+      {
+        "name": "Mobile Security Wiki",
+        "url": "https://mobilesecuritywiki.com/",
+        "desc": "A collection of mobile security resources."
+      },
+      {
+        "name": "enjarify",
+        "url": "https://github.com/Storyyeller/enjarify",
+        "desc": "A tool for translating Dalvik bytecode to equivalent Java bytecode."
+      },
+      {
+        "name": "Android Storage Extractor",
+        "url": "https://github.com/51j0/Android-Storage-Extractor",
+        "desc": "A tool to extract local data storage of an Android application in one click."
+      },
+      {
+        "name": "Quark-Engine",
+        "url": "https://github.com/quark-engine/quark-engine",
+        "desc": "An Obfuscation-Neglect Android Malware Scoring System."
+      },
+      {
+        "name": "dotPeek",
+        "url": "https://www.jetbrains.com/decompiler/",
+        "desc": "Free-of-charge standalone tool based on ReSharper's bundled decompiler."
+      },
+      {
+        "name": "hardened_malloc",
+        "url": "https://github.com/GrapheneOS/hardened_malloc",
+        "desc": "Hardened allocator designed for modern systems. It has integration into Android's Bionic libc and can be used externally with musl and glibc as a dynamic library for use on other Linux-based platforms. It will gain more portability / integration over time."
+      },
+      {
+        "name": "AMExtractor",
+        "url": "https://github.com/ir193/AMExtractor",
+        "desc": "AMExtractor can dump out the physical content of your Android device even without kernel source code."
+      },
+      {
+        "name": "frida",
+        "url": "https://github.com/frida/frida",
+        "desc": "Dynamic instrumentation toolkit for developers, reverse-engineers, and security researchers."
+      },
+      {
+        "name": "UDcide",
+        "url": "https://github.com/UDcide/udcide",
+        "desc": "Android Malware Behavior Editor."
+      },
+      {
+        "name": "reFlutter",
+        "url": "https://github.com/ptswarm/reFlutter",
+        "desc": "Flutter Reverse Engineering Framework"
+      },
+      {
+        "name": "grr",
+        "url": "https://github.com/google/grr",
+        "desc": "GRR Rapid Response is an incident response framework focused on remote live forensics."
+      },
+      {
+        "name": "Volatility",
+        "url": "https://github.com/volatilityfoundation/volatility",
+        "desc": "Python based memory extraction and analysis framework."
+      },
+      {
+        "name": "mig",
+        "url": "http://mig.mozilla.org/",
+        "desc": "MIG is a platform to perform investigative surgery on remote endpoints. It enables investigators to obtain information from large numbers of systems in parallel, thus accelerating investigation of incidents and day-to-day operations security."
+      },
+      {
+        "name": "ir-rescue",
+        "url": "https://github.com/diogo-fernan/ir-rescue",
+        "desc": "*ir-rescue* is a Windows Batch script and a Unix Bash script to comprehensively collect host forensic data during incident response."
+      },
+      {
+        "name": "Logdissect",
+        "url": "https://github.com/dogoncouch/logdissect",
+        "desc": "CLI utility and Python API for analyzing log files and other data."
+      },
+      {
+        "name": "Meerkat",
+        "url": "https://github.com/TonyPhipps/Meerkat",
+        "desc": "PowerShell-based Windows artifact collection for threat hunting and incident response."
+      },
+      {
+        "name": "Rekall",
+        "url": "https://github.com/google/rekall",
+        "desc": "The Rekall Framework is a completely open collection of tools, implemented in Python under the Apache and GNU General Public License, for the extraction and analysis of digital artifacts computer systems."
+      },
+      {
+        "name": "LiME",
+        "url": "https://github.com/504ensicsLabs/LiME.git",
+        "desc": "Linux Memory Extractor"
+      },
+      {
+        "name": "andriller",
+        "url": "https://github.com/den4uk/andriller",
+        "desc": "Collection of forensic utilities performing read-only, non-destructive acquisition from Android devices."
+      },
+      {
+        "name": "RMS - Runtime Mobile Security",
+        "url": "https://github.com/m0bilesecurity/RMS-Runtime-Mobile-Security",
+        "desc": "Powerful web interface to manipulate Android Java Classes and Methods at runtime via Frida."
+      }
+    ]
+  },
+  {
+    "name": "Web Security & WAF",
+    "icon": "🌐",
+    "theme": "cat-network",
+    "links": [
+      {
+        "name": "ModSecurity",
+        "url": "http://www.modsecurity.org/",
+        "desc": "ModSecurity is a toolkit for real-time web application monitoring, logging, and access control."
+      },
+      {
+        "name": "BunkerWeb",
+        "url": "https://github.com/bunkerity/bunkerweb",
+        "desc": "BunkerWeb is a full-featured open-source web server with ModeSecurity WAF, HTTPS with transparent Let's Encrypt renewal, automatic ban of strange behaviors based on HTTP codes, bot and bad IPs block, connection limits, state-of-the-art security presets, Web UI and much more."
+      },
+      {
+        "name": "NAXSI",
+        "url": "https://github.com/nbs-system/naxsi",
+        "desc": "NAXSI is an open-source, high performance, low rules maintenance WAF for NGINX, NAXSI means Nginx Anti Xss & Sql Injection."
+      },
+      {
+        "name": "sql_firewall",
+        "url": "https://github.com/uptimejp/sql_firewall",
+        "desc": "SQL Firewall Extension for PostgreSQL"
+      },
+      {
+        "name": "ironbee",
+        "url": "https://github.com/ironbee/ironbee",
+        "desc": "IronBee is an open source project to build a universal web application security sensor. IronBee as a framework for developing a system for securing web applications - a framework for building a web application firewall (WAF)."
+      },
+      {
+        "name": "Curiefense",
+        "url": "https://github.com/curiefense/curiefense",
+        "desc": "Curiefense adds a broad set of automated web security tools, including a WAF to Envoy Proxy."
+      },
+      {
+        "name": "open-appsec",
+        "url": "https://github.com/openappsec/openappsec",
+        "desc": "open-appsec is an open source machine-learning security engine that preemptively and automatically prevents threats against Web Application & APIs."
+      },
+      {
+        "name": "Sqreen",
+        "url": "https://www.sqreen.io/",
+        "desc": "Sqreen is a Runtime Application Self-Protection (RASP) solution for software teams. An in-app agent instruments and monitors the app. Suspicious user activities are reported and attacks are blocked at runtime without code modification or traffic redirection."
+      },
+      {
+        "name": "OpenRASP",
+        "url": "https://github.com/baidu/openrasp",
+        "desc": "An open source RASP solution actively maintained by Baidu Inc. With context-aware detection algorithm the project achieved nearly no false positives. And less than 3% performance reduction is observed under heavy server load."
+      },
+      {
+        "name": "webhook.site",
+        "url": "https://webhook.site",
+        "desc": "Easily test, inspect, and forward incoming HTTP requests or emails in real-time."
+      },
+      {
+        "name": "requestcatcher",
+        "url": "https://requestcatcher.com/",
+        "desc": "Creates subdomains to test web applications and view incoming requests in real-time."
+      }
+    ]
+  },
+  {
+    "name": "DevOps & Cloud Security",
+    "icon": "☁️",
+    "theme": "cat-network",
+    "links": [
+      {
+        "name": "data_hacking",
+        "url": "https://github.com/ClickSecurity/data_hacking",
+        "desc": "Examples of using IPython, Pandas, and Scikit Learn to get the most out of your security data."
+      },
+      {
+        "name": "hadoop-pcap",
+        "url": "https://github.com/RIPE-NCC/hadoop-pcap",
+        "desc": "Hadoop library to read packet capture (PCAP) files."
+      },
+      {
+        "name": "Workbench",
+        "url": "http://workbench.readthedocs.org/",
+        "desc": "A scalable python framework for security research and development teams."
+      },
+      {
+        "name": "OpenSOC",
+        "url": "https://github.com/OpenSOC/opensoc",
+        "desc": "OpenSOC integrates a variety of open source big data technologies in order to offer a centralized tool for security monitoring and analysis."
+      },
+      {
+        "name": "Apache Metron (incubating)",
+        "url": "https://github.com/apache/incubator-metron",
+        "desc": "Metron integrates a variety of open source big data technologies in order to offer a centralized tool for security monitoring and analysis."
+      },
+      {
+        "name": "Apache Spot (incubating)",
+        "url": "https://github.com/apache/incubator-spot",
+        "desc": "Apache Spot is open source software for leveraging insights from flow and packet analysis."
+      },
+      {
+        "name": "binarypig",
+        "url": "https://github.com/endgameinc/binarypig",
+        "desc": "Scalable Binary Data Extraction in Hadoop. Malware Processing and Analytics over Pig, Exploration through Django, Twitter Bootstrap, and Elasticsearch."
+      },
+      {
+        "name": "Securing DevOps",
+        "url": "https://manning.com/books/securing-devops",
+        "desc": "A book on Security techniques for DevOps that reviews state of the art practices used in securing web applications and their infrastructure."
+      },
+      {
+        "name": "ansible-os-hardening",
+        "url": "https://github.com/dev-sec/ansible-os-hardening",
+        "desc": "Ansible role for OS hardening"
+      },
+      {
+        "name": "Preflight",
+        "url": "https://github.com/spectralops/preflight",
+        "desc": "helps you verify scripts and executables to mitigate supply chain attacks in your CI and other systems."
+      },
+      {
+        "name": "Teller",
+        "url": "https://github.com/spectralops/teller",
+        "desc": "a secrets management tool for devops and developers - manage secrets across multiple vaults and keystores from a single place."
+      },
+      {
+        "name": "cve-ape",
+        "url": "https://github.com/baalmor/cve-ape",
+        "desc": "A non-intrusive CVE scanner for embedding in test and CI environments that can scan package lists and individual packages for existing CVEs via locally stored CVE database. Can also be used as an offline CVE scanner for e.g. OT/ICS."
+      },
+      {
+        "name": "Selefra",
+        "url": "https://github.com/selefra/selefra",
+        "desc": "An open-source policy-as-code software that provides analytics for multi-cloud and SaaS."
+      }
+    ]
+  },
+  {
+    "name": "Awesome Lists & E-Books",
+    "icon": "📖",
+    "theme": "cat-resources",
+    "links": [
+      {
+        "name": "Holistic Info-Sec for Web Developers",
+        "url": "https://holisticinfosecforwebdevelopers.com/",
+        "desc": "Free and downloadable book series with very broad and deep coverage of what Web Developers and DevOps Engineers need to know in order to create robust, reliable, maintainable and secure software, networks and other, that are delivered continuously, on time, with no nasty surprises"
+      },
+      {
+        "name": "Docker Security - Quick Reference: For DevOps Engineers",
+        "url": "https://binarymist.io/publication/docker-security/",
+        "desc": "A book on understanding the Docker security defaults, how to improve them (theory and practical), along with many tools and techniques."
+      },
+      {
+        "name": "How to Hack Like a Pornstar",
+        "url": "https://books2read.com/u/bWzdBx",
+        "desc": "A step by step process for breaking into a BANK, Sparc Flow, 2017"
+      },
+      {
+        "name": "How to Hack Like a Legend",
+        "url": "https://amzn.to/2uWh1Up",
+        "desc": "A hacker’s tale breaking into a secretive offshore company, Sparc Flow, 2018"
+      },
+      {
+        "name": "How to Investigate Like a Rockstar",
+        "url": "https://books2read.com/u/4jDWoZ",
+        "desc": "Live a real crisis to master the secrets of forensic analysis, Sparc Flow, 2017"
+      },
+      {
+        "name": "Real World Cryptography",
+        "url": "https://www.manning.com/books/real-world-cryptography",
+        "desc": "This early-access book teaches you applied cryptographic techniques to understand and apply security at every level of your systems and applications."
+      },
+      {
+        "name": "AWS Security",
+        "url": "https://www.manning.com/books/aws-security?utm_source=github&utm_medium=organic&utm_campaign=book_shields_aws_1_31_20",
+        "desc": "This early-access book covers commong AWS security issues and best practices for access policies, data protection, auditing, continuous monitoring, and incident response."
+      },
+      {
+        "name": "Spring Boot in Practice",
+        "url": "https://www.manning.com/books/spring-boot-in-practice",
+        "desc": "Book that is a practical guide which presents dozens of relevant scenarios in a convenient problem-solution-discussion format.. (early access, published continuously, final release fall 2021)"
+      },
+      {
+        "name": "Self-Sovereign Identity",
+        "url": "https://www.manning.com/books/self-sovereign-identity",
+        "desc": "A book about how SSI empowers us to receive digitally-signed credentials, store them in private wallets, and securely prove our online identities. (early access, published continuously, final release fall 2021)"
+      },
+      {
+        "name": "Data Privacy",
+        "url": "https://www.manning.com/books/data-privacy",
+        "desc": "A book that teaches you to implement technical privacy solutions and tools at scale. (early access, published continuously, final release January 2022)"
+      },
+      {
+        "name": "Cyber Security Career Guide",
+        "url": "https://www.manning.com/books/cyber-security-career-guide",
+        "desc": "Kickstart a career in cyber security by learning how to adapt your existing technical and non-technical skills. (early access, published continuously, final release Summer 2022)"
+      },
+      {
+        "name": "Secret Key Cryptography",
+        "url": "https://www.manning.com/books/secret-key-cryptography",
+        "desc": "A book about cryptographic techniques and Secret Key methods. (early access, published continuously, final release Summer 2022)"
+      },
+      {
+        "name": "The Security Engineer Handbook",
+        "url": "https://securityhandbook.io/",
+        "desc": "A short read that discusses the dos and dont's of working in a security team, and the many tricks and tips that can help you in your day-to-day as a security engineer."
+      },
+      {
+        "name": "Cyber Threat Hunting",
+        "url": "https://www.manning.com/books/cyber-threat-hunting",
+        "desc": "Practical guide to cyber threat hunting."
+      },
+      {
+        "name": "Edge Computing Technology and Applications",
+        "url": "https://www.manning.com/books/edge-computing-technology-and-applications",
+        "desc": "A book about the business and technical foundation you need to create your edge computing strategy."
+      },
+      {
+        "name": "Spring Security in Action, Second Edition",
+        "url": "https://www.manning.com/books/spring-security-in-action-second-edition",
+        "desc": "A book about designing and developing Spring applications that are secure right from the start."
+      },
+      {
+        "name": "Azure Security",
+        "url": "https://www.manning.com/books/azure-security-2",
+        "desc": "A practical guide to the native security services of Microsoft Azure."
+      },
+      {
+        "name": "Node.js Secure Coding: Defending Against Command Injection Vulnerabilities",
+        "url": "https://www.nodejs-security.com",
+        "desc": "Learn secure coding conventions in Node.js by executing command injection attacks on real-world npm packages and analyzing vulnerable code."
+      },
+      {
+        "name": "Node.js Secure Coding: Prevention and Exploitation of Path Traversal Vulnerabilities",
+        "url": "https://www.nodejs-security.com/book/path-traversal",
+        "desc": "Master secure coding in Node.js with real-world vulnerable dependencies and experience firsthand secure coding techniques against Path Traversal vulnerabilities."
+      },
+      {
+        "name": "Grokking Web Application Security",
+        "url": "https://www.manning.com/books/grokking-web-application-security",
+        "desc": "A book about building web apps that are ready for and resilient to any attack."
+      },
+      {
+        "name": "Awesome ARM Exploitation",
+        "url": "https://github.com/HenryHoggard/awesome-arm-exploitation",
+        "desc": "A curated list of ARM exploitation resources."
+      },
+      {
+        "name": "Awesome CTF",
+        "url": "https://github.com/apsdehal/awesome-ctf",
+        "desc": "A curated list of CTF frameworks, libraries, resources and software."
+      },
+      {
+        "name": "Awesome Cyber Skills",
+        "url": "https://github.com/joe-shenouda/awesome-cyber-skills",
+        "desc": "A curated list of hacking environments where you can train your cyber skills legally and safely."
+      },
+      {
+        "name": "Awesome Personal Security",
+        "url": "https://github.com/Lissy93/personal-security-checklist",
+        "desc": "A curated list of digital security and privacy tips, with links to further resources."
+      },
+      {
+        "name": "Awesome Hacking",
+        "url": "https://github.com/carpedm20/awesome-hacking",
+        "desc": "A curated list of awesome Hacking tutorials, tools and resources."
+      },
+      {
+        "name": "Awesome Malware Analysis",
+        "url": "https://github.com/rshipp/awesome-malware-analysis",
+        "desc": "A curated list of awesome malware analysis tools and resources."
+      },
+      {
+        "name": "Awesome Security Newsletters",
+        "url": "https://github.com/TalEliyahu/awesome-security-newsletters",
+        "desc": "A curated list of awesome newsletters to keep up to date on security news via e-mail."
+      },
+      {
+        "name": "Awesome PCAP Tools",
+        "url": "https://github.com/caesar0301/awesome-pcaptools",
+        "desc": "A collection of tools developed by other researchers in the Computer Science area to process network traces."
+      },
+      {
+        "name": "Awesome Pentest",
+        "url": "https://github.com/enaqx/awesome-pentest",
+        "desc": "A collection of awesome penetration testing resources, tools and other shiny things."
+      },
+      {
+        "name": "Awesome Privacy",
+        "url": "https://github.com/lissy93/awesome-privacy",
+        "desc": "A curated list of privacy-respecting software and services."
+      },
+      {
+        "name": "Awesome Linux Containers",
+        "url": "https://github.com/Friz-zy/awesome-linux-containers",
+        "desc": "A curated list of awesome Linux Containers frameworks, libraries and software."
+      },
+      {
+        "name": "Awesome Incident Response",
+        "url": "https://github.com/meirwah/awesome-incident-response",
+        "desc": "A curated list of resources for incident response."
+      },
+      {
+        "name": "Awesome Web Hacking",
+        "url": "https://github.com/infoslack/awesome-web-hacking",
+        "desc": "This list is for anyone wishing to learn about web application security but do not have a starting point."
+      },
+      {
+        "name": "Awesome Electron.js Hacking",
+        "url": "https://github.com/doyensec/awesome-electronjs-hacking",
+        "desc": "A curated list of awesome resources about Electron.js (in)security"
+      },
+      {
+        "name": "Awesome Threat Intelligence",
+        "url": "https://github.com/hslatman/awesome-threat-intelligence",
+        "desc": "A curated list of threat intelligence resources."
+      },
+      {
+        "name": "Awesome Threat Modeling",
+        "url": "https://github.com/redshiftzero/awesome-threat-modeling",
+        "desc": "A curated list of Threat Modeling resources."
+      },
+      {
+        "name": "Awesome Pentest Cheat Sheets",
+        "url": "https://github.com/coreb1t/awesome-pentest-cheat-sheets",
+        "desc": "Collection of the cheat sheets useful for pentesting"
+      },
+      {
+        "name": "Awesome Industrial Control System Security",
+        "url": "https://github.com/mpesen/awesome-industrial-control-system-security",
+        "desc": "A curated list of resources related to Industrial Control System (ICS) security."
+      },
+      {
+        "name": "Awesome YARA",
+        "url": "https://github.com/InQuest/awesome-yara",
+        "desc": "A curated list of awesome YARA rules, tools, and people."
+      },
+      {
+        "name": "Awesome Threat Detection and Hunting",
+        "url": "https://github.com/0x4D31/awesome-threat-detection",
+        "desc": "A curated list of awesome threat detection and hunting resources."
+      },
+      {
+        "name": "Awesome Container Security",
+        "url": "https://github.com/kai5263499/container-security-awesome",
+        "desc": "A curated list of awesome resources related to container building and runtime security"
+      },
+      {
+        "name": "Awesome Crypto Papers",
+        "url": "https://github.com/pFarb/awesome-crypto-papers",
+        "desc": "A curated list of cryptography papers, articles, tutorials and howtos."
+      },
+      {
+        "name": "Awesome Shodan Search Queries",
+        "url": "https://github.com/jakejarvis/awesome-shodan-queries",
+        "desc": "A collection of interesting, funny, and depressing search queries to plug into Shodan.io."
+      },
+      {
+        "name": "Awesome Censys Queries",
+        "url": "https://github.com/thehappydinoa/awesome-censys-queries",
+        "desc": "A collection of fascinating and bizarre Censys Search Queries."
+      },
+      {
+        "name": "Awesome Anti Forensics",
+        "url": "https://github.com/remiflavien1/awesome-anti-forensic",
+        "desc": "A collection of awesome tools used to counter forensics activities."
+      },
+      {
+        "name": "Awesome Security Talks & Videos",
+        "url": "https://github.com/PaulSec/awesome-sec-talks",
+        "desc": "A curated list of awesome security talks, organized by year and then conference."
+      },
+      {
+        "name": "Awesome Bluetooth Security",
+        "url": "https://github.com/engn33r/awesome-bluetooth-security",
+        "desc": "A curated list of Bluetooth security resources."
+      },
+      {
+        "name": "Awesome WebSocket Security",
+        "url": "https://github.com/PalindromeLabs/awesome-websocket-security",
+        "desc": "A curated list of WebSocket security resources."
+      },
+      {
+        "name": "Security Acronyms",
+        "url": "https://github.com/cloudsecurelab/security-acronyms",
+        "desc": "A curated list of security related acronyms and concepts"
+      },
+      {
+        "name": "Awesome SOAR",
+        "url": "https://github.com/correlatedsecurity/Awesome-SOAR",
+        "desc": "A curated Cyber \"Security Orchestration, Automation and Response (SOAR)\" resources list."
+      },
+      {
+        "name": "Awesome Security Hardening",
+        "url": "https://github.com/decalage2/awesome-security-hardening",
+        "desc": "A collection of awesome security hardening guides, best practices, checklists, benchmarks, tools and other resources."
+      },
+      {
+        "name": "awesome-awesomeness",
+        "url": "https://github.com/bayandin/awesome-awesomeness",
+        "desc": "awesome-* or *-awesome lists."
+      },
+      {
+        "name": "lists",
+        "url": "https://github.com/jnv/lists",
+        "desc": "The definitive list of (awesome) lists curated on GitHub."
+      },
+      {
+        "name": "Movies For Hacker",
+        "url": "https://github.com/k4m4/movies-for-hackers",
+        "desc": "A curated list of movies every hacker & cyberpunk must watch."
+      },
+      {
+        "name": "Awesome Self-Hosted",
+        "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+        "desc": "Awesome Self-Hosted"
+      },
+      {
+        "name": "Awesome Analytics",
+        "url": "https://github.com/0xnr/awesome-analytics",
+        "desc": "Awesome Analytics"
+      },
+      {
+        "name": "Awesome Sysadmin",
+        "url": "https://github.com/awesome-foss/awesome-sysadmin",
+        "desc": "Awesome Sysadmin"
+      },
+      {
+        "name": "Awesome Cellular Hacking",
+        "url": "https://github.com/W00t3k/Awesome-Cellular-Hacking",
+        "desc": "Curated list of hacking research and tools in the 3G/4G/5G cellular security space."
+      },
+      {
+        "name": "Awesome CI/CD Attacks",
+        "url": "https://github.com/TupleType/awesome-cicd-attacks",
+        "desc": "Offensive research, vectors, and resources on CI/CD systems and deployment processes."
+      },
+      {
+        "name": "CyberSources",
+        "url": "https://github.com/bst04/CyberSources",
+        "desc": "Comprehensive collection of all types of tools, cheatsheets, and resources for cybersecurity."
+      },
+      {
+        "name": "Awesome Drone Hacking",
+        "url": "https://github.com/nicholasaleks/Awesome-Drone-Hacking",
+        "desc": "List of Drone hacking tools, security research, and hardware analysis resources."
+      },
+      {
+        "name": "Awesome Embedded and IoT Security",
+        "url": "https://github.com/fkie-cad/awesome-embedded-and-iot-security",
+        "desc": "Curated list of resources about embedded system firmware analysis and IoT security."
+      },
+      {
+        "name": "Awesome IoT and Hardware Security",
+        "url": "https://github.com/kayranfatih/awesome-iot-and-hardware-security",
+        "desc": "Collection of tools, books, and software about IoT and hardware penetration testing."
+      },
+      {
+        "name": "Awesome Mainframe Hacking",
+        "url": "https://github.com/samanL33T/Awesome-Mainframe-Hacking",
+        "desc": "List of Mainframe hacking and penetration testing resources."
+      },
+      {
+        "name": "Awesome PHP Security",
+        "url": "https://github.com/ziadoz/awesome-php#security",
+        "desc": "PHP security libraries for encryption, secure random generation, and vulnerability scanning."
+      },
+      {
+        "name": "Awesome Real-Time Communications Hacking",
+        "url": "https://github.com/EnableSecurity/awesome-rtc-hacking",
+        "desc": "Covers VoIP, WebRTC, and VoLTE security research and pentesting tools."
+      },
+      {
+        "name": "Red Teaming Toolkit",
+        "url": "https://github.com/infosecn1nja/Red-Teaming-Toolkit",
+        "desc": "Cutting-edge open-source security tools (OST) for red teamers and threat hunters."
+      },
+      {
+        "name": "Reinforcement Learning for Cyber Security",
+        "url": "https://github.com/Kim-Hammar/awesome-rl-for-cybersecurity",
+        "desc": "List of resources for applying reinforcement learning algorithms to cybersecurity problems."
+      },
+      {
+        "name": "The Art of Hacking Series (h4cker)",
+        "url": "https://github.com/The-Art-of-Hacking/h4cker",
+        "desc": "Thousands of cybersecurity references, tools, cheatsheets, and learning repositories."
+      },
+      {
+        "name": "Awesome Vehicle Security",
+        "url": "https://github.com/jaredthecoder/awesome-vehicle-security",
+        "desc": "Resources for learning about automotive security, CAN bus, and car hacking."
+      },
+      {
+        "name": "Awesome Annual Security Reports",
+        "url": "https://github.com/jacobdjwilson/awesome-annual-security-reports",
+        "desc": "Cybersecurity trends, threat intelligence, and industry insights from annual reports."
+      },
+      {
+        "name": "API Security Checklist",
+        "url": "https://github.com/shieldfy/API-Security-Checklist",
+        "desc": "Checklist of critical security countermeasures when designing, testing, and releasing APIs."
+      },
+      {
+        "name": "APT Notes",
+        "url": "https://github.com/kbandla/APTnotes",
+        "desc": "Collection of public whitepapers, documents, and articles about APT campaigns."
+      },
+      {
+        "name": "Bug Bounty Reference",
+        "url": "https://github.com/ngalongc/bug-bounty-reference",
+        "desc": "Categorized list of bug bounty write-ups ordered by vulnerability nature."
+      },
+      {
+        "name": "Capsulecorp Pentest",
+        "url": "https://github.com/r3dy/capsulecorp-pentest",
+        "desc": "Vagrant & Ansible virtual network penetration testing lab."
+      },
+      {
+        "name": "CVE PoC",
+        "url": "https://github.com/trickest/cve",
+        "desc": "List of CVE Proof of Concepts (PoCs) updated daily."
+      },
+      {
+        "name": "Awesome Executable Packing",
+        "url": "https://github.com/packing-box/awesome-executable-packing",
+        "desc": "Resources and research about binary executable packing and unpacking techniques."
+      },
+      {
+        "name": "Free Programming Books",
+        "url": "https://github.com/EbookFoundation/free-programming-books",
+        "desc": "Freely available programming books, courses, and interactive tutorials for developers."
+      },
+      {
+        "name": "Infosec Getting Started",
+        "url": "https://github.com/gradiuscypher/infosec_getting_started",
+        "desc": "Collection of documentation, links, and paths to help newcomers enter information security."
+      },
+      {
+        "name": "Infosec Reference",
+        "url": "https://github.com/rmusser01/Infosec_Reference",
+        "desc": "Comprehensive Information Security Reference guide covering tools, concepts, and guides."
+      },
+      {
+        "name": "Linux Kernel Exploitation",
+        "url": "https://github.com/xairy/linux-kernel-exploitation",
+        "desc": "Repository of links related to Linux kernel fuzzing, vulnerability analysis, and exploitation."
+      },
+      {
+        "name": "Machine Learning for Cyber Security",
+        "url": "https://github.com/jivoi/awesome-ml-for-cybersecurity",
+        "desc": "Curated tools and research on applying machine learning to cyber threat detection."
+      },
+      {
+        "name": "Red Team Physical Tools",
+        "url": "https://github.com/DavidProbinsky/RedTeam-Physical-Tools",
+        "desc": "Curated list of tools for physical security assessments, red teaming, and covert entry."
+      },
+      {
+        "name": "RFSec-ToolKit",
+        "url": "https://github.com/cn0xroot/RFSec-ToolKit",
+        "desc": "Collection of Radio Frequency communication protocol hacking tools and resources."
+      },
+      {
+        "name": "OSCP Study Guide (PEN-200 Official Book)",
+        "url": "https://drive.google.com/file/d/1lDTrxMKU25jX7PnJQFmsdMklUjdnNVv0/view",
+        "desc": "Comprehensive official PEN-200 / OSCP course book covering penetration testing tools, methodologies, privilege escalation, and exam prep"
+      }
+    ]
+  },
+  {
+    "name": "Certification Prep",
+    "icon": "🎓",
+    "theme": "cat-learn",
+    "links": [
+      {
+        "name": "Open Exam Prep — EWPTX Practice",
+        "url": "https://open-exam-prep.com/practice/ewptx",
+        "desc": "Free interactive practice questions and exam simulation for the INE eWPTX (Web Application Penetration Testing eXtreme) certification."
+      },
+      {
+        "name": "INE eJPT Certification Exam Notes & Cheat Sheet",
+        "url": "https://github.com/xonoxitron/INE-eJPT-Certification-Exam-Notes-Cheat-Sheet",
+        "desc": "Comprehensive eJPT Red Team certification exam notes covering networking, web apps, host-based attacks, and penetration testing methodology."
+      },
+      {
+        "name": "EWPTX V3 — Proper Notes",
+        "url": "https://github.com/phirojshah/EWPTX_V3",
+        "desc": "Detailed study notes for EWPTX v3 covering XSS, SQLi, SSRF, XXE, deserialization, SSTI, CSRF, auth bypass, and advanced web exploitation techniques."
       }
     ]
   }
