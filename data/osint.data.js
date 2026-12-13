@@ -2402,9 +2402,9 @@ window.__cyberData = [
         "desc": "Check a username's presence across dev/social/gaming/creator site"
       },
       {
-        "name": "User Search",
-        "url": "http://www.usersearch.org",
-        "desc": "Find someone by username, email, phone number or picture across Social Networks, Dating Sites, Forums, Crypto Forums, Chat Sites and Blogs, 3000+ sites Supported!"
+        "name": "UserSearch",
+        "url": "https://usersearch.com/",
+        "desc": "Username, email and phone research with premium data sources integrated in one platform. Some username searches need no account; full access requires an account and premium data is paid. Corroborate matches with the original sources."
       },
       {
         "name": "User Searcher",
