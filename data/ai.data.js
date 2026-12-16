@@ -413,14 +413,19 @@ window.__cyberData = [
         desc: "Arabic tutorial explaining OpenCode practically, including OpenCode Go & Zen",
       },
       {
-        name: "How to Build & Use AI Agents for Bug Bounty - Ep. 1",
-        url: "https://youtu.be/3JDXq7sMrr8?si=ITj-BZe5mHIGMQ_L",
+        name: "How to Build & Use AI Agents for Real Bug Bounty Hunting - Ep. 1 (My Own Experiment)",
+        url: "https://www.youtube.com/watch?v=3JDXq7sMrr8",
         desc: "In-depth tutorial by Momen Samer (0xMannaf) on building and deploying AI agents for real bug bounty hunting experiments",
       },
       {
-        name: "How to Build & Use AI Agents for Bug Bounty - Ep. 2",
-        url: "https://youtu.be/TjX44NDvbkY?si=hvEbbHNYROeOrH1T",
+        name: "How to Build & Use AI Agents for Real Bug Bounty Hunting - Ep. 2 (Practical Lesson)",
+        url: "https://www.youtube.com/watch?v=TjX44NDvbkY",
         desc: "Practical lesson by Momen Samer on building and executing autonomous AI agent workflows for bug bounty hunting",
+      },
+      {
+        name: "Building AI Agents - Live with Ahmed Elheny",
+        url: "https://www.youtube.com/live/iq6LszIPTf0",
+        desc: "Live session with Ahmed Elheny about building AI agents",
       },
       {
         name: "AI Agents Roadmap For Bug Hunters",
