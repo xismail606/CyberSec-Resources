@@ -261,6 +261,26 @@ window.__cyberData = [
         url: "https://officialskills.sh/",
         desc: "Curated collection of 1000+ official and community agent skills compatible with modern coding agents",
       },
+      {
+        name: "Refero Styles",
+        url: "https://styles.refero.design/",
+        desc: "Curated real-world website styles and AI-readable DESIGN.md library with design tokens, colors & typography for coding agents",
+      },
+      {
+        name: "Websiteprompts.ai",
+        url: "https://websiteprompts.ai/",
+        desc: "Free AI website prompts ready to paste into Lovable, Bolt, Claude & more",
+      },
+      {
+        name: "DesignPrompts Builder",
+        url: "https://designprompts.dev/builder",
+        desc: "Visual page & layout builder that generates tailored UI prompts for coding agents",
+      },
+      {
+        name: "Superdesign",
+        url: "https://superdesign.dev/",
+        desc: "AI product design agent that turns natural-language prompts into UI mockups, components & full designs",
+      },
     ],
   },
   {
