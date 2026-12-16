@@ -3808,6 +3808,1356 @@ window.__cyberData = [
     "theme": "cat-design",
     "links": [
       {
+        "name": "Logic Flaw: I Can Block You from Accessing Your Own Account",
+        "url": "https://medium.com/@hashimamin/logic-flaw-i-can-block-you-from-accessing-your-own-account-63fc2a88bb72",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "“Like” Bypass on Customer Reviews — €500 bounty",
+        "url": "https://medium.com/@asharm.khan7/like-bypass-on-customer-reviews-500-bounty-b8d45a98c096",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Race Condition About The User Version and Ignored",
+        "url": "https://r0b0ts.medium.com/race-condition-about-the-user-version-and-ignored-c98fec642d1b",
+        "desc": "Payment bypass, Race condition"
+      },
+      {
+        "name": "Abusing auto mail responders to access internal workplaces",
+        "url": "https://rikeshbaniya.medium.com/abusing-auto-mail-responders-to-access-internal-workplaces-04fcc8ba2c99",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "weird bug using fake id via photoshop worth $***",
+        "url": "https://hamzadzworm.medium.com/weird-bug-using-fake-id-via-photoshop-worth-1fe5dbd04497",
+        "desc": "Logic flaw, HTML injection"
+      },
+      {
+        "name": "1 Program, 4 Business Logic Bugs and Cashing in 2300$.",
+        "url": "https://infosecwriteups.com/1-program-4-business-logic-bugs-and-cashing-in-2300-299b42236993",
+        "desc": "Logic flaw, Race condition, Broken Access Control"
+      },
+      {
+        "name": "Accessing deleted comment for $$: A Bug Bounty Writeup",
+        "url": "https://vijetareigns.medium.com/accessing-deleted-comment-for-a-bug-bounty-writeup-95d56662d209",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Bypassing Payments In Apple For Free Trails For Lifetime",
+        "url": "https://medium.com/@sam0-0/bypassing-payments-in-apple-for-free-trails-for-lifetime-8e3019dfe57b",
+        "desc": "Payment bypass"
+      },
+      {
+        "name": "How I Exposed Instagram's Private Posts by Blocking Users",
+        "url": "https://003random.com/posts/meta-bountycon-instagram-writeup/",
+        "desc": "XSLeaks, Logic flaw"
+      },
+      {
+        "name": "Staff and Triage can modify the initial post of a report",
+        "url": "https://medium.com/@abhinavsecondary/staff-and-triage-can-modify-the-initial-post-of-a-report-ed99b1f1d9d3",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Privilege Escalation — Playing with the various stages of a session state",
+        "url": "https://medium.com/@ashlyn.lau_17206/privilege-escalation-playing-with-the-various-stages-of-a-session-state-fe0157bcb2b9",
+        "desc": "Logic flaw, Privilege escalation"
+      },
+      {
+        "name": "Weakness of Integration",
+        "url": "https://medium.com/@ahmedelmorsy312/weakness-of-integration-bce1520ba672",
+        "desc": "Logic flaw, Broken Access Control"
+      },
+      {
+        "name": "Mass Assignment leads to the victim’s account being inaccessible forever",
+        "url": "https://infosecwriteups.com/mass-assignment-leads-to-the-victims-account-being-inaccessible-forever-52e48c6a8a4d",
+        "desc": "Mass assignment, Logic flaw"
+      },
+      {
+        "name": "How do I Bypass Payment when a Subscription ends so I don’t have to pay for my subscription",
+        "url": "https://aidilarf.medium.com/how-do-i-bypass-payment-when-a-subscription-ends-so-i-dont-have-to-pay-for-my-subscription-3889ab3f7484",
+        "desc": "Payment bypass, Logic flaw"
+      },
+      {
+        "name": "Git Arbitrary Configuration Injection (CVE-2023-29007)",
+        "url": "https://blog.ethiack.com/en/blog/git-arbitrary-configuration-injection-cve-2023-29007",
+        "desc": "Logic flaw, Arbitrary Code Execution"
+      },
+      {
+        "name": "Methodological approach to find business logic bugs",
+        "url": "https://strike.sh/blog/business-bugs-approach",
+        "desc": "Logic flaw, Payment tampering, IP address validation bypass"
+      },
+      {
+        "name": "How I Manipulated My Rank on the Bugcrowd Platform",
+        "url": "https://blog.securitybreached.org/2023/04/19/how-i-manipulated-my-rank-on-the-bugcrowd-platform/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Break the Logic: Playing with product ratings on a shopping site(600$)",
+        "url": "https://infosecwriteups.com/break-the-logic-playing-with-product-ratings-on-a-shopping-site-600-c9a87fb66a73",
+        "desc": "Logic flaw, Parameter tampering"
+      },
+      {
+        "name": "Bypassing Amazon Kids+ Parental Controls",
+        "url": "https://www.n00py.io/2023/01/bypassing-amazon-kids-parental-controls/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "P1 Vulnerability by Bypassing the membership payment page",
+        "url": "https://medium.com/@mares.viktor/p1-vulnerability-by-bypassing-the-membership-payment-page-3289e09262c1",
+        "desc": "Payment bypass"
+      },
+      {
+        "name": "Improper Authentication in Android App",
+        "url": "https://medium.com/@oXnoOneXo/improper-authentication-in-android-app-aa855227e6f1",
+        "desc": "Logic flaw, Broken authentication, HTTP response manipulation"
+      },
+      {
+        "name": "Unauthorized access to Codespace secrets in GitHub",
+        "url": "https://ophionsecurity.com/blog/access-organization-secrets-in-github",
+        "desc": "Logic flaw, Broken Access Control, Account takeover"
+      },
+      {
+        "name": "Upgrade plan from Free to Paid via Response Manipulation",
+        "url": "https://ibraradi.gitbook.io/write-up/upgrade-plan-from-free-to-paid-via-response-manipulation",
+        "desc": "Payment bypass, HTTP response manipulation"
+      },
+      {
+        "name": "The Inside Story of Finding a Reverse Transaction Vulnerability in a Financial Application",
+        "url": "https://medium.com/@rajauzairabdullah/the-inside-story-of-finding-a-reverse-transaction-vulnerability-in-a-financial-application-d73f9cd40f6f",
+        "desc": "Logic flaw, Payment tampering"
+      },
+      {
+        "name": "Bypassing API Restrictions for Fun and Profit",
+        "url": "https://arnavtripathy98.medium.com/bypassing-api-restrictions-for-fun-and-profit-c9ab746b67be",
+        "desc": "Payment bypass, Logic flaw"
+      },
+      {
+        "name": "I was able to see likes count even though it was hidden by the victim | YouTube App 16.15.35",
+        "url": "https://bloggerrando.blogspot.com/2023/02/06-2.html",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Disclosing Facebook page admins by playing a game",
+        "url": "https://medium.com/@sudipshah_66336/disclosing-facebook-page-admins-by-playing-a-game-2b0f4ed082e4",
+        "desc": "Logic flaw, Information disclosure"
+      },
+      {
+        "name": "How I Earned $1000 From Business Logic Vulnerability (account takeover)",
+        "url": "https://andika-here.medium.com/how-i-earned-1000-from-business-logic-vulnerability-account-takeover-f03547950c82",
+        "desc": "Logic flaw, Account takeover"
+      },
+      {
+        "name": "The Bug That Kept On Giving :: PaymentBypass :: QR CODE",
+        "url": "https://crypt0g30rgy.github.io/post/PaymentBypassOne",
+        "desc": "Payment bypass"
+      },
+      {
+        "name": "The Bug That Kept On Giving :: PaymentBypass :: Response Manipulation",
+        "url": "https://crypt0g30rgy.github.io/post/PaymentBypassTwo",
+        "desc": "Payment bypass, Logic flaw"
+      },
+      {
+        "name": "[WRITE-UP] Irremovable comments on the FB Lite app | A story of a simple FB Lite bug that I found just by observation (Bounty: 500 USD)",
+        "url": "https://theshubh77.medium.com/write-up-irremovable-comments-on-fb-lite-app-a-story-of-a-simple-fb-lite-bug-that-i-found-just-125aaa826dd8",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Interesting find on the Invite link",
+        "url": "https://medium.com/@sathvika03/interesting-find-on-the-invite-link-17cf5a46d747",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How i found 8 vulnerabilities in 24h?",
+        "url": "https://0xm5awy.medium.com/how-i-found-8-vulnerabilities-in-24h-aad3bd5fd487",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "MEGA’s Unlimited Cloud Storage Vulnerability",
+        "url": "https://nirmaldahal.com.np/posts/2022/11/megas-unlimited-cloud-storage-vulnerability/",
+        "desc": "Logic flaw, Privilege escalation"
+      },
+      {
+        "name": "How we ‘hacked’ Telenet’s cybersecurity quiz",
+        "url": "https://mickeydebaets.medium.com/how-we-hacked-telenet-s-cybersecurity-quiz-958c1d3ee2ba",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Exploit Feature To Get High Bug impact",
+        "url": "https://0xm5awy.medium.com/exploit-feature-to-get-high-bug-impact-1d3ae6517680",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I could have been the administrator for all Dutch companies and create invoices. And still can be…",
+        "url": "https://medium.com/@bobvanderstaak/how-i-could-have-been-the-administrator-for-all-dutch-companies-and-create-invoices-and-still-can-de181160cec5",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How i was able to get free money via sending negative tokens",
+        "url": "https://0xm5awy.medium.com/how-i-was-able-to-get-free-money-via-sending-negative-tokens-1ed2e0e710e0",
+        "desc": "Logic flaw, Payment tampering"
+      },
+      {
+        "name": "Bypassing Mimecast URL and File Inspection",
+        "url": "https://www.netspi.com/blog/technical/social-engineering/bypassing-mimecast-email-defenses/",
+        "desc": "Secure Email Gateway bypass, Logic flaw"
+      },
+      {
+        "name": "Vulnerabilities in Online Payment Systems",
+        "url": "https://medium.com/@claudio_moranb/vulnerabilities-in-online-payment-systems-edd2d3c06905",
+        "desc": "Payment bypass, Payment tampering, Logic flaw"
+      },
+      {
+        "name": "A vulnerability on Patreon, and their elusive bounty program.",
+        "url": "https://daturamater.medium.com/a-breach-on-patreon-and-their-elusive-bounty-program-5e7ea62dc738",
+        "desc": "Payment bypass, Weak crypto"
+      },
+      {
+        "name": "Opera Browser VPN Bypass",
+        "url": "https://medium.com/@renwa/opera-browser-vpn-bypass-20877aaf08c0",
+        "desc": "Privacy issue, Logic flaw"
+      },
+      {
+        "name": "Discovery of CVE-2022-35406",
+        "url": "https://medium.com/@mr.vrushabh/discovery-of-cve-2022-35406-303f4bca2742",
+        "desc": "Logic flaw, Referer leakage"
+      },
+      {
+        "name": "Break the Logic: Insecure Parameters (€300)",
+        "url": "https://canmustdie.medium.com/break-the-logic-insecure-parameters-300-e655cc4fcc42",
+        "desc": "Parameter manipulation, Logic flaw, Mass assignment"
+      },
+      {
+        "name": "Blockchain Network is Secured! But not the apps and their Integrations",
+        "url": "https://wesecureapp.com/blog/blockchain-network-is-secured-but-not-the-apps-and-their-integrations/",
+        "desc": "Payment tampering, Logic flaw"
+      },
+      {
+        "name": "Researching Xiaomi’s TEE to get to Chinese money",
+        "url": "https://research.checkpoint.com/2022/researching-xiaomis-tee/",
+        "desc": "Payment bypass, Android, Memory corruption"
+      },
+      {
+        "name": "Irremovable guest in facebook event — Facebook bug bounty",
+        "url": "https://medium.com/@rajeevgyawali92/irremovable-guest-in-facebook-event-facebook-bug-bounty-e10e03c98cd5",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Business logic vulnerabilities",
+        "url": "https://sagarsajeev.medium.com/business-logic-vulnerabilities-b4db2af08aaf",
+        "desc": "Logic flaw, Payment tampering"
+      },
+      {
+        "name": "Hacking Facebook Invoice: How I could’ve bought anything for Free from Facebook Business Pages",
+        "url": "https://infosecwriteups.com/hacking-facebook-invoice-how-i-couldve-bought-anything-for-free-from-facebook-business-pages-42bcfaa73ec4",
+        "desc": "Payment bypass"
+      },
+      {
+        "name": "Business logic error",
+        "url": "https://medium.com/@anjaneyulukanakatla1996/business-logic-error-6922ba75cad8",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Facebook Portal’s business logic error lead to 500$",
+        "url": "https://medium.com/@unurbayar1998/facebook-portals-business-logic-error-lead-to-500-708e91b4055f",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "[BugBounty] how do I get a premium tier account without paying a penny",
+        "url": "https://iamnoob.medium.com/bugbounty-how-do-i-get-a-premium-tier-account-without-paying-a-penny-767921a6c4e4",
+        "desc": "Mass assignment, Payment bypass"
+      },
+      {
+        "name": "The Army Of The Headless Browsers",
+        "url": "https://medium.com/@TheKomodoconsulting/the-army-of-the-headless-browsers-11aad3f7ee81",
+        "desc": "DDoS, Logic flaw"
+      },
+      {
+        "name": "Moderation Filter Bypass in support.mozilla.org",
+        "url": "https://tomorrowisnew.com/posts/moderation-filter-bypass/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I was able to see likes and dislikes count which is hidden by victim | YouTube #2",
+        "url": "https://medium.com/@janijay007/how-i-was-able-to-see-likes-and-dislikes-count-which-is-hidden-by-victim-youtube-2-721d8e4686a5",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Proofpoint Discovers Potentially Dangerous Microsoft Office 365 Functionality that can Ransom Files Stored on SharePoint and OneDrive",
+        "url": "https://www.proofpoint.com/us/blog/cloud-security/proofpoint-discovers-potentially-dangerous-microsoft-office-365-functionality",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I was able to see likes and dislikes count which is hidden by victim | YouTube #1",
+        "url": "https://medium.com/@janijay007/how-i-was-able-to-see-likes-and-dislikes-count-which-is-hidden-by-victim-youtube-1-fa9cfe7cce7d",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Same bug different platform",
+        "url": "https://prajwoldhungana487.medium.com/same-bug-different-platform-4c648e91af6b",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "How to download eBooks from Google Play Store without paying for them",
+        "url": "https://webs3c.com/t/how-to-download-ebooks-from-google-play-store-without-paying-for-them/79",
+        "desc": "Payment bypass, Logic flaw"
+      },
+      {
+        "name": "Exploiting Amazon active vulnerability",
+        "url": "https://gatolouco.medium.com/exploiting-amazon-active-vulnerability-d2554c8c7ffd",
+        "desc": "Payment bypass, Logic flaw"
+      },
+      {
+        "name": "A business Logic issue worth $1500",
+        "url": "https://mokhansec.medium.com/a-business-logic-issue-worth-1500-a0f1a0b76570",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Vulnerability in Huawei's AppGallery can download paid apps for free",
+        "url": "https://evowizz.dev/blog/huawei-appgallery-vulnerability",
+        "desc": "Payment bypass, Logic flaw"
+      },
+      {
+        "name": "Business Logic Errors - Art of Testing Cards",
+        "url": "https://shahjerry33.medium.com/business-logic-errors-art-of-testing-cards-4907cfb46a57",
+        "desc": "Payment bypass, Logic flaw"
+      },
+      {
+        "name": "Package Planting: Are You [Unknowingly] Maintaining Poisoned Packages?",
+        "url": "https://blog.aquasec.com/npm-package-planting",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Unlock any blur text/picture without membership/subscription on Scribd.com |By Neuchi",
+        "url": "https://systemweakness.com/unlock-any-blur-text-picture-without-membership-subscription-on-scribd-com-by-neuchi-69237776e24",
+        "desc": "Payment bypass, Logic flaw"
+      },
+      {
+        "name": "Crazy Simple Insecure Design & 300$ Bounty!",
+        "url": "https://mr23r0.medium.com/crazy-smiple-insecure-design-300-bounty-16a2b8e80522",
+        "desc": "IP grabbing"
+      },
+      {
+        "name": "The Bug That Kept On Giving :: PaymentBypass :: Eposed Return Url",
+        "url": "https://crypt0g30rgy.github.io/post/PaymentBypassThree",
+        "desc": "Payment bypass, Logic flaw"
+      },
+      {
+        "name": "View Friends List of any users using “View as” | Facebook Bug bounty",
+        "url": "https://ph-hitachi.medium.com/view-friends-list-of-any-users-using-view-as-facebook-bug-bounty-edeb6af5640b",
+        "desc": "Logic flaw, Broken Access Control"
+      },
+      {
+        "name": "How I Was Able To Wipe Any Registered Account",
+        "url": "https://medium.com/@tobydavenn/how-i-was-able-to-wipe-any-registered-account-3b738afc389",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Hacking Subscription Plans for free service.",
+        "url": "https://blog.securitybreached.org/2022/02/27/hacking-subscription-plans-for-free-service/",
+        "desc": "Payment bypass, OTP bypass"
+      },
+      {
+        "name": "A Weird Price Tampering Vulnerability",
+        "url": "https://medium.com/@vflexo/a-weird-price-tampering-vulnerability-1251dfe8d2a1",
+        "desc": "Payment tampering, Logic flaw"
+      },
+      {
+        "name": "Stealing a few more GitHub Actions secrets",
+        "url": "https://blog.teddykatz.com/2022/02/23/ghosts-of-branches-past.html",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Send a Email to me and get kicked out of Google Groups !! — #GoogleVRP — A Feature that almost broke Google Groups !!",
+        "url": "https://infosecwriteups.com/send-a-email-to-me-and-get-kicked-out-of-google-groups-29b5c2c60e95",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "My first report on HackerOne: A logic flaw in npm",
+        "url": "https://elinfosec.com/2022/my-first-report-on-hackerone-a-logic-flaw-in-npm/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Bug Report; Bypassing Weekly Limits In Basic (Free) LinkedIn Account",
+        "url": "https://ashok314.medium.com/bug-report-bypassing-weekly-limits-in-basic-free-linkedin-account-f5265ac0418a",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Google Security Misconfiguration Leads to Account Takeover !",
+        "url": "https://medium.com/@harshbanshpal/you-can-takeover-any-google-account-f6f2d012466f",
+        "desc": "Logic flaw, Spoofing"
+      },
+      {
+        "name": "FB Lite All Users Active Status Changed",
+        "url": "https://nmochea.medium.com/fb-lite-all-user-active-status-changed-99c5c36029e5",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Accessing GoDaddy internal instance through an email logic bug.",
+        "url": "https://systemweakness.com/accessing-godaddy-internal-instance-through-an-email-logic-bug-fdbea7b23542",
+        "desc": "Logic flaw, Privilege escalation, Account takeover"
+      },
+      {
+        "name": "Story of YouTube’s Unfixable Ads Bypass",
+        "url": "https://medium.com/@mrmax4o4/story-of-youtubes-unfixable-ads-bypass-b3bb7016c14e",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Abusing Business Logic of an Application to create backdoor in a form APP",
+        "url": "https://snapsec.co/blog/Abusing-Business-logic-of-an-application-to-create-backdoor-in-APP/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I Bypassed Netflix Profile Lock?",
+        "url": "https://infosecwriteups.com/how-i-bypassed-netflix-profile-lock-43901be1307c",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "P1 _Bug in Apple that phase “old is Gold",
+        "url": "https://web.archive.org/web/20211202081008/https://medium.com/@saurabhsankhwar3/p1-bug-in-apple-that-phase-old-is-gold-6eb99da5bbca",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "A business logic error bug worth 600$",
+        "url": "https://itsdeepceh.medium.com/a-business-logic-error-bug-worth-600-a0050720bfee",
+        "desc": "Payment tampering"
+      },
+      {
+        "name": "Hacking Apple Security Report System",
+        "url": "https://hackrzvijay.medium.com/hacking-apple-security-report-system-db84850002fb",
+        "desc": "Logic flaw, Social engineering"
+      },
+      {
+        "name": "Bypass video capture limit on Ray-Ban Stories",
+        "url": "https://philippeharewood.com/bypass-video-capture-limit-on-ray-ban-stories/",
+        "desc": "Logic flaw, Android"
+      },
+      {
+        "name": "Fiverr email restriction bypassed | Bounty 100$",
+        "url": "https://thinkermaruf.medium.com/fiverr-email-restriction-bypassed-36b797cb7e9",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Tagged User Could Delete Facebook Story",
+        "url": "https://mrkrhy-xyz.medium.com/tagged-user-could-delete-facebook-story-d7f9cdde92aa",
+        "desc": "Logic flaw, Android, Broken authorization"
+      },
+      {
+        "name": "Business Logic Errors - A Logic Destruction",
+        "url": "https://shahjerry33.medium.com/business-logic-errors-a-logic-destruction-477c4ebc824b",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Hacking YouTube With MP4",
+        "url": "https://realkeyboardwarrior.github.io/security/2021/10/11/hacking-youtube.html",
+        "desc": "Logic flaw, DoS"
+      },
+      {
+        "name": "The Discovery Of Gatekeeper Bypass CVE-2021-1810",
+        "url": "https://labs.f-secure.com/blog/the-discovery-of-cve-2021-1810/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Analysis Of CVE-2021-1810 Gatekeeper Bypass",
+        "url": "https://labs.f-secure.com/blog/analysis-of-cve-2021-1810-gatekeeper-bypass/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Improper phone number validation to account takeover",
+        "url": "https://sheshasai.medium.com/improper-phone-number-validation-to-account-takeover-f8b78b08ed05",
+        "desc": "Logic flaw, OTP bypass, Account takeover"
+      },
+      {
+        "name": "How to have free Internet WIFI on United Airlines flights",
+        "url": "https://medium.com/hacking-info-sec/how-to-have-free-internet-wifi-on-united-airlines-flights-65ead4087bc9",
+        "desc": "Payment tampering, Logic flaw"
+      },
+      {
+        "name": "Hacking CloudKit - How I accidentally deleted your Apple Shortcuts",
+        "url": "https://labs.detectify.com/2021/09/13/hacking-cloudkit-how-i-accidentally-deleted-your-apple-shortcuts/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Escalating Azure Privileges with the Log Analytics Contributor Role",
+        "url": "https://www.netspi.com/blog/technical/cloud-penetration-testing/escalating-azure-privileges-with-the-log-analystics-contributor-role/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I Was Able to delete any facebook story where am I mentioned or tagged",
+        "url": "https://sank-dahal.medium.com/how-i-was-able-to-delete-any-facebook-story-where-am-i-mentioned-or-tagged-10c38a50e55c",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "GitHub Actions check-spelling community workflow - GITHUB_TOKEN leakage via advice.txt symlink",
+        "url": "https://github.com/justinsteven/advisories/blob/master/2021_github_actions_checkspelling_token_leak_via_advice_symlink.md",
+        "desc": "Logic flaw, Information disclosure"
+      },
+      {
+        "name": "Business Logic Errors - Must Vote",
+        "url": "https://shahjerry33.medium.com/business-logic-errors-must-vote-68f642b60fb7",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Business Logic Ratings Bug",
+        "url": "https://maxwelldulin.com/BlogPost?post=7676291072",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Hey Google ! - Delete my Data Properly — #GoogleVRP",
+        "url": "https://medium.com/techiepedia/hey-google-delete-my-data-properly-googlevrp-83349ca8e0e1",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Facebook Bug:Invite user to Like a Page even after they decline the Page Like Invite",
+        "url": "https://medium.com/bug-bounty-hunting/facebook-bug-invite-user-to-like-a-page-even-after-they-decline-the-page-like-invite-f83d9ec845b3",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I Bought a £240.00 Annual Subscription for Bargain £0.01",
+        "url": "https://craighays.com/how-i-bought-a-240-pound-annual-subscription-for-bargain-1-penny/",
+        "desc": "Payment tampering, Logic flaw"
+      },
+      {
+        "name": "Story OF MY 3RD Bounty From Facebook",
+        "url": "https://imajk.medium.com/story-of-my-3rd-bounty-from-facebook-fef352853d1b",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Let’s cancel the subscription (informative)",
+        "url": "https://adnanmalik.info/blog/lets-cancel-the-subscription/",
+        "desc": "Logic flaw, Payment tampering"
+      },
+      {
+        "name": "Microsoft Store free purschase vulnerabilites",
+        "url": "https://gccybermonks.com/posts/msstorebypass/",
+        "desc": "Payment tampering, Logic flaw"
+      },
+      {
+        "name": "Three Microsoft Store vulnerabilites",
+        "url": "https://gccybermonks.com/posts/msstore/",
+        "desc": "Payment tampering, Logic flaw"
+      },
+      {
+        "name": "One-click DOS via Response Manipulation",
+        "url": "https://inakcf.medium.com/one-click-dos-via-response-manipulation-2f08da421104",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I found the silliest logical vulnerability for $750 that no one found for 3 years",
+        "url": "https://sinsinology.medium.com/how-i-found-the-silliest-logical-vulnerability-for-750-d4f49e5b8763",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Author spoofing in Google Colaboratory",
+        "url": "https://www.ehpus.com/post/author-spoofing-in-google-colaboratory",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Third-Party Apps were still getting your private Facebook data even after their access expiry.",
+        "url": "https://infosecwriteups.com/third-party-apps-were-still-getting-your-private-facebook-data-even-after-their-access-expiry-6e4be4880e6e",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Writeups: Facebook Whitehat program(2021): Instagram Live setting bug",
+        "url": "https://infosecwriteups.com/writeups-facebook-whitehat-program-2021-instagram-live-setting-bug-500-usd-d2d076b3f8bb",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How to prevent more than 200 million users from using Google services",
+        "url": "https://omar0x01.medium.com/how-to-prevent-more-than-200-million-users-from-using-google-services-136b3b8e221f",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Simple logical Bug turned into a bounty",
+        "url": "https://sndpgiriz.medium.com/simple-logical-bug-turned-into-a-bounty-a3d7ac214606",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How did I earn €€€€ by breaking the back-end logic of the server",
+        "url": "https://dewcode.medium.com/how-did-i-earn-by-breaking-the-back-end-logic-of-the-server-fd94882cbdf6",
+        "desc": "Logic flaw, Information disclosure"
+      },
+      {
+        "name": "Supply Chain Attacks via GitHub.com Releases",
+        "url": "https://wwws.nightwatchcybersecurity.com/2021/04/25/supply-chain-attacks-via-github-com-releases/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Page Owners Can’t remove or change page roles of deactivated users (or if Attacker blocks the page owner) in Facebook Lite, Facebook for Android and touch.facebook.com",
+        "url": "https://baibhavjha.com.np/blogs/deactivateduserspageroles/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "New Clubhouse Security Vulnerabilities Could Happen to Any Growing Unicorn",
+        "url": "https://www.lutasecurity.com/post/new-clubhouse-security-vulnerabilities-could-happen-to-any-growing-unicorn",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "(POC) Remove any Facebook’s live video ($14,000 bounty)",
+        "url": "https://edmundaa222.medium.com/poc-remove-any-facebooks-live-video-14-000-bounty-70c8135b7b4c",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "What if you could deposit money into your Betting account for free? Oh wait where has this 25k came from…",
+        "url": "https://mikey96.medium.com/what-if-you-could-deposit-money-into-your-betting-account-for-free-24f6690aff46",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "My first Bug report at Facebook 2021",
+        "url": "https://medium.com/@Kntjrld/my-first-bug-report-at-facebook-2021-bab2c2373ee3",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "How to bypass CloudFlare bot protection ?",
+        "url": "https://jychp.medium.com/how-to-bypass-cloudflare-bot-protection-1f2c6c0c36fb",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "PoC: The easiest 125 Euro’s I Ever made",
+        "url": "https://thexssrat.medium.com/poc-the-easiest-125-euros-i-ever-made-4dc87f01e286",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How to Harpon Big Blue!",
+        "url": "https://clarkvoss.medium.com/how-to-harpon-big-blue-c163722638d8",
+        "desc": "Logic flaw, Exposed registration page"
+      },
+      {
+        "name": "Stealing arbitrary GitHub Actions secrets",
+        "url": "https://blog.teddykatz.com/2021/03/17/github-actions-write-access.html",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "The Invincible Kid",
+        "url": "https://infosecwriteups.com/the-invincible-kid-7ac1ce2887c0",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Story About Stop 10000+ users to get Their job notification",
+        "url": "https://pallabjyoti218.medium.com/story-about-stop-10000-users-to-get-their-job-notification-6a8aca542c85",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I was able to get extra coins",
+        "url": "https://web.archive.org/web/20220519231807/https://wisdomfreak.com/how-i-was-able-to-get-extra-coins/",
+        "desc": "Logic flaw, Android"
+      },
+      {
+        "name": "A Tale of 2nd $xxx Bounty from Facebook",
+        "url": "https://medium.com/bugbountywriteup/a-tale-of-2nd-xxx-bounty-ability-to-gain-persistence-on-facebook-events-as-an-unremovable-9408338ccf8f",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Business Logic Error Methodology (easy way) + PoC-s",
+        "url": "https://medium.com/bugbountywriteup/business-logic-error-methodology-easy-way-poc-s-8195d8dee95b",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "$10,000 for automatic email confirmation bug in Microsoft’s Edge browser",
+        "url": "https://kingkaran977.medium.com/10-000-for-automatic-email-confirmation-bug-in-microsofts-edge-browser-22f15ceccb4a",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Simple & Sweet: Bypass email update restriction to change emails of team members",
+        "url": "https://sunilyedla.medium.com/simple-sweet-bypassing-email-update-restriction-to-change-emails-of-team-members-6ce5770e7929",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Irremovable Facebook group album photos and entire album under certain circumstances (Bounty: 1000 USD)",
+        "url": "https://theshubh77.medium.com/irremovable-facebook-group-album-photos-and-entire-album-under-certain-circumstances-bounty-1000-b1b2a870b8e0",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I was able to Regain access to account deleted by Admin leading to $$$",
+        "url": "https://rajeshranjan457.medium.com/how-i-was-able-to-regain-access-to-account-deleted-by-admin-leading-to-a2c29025f8cd",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Exploiting Max. Character Limitation",
+        "url": "https://orthonviper.medium.com/exploiting-max-character-limitation-cde982545019",
+        "desc": "Logic flaw, DoS"
+      },
+      {
+        "name": "Group Admin Can’t Able To Moderate Comments When Posted Through Page : Facebook Bug Bounty 2020",
+        "url": "https://www.pantaprakash.com.np/posts/categories/bugbounty-writeup/2.html",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Event Creator Is Not Able To Block The Attacker During Event Livestream",
+        "url": "https://www.pantaprakash.com.np/posts/categories/bugbounty-writeup/3.html",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Hiding from custom story privacy list is possible in FBlite making the victim unable to remove you from the list.",
+        "url": "https://baibhavjha.com.np/blogs/hidingfromcustomlistfblite/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Hiding from a custom list is possible on who sees our post is possible making victim not remove them from the list.",
+        "url": "https://baibhavjha.com.np/blogs/hidingcustomlist/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Replying Comments On Someone’s LiveStream From Page is Posted as Personal Identity",
+        "url": "https://medium.com/@prakashpanta1999/replying-comments-on-someones-livestream-from-page-is-posted-as-personal-identity-5fe79ef78b28",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Abusing 'Report Abuse'",
+        "url": "https://aseemshrey.in/abusing-report-abuse/",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Hacking the Medium partner program",
+        "url": "https://medium.com/bugbountywriteup/hacking-the-medium-partner-program-84c0e9fa340",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "suPHP - The vulnerable ghost in your shell🎯Business Logic Flaw in Google Acquisition! (Hall Of Fame)🎯",
+        "url": "https://medium.com/bugbountywriteup/business-logic-flaw-in-google-acquisition-hall-of-fame-1a9af5d3ac04",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I Accidentally Got My First Bounty From Facebook",
+        "url": "https://medium.com/bugbountywriteup/how-i-accidentally-got-my-first-bounty-from-facebook-facebook-bug-bounty-2020-c12bd2ad8575",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Business logic vulnerabilities — Low-level logic flaw",
+        "url": "https://medium.com/@d.harish008/business-logic-vulnerabilities-low-level-logic-flaw-f308a21a945d",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Unintended Behaviour of domain got me P4",
+        "url": "https://medium.com/@gaupaler/unintended-behaviour-of-domain-got-me-p4-d6af19b5dcdd",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Page shops with a hidden Product in “Featured product section” which could be controlled by attacker (Ex Editor).",
+        "url": "https://medium.com/@rohitcoder/page-shops-with-a-hidden-product-in-featured-product-section-which-could-be-controlled-by-d0fd58c4cc8b",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Waze: How I Tracked Your Mother",
+        "url": "https://www.malgregator.com/post/waze-how-i-tracked-your-mother/",
+        "desc": "Logic flaw, Information disclosure"
+      },
+      {
+        "name": "How I was able to send Authentic Emails as others — Google VRP [Resolved]",
+        "url": "https://medium.com/bugbountywriteup/how-i-was-able-to-send-authentic-emails-as-others-google-vrp-resolved-2af94295f326",
+        "desc": "Logic flaw, HTML injection, Email spoofing, Open mail relay"
+      },
+      {
+        "name": "Deleted data stored permanently on Instagram? Facebook Bug Bounty 2020",
+        "url": "https://medium.com/nassec-cybersecurity-writeups/deleted-data-stored-permanently-on-instagram-facebook-bug-bounty-2020-26074c229955",
+        "desc": "Logic flaw, Privacy issue"
+      },
+      {
+        "name": "Improper Implementation of My Status video time limit in WhatsApp",
+        "url": "https://medium.com/@vishalranjan00012/hi-folks-2f28dd8fdfe9",
+        "desc": "Logic flaw, Privacy issue, Android"
+      },
+      {
+        "name": "Group Admin Can’t Able to Moderate Comments When Posted Through Page : Facebook Bug Bounty 2020",
+        "url": "https://medium.com/@prakashpanta1999/group-admin-cant-able-to-moderate-comments-when-posted-through-page-facebook-bug-bounty-2020-16c2d04a27cb",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "My 2nd 4digit Bug Bounty From Facebook",
+        "url": "https://medium.com/@sudipshah_66336/my-2nd-4digit-bug-bounty-from-facebook-99baa727ed02",
+        "desc": "Logic flaw, Information disclosure"
+      },
+      {
+        "name": "Bypassing Google Maps API Key Restrictions",
+        "url": "https://blog.dixitaditya.com/bypassing-google-maps-api-key-restrictions/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "CSRF PoC mistake that broke crucial functions for the end user/victim",
+        "url": "https://medium.com/bugbountywriteup/csrf-poc-mistake-that-broke-crucial-functions-for-the-end-user-victim-ef4fa4584ca8",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "I want all these features",
+        "url": "https://medium.com/@mohamedayad_72488/i-want-all-these-features-bb41e8252020",
+        "desc": "Logic flaw, Payment tampering"
+      },
+      {
+        "name": "Unauthd - Logic bugs FTW",
+        "url": "https://a2nkf.github.io/unauthd_Logic_bugs_FTW/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "New features means new bugs",
+        "url": "https://medium.com/@zseano/new-features-means-new-bugs-ece4d10cdf9d",
+        "desc": "Logic flaw, Broken authorization, Payment bypass"
+      },
+      {
+        "name": "Weird Behavior of Facebook Page FAQ Leading to Bounty from Facebook",
+        "url": "https://medium.com/@ashokcpg/weird-behavior-of-facebook-page-faq-leading-to-bounty-from-facebook-b4984e623b38",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Exploiting Business Logic — Wallet Money",
+        "url": "https://medium.com/bugbountywriteup/exploiting-business-logic-wallet-money-6a7654f4e147",
+        "desc": "Payment tampering, Logic flaw"
+      },
+      {
+        "name": "Increasing reward points N number of time",
+        "url": "https://web.archive.org/web/20220519224811/http://wisdomfreak.com/increasing-reward-points-n-number-of-time/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "bypass user-restriction registration",
+        "url": "https://medium.com/@mohamedayad_72488/bypass-user-restriction-registration-cbfc4eb855",
+        "desc": "Logic flaw, Payment tampering"
+      },
+      {
+        "name": "The Story of My first 4 digit bounty from Facebook",
+        "url": "https://medium.com/@sudipshah_66336/the-story-of-my-first-4-digit-bounty-from-facebook-3a29830e03cd",
+        "desc": "Logic flaw, Information disclosure"
+      },
+      {
+        "name": "Exploiting Application Logic to Referral Code Disclosure",
+        "url": "https://vj0shii.github.io/exploiting-application-logic-to-referral-code-disclosure/",
+        "desc": "Logic flaw, Information disclosure"
+      },
+      {
+        "name": "Breaking Business Logic via Coupons — The Story of my 1st Valid Bug Bounty",
+        "url": "https://medium.com/@ifediri/breaking-business-logic-via-coupons-the-story-of-my-1st-valid-bug-bounty-89c30ff214dc",
+        "desc": "Payment tampering, Logic flaw"
+      },
+      {
+        "name": "Price Tampering due to Improper checks on applying Coupon",
+        "url": "https://vj0shii.github.io/improper-bakend-checks-food-order-site/",
+        "desc": "Payment tampering, Logic flaw"
+      },
+      {
+        "name": "Create hidden comment by blocking an Admin: Facebook Bug Bounty 2020",
+        "url": "https://web.archive.org/web/20200626065913/https://medium.com/@saugatpokharel/able-to-create-hidden-comment-by-blocking-an-admin-facebook-bug-bounty-2020-c62bd10712f",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "The story of My First $xxx Bug Bounty From Facebook",
+        "url": "https://medium.com/@sudipshah_66336/the-story-of-my-first-xxx-bug-bounty-from-facebook-565a212c94ad",
+        "desc": "Logic flaw, Information disclosure"
+      },
+      {
+        "name": "Logical Bug which let me stop Users from Creating Ads at a Website",
+        "url": "https://bugwriteups.tech/logical-bug-which-let-me-stop-users-from-creating-ads-at-a-website",
+        "desc": "Logic flaw, DoS"
+      },
+      {
+        "name": "#BugBounty — Adding Money Using Response Modification",
+        "url": "https://medium.com/@sandeepkumarsingh1902/bugbounty-adding-money-using-response-modification-334448d34251",
+        "desc": "Payment tampering, Logic flaw"
+      },
+      {
+        "name": "Account taken over in style !!!",
+        "url": "https://medium.com/@kishorehariram/account-taken-over-in-style-8a547342a5ad",
+        "desc": "Logic flaw, CSRF, Account takeover"
+      },
+      {
+        "name": "Google Maps API (Not the Key) Bugs That I Found Over the Years",
+        "url": "https://medium.com/bugbountywriteup/google-maps-api-not-the-key-bugs-that-i-found-over-the-years-781840fc82aa",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Here is the Non Technical write-up on Technical Bug for My Second Bounty of $xxxx From Facebook",
+        "url": "https://medium.com/@ashokcpg/non-technical-write-up-on-my-second-bounty-of-1-000-from-facebook-74daecd6879b",
+        "desc": "Logic flaw, Privacy issue"
+      },
+      {
+        "name": "Business Logic Errors - A New Look",
+        "url": "https://medium.com/@shahjerry33/business-logic-errors-a-new-look-3b18d9c2a12f",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Cannot Delete Post on Facebook Group: Facebook Bug Bounty",
+        "url": "https://web.archive.org/web/20200405123820/https://medium.com/@saugatpokharel/cannot-delete-post-on-facebook-group-facebook-bug-bounty-4f2661655c3a",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "The story of my first ever, 1500$, bounty from Facebook.",
+        "url": "https://medium.com/@ashokcpg/the-story-of-my-first-ever-1500-bounty-from-facebook-49eb64d26160",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "I Want that Cookie !!!",
+        "url": "https://medium.com/@adnanmalikinfo110/i-want-that-cookie-8d2daab242ac",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Account Takeover Flow In Mail.ru ‘s Ext.A Domain [ $150 ]",
+        "url": "https://web.archive.org/web/20200511145923/https://medium.com/@godofdarkness.msf/account-takeover-flow-in-mail-ru-s-ext-a-domain-150-8952e8078211",
+        "desc": "Logic flaw, Account takeover"
+      },
+      {
+        "name": "Weak session validation bug let you login even after changing the session IDs and logging out from the accounts",
+        "url": "https://medium.com/@manasjha7965/weak-session-validation-bug-let-you-login-even-after-changing-the-session-ids-and-logging-out-from-4bb3ee29a598",
+        "desc": "Logic flaw, Session management issue"
+      },
+      {
+        "name": "Blocked User Can Send Notification Due to Logical Bug in Instagram | First Instagram Bug",
+        "url": "https://medium.com/bugbountywriteup/blocked-user-can-send-notification-due-to-logical-bug-in-instagram-first-instagram-bug-2bd09aa52f14",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Generate valid signatures for FBCDN urls",
+        "url": "https://philippeharewood.com/generate-valid-signatures-for-fbcdn-urls/",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Vulnerable design leads to personal data leakage- yet another case of an inter-application vulnerability…",
+        "url": "https://medium.com/bugbountywriteup/vulnerable-design-leads-to-personal-data-leakage-yet-another-case-of-an-inter-application-8a9d7e2d0f1a",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "The unexpected Google wide domain check bypass",
+        "url": "https://bugs.xdavidhu.me/google/2020/03/08/the-unexpected-google-wide-domain-check-bypass/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Abusing Slack for Offensive Operations",
+        "url": "https://posts.specterops.io/abusing-slack-for-offensive-operations-2343237b9282",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Plan Change Logic in Google Fiber (Webpass)",
+        "url": "https://s1gnalcha0s.github.io/logic/2020/02/17/Google-Fiber.html",
+        "desc": "Logic flaw, Payment tampering"
+      },
+      {
+        "name": "Facebook Vulnerability: Hidden “Community Manager” in Pages due to “Invitation Accept” logic",
+        "url": "https://medium.com/@ritishkumarsingh/facebook-vulnerability-hidden-community-manager-in-pages-due-to-invitation-accept-logic-61ddbe229c97",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "GGvulnz — How I hacked hundreds of companies through Google Groups",
+        "url": "https://medium.com/@milanmagyar/ggvulnz-how-i-hacked-hundreds-of-companies-through-google-groups-b69c658c8924",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I accidentally found Bug in Google Search Console",
+        "url": "https://noobe.io/articles/2020-01/how-i-found-bug-google-search-console",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "How I made $7500 from My First Bug Bounty Found on Google Cloud Platform",
+        "url": "https://medium.com/@jbgrunewald/how-i-made-7500-from-my-first-bug-bounty-found-on-google-cloud-platform-1a5415d7569b",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I was able to find a logical bug on Instagram?",
+        "url": "https://medium.com/nassec-cybersecurity-writeups/this-is-how-i-got-xxxx-from-facebook-for-instagram-bug-aaff50342246",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Hacking GitHub with Unicode's dotless 'i'",
+        "url": "https://web.archive.org/web/20211106053748/https://eng.getwisdom.io/hacking-github-with-unicode-dotless-i/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Live Video facebook application (Android) its not expired when log out the device on https://www.facebook.com/settings?tab=security&section=sessions&view",
+        "url": "https://medium.com/@naufalseptiadi/live-video-facebook-application-android-its-not-expired-when-log-out-the-device-on-4d4e0b67b362",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Telegram addresses another privacy issue",
+        "url": "https://www.inputzero.io/2019/09/telegram-privacy-fails-again.html",
+        "desc": "Logic flaw, Privacy issue"
+      },
+      {
+        "name": "Add users to roles on Facebook pages without an invitation consent (revisited)",
+        "url": "https://philippeharewood.com/add-users-to-roles-on-facebook-pages-without-an-invitation-consent-revisited/",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Facebook Messenger exposing deleted messages using [Remove for Everyone]",
+        "url": "https://medium.com/@renwa/facebook-messenger-disclosing-deleted-messages-that-has-been-deleted-by-remove-for-everyone-1fb5a52cc7df",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "[Business Logic] Bypassing Nickname Feature",
+        "url": "https://web.archive.org/web/20200722032242/https://kntx.xyz/Bypassing-Nickname-Feature/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "This is how I managed to win $2000 through Facebook Bug Bounty",
+        "url": "https://medium.com/@saugatpokharel/this-is-how-i-managed-to-win-2000-through-facebook-bug-bounty-a7d531d5097e",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Facebook Vulnerability: Unremovable Co-Host in facebook page events",
+        "url": "https://medium.com/@ritishkumarsingh/facebook-vulnerability-unremovable-co-host-in-facebook-page-events-695729d6a09d",
+        "desc": "Logic flaw, DoS"
+      },
+      {
+        "name": "Catching support emails from my internet service provider",
+        "url": "https://blog.lent.ink/post/klanteservice/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Facebook Vulnerability: Unremovable Co-Host in facebook group events",
+        "url": "https://medium.com/@ritishkumarsingh/facebook-vulnerability-unremovable-co-host-in-facebook-group-events-13a9ea28b302",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Facebook Vulnerability: Non-unfriendable user in /hacked workflow",
+        "url": "https://medium.com/@ritishkumarsingh/facebook-vulnerability-non-unfriendable-user-in-hacked-workflow-5a3b392a2a98",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I acquired $XXX bounty by investing 99 cents",
+        "url": "https://smaranchand.com.np/2019/05/how-i-acquired-xxx-bounty-by-investing-99-cents/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Bypassing Instagram’s stories restriction",
+        "url": "https://medium.com/@baibhavanandjha/bypassing-instagrams-stories-restriction-5936f8a4f079",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I am able to hijack you.",
+        "url": "https://medium.com/bugbountywriteup/how-i-am-able-to-hijack-you-1cab793a01d1",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Facebook Vulnerability: Hiding from Facebook Page Admin(s) in /hacked workflow",
+        "url": "https://medium.com/@ritishkumarsingh/https-medium-com-ritishkumarsingh-facebook-vulnerability-hiding-from-facebook-page-admin-in-hacked-workflow-86f366f183c6",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I Registered Multiple Accounts in PrivateInternetAccess VPN Service for FREE",
+        "url": "https://medium.com/@spade.com/how-i-registered-multiple-accounts-in-privateinternetaccess-vpn-service-for-free-a2068642f418",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "$7.5k Google Cloud Platform organization issue",
+        "url": "https://www.ezequiel.tech/2019/01/75k-google-cloud-platform-organization.html",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Misconfiguration-Whatsapp Messenger",
+        "url": "https://medium.com/@pratheesh.p.narayanan/misconfiguration-whatsapp-messenger-1f0f1cf3ef00",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Facebook Change Product Availability as a PageAnalyst",
+        "url": "https://www.symbo1.com/articles/2019/01/25/fb-change-product-availability-as-pageanalyst.html",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Enroll in Facebook Ad-break program without Facebook approval",
+        "url": "https://ysamm.com/?p=68",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Change payment account of any Facebook commerce page",
+        "url": "https://ysamm.com/?p=50",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Facebook Vulnerability: Unremovable facebook group admin",
+        "url": "https://medium.com/@ritishkumarsingh/facebook-vulnerability-unremovable-facebook-group-admin-2cbf4faf55c1",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Unremovable Tags In Facebook Page Reviews",
+        "url": "https://medium.com/@maxpasqua/unremovable-tags-in-facebook-page-reviews-656e095e69aa",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Chaining Two Vulnerabilities to Break Facebook Appointment Times For the Second Time",
+        "url": "https://medium.com/@maxpasqua/chaining-two-vulnerabilities-to-break-facebook-appointment-times-for-the-second-time-ac639f8c8773",
+        "desc": "Logic flaw, Application-level DoS"
+      },
+      {
+        "name": "Remotely Hijacking Zoom Clients",
+        "url": "https://medium.com/tenable-techblog/remotely-exploiting-zoom-meetings-5a811342ba1d",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I managed to get an @Google.com email address, bypassing their previous patch!",
+        "url": "https://www.andmp.com/2018/12/how-i-managed-to-get-google.html",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Bypassing Scratch Cards On Google Pay",
+        "url": "https://medium.com/@pratheesh.p.narayanan/bypassing-scratch-cards-on-google-pay-8915d5423385",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Bypassing “How I hacked Google’s bug tracking system itself for $15,600 in bounties.”",
+        "url": "https://medium.com/@gopalsingh/bypassing-how-i-hacked-googles-bug-tracking-system-itself-for-15-600-in-bounties-16134466ab15",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Facebook Vulnerability: Hiding from the view of Business Admin in the Business Manager",
+        "url": "https://medium.com/@ritishkumarsingh/facebook-vulnerability-hiding-from-the-view-of-business-admin-in-the-business-manager-a04515fee9dd",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Harvesting all private invites using leave program fast-tracked invitation and security@ email forwarding feature",
+        "url": "https://medium.com/japzdivino/harvesting-all-private-invites-using-leave-program-fast-tracked-invitation-and-security-email-a01c8b3ce76f",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Security teams Internal attachments can be exported via \"Export as .zip\" feature on HackerOne",
+        "url": "https://medium.com/japzdivino/security-teams-internal-attachments-can-be-exported-via-export-as-zip-feature-on-hackerone-35ca6ec2bf8b",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Payment bypass",
+        "url": "https://pratikyadav0.blogspot.com/2018/10/hello-everyone-took-some-time-from-my.html",
+        "desc": "Payment bypass, Logic flaw"
+      },
+      {
+        "name": "Make any Unit in Facebook Groups Undeletable",
+        "url": "https://medium.com/bugbountywriteup/make-any-unit-in-facebook-groups-undeletable-efb68e26adb9",
+        "desc": "Logic flaw, IDOR, Broken authorization"
+      },
+      {
+        "name": "Exploiting an unknown vulnerability",
+        "url": "https://medium.com/bugbountywriteup/exploiting-an-unknown-vulnerability-a752272ffd7f",
+        "desc": "Logic flaw, Payment tampering"
+      },
+      {
+        "name": "Facebook Bug Bounty: Email Id, Phone Number Can be exposed Through Business Manager",
+        "url": "https://medium.com/@rohitcoder/email-id-phone-number-can-be-exposed-through-business-manager-e79b970ea288",
+        "desc": "Logic flaw, Information disclosure"
+      },
+      {
+        "name": "Hacking the Subway Android app",
+        "url": "https://ls-la.fyi/2018/09/28/subway-xposed/",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Responsible disclosure: retrieving a user's private Facebook friends.",
+        "url": "https://rpadovani.com/facebook-responsible-disclosure",
+        "desc": "Logic flaw, Broken authorization, Information disclosure"
+      },
+      {
+        "name": "Bypassing Firebase authorization to create custom goo.gl subdomains",
+        "url": "https://websecblog.com/vulns/bypassing-firebase-authorization-to-create-custom-goo-gl-subdomains/",
+        "desc": "Logic flaw, IDOR"
+      },
+      {
+        "name": "Bypassing Hotstar Premium with DOM manipulation and some JavaScript",
+        "url": "https://opsecx.com/index.php/2018/09/07/bypassing-hotstar-premium-with-dom-manipulation-and-some-javascript/",
+        "desc": "Logic flaw, Payment bypass"
+      },
+      {
+        "name": "Another \"TicketTrick\" story",
+        "url": "https://sites.google.com/securifyinc.com/secblogs/uber-business-support-bug",
+        "desc": "Ticket Trick, Logic flaw"
+      },
+      {
+        "name": "My First Swag Pack : A Logical Bug on Edmodo",
+        "url": "https://www.secjuice.com/logical-bug-at-edmodo/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How re-signing up for an account lead to account takeover",
+        "url": "https://zseano.medium.com/how-re-signing-up-for-an-account-lead-to-account-takeover-3a63a628fd9f",
+        "desc": "Logic flaw, Account takeover"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://blog.bugbountyhunter.com/account-takeover-bugbounty/",
+        "desc": "Logic flaw, Account takeover"
+      },
+      {
+        "name": "How I got paid premium plan for free on many popular websites",
+        "url": "https://medium.com/@khaled.hassan/how-i-got-paid-premium-plan-for-free-on-many-popular-websites-90e62a52416a",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Zero to Account Takeover: How I ‘Impersonated’ Someone Else Using Auth0",
+        "url": "https://www.imperva.com/blog/2018/06/how-i-impersonated-someone-else-using-auth0/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I was able to get subscription of $120/year For Free",
+        "url": "https://blog.securitybreached.org/2018/05/18/get-subscription-of-120-year-for-free-bug-bounty-poc",
+        "desc": "Payment bypass"
+      },
+      {
+        "name": "Stealing money from one account to another account",
+        "url": "https://medium.com/@evilboyajay/stealing-money-from-one-account-to-another-account-d7c5ee68922b",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "The Unknown Hero-App Logic Bugs",
+        "url": "https://medium.com/bug-bounty-hunting/application-logic-bugs-600245fb5bf0",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "$5k Service dependencies",
+        "url": "https://web.archive.org/web/20180706194218/https://sites.google.com/site/testsitehacking/-5k-service-dependencies",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Hijacking User’s Private Information access_token from Microsoft Office360 facebook App",
+        "url": "https://www.seekurity.com/blog/general/hijacking-users-private-information-access_token-from-microsoft-office360-facebook-app",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I broke into Google Issue Tracker",
+        "url": "https://medium.com/bugbountywriteup/how-i-broke-into-google-issue-tracker-667b9e33e931",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "How I Could Have Promoted Any Facebook Page For Free.",
+        "url": "https://medium.com/bugbountywriteup/how-i-could-have-promoted-any-facebook-page-for-free-70b0f4fc0feb",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Google bug bounty for security exploit that influences search results",
+        "url": "http://www.tomanthony.co.uk/blog/google-xml-sitemap-auth-bypass-black-hat-seo-bug-bounty/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Misconfiguration of Demographics Privacy in a Page",
+        "url": "https://medium.com/@markchristiandeduyo/misconfiguration-of-demographics-privacy-in-a-page-682feb1179f2",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "$7.5k Google services mix-up",
+        "url": "https://web.archive.org/web/20200420235005/https://sites.google.com/site/testsitehacking/-7-5k-Google-services-mix-up",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "An analysis of logic flaws in web-of-trust services",
+        "url": "https://edoverflow.com/2018/logic-flaws-in-wot-services",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Here’s how I could’ve ridden for free with Uber",
+        "url": "https://medium.freecodecamp.org/how-anyone-could-have-used-uber-to-ride-for-free-36cdee5ea854",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I Was Able To See The Bounty Balance Of Any Bug Bounty Program In HackerOne",
+        "url": "https://medium.com/secjuice/how-i-was-able-to-view-exact-bounty-balance-of-any-bug-bounty-program-in-hackerone-f0e18e4206d5",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How signing up for an account with an @company.com email can have unexpected results",
+        "url": "https://zseano.medium.com/how-signing-up-for-an-account-with-an-company-com-email-can-have-unexpected-results-7f1b700976f5",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://blog.bugbountyhunter.com/company-account-unexpected/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Stealing bitcoin wallet backups from blockchain.info",
+        "url": "http://blog.shashank.co/2017/11/stealing-bitcoin-wallet-backups-from.html",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I hacked Google’s bug tracking system itself for $15,600 in bounties",
+        "url": "https://medium.freecodecamp.org/messing-with-the-google-buganizer-system-for-15-600-in-bounties-58f86cc9f9a5",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I hacked hundreds of companies through their helpdesk",
+        "url": "https://medium.com/intigriti/how-i-hacked-hundreds-of-companies-through-their-helpdesk-b7680ddc2d4c",
+        "desc": "Ticket Trick, Logic flaw"
+      },
+      {
+        "name": "Facebook stories disclose Facebook friend list",
+        "url": "https://philippeharewood.com/facebook-stories-disclose-facebook-friend-list/",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "How to confirm a Google user’s specific email address (Bug Bounty Submission)",
+        "url": "http://www.tomanthony.co.uk/blog/confirm-google-users-email/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Business Logic Vulnerabilities Series: How I became invisible and immune to blocking on Instagram!",
+        "url": "https://www.seekurity.com/blog/general/business-logic-vulnerabilities-series-how-i-became-invisible-and-immune-to-blocking-on-instagram/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Disabling New Emails From Facebook Without Email Owner Interaction",
+        "url": "https://medium.com/@zahidali_93675/disabling-new-emails-from-facebook-without-email-owner-interaction-11c979778a68",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Business Logic Vulnerabilities Series: A brief on Abusing Invitation Systems",
+        "url": "https://www.seekurity.com/blog/general/business-logic-vulnerabilities-series-a-brief-on-abusing-invitation-systems/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Paypal Mobile Verification And Payment Restrictions Bypass",
+        "url": "https://www.rafaybaloch.com/2017/06/paypal-mobile-verification-and-payment.html",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Find Mingle Suggestions for any Facebook User (Revisited)",
+        "url": "https://philippeharewood.com/find-mingle-suggestions-for-any-facebook-user-revisited/",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "I got emails — G Suite Vulnerability",
+        "url": "https://medium.com/@rojanrijal/i-got-emails-g-suite-vulnerability-917e1f6a91f6",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "How I got your phone number through Facebook",
+        "url": "https://medium.com/intigriti/how-i-got-your-phone-number-through-facebook-223b769cccf1",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Facebook Account Recovery Form (CONFLICTING)",
+        "url": "https://medium.com/@zahidali_93675/conflict-account-recovery-form-in-facebook-2b6e7d203cfd",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "I got emails - G Suite Vulnerability",
+        "url": "https://web.archive.org/web/20200822111544/https://whitehatnepal.tumblr.com/post/156707088037/i-got-emails-g-suite-vulnerability",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Rewriting a photo not owned by the session user in Moments App (Revisited)",
+        "url": "https://philippeharewood.com/rewriting-a-photo-not-owned-by-the-session-user-in-moments-app-revisited/",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Leak Private Videos [Vimeo Bug Bounty]",
+        "url": "https://ahussam.me/leak-private-videos-vimeo/",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "How I Could Steal Money from Instagram, Google and Microsoft",
+        "url": "https://www.arneswinnen.net/2016/07/how-i-could-steal-money-from-instagram-google-and-microsoft/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Facebook Vulnerability – a \"Cute Bug\" that reveals the \"likes\" of deleted posts regardless of their privacy settings",
+        "url": "https://www.seekurity.com/blog/general/facebook-vulnerability-a-cute-bug-that-reveals-the-likes-of-deleted-posts-regardless-of-their-privacy-settings/",
+        "desc": "Logic flaw"
+      },
+      {
+        "name": "Facebook movies recommendation vulnerability – A bug capable of erasing all your important notifications!",
+        "url": "https://www.seekurity.com/blog/general/facebook-movies-recommendation-bug/",
+        "desc": "Logic flaw, DoS"
+      },
+      {
+        "name": "Facebook Bug Bounty: secondary damage (revisited) why I really like reporting to Facebook too :)",
+        "url": "https://philippeharewood.com/facebook-bug-bounty-secondary-damage-revisited-why-i-really-like-reporting-to-facebook-too/",
+        "desc": "Logic flaw, Broken authorization"
+      },
+      {
+        "name": "Facebook – Send Notifications to any User Exploit",
+        "url": "https://buer.haus/2014/04/07/facebook-send-notifications-to-any-user-exploit/",
+        "desc": "Logic flaw"
+      },
+      {
         "name": "File Upload to RCE",
         "url": "https://ahmed8magdy.medium.com/file-upload-to-rce-538bb4128062",
         "desc": "Remote Code Execution (RCE) vulnerability"
