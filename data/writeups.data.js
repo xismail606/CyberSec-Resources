@@ -20261,6 +20261,871 @@ window.__cyberData = [
     "theme": "cat-authbypass",
     "links": [
       {
+        "name": "How 1 Exposed Honeywell API Gave us Control Over an Internal Engineering System",
+        "url": "https://www.traceable.ai/blog-post/how-1-exposed-honeywell-api-gave-us-control-over-an-internal-engineering-system",
+        "desc": "Missing authentication, Information disclosure, Broken authorization, Account takeover"
+      },
+      {
+        "name": "Breaking the Barrier: Admin Panel Takeover Worth $3500",
+        "url": "https://medium.com/@noob.assassin/breaking-the-barrier-admin-panel-takeover-worth-3500-78da79089ca3",
+        "desc": "Authentication bypass, Password reset, Information disclosure"
+      },
+      {
+        "name": "How I Got Critical P2 Bug on Google VRP",
+        "url": "https://medium.com/@rhashibur75/how-i-got-critical-p2-bug-on-google-vrp-165017145af8",
+        "desc": "Missing authentication, Information disclosure"
+      },
+      {
+        "name": "Account Takeover via Broken Authentication Workflow: Free Lifetime Streaming!",
+        "url": "https://www.praetorian.com/blog/account-takeover-via-broken-authentication-workflow-free-lifetime-streaming/",
+        "desc": "Broken authentication, Account takeover"
+      },
+      {
+        "name": "SAML Authentication Bypass Leading to Admin Panel Access",
+        "url": "https://medium.com/@0x_xnum/saml-authentication-bypass-leading-to-admin-panel-access-24f23812ed76",
+        "desc": "SAML, Authentication bypass"
+      },
+      {
+        "name": "Plug Security Holes in React Apps That Can Lead to API Exploitation",
+        "url": "https://thenewstack.io/plug-security-holes-in-react-apps-that-can-lead-to-api-exploitation/",
+        "desc": "SSO, JWT, Broken authentication, Missing authentication"
+      },
+      {
+        "name": "ElasticSearch Smash & Grab",
+        "url": "https://hogarth45.medium.com/elasticsearch-smash-grab-99cf36cdefbb",
+        "desc": "Elasticsearch, Information disclosure, Missing authentication"
+      },
+      {
+        "name": "Breaking Down Barriers: Exploiting Authenticated IPC Clients",
+        "url": "https://payatu.com/blog/breaking-down-barriers-exploiting-authenticated-ipc-clients/",
+        "desc": "IPC client, D-Bus, Shared Object Injection, Authentication bypass"
+      },
+      {
+        "name": "Looking for vulnerabilities in Strapi (CVE-2024-34065)",
+        "url": "https://blog.quarkslab.com/looking-for-vulnerabilities-in-strapi-cve-2024-34065.html",
+        "desc": "Authentication bypass, Open redirect"
+      },
+      {
+        "name": "Full Disclosure: A Look at a Recently Patched Microsoft Graph Logging Bypass - GraphNinja",
+        "url": "https://trustedsec.com/blog/full-disclosure-a-look-at-a-recently-patched-microsoft-graph-logging-bypass-graphninja",
+        "desc": "Password spraying, Broken authentication"
+      },
+      {
+        "name": "Hacking My ISP Part 1: Exposing a Critical Bug Allowing SIM Swapping",
+        "url": "https://izn0u.github.io/2024/03/07/Hacking-My-ISP-Part-1.html",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "CVE-2024-27198 and CVE-2024-27199: JetBrains TeamCity Multiple Authentication Bypass Vulnerabilities",
+        "url": "https://www.rapid7.com/blog/post/2024/03/04/etr-cve-2024-27198-and-cve-2024-27199-jetbrains-teamcity-multiple-authentication-bypass-vulnerabilities-fixed/",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Bypassing a login page and getting full admin access on an internal training platform",
+        "url": "https://medium.com/@l_s_/bypassing-a-login-page-and-getting-full-admin-access-on-an-internal-training-platform-ff5abd88135e",
+        "desc": "Authentication bypass, Broken Access Control, HTTP response manipulation, Directory listing"
+      },
+      {
+        "name": "SSD Advisory – TP-LINK NCXXX Authentication Bypass",
+        "url": "https://ssd-disclosure.com/ssd-advisory-tp-link-ncxxx-authentication-bypass/",
+        "desc": "Authentication bypass, Stack overflow, Memory corruption"
+      },
+      {
+        "name": "Auth Bypass Round Two",
+        "url": "https://www.assetnote.io/resources/research/ivantis-pulse-connect-secure-auth-bypass-round-two",
+        "desc": "SAML, SSRF, RCE, Authentication bypass"
+      },
+      {
+        "name": "Analysis Of Multiple Vulnerabilities In Ofbiz",
+        "url": "https://blog.securelayer7.net/ofbiz-authentication-bypass-cve-2023-51467/0",
+        "desc": "Authentication bypass, RCE, Groovy scripting"
+      },
+      {
+        "name": "CVE-2024-0204: Fortra GoAnywhere MFT Authentication Bypass Deep-Dive",
+        "url": "https://www.horizon3.ai/cve-2024-0204-fortra-goanywhere-mft-authentication-bypass-deep-dive/",
+        "desc": "Authentication bypass, Path traversal, Patch diffing"
+      },
+      {
+        "name": "Bitwarden Heist - How To Break Into Password Vaults Without Using Passwords",
+        "url": "https://blog.redteam-pentesting.de/2024/bitwarden-heist/",
+        "desc": "Thick client, Insecure storage of sensitive information, Authentication bypass"
+      },
+      {
+        "name": "SonicWall Discovers Critical Apache OFBiz Zero-day -AuthBiz",
+        "url": "https://blog.sonicwall.com/en-us/2023/12/sonicwall-discovers-critical-apache-ofbiz-zero-day-authbiz/",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "CVE-2023-6483: Improper/missing API authentication in ADiTaaS v5.1",
+        "url": "https://eaton-works.com/2023/12/18/aditaas-cve-2023-6483/",
+        "desc": "Missing authentication, Broken Access Control"
+      },
+      {
+        "name": "One port can be a costly mistake | Attack The Rsync Service in a Private Program",
+        "url": "https://medium.com/@sword0x00/one-port-can-be-a-costly-mistake-attack-the-rsync-service-in-a-private-program-cdbf9ecc650d",
+        "desc": "Rsync, Missing authentication"
+      },
+      {
+        "name": "SonicWall WXA – Authentication Bypass and Remote Code Execution Vulnerability",
+        "url": "https://www.praetorian.com/blog/sonicwall-wxa-authentication-bypass-and-rce-vulnerability/",
+        "desc": "Authentication bypass, Hardcoded credentials, RCE, Argument injection"
+      },
+      {
+        "name": "CVE-2023-4473 & CVE-2023-4474 - Authentication bypass and multiple blind OS command injection vulnerabilities in Zyxel’s NAS326 devices",
+        "url": "https://bugprove.com/knowledge-hub/cve-2023-4473-and-cve-2023-4474-authentication-bypass-and-multiple-blind-os-command-injection-vulnerabilities-in-zyxel-s-nas-326-devices/",
+        "desc": "Authentication bypass, OS command injection, RCE"
+      },
+      {
+        "name": "Ray, Versions 2.6.3, 2.8.0",
+        "url": "https://bishopfox.com/blog/ray-versions-2-6-3-2-8-0",
+        "desc": "Missing authentication, SSRF, RCE"
+      },
+      {
+        "name": "Tapping into a telecommunications company’s office cameras",
+        "url": "https://eaton-works.com/2023/11/14/telecom-camera-hack/",
+        "desc": "Missing authentication, Privacy issue"
+      },
+      {
+        "name": "Security Vulnerabilities in CasaOS",
+        "url": "https://www.sonarsource.com/blog/security-vulnerabilities-in-casaos/",
+        "desc": "Authentication bypass, JWT, RCE"
+      },
+      {
+        "name": "How can I obtain a $2k bounty solely based on curiosity?",
+        "url": "https://medium.com/@nanwinata/how-can-i-obtain-a-2k-bounty-solely-based-on-curiosity-56ef84e93aca",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "How to break SAML if I have paws?",
+        "url": "https://speakerdeck.com/greendog/how-to-break-saml-if-i-have-paws",
+        "desc": "SAML"
+      },
+      {
+        "name": "How I got $$$ from AT&T",
+        "url": "https://medium.com/@nomad8061/how-i-got-from-my-first-valid-bug-17462f94c827",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "A Pain in the NAS: Exploiting Cloud Connectivity to PWN your NAS: WD PR4100 Edition",
+        "url": "https://claroty.com/team82/research/a-pain-in-the-nas-exploiting-cloud-connectivity-to-pwn-your-nas-wd-pr4100-edition",
+        "desc": "Authentication bypass, RCE"
+      },
+      {
+        "name": "Cookieless DuoDrop: IIS Auth Bypass & App Pool Privesc in ASP.NET Framework (CVE-2023-36899 & CVE-2023-36560)",
+        "url": "https://soroush.me/blog/2023/08/cookieless-duodrop-iis-auth-bypass-app-pool-privesc-in-asp-net-framework-cve-2023-36899/",
+        "desc": "Authentication bypass, Privilege escalation"
+      },
+      {
+        "name": "Shodan Recon to $1000 bounty in 2 mins",
+        "url": "https://medium.com/@aditya043k/shodan-recon-to-1000-bounty-in-2-mins-b168ced3bfb0",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "Patch Diffing CVE-2023-28121 to Compromise a WooCommerce",
+        "url": "https://www.rcesecurity.com/2023/07/patch-diffing-cve-2023-28121-to-compromise-a-woocommerce/",
+        "desc": "Authentication bypass, Privilege escalation"
+      },
+      {
+        "name": "Pulling SYSTEM out of Windows GINA",
+        "url": "https://github.com/pedrib/PoC/blob/master/advisories/ManageEngine/adselfpwnplus/adselfpwnplus.md",
+        "desc": "Authentication bypass, Windows, Local Privilege Escalation"
+      },
+      {
+        "name": "Unleashing the Cloud: A Journey into Hacking College Servers and Uncovering Security Vulnerabilities",
+        "url": "https://medium.com/@smukx/how-i-hacked-my-college-cloud-servers-and-find-dos-ato-google-authentication-priv-esc-676b2db98938",
+        "desc": "Authentication bypass, Account takeover, DoS, Privilege escalation"
+      },
+      {
+        "name": "Admin Panel Bypass without the credentials",
+        "url": "https://medium.com/@sayim0x3105/admin-panel-bypass-without-the-credentials-e867eee7c81b",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Storing Passwords - A Journey Of Common Pitfalls",
+        "url": "https://blog.redteam-pentesting.de/2023/storing-passwords/",
+        "desc": "Broken authentication"
+      },
+      {
+        "name": "AEM Bug in Adobe",
+        "url": "https://realm3ter.medium.com/aem-bug-in-adobe-416763d3ad04",
+        "desc": "AEM, Missing authentication, Security misconfiguration"
+      },
+      {
+        "name": "PwnAssistant - Controlling /home's Via A Home Assistant RCE",
+        "url": "https://www.elttam.com/blog/pwnassistant/",
+        "desc": "Authentication bypass, RCE, IoT"
+      },
+      {
+        "name": "Redash SAML Authentication Bypass",
+        "url": "https://blog.calif.io/p/redash-saml-authentication-bypass",
+        "desc": "SAML, Authentication bypass"
+      },
+      {
+        "name": "How careless default credentials impact to massive account takeover",
+        "url": "https://medium.com/@mmaulanaabdullah/how-careless-default-credentials-impact-to-massive-account-takeover-be6bfc85119a",
+        "desc": "Authentication bypass, Account takeover, Weak credentials"
+      },
+      {
+        "name": "Vulnerability Spotlight: CVE-2023-0264",
+        "url": "https://mogwailabs.de/en/blog/2023/04/vulnerability-spotlight-cve-2023-0264/",
+        "desc": "OIDC, OAuth, Broken authentication, Privilege escalation"
+      },
+      {
+        "name": "TOPdesk vulnerable to XML Signature Wrapping Attacks",
+        "url": "https://char49.com/articles/topdesk-vulnerable-to-xml-signature-wrapping-attacks",
+        "desc": "XML Signature Wrapping, SAML, SSO"
+      },
+      {
+        "name": "SecurePwn Part 1: Bypassing SecurePoint UTM’s Authentication (CVE-2023-22620)",
+        "url": "https://www.rcesecurity.com/2023/04/securepwn-part-1-bypassing-securepoint-utms-authentication-cve-2023-22620/",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Insecure Toyota CRM exposed Mexican customer information",
+        "url": "https://eaton-works.com/2023/03/06/toyota-c360-hack/",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Authentication Bypass Vulnerability in Mura CMS and Masa CMS (CVE-2022-47003 and CVE-2022-47002)",
+        "url": "https://hoyahaxa.blogspot.com/2023/03/authentication-bypass-mura-masa.html",
+        "desc": "Authentication bypass, ColdFusion"
+      },
+      {
+        "name": "Unauthorized Access To Admin Panel via Swagger",
+        "url": "https://m7arm4n.medium.com/unauthorized-access-to-admin-panel-via-swagger-c242e8341045",
+        "desc": "Missing authentication, Broken Access Control"
+      },
+      {
+        "name": "Exploit Airlines that use T-Mobile for Free WiFi",
+        "url": "https://cylect.io/blog/cybr-2/exploit-airlines-to-get-free-wifi-airline-vulnerability-8",
+        "desc": "Wifi, Payment bypass, MAC address spoofing, Missing authentication"
+      },
+      {
+        "name": "Hacking our way into internal DBs with hardcoded authentication keys",
+        "url": "https://ophionsecurity.com/blog/hacking-our-way-into-an-internal-db",
+        "desc": "JWT, SSO, Authentication bypass, Security misconfiguration"
+      },
+      {
+        "name": "Hacking into Toyota’s global supplier management network",
+        "url": "https://eaton-works.com/2023/02/06/toyota-gspims-hack/",
+        "desc": "Authentication bypass, Backdoor"
+      },
+      {
+        "name": "Authentication Bypass in Izanami Docker image 1.10.22 CVE-2023-22495",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-02/Synacktiv-Advisory-Izanami-CVE-2023-22495.pdf",
+        "desc": "Authentication bypass, JWT, Container security"
+      },
+      {
+        "name": "CentreStack Disclosure",
+        "url": "https://www.whiteoaksecurity.com/blog/centrestack-disclosure/",
+        "desc": "Authentication bypass, Password reset, Unrestricted file upload, RCE"
+      },
+      {
+        "name": "CVE-2022-47966 SAML ShowStopper",
+        "url": "https://blog.viettelcybersecurity.com/saml-show-stopper/",
+        "desc": "SAML, XSLT injection"
+      },
+      {
+        "name": "YAFPC — Unauthenticated Remote Code Execution",
+        "url": "https://blog.paradoxis.nl/yafpc-unauthenticated-remote-code-execution-755bf9e4d7c1",
+        "desc": "Authentication bypass, Hardcoded credentials, RCE"
+      },
+      {
+        "name": "CVE-2022-25026 & CVE-2022-25027: Vulnerabilities in Rocket TRUfusion Enterprise",
+        "url": "https://labs.nettitude.com/blog/cve-2022-25026-cve-2022-25027-vulnerabilities-in-rocket-trufusion-enterprise/",
+        "desc": "Authentication bypass, SSRF"
+      },
+      {
+        "name": "0 click Facebook Account Takeover and Two-Factor Authentication Bypass",
+        "url": "https://medium.com/@yaala/account-takeover-and-two-factor-authentication-bypass-de56ed41d7f9",
+        "desc": "Authentication bypass, GraphQL, Account takeover, Android, 2FA / MFA bypass"
+      },
+      {
+        "name": "2FA Enabled Accounts Can Bypass Authentication & Access Account After Deactivation",
+        "url": "https://medium.com/@sharp488/2fa-enabled-accounts-can-bypass-authentication-access-account-after-deactivation-8276a586be82",
+        "desc": "Authentication bypass, Account takeover"
+      },
+      {
+        "name": "Access Any Owner Account without Authentication (Auth bypass + 2FA bypass)",
+        "url": "https://medium.com/@sharp488/access-any-owner-account-without-authentication-auth-bypass-2fa-bypass-94d0d3ef0d9c",
+        "desc": "Authentication bypass, 2FA / MFA bypass, Account takeover"
+      },
+      {
+        "name": "Legally hacking a Government Satellite?",
+        "url": "https://letshack.xyz/offensive/web-application/legally-hacking-a-government-satellite",
+        "desc": "Missing authentication, OS command injection, RCE"
+      },
+      {
+        "name": "Missing Authentication in ZKTeco ZEM/ZMM Web Interface",
+        "url": "https://www.redteam-pentesting.de/en/advisories/rt-sa-2021-003/-missing-authentication-in-zkteco-zem-zmm-web-interface",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "FortiOS, FortiProxy, and FortiSwitchManager Authentication Bypass Technical Deep Dive (CVE-2022-40684)",
+        "url": "https://www.horizon3.ai/fortios-fortiproxy-and-fortiswitchmanager-authentication-bypass-technical-deep-dive-cve-2022-40684",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Compromising a Backup System by iSCSI Interface During a Routine Penetration Test",
+        "url": "https://www.directdefense.com/compromising-a-backup-system-by-iscsi-interface-during-a-routine-penetration-test/",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "How I Found A P1 Bug",
+        "url": "https://medium.com/@amithc38/how-i-found-a-p1-bug-a9873819a2d0",
+        "desc": "Authentication bypass, Information disclosure"
+      },
+      {
+        "name": "Exploits Explained: 5 Unusual Authentication Bypass Techniques",
+        "url": "https://www.synack.com/blog/exploits-explained-5-unusual-authentication-bypass-techniques/",
+        "desc": "Authentication bypass, JWT, CMS, SSO"
+      },
+      {
+        "name": "My First Valid Bug “Bypass the Admin Panel”",
+        "url": "https://medium.com/@digant_15/my-first-valid-bug-bypass-the-admin-panel-e859e72a1b7d",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "My findings on Hack U.S Program",
+        "url": "https://falcon319.medium.com/my-findings-on-hack-u-s-program-43b692a5c057",
+        "desc": "Missing authentication, .git folder disclosure, Information disclosure"
+      },
+      {
+        "name": "ASP.NET Boilerplate Multiple Vulnerabilities",
+        "url": "https://pulsesecurity.co.nz/advisories/aspnetboilerplate-jwt",
+        "desc": "Broken authentication, Hardcoded credentials, JWT, Padding oracle attack, Cryptographic issues"
+      },
+      {
+        "name": "How a Port scan got me Nokia Hall of Fame",
+        "url": "https://medium.com/@mullangisashank/how-a-port-scan-got-me-nokia-hall-of-fame-6f9b65e920e3",
+        "desc": "Missing authentication, Information disclosure"
+      },
+      {
+        "name": "Hacking Zyxel IP cameras to gain a root shell",
+        "url": "http://www.hydrogen18.com/blog/hacking-zyxel-ip-cameras-pt-1.html",
+        "desc": "Missing authentication, DoS, Information disclosure, Local Privilege Escalation"
+      },
+      {
+        "name": "How I got into the United Nations’ Hall of Fame",
+        "url": "https://blog.bugzero.io/how-i-get-into-united-nations-hall-of-fame-6975e3d3cc45",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "Story of 5000$ bounty for Grafana Panel Access in Apple",
+        "url": "https://medium.com/@lovely.goyal1998/story-of-5000-bounty-for-grafana-panel-access-in-apple-89c93ab4486f",
+        "desc": "Missing authentication, Information disclosure"
+      },
+      {
+        "name": "IAM Whoever I Say IAM :: Infiltrating VMWare Workspace ONE Access Using a 0-Click Exploit",
+        "url": "https://srcincite.io/blog/2022/08/11/i-am-whoever-i-say-i-am-infiltrating-vmware-workspace-one-access-using-a-0-click-exploit.html",
+        "desc": "Authentication bypass, Information disclosure, CSRF, RCE, Local Privilege Escalation"
+      },
+      {
+        "name": "Hekate exploits",
+        "url": "https://github.com/sourceincite/hekate/",
+        "desc": "Authentication bypass, Information disclosure, CSRF, RCE, Local Privilege Escalation"
+      },
+      {
+        "name": "Slides",
+        "url": "https://srcincite.io/assets/iam-who-i-say-iam.pdf",
+        "desc": "Authentication bypass, Information disclosure, CSRF, RCE, Local Privilege Escalation"
+      },
+      {
+        "name": "Dancing on the architecture of VMware Workspace ONE Access (ENG)",
+        "url": "https://petrusviet.medium.com/dancing-on-the-architecture-of-vmware-workspace-one-access-eng-ad592ae1b6dd",
+        "desc": "Authentication bypass, SQL injection, RCE"
+      },
+      {
+        "name": "From Shodan to RCE: That one time I hacked a Fortune 500 company.",
+        "url": "https://systemweakness.com/rooting-jenkins-remote-code-execution-on-a-live-bug-bounty-target-fc2c12d89a2e",
+        "desc": "Missing authentication, Arbitrary file read, RCE, Exposed Jenkins instance"
+      },
+      {
+        "name": "With Management Comes Risk: Finding Flaws in FileWave MDM",
+        "url": "https://claroty.com/team82/blog/with-management-comes-risk-finding-flaws-in-filewave-mdm",
+        "desc": "Authentication bypass, Hardcoded credentials, Information disclosure"
+      },
+      {
+        "name": "SecStory: How I Found Multiple P1 Vulnerabilities without Recon",
+        "url": "https://medium.com/@rival.rvdt/secstory-how-i-found-multiple-p1-vulnerabilities-without-recon-c9f3a19cad45",
+        "desc": "Broken authentication"
+      },
+      {
+        "name": "Good things takes time | Story of my first “valid” critical bug!",
+        "url": "https://infosecwriteups.com/story-of-my-first-valid-critical-bug-22029115f8d7",
+        "desc": "Missing authentication, Exposed administrative interface"
+      },
+      {
+        "name": "Exploiting Authentication in AWS IAM Authenticator for Kubernetes",
+        "url": "https://blog.lightspin.io/exploiting-eks-authentication-vulnerability-in-aws-iam-authenticator",
+        "desc": "Broken authentication, Privilege escalation"
+      },
+      {
+        "name": "Account Takeover via Response Manipulation",
+        "url": "https://medium.com/@bughunt789/account-takeover-via-response-manipulation-96be568feb7e",
+        "desc": "Authentication bypass, Account takeover, 2FA / MFA bypass, HTTP response manipulation"
+      },
+      {
+        "name": "Lock Screen Bypass Exploit of Android Devices (CVE-2022–20006)",
+        "url": "https://medium.com/maverislabs/lock-screen-bypass-exploit-of-android-devices-cve-2022-20006-604958fcee3a",
+        "desc": "Authentication bypass, Lock screen bypass"
+      },
+      {
+        "name": "My first CVE-2022–31289",
+        "url": "https://web.archive.org/web/20220611144030/https://medium.com/@pmmali/my-first-cve-2022-31289-4081c57e90fb",
+        "desc": "Authentication bypass, 403 bypass, HTTP response manipulation"
+      },
+      {
+        "name": "CVE-2022-0540 - Authentication bypass in Seraph",
+        "url": "https://blog.viettelcybersecurity.com/cve-2022-0540-authentication-bypass-in-seraph/",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Authentication bypass using root array",
+        "url": "https://infosecwriteups.com/authentication-bypass-using-root-array-4a179242b9f7",
+        "desc": "Authentication bypass, Information disclosure"
+      },
+      {
+        "name": "Bug Bounty catches part -1",
+        "url": "https://web.archive.org/web/20200928015008/https://pwnsec.ninja/2020/03/04/bug-bounty-catches-part-1/",
+        "desc": "Authentication bypass, Information disclosure, Broken Access Control"
+      },
+      {
+        "name": "SSD Advisory – NETGEAR DGND3700v2 PreAuth Root Access",
+        "url": "https://ssd-disclosure.com/ssd-advisory-netgear-dgnd3700v2-preauth-root-access/",
+        "desc": "Authentication bypass, OS command injection, RCE"
+      },
+      {
+        "name": "WhatsApp Bug Bounty: Bypassing biometric authentication using voip",
+        "url": "https://infosecwriteups.com/whatsapp-bug-bounty-bypassing-biometric-authentication-using-voip-87548ef7a0ba",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Catching bugs in VMware: Carbon Black Cloud Workload Appliance and vRealize Operations Manager",
+        "url": "https://swarm.ptsecurity.com/catching-bugs-in-vmware-carbon-black-cloud-workload-appliance-and-vrealize-operations-manager/",
+        "desc": "Authentication bypass, RCE, SSRF, Path traversal"
+      },
+      {
+        "name": "Auth Bypass in com.google.android.googlequicksearchbox",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0013",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Microsoft accidentally exposed their private Xbox game developer forums",
+        "url": "https://eaton-works.com/2022/01/31/microsoft-accidentally-exposed-their-private-xbox-game-developer-forums/",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "Auth Bypass in ADOdb CVE-2021-3850",
+        "url": "https://blog.sorcery.ie/posts/adodb_auth_bypass/",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "ZohOwned :: A Critical Authentication Bypass on Zoho ManageEngine Desktop Central",
+        "url": "https://srcincite.io/blog/2022/01/20/zohowned-a-critical-authentication-bypass-on-zoho-manageengine-desktop-central.html",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "The Story Of How I Bypass SSO Login",
+        "url": "https://systemweakness.com/the-story-of-how-i-bypass-sso-login-6b93370196cf",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Massive Users Account Takeovers(Chaining Vulnerabilities to IDOR)😲",
+        "url": "https://infosecwriteups.com/massive-users-account-takeovers-chaining-vulnerabilities-to-idor-ea4e1b6407d2",
+        "desc": "Authentication bypass, IDOR, Lack of rate limiting"
+      },
+      {
+        "name": "How I found (P2) Broken Authentication with Zero Skill of Hacking",
+        "url": "https://medium.com/@yoshimlutfi/how-i-found-p2-broken-authentication-with-zero-skill-of-hacking-c40b5643fe4a",
+        "desc": "Authentication bypass, Account takeover"
+      },
+      {
+        "name": "Blackbox Cookie Testing — How I Cracked The Admin’s Cookie",
+        "url": "https://web.archive.org/web/20220128200941/https://saeeds.medium.com/blackbox-cookie-testing-how-i-cracked-the-admins-cookie-c817dd4281c8",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Another Admin panel",
+        "url": "https://rizwansiddiqu1.medium.com/another-admin-panel-e0489dc76678",
+        "desc": "HTTP response manipulation, Authentication bypass"
+      },
+      {
+        "name": "Unauthenticated Access To Cloud Portal — A 🚪 Without 🗝️",
+        "url": "https://medium.com/techiepedia/unauthenticated-access-to-cloud-portal-a-without-%EF%B8%8F-9f29c387b937",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Agent 007: Pre-Auth Takeover of Build Pipelines in GoCD",
+        "url": "https://blog.sonarsource.com/gocd-pre-auth-pipeline-takeover",
+        "desc": "Broken authentication, Broken authentication"
+      },
+      {
+        "name": "Auth Bypass in Google Assistant",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0011",
+        "desc": "Insecure deeplink"
+      },
+      {
+        "name": "CVE-2021-43136 – FormaLMS – The evil default value that leads to Authentication Bypass",
+        "url": "https://blog.hacktivesecurity.com/index.php/2021/10/05/cve-2021-43136-formalms-the-evil-default-value-that-leads-to-authentication-bypass/",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Bypass of biometrics & password security functionality for Android",
+        "url": "https://medium.com/@dheerajkmadhukar/bypass-of-biometrics-password-security-functionality-for-android-8e0174ac7cac",
+        "desc": "Authentication bypass, Android"
+      },
+      {
+        "name": "Super Admin panel without Credentials 😎",
+        "url": "https://rizwansiddiqu1.medium.com/super-admin-panel-without-credentials-c2022a23bb35",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "SSD Advisory – NETGEAR D7000 Authentication Bypass",
+        "url": "https://ssd-disclosure.com/ssd-advisory-netgear-d7000-authentication-bypass/",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "ZDI-21-1053: Bypassing Windows Lock Screen",
+        "url": "https://halove23.blogspot.com/2021/09/zdi-21-1053-bypassing-windows-lock.html",
+        "desc": "Authentication bypass, Lock screen bypass"
+      },
+      {
+        "name": "Proxytoken: An Authentication Bypass In Microsoft Exchange Server",
+        "url": "https://www.zerodayinitiative.com/blog/2021/8/30/proxytoken-an-authentication-bypass-in-microsoft-exchange-server",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Unauthenticated Access To MongoDB Database of Oracle Corporation",
+        "url": "https://pratikkhalane91.medium.com/unauthenticated-access-to-mongodb-database-of-oracle-corporation-d825c271267a",
+        "desc": "Missing authentication, Exposed administrative interface"
+      },
+      {
+        "name": "Authentication Bypass | Easy P1 in 10 minutes",
+        "url": "https://infosecwriteups.com/authentication-bypass-easy-p1-in-10-minutes-54d5a2093e54",
+        "desc": "Authentication bypass, Forced browsing"
+      },
+      {
+        "name": "Shopify Multipass Misconfiguration",
+        "url": "https://batee5a.medium.com/shopify-multipass-misconfiguration-2bc85e92ad1d",
+        "desc": "Broken authentication, Logic flaw"
+      },
+      {
+        "name": "Unauthorized access to Django Admin Dashboard by endpoint leaked on GitHub",
+        "url": "https://notifybugme.medium.com/unauthorized-access-to-django-admin-dashboard-by-endpoint-leaked-on-github-5336969ddbbc",
+        "desc": "Missing authentication, Forced browsing"
+      },
+      {
+        "name": "Auth Bypass in Google Workspace Real Time Collaboration",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0002",
+        "desc": "Authentication bypass, Information disclosure"
+      },
+      {
+        "name": "Advisory: Cisco RV34X Series – Authentication Bypass and Remote Command Execution",
+        "url": "https://onekey.com/blog/advisory-cisco-rv34x-authentication-bypass-remote-command-execution/",
+        "desc": "Authentication bypass, OS command injection, RCE"
+      },
+      {
+        "name": "Auth Issues",
+        "url": "https://sites.google.com/securifyinc.com/vrp-writeups/hire-with-google/auth-issues",
+        "desc": "Broken authentication, Logic flaw"
+      },
+      {
+        "name": "Weird and very easy authentication bypass found with Google dorking",
+        "url": "https://infosecwriteups.com/weird-and-very-easy-authentication-bypass-found-with-google-dorking-c13230a038ed",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Jira Auth Bypass bug in Google Acquisition (Apigee)",
+        "url": "https://jayateerthag.medium.com/jira-authenticated-dashboard-access-in-google-acquisition-apigee-ff20cfe11d99",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Account Takeover via Response Manipulation worth 1800$..",
+        "url": "https://ashutoshmishra00x0.medium.com/account-takeover-via-response-manipulation-worth-1800-ffb242cc55c9",
+        "desc": "Authentication bypass, OTP bypass, Account takeover"
+      },
+      {
+        "name": "Account Take Over by Response Manipulation",
+        "url": "https://thevillagehacker.medium.com/account-take-over-by-response-manipulation-e1293ee51e9a",
+        "desc": "Authentication bypass, Account takeover"
+      },
+      {
+        "name": "Microsoft Remote Desktop Web Access Authentication Timing Attack",
+        "url": "https://raxis.com/blog/rd-web-access-vulnerability",
+        "desc": "Timing attack, Broken authentication"
+      },
+      {
+        "name": "An Account Takeover Vulnerability Due to Response Manipulation.",
+        "url": "https://avanishpathak46.medium.com/an-account-takeover-vulnerability-due-to-response-manipulation-e23fe629bd1",
+        "desc": "Authentication bypass, Account takeover"
+      },
+      {
+        "name": "Strange Admin Panel Bypass Story | | Bug Bounty",
+        "url": "https://geekboyranjeet.medium.com/strange-admin-panel-bypass-story-bug-bounty-5e618099baaf",
+        "desc": "Authentication bypass, Account takeover"
+      },
+      {
+        "name": "How I hacked Facebook: Part One",
+        "url": "https://infosecwriteups.com/how-i-hacked-facebook-part-one-282bbb125a5d",
+        "desc": "Missing authentication, Authentication bypass, Account takeover"
+      },
+      {
+        "name": "CVE-2020-13294",
+        "url": "https://security.lauritz-holtmann.de/advisories/cve-2020-13294/",
+        "desc": "Broken authentication, OIDC, OAuth"
+      },
+      {
+        "name": "300$ P3 Easy Bug in 30 Seconds",
+        "url": "https://medium.com/@seaman00o/300-p3-easy-bug-in-30-seconds-de65ea3d8f50",
+        "desc": "Missing authentication, Broken Access Control"
+      },
+      {
+        "name": "Journey Of My First Bug Bounty (Nov 2018)",
+        "url": "https://medium.com/@harshtya9i/journey-of-my-first-bug-bounty-nov-2018-af471c21efc0",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Story of a weird vulnerability I found on Facebook",
+        "url": "https://medium.com/@amineaboud/story-of-a-weird-vulnerability-i-found-on-facebook-fc0875eb5125",
+        "desc": "Authentication bypass, Information disclosure"
+      },
+      {
+        "name": "How I earned $500 from Google - Flaw in Authentication",
+        "url": "https://medium.com/bugbountywriteup/how-i-earned-500-from-google-flaw-in-authentication-a40018c05616",
+        "desc": "Broken authentication"
+      },
+      {
+        "name": "Auth bypass: Leaking Google Cloud service accounts and projects",
+        "url": "https://www.ezequiel.tech/2020/08/leaking-google-cloud-projects.html",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "A perfect duplicate or how to send an email with a spoofed invoice’s content",
+        "url": "https://medium.com/@mateusz.olejarka/a-perfect-duplicate-or-how-to-send-an-email-with-a-spoofed-invoices-content-66cf369bbaa3",
+        "desc": "Email spoofing, Open mail relay, Missing authentication"
+      },
+      {
+        "name": "InfluxDB Access at redact.8x8.com",
+        "url": "https://web.archive.org/web/20200816192659/https://medium.com/@godofdarkness.msf/influxdb-access-at-redact-8x8-com-1b54976b137",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "Bypassing 403",
+        "url": "https://observationsinsecurity.com/2020/08/09/bypassing-403-to-get-access-to-an-admin-console-endpoints/",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Authentication Token Leads To IDOR",
+        "url": "https://tox7cv3nom.github.io/2020/07/28/authentication-token-bypass-leads-too-idor.html",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Android pin bypass with rate limiting",
+        "url": "https://medium.com/@balook/android-pin-bypass-with-rate-limiting-a3f5dd811715",
+        "desc": "Lack of rate limiting, Authentication bypass"
+      },
+      {
+        "name": "How i was able to chain bugs and gain access to internal okta instance",
+        "url": "https://medium.com/@eldeebxboy/how-i-was-able-to-chain-bugs-and-gain-access-to-internal-okta-instance-f2da9ab71367",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "Multiple Information exposed due to misconfigured Service-now ITSM instances",
+        "url": "https://medium.com/@th3g3nt3l/multiple-information-exposed-due-to-misconfigured-service-now-itsm-instances-de7a303ebd56",
+        "desc": "Missing authentication, Information disclosure"
+      },
+      {
+        "name": "A Long Overdue Write-up: How I got into the Oppo Hall of Fame",
+        "url": "https://shibinbshaji.space/bug-bounty/oppo-bugbounty-writeup/",
+        "desc": "Login screen bypass, Authentication bypass"
+      },
+      {
+        "name": "Teradici and CVE-2020-10965: An issue of routing.",
+        "url": "https://healdb.tech/blog/teradici.html",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "Another Zoho ManageEngine Story",
+        "url": "https://medium.com/@frycos/another-zoho-manageengine-story-7b472f1515f5",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "OK Google: bypass the authentication!",
+        "url": "https://techblog.mediaservice.net/2020/01/ok-google-bypass-the-authentication/",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Bypass Mobile PIN Verification",
+        "url": "https://medium.com/sourav-sahana/bypass-mobile-pin-verification-d2c571afa3aa",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Facebook New Account Verification Bypass",
+        "url": "https://medium.com/@santoshbrl5/facebook-new-account-verification-bypass-c589017f2faf",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Broken session management leads to bypass 2FA and Permanent access to Facebook user’s",
+        "url": "https://medium.com/@0xBarakat/broken-session-permanent-access-to-facebook-users-cfed68684113",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "This is How I was able to hunt a rare bug in a private program",
+        "url": "https://medium.com/@abidafahd/how-i-was-able-to-hunt-a-rare-bug-in-a-private-program-caec0ebaef7f",
+        "desc": "Missing authentication, Privilege escalation"
+      },
+      {
+        "name": "[ BUG BOUNTY ] Flaw in Authentication ( Hall of Fame Google )",
+        "url": "https://medium.com/@danangtriatmaja/bug-bounty-flaw-in-authentication-get-hall-of-fame-google-6196726ee5b9",
+        "desc": "Broken authentication"
+      },
+      {
+        "name": "How i Hacked BASF Company !!",
+        "url": "https://medium.com/@r99tiq/how-i-hacked-basf-company-3b75ef39c74f",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "REST framework Admin Panel bypass and how I recon for this vulnerability",
+        "url": "https://medium.com/@hackerb0y/rest-framework-admin-panel-bypass-and-how-i-recon-for-this-vulnerability-a0ee41b01102",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Password Bypass and Something Else…",
+        "url": "https://medium.com/@Vibhurushi_Chotaliya/password-bypass-and-something-else-cded0847c9df",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Security assessment on the staging domains",
+        "url": "https://tutorgeeks.blogspot.com/2019/05/security-assessment-on-staging-domains.html",
+        "desc": "Missing authentication"
+      },
+      {
+        "name": "Client side validation strikes again: PIN code bypass !",
+        "url": "http://blog.randorisec.fr/client-side-validation/",
+        "desc": "Client-side enforcement of server-side security, Authentication bypass, Broken authorization"
+      },
+      {
+        "name": "Asus’S Admin Panel Auth Bypass",
+        "url": "https://medium.com/@mustafakhan_89646/asuss-admin-panel-auth-bypass-af5062584ddf",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Broken Authentication — Bug Bounty",
+        "url": "https://web.archive.org/web/20191221105442/https://medium.com/bugbountywriteup/broken-authentication-bug-bounty-5c941a4a5f48",
+        "desc": "Session management issue"
+      },
+      {
+        "name": "[Bug bounty | mail.ru] Access to the admin panel of the partner site and data disclosure of 2 million users",
+        "url": "https://medium.com/bugbountywriteup/bug-bounty-mail-ru-234fa6f5a5a",
+        "desc": "Authentication bypass, Blind XSS"
+      },
+      {
+        "name": "Access to staging environment via User-Agent string",
+        "url": "https://medium.com/@yassergersy/access-to-staging-environment-via-user-agent-string-23470546577f",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Bypassing Authentication Using Javascript Debugger.",
+        "url": "https://mohitdabas.wordpress.com/2018/09/18/bypassing-authentication-using-javascript-debugger/",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Facebook $750 Reward for a Simple Bug",
+        "url": "https://bugbounty.blog/2018/09/18/facebook-750-reward-for-a-simple-bug/",
+        "desc": "Authentication bypass, Logic flaw"
+      },
+      {
+        "name": "Adminer Script Results to Pwning Server?, Private Bug Bounty Program",
+        "url": "https://medium.com/bugbountywriteup/adminer-script-results-to-pwning-server-private-bug-bounty-program-fe6d8a43fe6f",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Oracle WebLogic - Multiple SAML Vulnerabilities (CVE-2018-2998/CVE-2018-2933)",
+        "url": "https://pulsesecurity.co.nz/advisories/WebLogic-SAML-Vulnerabilities",
+        "desc": "SAML, Authentication bypass"
+      },
+      {
+        "name": "Source Code Analysis in YSurvey — Luminate bug",
+        "url": "https://medium.com/@rojanrijal/source-code-analysis-in-ysurvey-luminate-bug-c86dc29b70c4",
+        "desc": "Authentication bypass, Broken authorization, SQL injection"
+      },
+      {
+        "name": "Duo Finds SAML Vulnerabilities Affecting Multiple Implementations",
+        "url": "https://duo.com/blog/duo-finds-saml-vulnerabilities-affecting-multiple-implementations",
+        "desc": "SAML, SSO"
+      },
+      {
+        "name": "Bypassing Google’s authentication to access their Internal Admin panels",
+        "url": "https://medium.com/bugbountywriteup/bypassing-googles-fix-to-access-their-internal-admin-panels-12acd3d821e3",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "#BugBounty — \"I don't need your current password to login into your account\" - How could I completely takeover any user's account in an online classified ads company.",
+        "url": "https://medium.com/bugbountywriteup/bugbounty-i-dont-need-your-current-password-to-login-into-your-account-how-could-i-e51a945b083d",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "\"F**k you Thomas\" - ToyTalk bug bounty writeup",
+        "url": "https://research.digitalinterruption.com/2018/01/04/toytalk-bug-bounty-writeup/",
+        "desc": "Authentication bypass, HTML injection"
+      },
+      {
+        "name": "How I was able to takeover Facebook account",
+        "url": "https://blog.securitybreached.org/2017/12/10/how-i-was-able-to-takeover-facebook-account-bug-bounty-poc/",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "JWT Refresh Token Manipulation",
+        "url": "https://emtunc.org/blog/11/2017/jwt-refresh-token-manipulation/",
+        "desc": "JWT, Authentication bypass, Account takeover"
+      },
+      {
+        "name": "Uber Bug Bounty: Gaining Access To An Internal Chat System",
+        "url": "https://mishresec.wordpress.com/2017/10/13/uber-bug-bounty-gaining-access-to-an-internal-chat-system/",
+        "desc": "SAML, Authentication bypass"
+      },
+      {
+        "name": "Yahoo Bug Bounty: Chaining 3 Minor Issues To Takeover Flickr Accounts",
+        "url": "https://mishresec.wordpress.com/2017/10/13/yahoo-bug-bounty-chaining-3-minor-issues-to-takeover-flickr-accounts/",
+        "desc": "Authentication bypass, Account takeover"
+      },
+      {
+        "name": "Password Not Provided - Compromising Any Flurry User's Account [Yahoo Bug Bounty]",
+        "url": "https://lightningsecurity.io/blog/password-not-provided/",
+        "desc": "Broken authentication, Account takeover"
+      },
+      {
+        "name": "Accidentally typo to bypass administration access",
+        "url": "http://c0rni3sm.blogspot.com/2017/08/accidentally-typo-to-bypass.html",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "From JS to another JS files lead to authentication bypass",
+        "url": "http://c0rni3sm.blogspot.com/2017/06/from-js-to-another-js-files-lead-to.html",
+        "desc": "Authentication bypass"
+      },
+      {
+        "name": "Nokia Asha Series Lock Screen Bypass",
+        "url": "https://www.rafaybaloch.com/2017/06/nokia-asha-series-lock-screen-bypass.html",
+        "desc": "Authentication bypass, Lock screen bypass"
+      },
+      {
+        "name": "Vine Re-auth Bypass [Twitter Bug Bounty]",
+        "url": "https://ahussam.me/Vine-Reauth-Bypass",
+        "desc": "Broken authentication"
+      },
+      {
+        "name": "A Hilarious ESET Broken Authentication Vulnerability (one click free purchase)",
+        "url": "https://www.seekurity.com/blog/write-ups/eset-broken-authentication-vulnerability/",
+        "desc": "Broken authentication, SQL injection"
+      },
+      {
+        "name": "Bypassing Google Authentication on Periscope's Administration Panel",
+        "url": "https://whitton.io/articles/bypassing-google-authentication-on-periscopes-admin-panel/",
+        "desc": "Authentication bypass"
+      },
+      {
         "name": "Touch ID authentication Bypass on evernote and dropbox iOS apps",
         "url": "https://medium.com/@pig.wig45/touch-id-authentication-bypass-on-evernote-and-dropbox-ios-apps-7985219767b2",
         "desc": "Security or Authentication Bypass"
