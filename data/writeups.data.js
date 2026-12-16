@@ -3600,6 +3600,3476 @@ window.__cyberData = [
     "theme": "cat-xss",
     "links": [
       {
+        "name": "Self-XSS to ATO via Site Features",
+        "url": "https://script.hashnode.dev/self-xss-to-ato-via-site-features",
+        "desc": "Self-XSS, Account takeover"
+      },
+      {
+        "name": "How 100% Manual Hacking (Without Even Kali And Burp) Led To 2 Medium Vulnerabilities On YesWeHack",
+        "url": "https://medium.com/@manan_sanghvi/how-100-manual-hacking-without-even-kali-and-burp-led-to-2-medium-vulnerabilities-on-yeswehack-bbda00fcd84e",
+        "desc": "XSS"
+      },
+      {
+        "name": "Basic HTTP Authentication Risk: Uncovering pyspider Vulnerabilities",
+        "url": "https://www.sonarsource.com/blog/basic-http-authentication-risk-uncovering-pyspider-vulnerabilities/",
+        "desc": "Reflected XSS, CSRF"
+      },
+      {
+        "name": "Bypassing CSP via URL Parser Confusions : XSS on Netlify’s Image CDN",
+        "url": "https://sudhanshur705.medium.com/bypassing-csp-via-url-parser-confusions-xss-on-netlifys-image-cdn-755a27065fd9",
+        "desc": "XSS, CSP bypass"
+      },
+      {
+        "name": "A Story About How I Found XSS in ASUS",
+        "url": "https://infosecwriteups.com/a-story-about-how-i-found-xss-in-asus-cb233ce3bb9c",
+        "desc": "XSS"
+      },
+      {
+        "name": "Stored XSS in LibreOffice",
+        "url": "https://bunny0417.medium.com/stored-xss-in-libreoffice-ed4ad22e0f56",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Confusion Attacks: Exploiting Hidden Semantic Ambiguity in Apache HTTP Server!",
+        "url": "https://blog.orange.tw/2024/08/confusion-attacks-en.html",
+        "desc": "Confusion attack, RCE, XSS, Access control bypass, Authentication bypass, SSRF"
+      },
+      {
+        "name": "Persistent XSS on Microsoft Bing.com by poisoning Bingbot indexing",
+        "url": "https://infosecwriteups.com/persistent-xss-vulnerability-on-microsoft-bings-video-indexing-system-a46db992ac7b",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Government Emails at Risk: Critical Cross-Site Scripting Vulnerability in Roundcube Webmail",
+        "url": "https://www.sonarsource.com/blog/government-emails-at-risk-critical-cross-site-scripting-vulnerability-in-roundcube-webmail/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Auditing Atlassian Plugins, 53 0-Days Later",
+        "url": "https://cyllective.com/blog/posts/atlassian-audit-plugins",
+        "desc": "XSS"
+      },
+      {
+        "name": "Over 1 Million websites are at risk of sensitive information leakage - XSS is dead. Long live XSS",
+        "url": "https://salt.security/blog/over-1-million-websites-are-at-risk-of-sensitive-information-leakage---xss-is-dead-long-live-xss",
+        "desc": "XSS, OAuth"
+      },
+      {
+        "name": "How Almost Sacrificing a University Group Project led to a Microsoft Bug Bounty",
+        "url": "https://medium.com/@pyrus369/how-almost-sacrificing-a-university-group-project-led-to-a-microsoft-bug-bounty-9801e0f8f006",
+        "desc": "XSS, CSRF"
+      },
+      {
+        "name": "Type confusion attacks in ProseMirror editors",
+        "url": "https://blog.calif.io/p/type-confusion-attacks-in-prosemirror",
+        "desc": "Type confusion, Stored XSS, CSP bypass"
+      },
+      {
+        "name": "Encoding Differentials: Why Charset Matters",
+        "url": "https://www.sonarsource.com/blog/encoding-differentials-why-charset-matters/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Intigriti XSS Challenge July 2024 — Finding a new DOMPurify bug",
+        "url": "https://realansgar.dev/writeups/intigriti-xss-0724/",
+        "desc": "DOM Clobbering"
+      },
+      {
+        "name": "Lessons Learned From Exposing Unusual XSS Vulnerabilities",
+        "url": "https://www.imperva.com/blog/lessons-learned-from-exposing-unusual-xss-vulnerabilities/",
+        "desc": "DOM XSS, postMessage, Chatbot"
+      },
+      {
+        "name": "Universal Code Execution by Chaining Messages in Browser Extensions",
+        "url": "https://spaceraccoon.dev/universal-code-execution-browser-extensions/",
+        "desc": "Universal XSS, SOP bypass, postMessage, RCE, Browser extension hacking"
+      },
+      {
+        "name": "The Dark Side of Contact Forms: How I Identified 7 CVEs in WordPress Plugins",
+        "url": "https://blog.paniago.io/the-dark-side-of-contact-forms-how-i-identified-7-cves-in-wordpress-plugins-30f6111dfebf",
+        "desc": "Blind XSS, Stored XSS, HTML injection"
+      },
+      {
+        "name": "How I found DOM XSS via postMessage on Bing.com - Microsoft Bug Bounty",
+        "url": "https://namcoder.com/blog/how-i-found-dom-xss-on-bingcom-microsoft-bug-bounty-write-up/",
+        "desc": "DOM XSS, postMessage"
+      },
+      {
+        "name": "How I Found a Vulnerability in Paytm and Received a Bounty",
+        "url": "https://mufazmi.medium.com/how-i-found-a-vulnerability-in-paytm-and-received-a-bounty-d580ea14e9a8",
+        "desc": "XSS, HTML injection"
+      },
+      {
+        "name": "Sign-in with World ID: XSS and ATO via OIDC Form Post Response Mode",
+        "url": "https://security.lauritz-holtmann.de/advisories/tfh-form_post-xss-ato/",
+        "desc": "OIDC, XSS, Account takeover, CSP bypass, WAF bypass"
+      },
+      {
+        "name": "Cross-Site Scripting via Web Cache Poisoning and WAF bypass",
+        "url": "https://ltsirkov.medium.com/cross-site-scripting-via-web-cache-poisoning-and-waf-bypass-6cb3412d9e11",
+        "desc": "XSS, Web cache poisoning, WAF bypass"
+      },
+      {
+        "name": "ExpressionEngine, Version 7.3.15",
+        "url": "https://bishopfox.com/blog/expressionengine-v-7-3-15-vulnerability-2",
+        "desc": "XSS, Open redirect"
+      },
+      {
+        "name": "Exfiltrating Data from Sandboxed Documents",
+        "url": "https://www.monke.ie/p/exfiltrating-data-from-sandboxed-documents",
+        "desc": "postMessage, DOM XSS, CSP bypass"
+      },
+      {
+        "name": "Zoom Session Takeover - Cookie Tossing Payloads, OAuth Dirty Dancing, Browser Permissions Hijacking, and WAF abuse",
+        "url": "https://nokline.github.io/bugbounty/2024/06/07/Zoom-ATO.html",
+        "desc": "XSS, Cookie XSS, Cookie tossing, OAuth Dirty Dancing, Account takeover"
+      },
+      {
+        "name": "A commonly overlooked XSS vector",
+        "url": "https://creds.nl/2024-07-27-overlooked-xss-vector",
+        "desc": "XSS"
+      },
+      {
+        "name": "mXSS: The Vulnerability Hiding in Your Code",
+        "url": "https://www.sonarsource.com/blog/mxss-the-vulnerability-hiding-in-your-code/",
+        "desc": "Mutation XSS"
+      },
+      {
+        "name": "CVE-2024-4367 – Arbitrary JavaScript execution in PDF.js",
+        "url": "https://codeanlabs.com/blog/research/cve-2024-4367-arbitrary-js-execution-in-pdf-js/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Collabora Online Stored XSS (CVE-2024-29182)",
+        "url": "https://cyllective.com/blog/posts/cve-2024-29182-collabora",
+        "desc": "Stored XSS, Websockets"
+      },
+      {
+        "name": "POST to XSS: Leveraging Pseudo Protocols to Gain JavaScript Evaluation in SSO Flows",
+        "url": "https://security.lauritz-holtmann.de/post/sso-security-redirect-uri-iii/",
+        "desc": "XSS, SSO, SAML, OIDC, OAuth"
+      },
+      {
+        "name": "How I Found XSS In Another Govt. Site :: NCIIPC VDP !!",
+        "url": "https://medium.com/@p.ra.dee.p_0xx01/how-i-found-xss-in-another-govt-site-nciipc-vdp-84d78c0319c2",
+        "desc": "XSS, Components with known vulnerabilities"
+      },
+      {
+        "name": "Found Multiple Bugs :: XSS, MITM, Sec-MisConf :: In a GOVT Educational Site",
+        "url": "https://medium.com/@p.ra.dee.p_0xx01/found-multiple-bugs-xss-mitm-sec-misconf-in-an-educational-site-5a3804085da0",
+        "desc": "XSS, MiTM, Components with known vulnerabilities"
+      },
+      {
+        "name": "CVE-2023-26465 - Breaking Through XSS Filters in Pega Platform",
+        "url": "https://www.secforce.com/blog/cve-2023-26465-breaking-through-xss-filters-in-pega-platform/",
+        "desc": "Markdown XSS"
+      },
+      {
+        "name": "How Did I Easily Find Stored XSS at Apple And Earn $5000 ?",
+        "url": "https://medium.com/@xrypt0/how-did-i-easily-find-stored-xss-at-apple-and-earn-5000-3aadbae054b2",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "How we escalated a DOM XSS to a sophisticated 1-click Account Takeover for $8000 - Part 1",
+        "url": "https://thefrogsec.github.io/2024/04/06/How-we-escalated-a-DOM-XSS-to-a-sophisticated-1-click-Account-Takeover-for-8000-Part-1/",
+        "desc": "DOM XSS, Account takeover, OAuth"
+      },
+      {
+        "name": "Part 2",
+        "url": "https://thefrogsec.github.io/2024/04/06/How-we-escalated-a-DOM-XSS-to-a-sophisticated-1-click-Account-Takeover-for-8000-Part-2/",
+        "desc": "DOM XSS, Account takeover, OAuth"
+      },
+      {
+        "name": "Bypassing DOMPurify with good old XML",
+        "url": "https://flatt.tech/research/posts/bypassing-dompurify-with-good-old-xml/",
+        "desc": "WAF bypass, XSS"
+      },
+      {
+        "name": "DOM Purify - untrusted Node bypass",
+        "url": "https://blog.slonser.info/posts/dompurify-node-type-confusion/",
+        "desc": "WAF bypass, XSS"
+      },
+      {
+        "name": "The Art of Intrusion: File Upload Bypass & WAF XSS Evasion in AWS S3 Demystified",
+        "url": "https://laburity.com/file-upload-bypass-waf-xss/",
+        "desc": "XSS, File upload, WAF bypass"
+      },
+      {
+        "name": "Reply to calc: The Attack Chain to Compromise Mailspring",
+        "url": "https://www.sonarsource.com/blog/reply-to-calc-the-attack-chain-to-compromise-mailspring/",
+        "desc": "Mutation XSS, RCE, Electron, CSS exfiltration"
+      },
+      {
+        "name": "OpenNMS Vulnerabilities: Securing Code against Attackers’ Unexpected Ways",
+        "url": "https://www.sonarsource.com/blog/opennms-vulnerabilities-securing-code-against-attackers-unexpected-ways/",
+        "desc": "XSS, OS command injection, SNMP"
+      },
+      {
+        "name": "Go Go XSS Gadgets: Chaining a DOM Clobbering Exploit in the Wild",
+        "url": "https://buer.haus/2024/02/23/go-go-xss-gadgets-chaining-a-dom-clobbering-exploit-in-the-wild/",
+        "desc": "DOM Clobbering, XSS, postMessage, CSP bypass"
+      },
+      {
+        "name": "Continuing the Citrix Saga: CVE-2023-5914 & CVE-2023-6184",
+        "url": "https://www.assetnote.io/resources/research/continuing-the-citrix-saga-cve-2023-5914-cve-2023-6184",
+        "desc": "Reflected XSS, SSO, RCE, .NET Remoting, Insecure deserialization"
+      },
+      {
+        "name": "Joomla: PHP Bug Introduces Multiple XSS Vulnerabilities (CVE-2024-21726)",
+        "url": "https://www.sonarsource.com/blog/joomla-multiple-xss-vulnerabilities/",
+        "desc": "XSS, Regex"
+      },
+      {
+        "name": "Hacking Microsoft and Wix with Keyboard Shortcuts",
+        "url": "https://www.imperva.com/blog/hacking-microsoft-and-wix-with-keyboard-shortcuts/",
+        "desc": "Stored XSS, SSO, Account takeover"
+      },
+      {
+        "name": "Playing with DOMPurify custom elements handling",
+        "url": "https://mizu.re/post/playing-with-dompurify-ce-handling",
+        "desc": "Mutation XSS, Filter bypass"
+      },
+      {
+        "name": "CVE-2024-23724: Ghost CMS Stored XSS Leading to Owner Takeover",
+        "url": "https://rhinosecuritylabs.com/research/cve-2024-23724-ghost-cms-stored-xss/",
+        "desc": "Stored XSS, Account takeover"
+      },
+      {
+        "name": "CVE-2023-25365 / XSS via file upload bypass",
+        "url": "https://cupc4k3.medium.com/cve-2023-25365-xss-via-file-upload-bypass-ddf4d2a106a7",
+        "desc": "Stored XSS, Unrestricted file upload"
+      },
+      {
+        "name": "Pitfalls of Desanitization: Leaking Customer Data from osTicket",
+        "url": "https://www.sonarsource.com/blog/pitfalls-of-desanitization-leaking-customer-data-from-osticket/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Back to the (Clip)board with Microsoft Whiteboard and Excalidraw in Meta (CVE-2023-26140)",
+        "url": "https://spaceraccoon.dev/clipboard-microsoft-whiteboard-excalidraw-meta/",
+        "desc": "XSS"
+      },
+      {
+        "name": "This is arguably the dumbest bug I’ve ever found.",
+        "url": "https://medium.com/@deadoverflow/this-is-arguably-the-dumbest-bug-ive-ever-found-3e451951d727",
+        "desc": "Self-XSS"
+      },
+      {
+        "name": "From empty page to POST based JSON XSS",
+        "url": "https://blog.flawminers.com/index.php/2024/01/30/from-empty-page-to-post-based-json-xss/",
+        "desc": "JSON XSS"
+      },
+      {
+        "name": "Who are you? The Importance of Verifying Message Origins",
+        "url": "https://www.sonarsource.com/blog/who-are-you-the-importance-of-verifying-message-origins/",
+        "desc": "XSS, postMessage, Arbitrary file write, RCE"
+      },
+      {
+        "name": "Hunting for Prototype Pollution gadgets in jQuery (intigriti 0124 challenge)",
+        "url": "https://joaxcar.com/blog/2024/01/26/hunting-for-prototype-pollution-gadgets-in-jquery-intigriti-0124-challenge/",
+        "desc": "Prototype pollution, XSS"
+      },
+      {
+        "name": "CVE-2023-5480: Chrome new XSS Vector",
+        "url": "https://blog.slonser.info/posts/cve-2023-5480/",
+        "desc": "XSS, Logic flaw, Browser hacking"
+      },
+      {
+        "name": "Rook to XSS: How I hacked chess.com with a rookie exploit",
+        "url": "https://skii.dev/rook-to-xss/",
+        "desc": "XSS, OSRF"
+      },
+      {
+        "name": "Leaked SQL Error Leading To XSS And Another BSQLi",
+        "url": "https://medium.com/@zatikyan.sevada/leaked-sql-error-leading-to-xss-and-another-bsqli-cdadde032687",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "How I found RXSS in Facebook, Twitter and Google training academy",
+        "url": "https://blog.flawminers.com/index.php/2024/01/17/how-i-found-rxss-in-facebook-twitter-and-google-training-academy-2620/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "XSS to OAuth access token leak in office online which can be used to account takeover",
+        "url": "https://gist.github.com/RenwaX23/0311842bb790ce98fe0cd8f41141fdf0",
+        "desc": "XSS, CSP bypass, postMessage"
+      },
+      {
+        "name": "CVE-2022-40361 Writeup",
+        "url": "https://hazemhussien99.wordpress.com/2024/01/12/cve-2022-40361-writeup/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Stealing private messages using XSS on subdomain",
+        "url": "https://medium.com/@shcyber/stealing-private-messages-using-xss-on-subdomain-97f0304b132f",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "URL Redirection To DOM XSS on Hackerone Programs — Bug Bounty Tuesday",
+        "url": "https://medium.com/@kerstan/dom-xss-on-hackerone-programs-bug-bounty-tuesday-8973ecf6af95",
+        "desc": "DOM XSS, Open redirect"
+      },
+      {
+        "name": "Multiple RXSS",
+        "url": "https://medium.com/@0xchoudhary/multiple-rxss-f3f796287f34",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Duplicate CSRF… Leads to",
+        "url": "https://shellbreaker.hashnode.dev/duplicate-csrf-leads-to",
+        "desc": "Self-XSS, Account takeover"
+      },
+      {
+        "name": "$500 Bounty by Escalating DOM XSS to Stored XSS",
+        "url": "https://medium.com/@rodriguezjorgex/escalating-dom-xss-to-stored-xss-eb6f3a669af3",
+        "desc": "DOM XSS, Stored XSS, Self-XSS"
+      },
+      {
+        "name": "Self-XSS to Stored XSS",
+        "url": "https://medium.com/@rodriguezjorgex/self-xss-to-stored-xss-b4b999610c5b",
+        "desc": "Stored XSS, Self-XSS"
+      },
+      {
+        "name": "2023 Starlink Router Gen 2 XSS",
+        "url": "https://medium.com/@hackintoanetwork/starlink-router-gen-2-is-vulnerable-to-xss-48cfcadd0b13",
+        "desc": "XSS, gRPC"
+      },
+      {
+        "name": "pfSense Security: Sensing Code Vulnerabilities with SonarCloud",
+        "url": "https://www.sonarsource.com/blog/pfsense-vulnerabilities-sonarcloud/",
+        "desc": "Reflected XSS, OS command injection"
+      },
+      {
+        "name": "Silverpeas App: Multiple CVEs leading to File Read on Server",
+        "url": "https://rhinosecuritylabs.com/research/silverpeas-file-read-cves/",
+        "desc": "Stored XSS, Arbitrary file read"
+      },
+      {
+        "name": "Uncovering a crazy privilege escalation from Chrome extensions",
+        "url": "https://0x44.xyz/blog/cve-2023-4369/index.html",
+        "desc": "XSS, Browser hacking"
+      },
+      {
+        "name": "$7000 Bounty on a Single Web Application",
+        "url": "https://blog.voorivex.team/7000-bounty-on-a-single-web-application",
+        "desc": "RCE, Unrestricted file upload, Stored XSS, Reflected XSS, Account takeover, IDOR, Logic flaw"
+      },
+      {
+        "name": "Interesting case of a DOM XSS in www.figma.com",
+        "url": "https://github.com/Sudistark/xss-writeups/blob/main/figma.com-xss.md",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "Technical Advisory: Vulnerabilities Identified within ListServ",
+        "url": "https://www.praetorian.com/blog/vulnerabilities-within-listserv/",
+        "desc": "CSRF, Samesite cookie bypass, Reflected XSS, Stored XSS, Unrestricted file upload, DLL Hijacking, Local Privilege Escalation"
+      },
+      {
+        "name": "Persistent cross-site scripting vulnerabilities in Liferay Portal",
+        "url": "https://www.pentagrid.ch/de/blog/stored-cross-site-scripting-vulnerabilities-in-liferay-portal/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "crewjam/saml - IdP XSS Via Missing Binding Syntax Validation In ACS Location",
+        "url": "https://doyensec.com/resources/Doyensec_SecurityAdvisory_crewjam_saml_Q32023.pdf",
+        "desc": "XSS, SAML"
+      },
+      {
+        "name": "403 Forbidden? No Problem, Here’s a POST XSS",
+        "url": "https://medium.com/@remmy9/403-forbidden-no-problem-heres-a-post-xss-eba84020ff70",
+        "desc": "XSS"
+      },
+      {
+        "name": "2023 Microsoft Office XSS",
+        "url": "https://blog.pksecurity.io/2023/10/04/microsoft-office.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "You can add extra zeroes. XSS bypass on a private bug bounty program",
+        "url": "https://medium.com/@snoopy101/you-can-add-extra-zeroes-xss-bypass-on-a-private-bug-bounty-program-77440495e448",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Discovering 7 Open Redirect Bypasses and 3 XSS Bypasses Within a Single Program Using the Same Parameters",
+        "url": "https://0xm5awy.medium.com/discovering-7-open-redirect-bypasses-and-3-xss-bypasses-within-a-single-program-using-same-8e87581e1a75",
+        "desc": "XSS, Open redirect, URL validation bypass"
+      },
+      {
+        "name": "How 2 Cute Bugs offered me a reward of 650€",
+        "url": "https://medium.com/@anirudhkrishna012/how-2-cute-bugs-offered-me-a-reward-of-650-7f13abf36c65",
+        "desc": "XSS, SQL injection"
+      },
+      {
+        "name": "One Bug at a Time: $1,500 worth of XSS",
+        "url": "https://medium.com/@atomiczsec/one-bug-at-a-time-1-500-worth-of-xss-33455b384b8a",
+        "desc": "Stored XSS, Reflected XSS"
+      },
+      {
+        "name": "Remote Code Execution in Tutanota Desktop due to Code Flaw",
+        "url": "https://www.sonarsource.com/blog/remote-code-execution-in-tutanota-desktop-due-to-code-flaw/",
+        "desc": "XSS, CSP bypass, Parsing issue, Electron, RCE"
+      },
+      {
+        "name": "The Not So Pleasant Password Manager",
+        "url": "https://www.mdsec.co.uk/2023/09/the-not-so-pleasant-password-manager/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "challenge writeup content-type shenanigans",
+        "url": "https://gist.github.com/avlidienbrunn/8db7f692404cdd3c325aa20d09437e13",
+        "desc": "XSS"
+      },
+      {
+        "name": "How i found an Stored XSS on Google Books",
+        "url": "https://medium.com/@cavdarbashas/how-i-found-an-stored-xss-on-google-books-732d9eb64e36",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "22.6k+ GitHub Stars Note-Taking App Hit by XSS Vulnerability",
+        "url": "https://infosecwriteups.com/22-6k-github-stars-note-taking-app-hit-by-critical-xss-vulnerability-842da56ae265",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Azure HDInsight Riddled With XSS Vulnerabilities via Apache Services",
+        "url": "https://orca.security/resources/blog/cross-site-scripting-vulnerabilities-in-apache-services-azure-hd-insight/",
+        "desc": "Stored XSS, Reflected XSS"
+      },
+      {
+        "name": "Code Vulnerabilities Put Skiff Emails at Risk",
+        "url": "https://www.sonarsource.com/blog/code-vulnerabilities-put-skiff-emails-at-risk/",
+        "desc": "XSS, Sandbox bypass, CSP bypass"
+      },
+      {
+        "name": "Single XSS with Earn $600",
+        "url": "https://medium.com/@yeyinthtet305/single-xss-with-earn-600-c1199f5c7fce",
+        "desc": "XSS"
+      },
+      {
+        "name": "Code Vulnerabilities Put Proton Mails at Risk",
+        "url": "https://www.sonarsource.com/blog/code-vulnerabilities-leak-emails-in-proton-mail/",
+        "desc": "XSS, Sandbox bypass, CSP bypass, Parsing issue"
+      },
+      {
+        "name": "Playing Dominos with Moodle's Security (2/2)",
+        "url": "https://www.sonarsource.com/blog/playing-dominos-with-moodles-security-2/",
+        "desc": "Self-XSS, Account takeover, OAuth"
+      },
+      {
+        "name": "Hacking GTA V RP Servers Using Web Exploitation Techniques",
+        "url": "https://www.nullpt.rs/hacking-gta-servers-using-web-exploitation",
+        "desc": "Game hacking, XSS"
+      },
+      {
+        "name": "Exploits Explained: Persisting Through a Client-Side Prototype Pollution",
+        "url": "https://www.synack.com/blog/persisting-through-a-client-side-prototype-pollution/",
+        "desc": "Client-side prototype pollution, DOM XSS"
+      },
+      {
+        "name": "My First Bug: How I Was Able to Bypass the WAF and Uncover a Reflected XSS",
+        "url": "https://fares7elsadek.medium.com/my-first-bug-how-i-was-able-to-bypass-the-waf-and-uncover-a-reflected-xss-e0534b6f05e4",
+        "desc": "WAF bypass, Reflected XSS"
+      },
+      {
+        "name": "Playing Dominos with Moodle's Security (1/2)",
+        "url": "https://www.sonarsource.com/blog/playing-dominos-with-moodles-security-1/",
+        "desc": "Stored XSS, Arbitrary folder creation, RCE"
+      },
+      {
+        "name": "Google Extensions (Awarded $18833.7)",
+        "url": "https://ndevtk.github.io/writeups/2023/08/18/extensions/",
+        "desc": "RCE, Information disclosure, SOP bypass, postMessage, XSS, Universal XSS"
+      },
+      {
+        "name": "$1000 for a simple Stored XSS",
+        "url": "https://medium.com/@snoopy101/1000-for-a-simple-stored-xss-8be7083a7c2d",
+        "desc": "Stored XSS, Account takeover"
+      },
+      {
+        "name": "Anchor Tag XSS Exploitation in Firefox with Target=”_blank”",
+        "url": "https://soroush.me/blog/2023/08/anchor-tag-xss-exploitation-in-firefox-with-target_blank/",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I Hacked Microsoft Teams and got $150,000 in Pwn2Own",
+        "url": "https://speakerdeck.com/masatokinugawa/how-i-hacked-microsoft-teams-and-got-150000-dollars-in-pwn2own",
+        "desc": "Electron, XSS, RCE"
+      },
+      {
+        "name": "Desperate XSS",
+        "url": "https://medium.com/@ramkumarnadar47/desperate-xss-ce3619343f57",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "A Tale of OG XSS",
+        "url": "https://medium.com/@mullangisashank/a-tale-of-og-xss-89af3d4725dc",
+        "desc": "XSS, Open Graph"
+      },
+      {
+        "name": "The Buffer Curse: A tale of unusual exploitation in Web Application",
+        "url": "https://infosecwriteups.com/the-buffer-curse-3591efb4a724",
+        "desc": "CSP bypass, XSS"
+      },
+      {
+        "name": "https://infosecwriteups.com/exploiting-incorrectly-configured-load-balancer-with-xss-to-steal-cookies-99d7cb6129d7",
+        "url": "https://infosecwriteups.com/exploiting-incorrectly-configured-load-balancer-with-xss-to-steal-cookies-99d7cb6129d7",
+        "desc": "Load balancer, Host header injection, XSS"
+      },
+      {
+        "name": "Exploiting XSS in hidden inputs and meta tags",
+        "url": "https://portswigger.net/research/exploiting-xss-in-hidden-inputs-and-meta-tags",
+        "desc": "XSS"
+      },
+      {
+        "name": "Full Disclosure - DOM-based XSS And Failures In Bug Bounty Hunting",
+        "url": "https://kuldeep.io/posts/fulldisclosure-dom-based-xss/",
+        "desc": "DOM XSS, CSS injection"
+      },
+      {
+        "name": "Recon only bugs are sweet!",
+        "url": "https://hazemhussien99.wordpress.com/2023/07/05/recon-only-bugs-are-sweet/",
+        "desc": "Information disclosure, Local file disclosure (LFD), Stored XSS, Self-XSS, vHost misconfiguration"
+      },
+      {
+        "name": "Linux local electron application script-src: self bypass",
+        "url": "https://mizu.re/post/linux-local-electron-application-script-src-self-bypass#final_bypass",
+        "desc": "Electron, CSP bypass, XSS, RCE"
+      },
+      {
+        "name": "Chaining Self Blind XSS with Broken Access Control To Make it Non Self Blind XSS",
+        "url": "https://sudhanshukashyap123.medium.com/chaining-self-blind-xss-with-broken-access-control-to-make-it-non-self-blind-xss-626a70c8bbc7",
+        "desc": "Blind XSS, Self-XSS, Broken Access Control"
+      },
+      {
+        "name": "Bug Writeup: Stored XSS to Account Takeover (ATO) via GraphQL API",
+        "url": "https://www.pmnh.site/post/witeup_lhe_graphql_stored_xss/",
+        "desc": "Stored XSS, CSP bypass, Account takeover, GraphQL"
+      },
+      {
+        "name": "Reversing Citrix Gateway for XSS",
+        "url": "https://blog.assetnote.io/2023/06/29/binary-reversing-citrix-xss/",
+        "desc": "Reflected XSS, Open redirect, Reverse engineering"
+      },
+      {
+        "name": "Stored XSS via Exif Data",
+        "url": "https://medium.com/@0day_exploit/stored-xss-via-exif-data-37b279ceb3e9",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "How I Hacked Scopely and Got $$$",
+        "url": "https://medium.com/@mydudehello91/how-i-hacked-scopely-and-got-c60772f77d41",
+        "desc": "Self-XSS, Clickjacking, Account takeover"
+      },
+      {
+        "name": "My first bounty on Synack Red Team",
+        "url": "https://octa-mihail.medium.com/my-first-bounty-on-synack-red-team-4ef53329c960",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Two XSS Vulnerabilities in Azure with Embedded postMessage IFrames",
+        "url": "https://orca.security/resources/blog/examining-two-xss-vulnerabilities-in-azure-services/",
+        "desc": "XSS, postMessage"
+      },
+      {
+        "name": "Reflected XSS Injection & Permanent Open Redirection",
+        "url": "https://medium.com/@0day_exploit/stored-xss-injection-permanent-open-redirection-e14ffa11573c",
+        "desc": "Reflected XSS, Open redirect"
+      },
+      {
+        "name": "XSS in GMAIL Dynamic Email (AMP for Email)",
+        "url": "https://asdqw3.medium.com/xss-in-gmail-dynamic-email-amp-for-email-3872d6052a0d",
+        "desc": "XSS, HTML injection"
+      },
+      {
+        "name": "My First Bug: A Unique $500 XSS.",
+        "url": "https://medium.com/@f3tch/my-first-bug-a-unique-500-xss-eb5caccb628f",
+        "desc": "XSS"
+      },
+      {
+        "name": "Abusing Client-Side Desync on Werkzeug",
+        "url": "https://mizu.re/post/abusing-client-side-desync-on-werkzeug",
+        "desc": "Client-Side Desync attack, HTTP request smuggling, Account takeover, Open redirect, XSS"
+      },
+      {
+        "name": "Turning a 50$ Tab-Nabbing vulnerability into a 1000$ Account takeover",
+        "url": "https://medium.com/@malekmahmed55/turning-a-50-tab-nabbing-vulnerability-into-a-1000-account-takeover-9c3f32cb2d84",
+        "desc": "Reverse tabnabbing, Stored XSS, Self-XSS, Account takeover"
+      },
+      {
+        "name": "A short white box code audit of avo",
+        "url": "https://evait.medium.com/a-short-white-box-code-audit-of-avo-2083b08f3a95",
+        "desc": "Stored XSS, DoS"
+      },
+      {
+        "name": "Bypassing CSP via DOM clobbering",
+        "url": "https://portswigger.net/research/bypassing-csp-via-dom-clobbering",
+        "desc": "DOM Clobbering, CSP bypass"
+      },
+      {
+        "name": "Exploit an unexploitable XSS via an open redirect — A Real-Life Scenario from a Hacker’s Mindset",
+        "url": "https://medium.com/@ajzead660/exploit-an-unexploitable-xss-via-an-open-redirect-a-real-life-scenario-from-a-hackers-mindset-32b71041c5fe",
+        "desc": "XSS, Open redirect"
+      },
+      {
+        "name": "XSS in WordPress via open embed auto discovery",
+        "url": "https://research.securitum.com/xss-in-wordpress-via-open-embed-auto-discovery/",
+        "desc": "XSS, postMessage"
+      },
+      {
+        "name": "XSS Via Qr Code",
+        "url": "https://medium.com/@A0g/xss-via-qr-code-8022a1a0309f",
+        "desc": "XSS"
+      },
+      {
+        "name": "how I found a tricky XSS",
+        "url": "https://medium.com/@ajzead660/how-i-found-a-tricky-xss-1adf25850d33",
+        "desc": "XSS"
+      },
+      {
+        "name": "Official extension spoofing attacks: when trusted add-ons are not so trusted",
+        "url": "https://strike.sh/blog/official-extension-attacks",
+        "desc": "Extension spoofing, Account takeover, XSS"
+      },
+      {
+        "name": "Discovery of an XSS on Opera",
+        "url": "https://infosecwriteups.com/discovery-of-an-xss-on-opera-f029f6522ec5",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I discovered XSS via triple URL encode",
+        "url": "https://medium.com/@mohammed01550038865/how-i-discovred-xss-via-url-encode-3-times-86ccd5354081",
+        "desc": "XSS, WAF bypass"
+      },
+      {
+        "name": "Size matters! When capital letters introduce vulnerabilities",
+        "url": "https://www.secforce.com/blog/size-matters-when-capital-letters-introduce-vulnerabilities/",
+        "desc": "XSS"
+      },
+      {
+        "name": "A smorgasbord of a bug chain: postMessage, JSONP, WAF bypass, DOM-based XSS, CORS, CSRF…",
+        "url": "https://jub0bs.com/posts/2023-05-05-smorgasbord-of-a-bug-chain/",
+        "desc": "postMessage, JSONP, DOM XSS, CORS misconfiguration, CSRF, WAF bypass"
+      },
+      {
+        "name": "Bug Bounty Writeup: Stored XSS Vulnerability WAF Bypass",
+        "url": "https://medium.com/@lopseg/bug-bounty-writeup-stored-xss-vulnerability-waf-bypass-f38aae7ff9eb",
+        "desc": "Stored XSS, WAF bypass"
+      },
+      {
+        "name": "Finding XSS in a million websites (cPanel CVE-2023-29489)",
+        "url": "https://blog.assetnote.io/2023/04/26/xss-million-websites-cpanel/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Odoo: Get your Content Type right, or else!",
+        "url": "https://www.sonarsource.com/blog/odoo-get-your-content-type-right-or-else/",
+        "desc": "XSS"
+      },
+      {
+        "name": "2 XSS on Microsoft",
+        "url": "https://medium.com/@nikouei_com/2-xss-on-microsoft-37b6a7efcc84",
+        "desc": "XSS"
+      },
+      {
+        "name": "Popping Tags: Exploiting Template Injections in PRTG Network Monitor",
+        "url": "https://skylightcyber.com/2023/04/18/popping-tags/",
+        "desc": "Reflected XSS, CSTI"
+      },
+      {
+        "name": "How do I get cross site scripting(“xss”) in “Nokia”",
+        "url": "https://medium.com/@elsayedmohammed/how-do-i-get-cross-site-scripting-xss-in-nokia-3041c942b923",
+        "desc": "XSS"
+      },
+      {
+        "name": "How ChatGPT helped me find a bug",
+        "url": "https://abhishekgk.medium.com/how-chatgpt-helped-me-find-a-bug-b5a3795c722",
+        "desc": "XSS, File upload"
+      },
+      {
+        "name": "CVE-2023-1767 - Stored XSS on Snyk Advisor service can allow full fabrication of npm packages health score",
+        "url": "https://weizman.github.io/2023/04/10/snyk-xss/",
+        "desc": "Stored XSS, Markdown XSS, Supply chain attack"
+      },
+      {
+        "name": "A successful prototype pollution chained to a DOM XSS",
+        "url": "https://medium.com/@zhero_/a-successful-prototype-pollution-chained-to-a-dom-xss-9887087b56a4",
+        "desc": "Prototype pollution, DOM XSS"
+      },
+      {
+        "name": "Stored Cross-Site Scripting (XSS) in Zimbra version 8.8.15_GA_4059 CVE-2022-41348",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-04/Synacktiv-ZimbraConnect-CVE-2022-41348.pdf",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "A web security story from 2008: silently securing JSON.parse",
+        "url": "https://dev.to/mikesamuel/2008-silently-securing-jsonparse-5cbb",
+        "desc": "Parsing issue, XSS, Arbitrary Code Execution"
+      },
+      {
+        "name": "Exploiting insecure exception logging",
+        "url": "https://www.invicti.com/blog/web-security/exploiting-insecure-exception-logging/",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "Blind XSS via SMS Support Chat — $1100 Bug Bounty!",
+        "url": "https://chevonphillip.medium.com/blind-xss-via-sms-support-chat-1100-bug-bounty-779a1e19cc51",
+        "desc": "Blind XSS, Chatbot"
+      },
+      {
+        "name": "Let’s Hack Citizens Bank",
+        "url": "https://infosecwriteups.com/lets-hacking-citizens-bank-9520e9c05cf9",
+        "desc": "XSS"
+      },
+      {
+        "name": "My Journey to Nokia Hall of Fame in just 10 minutes",
+        "url": "https://medium.com/@rajdipdeysarkar7/my-journey-to-nokia-hall-of-fame-in-just-10-minutes-4869c78c37e7",
+        "desc": "DOM XSS, Open redirect"
+      },
+      {
+        "name": "CVE-2023–1410 : Stored XSS in the Graphite Function Description tooltip",
+        "url": "https://infosecwriteups.com/cve-2023-1410-stored-xss-in-the-graphite-function-description-tooltip-165bdc32154c",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Anatomy of a Reflected XSS: My Discovery on a Microsoft’s Subdomain",
+        "url": "https://infosecwriteups.com/anatomy-of-a-reflected-xss-my-discovery-on-a-microsofts-subdomain-7a237aba4392",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Bypassing Character Limit - XSS Using Spanned Payload",
+        "url": "https://infosecwriteups.com/bypassing-character-limit-xss-using-spanned-payload-7301ffac226e",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "CCAI",
+        "url": "https://ndevtk.github.io/writeups/2023/03/11/ccai/",
+        "desc": "XSS"
+      },
+      {
+        "name": "[Netflix][Smart TV] — Chaining Self-XSS with Session poisoning.",
+        "url": "https://ltsirkov.medium.com/netflix-smart-tv-chaining-self-xss-with-session-poisoning-3eb7c78c7914",
+        "desc": "Self-XSS, Cookie injection, Session management issue"
+      },
+      {
+        "name": "Rxss inside href attribute - Bypassing lots of weird checks to takeover accounts!",
+        "url": "https://infosecwriteups.com/rxss-inside-href-attribute-bypassing-lots-of-weird-checks-to-takeover-accounts-b4c8b4e70877",
+        "desc": "Reflected XSS, WAF bypass"
+      },
+      {
+        "name": "Self XSS To Stored Through IDOR/",
+        "url": "https://arben.sh/bugbounty/SelfXSS-To-Stored-Through-IDOR/",
+        "desc": "IDOR, Self-XSS, Stored XSS"
+      },
+      {
+        "name": "The Story of My First Reflected XSS",
+        "url": "https://medium.com/@ahmedelbolaqy/the-story-of-my-first-reflected-xss-c24fbfef2dc6",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Interesting Stored XSS in sandboxed environment to Full Account Takeover",
+        "url": "https://varmaanu001.medium.com/interesting-stored-xss-in-sandboxed-environment-to-full-account-takeover-32e541062938",
+        "desc": "Stored XSS, Account takeover"
+      },
+      {
+        "name": "How I got a $2000 bounty with RXSS",
+        "url": "https://hacklido.com/blog/320-how-i-got-a-2000-bounty-with-rxss",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://p4n7h3rx.medium.com/how-i-got-a-2000-bounty-with-rxss-e6f45f987793",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Blind XSS fired on Admin panel worth $2000",
+        "url": "https://medium.com/@feribytex/blind-xss-fired-on-admin-panel-worth-2000-abe2c83279b5",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "How I found DOM-Based XSS on Microsoft MSRC and How they fixed it",
+        "url": "https://m3ez.medium.com/how-i-found-dom-based-xss-on-microsoft-msrc-and-how-they-fixed-it-8b71a6020c82",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "Reflected Cross site scripting on reddit website (bounty awards $5000)",
+        "url": "https://jjainam16.medium.com/reflected-cross-site-scripting-on-reddit-website-bounty-awards-5000-99fa639cdd7",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Bypassing Akamai’s Web Application Firewall Using an Injected Content-Encoding Header",
+        "url": "https://www.praetorian.com/blog/using-crlf-injection-to-bypass-akamai-web-app-firewall/",
+        "desc": "WAF bypass, CRLF injection, XSS"
+      },
+      {
+        "name": "Reflected Cross Site Scripting (Awards 3500$ bounty)",
+        "url": "https://jjainam16.medium.com/reflected-cross-site-scripting-awards-3500-bounty-c8a619f129a1",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Hacking the Search Bar: The Story of Discovering and Reporting an XSS Vulnerability on Bing.com",
+        "url": "https://medium.com/@niraj1mahajan/hacking-the-search-bar-the-story-of-discovering-and-reporting-an-xss-vulnerability-on-bing-com-cac2f241835",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS on The MOST Popular Movie Ticket website.",
+        "url": "https://medium.com/@tarang.parmar/xss-on-most-popular-entertaining-website-2fbf5a88df0f",
+        "desc": "XSS"
+      },
+      {
+        "name": "Securing Open-Source Solutions: A Study of osTicket Vulnerabilities",
+        "url": "https://checkmarx.com/blog/securing-open-source-solutions-a-study-of-osticket-vulnerabilities/",
+        "desc": "Stored XSS, Reflected XSS, SQL injection, Session fixation"
+      },
+      {
+        "name": "Reflected XSS on Target with tough WAF ( WAF Bypass )",
+        "url": "https://jowin922.medium.com/reflected-xss-on-target-with-tough-waf-waf-bypass-3b7efd1ef2bc",
+        "desc": "Reflected XSS, WAF bypass"
+      },
+      {
+        "name": "A zero day for the government’s “demo servers” and internal networks",
+        "url": "https://read.martiandefense.llc/a-zero-day-for-demo-servers-and-internal-government-networks-96acda9e83ed",
+        "desc": "XSS"
+      },
+      {
+        "name": "How we made $120k bug bounty in a year with good automation",
+        "url": "https://www.vidocsecurity.com/blog/2022-summary-how-we-made-120k-bug-bounty-in-a-year/",
+        "desc": "XSS, Security misconfiguration, Log4shell, Debug mode enabled"
+      },
+      {
+        "name": "postMessage DOM XSS vulnerability in Gartner Peer Insights widget",
+        "url": "https://kindergartner.computerhacker.ring0.lol",
+        "desc": "postMessage, DOM XSS"
+      },
+      {
+        "name": "Play with Google, Twitter, Apple, Dell",
+        "url": "https://medium.com/@rezaduty/play-with-google-twitter-apple-dell-a90777faa779",
+        "desc": "XSS, HTML injection, IDOR, Information disclosure"
+      },
+      {
+        "name": "Discovering 5 XSS Vulnerabilities In a Simple Way With Xssor.go",
+        "url": "https://medium.com/@bag0zathev2/discovering-5-xss-vulnerabilities-in-a-simple-way-with-xssor-go-a0a761631012",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "How I was able to find 4 Cross-site scripting (XSS) on vulnerability disclosure program ?",
+        "url": "https://medium.com/@DrakenKun/how-i-was-able-to-find-4-cross-site-scripting-xss-on-vulnerability-disclosure-program-e2f39199ae16",
+        "desc": "XSS"
+      },
+      {
+        "name": "Blind XSS To SSRF",
+        "url": "https://akashc99.medium.com/blind-xss-to-ssrf-e2bc579976d",
+        "desc": "Blind XSS, SSRF"
+      },
+      {
+        "name": "Bypassing Cloudflare WAF: XSS via SQL Injection",
+        "url": "https://www.ukusormus.com/bypassing-cloudflare-waf-xss-via-sql-injection/",
+        "desc": "Reflected XSS, SQL injection, WAF bypass"
+      },
+      {
+        "name": "CSRF + Stored XSS Leading to Full Account Takeover",
+        "url": "https://medium.com/@bag0zathev2/csrf-stored-xss-to-leading-to-full-account-takeover-39e9a79533e3",
+        "desc": "Stored XSS, CSRF, Account takeover"
+      },
+      {
+        "name": "DOM-Based XSS for fun and profit $$$! | Bug Bounty POC",
+        "url": "https://medium.com/@haroonhameed_76621/dom-based-xss-for-fun-and-profit-bug-bounty-poc-f4b9554e95d",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "XSS using postMessage in Google Cloud Theia notebooks [Google VRP]",
+        "url": "https://blog.geekycat.in/xss-using-postmessage-in-google-cloud-theia-notebooks/",
+        "desc": "XSS, postMessage"
+      },
+      {
+        "name": "Hacking Hackers for fun and profit",
+        "url": "https://krevetk0.medium.com/hacking-hackers-for-fun-and-profit-784e6c7897e8",
+        "desc": "Self-XSS, Blind XSS"
+      },
+      {
+        "name": "Blind XSS in Email Field; 1000$ bounty",
+        "url": "https://yaseenzubair.medium.com/blind-xss-in-email-field-1000-bounty-b19b25a23236",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "Fetch Diversion",
+        "url": "https://acut3.pages.dev/posts/2023-01-03-fetch-diversion/",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "Exploiting thousands of Domains for XSS",
+        "url": "https://kailashbohara.com.np/blog/2023/01/02/exploiting-thousands-of-domains-for-XSS/",
+        "desc": "XSS"
+      },
+      {
+        "name": "An amazing way to turn a xss into an ATO",
+        "url": "https://medium.com/@nakah_/an-amazing-way-to-turn-a-xss-into-an-ato-40bc92772195",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "How I took over an admin panel and got $500",
+        "url": "https://medium.com/@mohammed01550038865/hello-hackers-a229fb5c821b",
+        "desc": "Blind XSS, Account takeover"
+      },
+      {
+        "name": "How I got a Bug At Apple that lead’s to takeover accounts of any user who view my profile",
+        "url": "https://hamzadzworm.medium.com/how-i-got-a-bug-that-leads-to-takeover-accounts-of-any-user-who-view-my-profile-913c8704f6cd",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "Uncovering a Bug I Found in Outlook: How Could an Account Has Been Compromised?",
+        "url": "https://cems.fun/2022/12/26/CVE-2017-8758.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "Microsoft bug reports lead to ranking on Microsoft MSRC Quarterly Leaderboard (Q3 2022)",
+        "url": "https://medium.com/supakiad-s-m3ez/microsoft-bug-reports-lead-to-ranking-on-microsoft-msrc-quarterly-leaderboard-q3-2022-c6c9f70e2ccd",
+        "desc": "XSS"
+      },
+      {
+        "name": "$350 XSS in 15 minutes",
+        "url": "https://therceman.medium.com/350-xss-in-15-minutes-dcb74ad93d5f",
+        "desc": "DOM XSS, JSONP"
+      },
+      {
+        "name": "Flickr Stored XSS",
+        "url": "https://keerok.github.io/2022/12/22/Flickr-Stored-XSS/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "How I found my first XSS on a Bug Bounty Program",
+        "url": "https://kingcoolvikas.medium.com/how-i-found-my-first-xss-on-a-bug-bounty-program-c41107617ce1",
+        "desc": "XSS"
+      },
+      {
+        "name": "CVE-2022-42710: A journey through XXE to Stored-XSS",
+        "url": "https://omar0x01.medium.com/cve-2022-42710-a-journey-through-xxe-to-stored-xss-851d74dfe917",
+        "desc": "Stored XSS, XXE"
+      },
+      {
+        "name": "FlowscreenComponents Basepack, Version 3.0.7 Advisory",
+        "url": "https://bishopfox.com/blog/flowscreencomponents-advisory",
+        "desc": "XSS"
+      },
+      {
+        "name": "How “I hacked the Dutch government and got the lousy t-shirt”",
+        "url": "https://medium.com/@Iam5345/how-i-hacked-the-dutch-government-and-got-the-lousy-t-shirt-81fd0a0dd84d",
+        "desc": "XSS"
+      },
+      {
+        "name": "Automate Cross-Site Scripting (XSS) exploitation with unusal events and Burp Intruder",
+        "url": "https://web.archive.org/web/20221212095559/https://medium.com/@seeu-inspace/automate-cross-site-scripting-xss-exploitation-with-unusal-events-and-burp-intruder-9dfed4369fff",
+        "desc": "XSS, WAF bypass"
+      },
+      {
+        "name": "Multiple Vulnerabilities in Proxmox VE & Proxmox Mail Gateway",
+        "url": "https://starlabs.sg/blog/2022/12-multiple-vulnerabilites-in-proxmox-ve--proxmox-mail-gateway/",
+        "desc": "XSS, CRLF injection, SSRF, LFI, Local Privilege Escalation, Arbitrary file read"
+      },
+      {
+        "name": "Stored XSS at https://www.tiktok.com/ the name of the attacker’s account carrying XSS payload will be triggered when the victim Send Video",
+        "url": "https://aidilarf.medium.com/stored-xss-at-https-www-tiktok-com-11fed6db0590",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Cross-Site Scripting in CodeIgniter version 3.1.13",
+        "url": "https://www.synacktiv.com/sites/default/files/2022-11/CodeIgniter3_XSS_2022.pdf",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "WebView XSS, account takeover",
+        "url": "https://shafouz.medium.com/webview-xss-account-takeover-349c1d69606e",
+        "desc": "Webview XSS, Android, Account takeover, Improper Export of Android Application Components"
+      },
+      {
+        "name": "XSS Vulnerability Found in ConnectWise Remote Access Platform With Great Potential For Misuse by Scammers",
+        "url": "https://labs.guard.io/xss-vulnerability-found-in-connectwise-remote-access-platform-with-great-potential-for-misuse-by-scammers-a0773da2aacf",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Interesting Stored XSS via meta data",
+        "url": "https://medium.com/pentesternepal/interesting-stored-xss-via-meta-data-eb8fe1de8b33",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "How i found 29 stored XSS in modern framework",
+        "url": "https://dewcode.medium.com/how-i-found-29-stored-xss-in-modern-framework-1cfe60a107a0",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Russian roulette XSS",
+        "url": "https://splint3rsec.medium.com/russian-roulette-xss-bbba6afd2570",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "Remediation Archeology — Finding and Decoding an Ancient XSS",
+        "url": "https://bendtheory.medium.com/remediation-archeology-finding-and-decoding-an-ancient-xss-ea541c1106d1",
+        "desc": "XSS"
+      },
+      {
+        "name": "Bypassing XSS filters using Double Encoding",
+        "url": "https://hacklido.com/d/87-reflected-xss-using-double-encoding",
+        "desc": "XSS, WAF bypass"
+      },
+      {
+        "name": "Got Another XSS using Double Encoding",
+        "url": "https://ag3n7.medium.com/got-another-xss-using-double-encoding-e6493a9f7368",
+        "desc": "XSS"
+      },
+      {
+        "name": "Finding Reflected XSS In A Strange Way",
+        "url": "https://medium.com/@raymond-lind/finding-reflected-xss-in-a-strange-way-289a4f3fa630",
+        "desc": "XSS"
+      },
+      {
+        "name": "Get Blind XSS within 5 Minutes — $100",
+        "url": "https://infosecwriteups.com/get-blind-xss-within-5-minutes-100-9718bd056570",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "How I Get 5x Swag From Sony",
+        "url": "https://medium.com/@0xnaeem/how-i-get-5x-swag-from-sony-102dbefd0c2c",
+        "desc": "DOM XSS, Directory listing, Default credentials, Information disclosure"
+      },
+      {
+        "name": "Safari is hot-linking images to semi-random websites",
+        "url": "https://portswigger.net/research/safari-is-hot-linking-images-to-semi-random-websites",
+        "desc": "Browser hacking, XSS"
+      },
+      {
+        "name": "Stored XSS To Cookie Exfiltration",
+        "url": "https://medium.com/@raymond-lind/stored-xss-to-cookie-exfiltration-2cbca6a8c7f0",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Chaining multiple vulnerabilities for credential stealing",
+        "url": "https://web.archive.org/web/20221025185418/https://bergee.it/blog/chaining-multiple-vulnerabilities-for-credential-stealing/",
+        "desc": "CSRF, Self-XSS, XSS"
+      },
+      {
+        "name": "How I Found A Simple Stored XSS",
+        "url": "https://medium.com/@raymond-lind/how-i-found-a-simple-stored-xss-9a6b1c5e0afa",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "FabriXss (CVE-2022-35829): How We Managed to Abuse a Custom Role User Using CSTI and Stored XSS in Azure Fabric Explorer",
+        "url": "https://orca.security/resources/blog/fabrixss-vulnerability-azure-fabric-explorer/",
+        "desc": "CSTI, Stored XSS"
+      },
+      {
+        "name": "Scan QR Code and Got Hacked (CVE-2021–43530 : UXSS on Firefox Android Version)",
+        "url": "https://medium.com/@sas.kunz/scan-qr-code-and-got-hacked-cve-2021-43530-uxss-on-firefox-android-version-768b24b326fb",
+        "desc": "Universal XSS, Android"
+      },
+      {
+        "name": "How I Got $10,000 From GitHub For Bypassing Filtration of HTML tags",
+        "url": "https://saajan.bhujel.cyou/blog/web/2022-10-16-how-i-got-10000-from-github-for-bypassing-filtration-of-html-tags",
+        "desc": "XSS"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://infosecwriteups.com/how-i-got-10-000-from-github-for-bypassing-filtration-of-html-tags-db31173c8b37",
+        "desc": "XSS"
+      },
+      {
+        "name": "Reflected cross-site scripting vulnerability in Crealogix EBICS implementation",
+        "url": "https://www.pentagrid.ch/de/blog/reflected-xss-vulnerability-in-crealogix-ebics-implementation/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Mr. Robot: Self Xss from Informative to high 1200$ ,csrf, open redirect,self xss to stored",
+        "url": "https://ahmadaabdulla.medium.com/mr-robot-self-xss-from-informative-to-high-1200-csrf-open-redirect-self-xss-to-stored-92f371ba3da1",
+        "desc": "Self-XSS, CSRF"
+      },
+      {
+        "name": "XSS through DHCP: How Attackers Use Standards",
+        "url": "https://carvesystems.com/news/xss-through-dhcp-how-attackers-use-standards/",
+        "desc": "XSS"
+      },
+      {
+        "name": "CVE-2022-37461: Two Reflected XSS Vulnerabilities in Canon Medical’s Vitrea View",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/cve-2022-37461-two-reflected-xss-vulnerabilities-in-canon-medicals-vitrea-view/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Stored XSS in Nvidia via Angular JS template injection",
+        "url": "https://xthemo.medium.com/stored-xss-at-nvidia-via-angular-js-template-injection-3c9793218860",
+        "desc": "CSTI, Stored XSS"
+      },
+      {
+        "name": "Blind XSS on Admin Portal Leads to Information Disclosure",
+        "url": "https://rohit443.medium.com/blind-xss-on-admin-portal-leads-to-information-disclosure-121d26b2a35a",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "Parameters in Lambda Functions that lead to XSS and Injection",
+        "url": "https://medium.com/cloud-security/parameters-in-lambda-functions-that-lead-to-xss-and-injection-1bc8e14fca6f",
+        "desc": "XSS, Serverless"
+      },
+      {
+        "name": "Blind XSS and Time-Based SQL Injection to Admin Panel Control and Database Takeover",
+        "url": "https://medium.com/@cyberali/blind-xss-and-time-based-sql-injection-to-admin-panel-control-and-database-takeover-9b7645a53748",
+        "desc": "Blind XSS, SQL injection"
+      },
+      {
+        "name": "$900 Blind XSS",
+        "url": "https://shinchina.in/blog/2022-09-07/$900-blind-xss.html",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "How I found 3 RXSS on the Lululemon bug bounty program",
+        "url": "https://omar0x01.medium.com/how-i-found-3-rxss-on-the-lululemon-bug-bounty-program-fa357a0154c2",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I found Moodle Cross site scripting",
+        "url": "https://medium.com/@Parag_Bagul/how-i-found-moodle-cross-site-scripting-459a1c9ad4d5",
+        "desc": "XSS"
+      },
+      {
+        "name": "Turning cookie based XSS into account takeover",
+        "url": "https://bergee.it/blog/turning-cookie-based-xss-into-account-takeover/",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "Caching the Un-cacheables - Abusing URL Parser Confusions (Web Cache Poisoning Technique)",
+        "url": "https://nokline.github.io/bugbounty/2022/09/02/Glassdoor-Cache-Poisoning.html",
+        "desc": "Web cache poisoning, XSS, DoS"
+      },
+      {
+        "name": "HackerOne report",
+        "url": "https://hackerone.com/reports/1621540",
+        "desc": "Web cache poisoning, XSS, DoS"
+      },
+      {
+        "name": "How reading robots.txt file got me 4 XSS reports ?",
+        "url": "https://c0nqr0r.medium.com/reading-robots-txt-got-me-4-xss-reports-9fd2234c635f",
+        "desc": "XSS"
+      },
+      {
+        "name": "HTMLI/XSS - Crafting a better PoC",
+        "url": "https://blog.riotsecurityteam.com/xsshtmli-crafting-better-pocs",
+        "desc": "XSS, HTML injection"
+      },
+      {
+        "name": "Bypassing Amazon WAF to pop an alert()",
+        "url": "https://infosecwriteups.com/bypassing-amazon-waf-to-pop-an-alert-4646ce35554e",
+        "desc": "WAF bypass, XSS"
+      },
+      {
+        "name": "How I bypassed Reflected XSS in well-known platform",
+        "url": "https://moustadif.medium.com/how-i-bypassed-reflected-xss-in-well-known-platform-274c07f97674",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I found reflected XSS on IDFC Bank with burp-suite Intruder",
+        "url": "https://notifybugme.medium.com/how-i-found-reflected-xss-on-idfc-bank-with-burp-suite-intruder-7c53275daf02",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "My Hall of Fame at United Nations Success Story",
+        "url": "https://joshuaarulsamy.medium.com/my-hall-of-fame-at-united-nations-success-story-97675232aed7",
+        "desc": "XSS"
+      },
+      {
+        "name": "Amazon Quickly Fixed A Vulnerability In Ring Android App That Could Expose Users’ Camera Recordings",
+        "url": "https://checkmarx.com/blog/amazon-quickly-fixed-a-vulnerability-in-ring-android-app-that-could-expose-users-camera-recordings/",
+        "desc": "XSS, iOS, Android"
+      },
+      {
+        "name": "XSS by Javascript Overriding",
+        "url": "https://monke.ie/xss-by-javascript-overriding/",
+        "desc": "XSS"
+      },
+      {
+        "name": "N/a to $750 bounty for a Blind XSS.",
+        "url": "https://medium.com/@dirtycoder0124/n-a-to-750-bounty-for-a-blind-xss-dc218c84a340",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "DOM XSS On A Gov Domain Bypassing WAF",
+        "url": "https://medium.com/@tobydavenn/dom-xss-on-a-gov-domain-bypassing-waf-93daec67fda9",
+        "desc": "DOM XSS, WAF bypass"
+      },
+      {
+        "name": "Five-minute hunting for hidden XSS",
+        "url": "https://bergee.it/blog/five-minute-hunting-for-hidden-xss/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "The forgotten API and XSS filter bypass",
+        "url": "https://bergee.it/blog/the-forgotten-api-and-xss-filter-bypass/",
+        "desc": "XSS"
+      },
+      {
+        "name": "URL filter bypass, RFI and XSS",
+        "url": "https://bergee.it/blog/url-filter-bypass-rfi-and-xss/",
+        "desc": "Stored XSS, RFI"
+      },
+      {
+        "name": "XSS via Angular Template Injection",
+        "url": "https://bergee.it/blog/xss-via-angular-template-injection/",
+        "desc": "CSTI, XSS, WAF bypass"
+      },
+      {
+        "name": "DOM Cross-Site Scripting Via postMessage in AnnounceKit",
+        "url": "https://doyensec.com/resources/Doyensec_Advisory_AnnounceKit_Q12022.pdf",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "My Experience on Hacking the Dutch Government",
+        "url": "https://gonzx.medium.com/my-experience-on-hacking-the-dutch-government-a2c5a5f43d83",
+        "desc": "XSS, Open redirect, CSRF, Account takeover"
+      },
+      {
+        "name": "Defeat the HttpOnly flag to achieve Account Takeover | RXSS",
+        "url": "https://mohamedtarekq.medium.com/defeat-the-httponly-flag-to-achieve-account-takeover-rxss-c16849d3d192",
+        "desc": "Reflected XSS, Account takeover"
+      },
+      {
+        "name": "Bypassed Cloudflare’s Web Application Firewall (WAF)",
+        "url": "https://medium.com/@the_harvester/bypassed-cloudflares-web-application-firewall-waf-44da57f3a1d3",
+        "desc": "XSS, HTML injection, WAF bypass"
+      },
+      {
+        "name": "Stored XSS in app.gitbook.com",
+        "url": "https://alpinnnnnn13.medium.com/stored-xss-in-app-gitbook-com-6349f42661f7",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Came looking for SSRF and found XSS",
+        "url": "https://ibraradi.gitbook.io/write-up/came-looking-for-ssrf-and-found-xss",
+        "desc": "XSS, WAF bypass"
+      },
+      {
+        "name": "XSS in Gmail's Amp4Email",
+        "url": "https://www.adico.me/post/xss-in-gmail-s-amp4email",
+        "desc": "XSS"
+      },
+      {
+        "name": "Stored XSS to Account Takeover : Going beyond document.cookie | Stealing Session Data from IndexedDB",
+        "url": "https://infosecwriteups.com/stored-xss-to-account-takeover-going-beyond-document-cookie-970e42362f43",
+        "desc": "Stored XSS, Account takeover"
+      },
+      {
+        "name": "How I get Full Account Takeover via stealing action’s login form | XSS",
+        "url": "https://medium.com/@mohamedtarekq/how-i-get-full-account-takeover-via-stealing-actions-login-form-xss-9e50068c2b2d",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "Researching Open Source apps for XSS to RCE flaws",
+        "url": "https://swarm.ptsecurity.com/researching-open-source-apps-for-xss-to-rce-flaws/",
+        "desc": "XSS, RCE"
+      },
+      {
+        "name": "Reflected Cross Site Scripting on User Agent-Dependent Response",
+        "url": "https://medium.com/@xpertwhitehat/reflected-cross-site-scripting-on-user-agent-dependent-response-b44258a3d978",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Google XSS",
+        "url": "https://ndevtk.github.io/writeups/2022/07/26/google-xss/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Going beyond Alert with XSS",
+        "url": "https://securityflow.io/going-beyond-alert-with-xss/",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "Tableau Server Leaks Sensitive Information From Reflected XSS",
+        "url": "https://www.gosecure.net/blog/2022/07/13/tableau-server-leaks-sensitive-information-from-reflected-xss/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Microsoft Teams — Cross Site Scripting (XSS) Bypass CSP",
+        "url": "https://medium.com/@numanturle/microsoft-teams-stored-xss-bypass-csp-8b4a7f5fccbf",
+        "desc": "XSS, CSP bypass, HTML injection"
+      },
+      {
+        "name": "Leveraging the SQL Injection to Execute the XSS by Evading CSP",
+        "url": "https://nirmaldahal.com.np/posts/2022/07/leveraging-the-sql-injection-to-execute-the-xss-by-evading-csp/",
+        "desc": "CSP bypass, SQL injection, XSS"
+      },
+      {
+        "name": "How we have pwned Root-Me in 2022",
+        "url": "https://spawnzii.github.io/posts/2022/07/how-we-have-pwned-root-me-in-2022/",
+        "desc": "XSS, CSRF, RCE"
+      },
+      {
+        "name": "Flash XSS in ajax.googleapis.com",
+        "url": "https://bloggerrando.blogspot.com/2022/07/09-1.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "stored XSS and stored HTML Injection in United Nations Website",
+        "url": "https://medium.com/@Bishoo97x/stored-xss-and-stored-html-injection-in-united-nations-website-db87d445e41",
+        "desc": "XSS, HTML injection"
+      },
+      {
+        "name": "We Hacked Larksuite For 1 month and Here is what we found",
+        "url": "https://web.archive.org/web/20220716152713/https://snapsec.co/blog/hacking-larksuite/",
+        "desc": "XSS, IDOR, Privilege escalation, Broken Access Control, CSRF, 40x bypass"
+      },
+      {
+        "name": "XSS Blind Stored at 2 Assets TikTok",
+        "url": "https://aidilarf.medium.com/xss-blind-stored-at-2-assets-tiktok-f32829f11e58",
+        "desc": "XSS"
+      },
+      {
+        "name": "Filesatck Upload Advisory Summary",
+        "url": "https://bishopfox.com/blog/filestack-upload-advisory",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS Vulnerability in IBM Content Navigator (CVE-2020-4757)",
+        "url": "https://www.gosecure.net/blog/2022/06/21/xss-vulnerability-in-ibm-content-navigator-cve-2020-4757/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Every XSS is different",
+        "url": "https://medium.com/@leomsec/every-xss-is-different-c98528fee5e0",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS Blind Stored at Asset Domain Android Apps TikTok",
+        "url": "https://aidilarf.medium.com/xss-blind-stored-at-asset-domain-android-apps-tiktok-ae2f4c2dbc07",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Automating reflected XSS with burp-suite Intruder",
+        "url": "https://notifybugme.medium.com/automating-reflected-xss-with-burp-suite-intruder-a39b2f060db7",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Hacking 6.5+ million websites => CVE-2022-29455 (Elementor)",
+        "url": "https://rotem-bar.com/hacking-65-million-websites-greater-cve-2022-29455-elementor",
+        "desc": "XSS"
+      },
+      {
+        "name": "An unusual way to find XSS injection in one minute",
+        "url": "https://medium.com/@ao64400225/an-unusual-way-to-find-xss-injection-in-one-minute-9ed2c7e2a848",
+        "desc": "CSTI, XSS"
+      },
+      {
+        "name": "Bygone Vulnerabilities - Remote Code Execution in IBM Lotus SameTime Clients (CVE-2013-0553)",
+        "url": "https://hoyahaxa.blogspot.com/2022/05/bygone-vulnerabilities-remote-code.html",
+        "desc": "XSS, RCE"
+      },
+      {
+        "name": "Bypassing WAF to Weaponize a Stored XSS",
+        "url": "https://infosecwriteups.com/bypassing-waf-to-weaponize-a-stored-xss-ff9963c421ee",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Hacking Swagger-UI - from XSS to account takeovers",
+        "url": "https://www.vidocsecurity.com/blog/hacking-swagger-ui-from-xss-to-account-takeovers/",
+        "desc": "DOM XSS, Account takeover"
+      },
+      {
+        "name": "The Underrated Bugs, Clickjacking, CSS Injection, Drag-Drop XSS, Cookie Bomb, Login+Logout CSRF…",
+        "url": "https://medium.com/@renwa/the-underrated-bugs-clickjacking-css-injection-drag-drop-xss-cookie-bomb-login-logout-csrf-84307a98fffa",
+        "desc": "CSS injection, Clickjacking, Account takeover, XSS, Cookie bomb, Self-XSS, CSRF"
+      },
+      {
+        "name": "ResolveURI RXSS Imperva Waf Bypass",
+        "url": "https://systemweakness.com/resolveuri-rxss-imperva-waf-bypass-c834ca573bd4",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I Paid For My Holiday With Bug Bounty",
+        "url": "https://web.archive.org/web/20220516024454/https://medium.com/@tobydavenn/how-i-paid-for-my-holiday-with-bug-bounty-668f1f59e6e5",
+        "desc": "XSS, Broken Access Control, IDOR, Unrestricted file upload"
+      },
+      {
+        "name": "Chained Bug: XML File Upload to XSS to CSRF to Full Account Take Over (ATO)",
+        "url": "https://systemweakness.com/chained-bug-xml-file-upload-to-xss-to-csrf-to-full-account-take-over-ato-156409c41b57",
+        "desc": "XSS, CSRF, Account takeover"
+      },
+      {
+        "name": "Sensitive Data Exfiltration through XSS ($450)",
+        "url": "https://medium.com/system-weakness/sensitive-data-exfiltration-through-xss-450-409162eced3a",
+        "desc": "Token leak"
+      },
+      {
+        "name": "Privileged account creation via Mass Assignment towards a full compromise using a Stored XSS",
+        "url": "https://www.aeth.cc/public/Article-Pass-Culture/mass-assignment-article-en.html",
+        "desc": "Stored XSS, Mass assignment"
+      },
+      {
+        "name": "Open Redirection into Bentley System",
+        "url": "https://amit-lt.medium.com/open-redirection-into-bentley-system-d1ee188bfb25",
+        "desc": "XSS"
+      },
+      {
+        "name": "Adobe Acrobat hollowing out same-origin policy",
+        "url": "https://palant.info/2022/04/19/adobe-acrobat-hollowing-out-same-origin-policy/",
+        "desc": "XSS, SOP bypass, Open redirect, postMessage"
+      },
+      {
+        "name": "Stored XSS To Other Users Via Messages",
+        "url": "https://systemweakness.com/stored-xss-to-other-users-via-messages-e033239821b5",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "[2/3] XSS Through The Front-Door @ GitLab",
+        "url": "https://medium.com/@_ip_/2-3-xss-through-the-front-door-gitlab-fc4b6799e743",
+        "desc": "XSS, CSP bypass, DOM-based JavaScript injection"
+      },
+      {
+        "name": "XSS - The LocalStorage Robbery",
+        "url": "https://shahjerry33.medium.com/xss-the-localstorage-robbery-d5fbf353c6b0",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS | HTML Injection and File Upload Bypass in HUAWEI Subdomain",
+        "url": "https://medium.com/@Bishoo97x/xss-html-injection-and-file-upload-bypass-in-huawei-subdomain-64966ba4f4ac",
+        "desc": "XSS, HTML injection"
+      },
+      {
+        "name": "Hacked Nokia With Reflected Cross-site Scripting Vulnerability….",
+        "url": "https://amit-lt.medium.com/hacked-nokia-with-reflected-cross-site-scripting-vulnerability-327daa8e62fb",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Multiple Times I Hacked Duke University With RXSS Vulnerability!!!",
+        "url": "https://amit-lt.medium.com/multiple-times-i-hacked-duke-university-with-rxss-vulnerability-7e291aad043a",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Small bugs are more dangerous than you think",
+        "url": "https://medium.com/@terminatorLM/small-bugs-are-more-dangerous-than-you-think-9411618191ab",
+        "desc": "Self-XSS, Stored XSS, Open redirect, CSRF"
+      },
+      {
+        "name": "Got Access To Dota 2 Admin Panel By Exploiting In-game Feature",
+        "url": "https://abdilahrf.github.io/bugbounty/got-access-to-dota-2-admin-panel-by-exploiting-in-game-feature",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I was able to rick roll every users on root-me.org",
+        "url": "https://mizu.re/post/how-i-was-able-to-rick-roll-every-users-on-root-me.org",
+        "desc": "XSS"
+      },
+      {
+        "name": "Finding bugs to trigger Unauthenticated Command Injection in a NETGEAR router (PSV-2022–0044)",
+        "url": "https://flattsecurity.medium.com/finding-bugs-to-trigger-unauthenticated-command-injection-in-a-netgear-router-psv-2022-0044-2b394fb9edc",
+        "desc": "XSS, Arbitrary file read, Authentication bypass, OS command injection, RCE"
+      },
+      {
+        "name": "How I was able to find 50+ Cross-site scripting (XSS) Security Vulnerabilities on Bugcrowd Public Program?",
+        "url": "https://infosecwriteups.com/how-i-was-able-to-find-50-cross-site-scripting-xss-security-vulnerabilities-on-bugcrowd-public-ba33db2b0ab1",
+        "desc": "XSS"
+      },
+      {
+        "name": "frequest",
+        "url": "https://github.com/takshal/freq",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I managed to trigger XSS automatically to get critical account takeover",
+        "url": "https://c4rrilat0r.medium.com/how-i-managed-to-trigger-xss-automatically-to-get-critical-account-takeover-92ea3abcaf9",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "My First Bug on VDP & BBP - Bug Bounty",
+        "url": "https://www.cyberick.com/post/my-first-bug-on-vdp-bbp-bug-bounty",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "How I was able to takeover any users account on a major telecoms website",
+        "url": "https://medium.com/@tobydavenn/how-i-was-able-to-takeover-any-users-account-on-a-major-telecoms-website-2cd5aa43e3d6",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS in hidden input field",
+        "url": "https://f4t7.medium.com/xss-in-hidden-input-field-1b98a5fece26",
+        "desc": "XSS"
+      },
+      {
+        "name": "Bypassing Cloudflare’s WAF!",
+        "url": "https://medium.com/@friendly_/bypassing-cloudflares-waf-b1b83a50fb2f",
+        "desc": "XSS, WAF bypass"
+      },
+      {
+        "name": "Stored XSS in message.alibaba.com ($2,000)",
+        "url": "https://web.archive.org/web/20220220072733/https://bloggerrando.blogspot.com/2022/02/stored-xss-on-messagealibabacom-alibaba.html",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "My First Reflected XSS Bug Bounty — Google Dork — $xxx",
+        "url": "https://infosecwriteups.com/my-first-reflected-xss-bug-bounty-google-dork-xxx-92ac1180e0d0",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "What Bypassing Razer's DOM-based XSS Patch Can Teach Us",
+        "url": "https://edoverflow.com/2022/bypassing-razers-dom-based-xss-filter/",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "Solving DOM XSS Puzzles",
+        "url": "https://spaceraccoon.dev/solving-dom-xss-puzzles",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "A technique to semi-automatically find vulnerabilities in WordPress plugins",
+        "url": "https://kazet.cc/2022/02/03/fuzzing-wordpress-plugins.html",
+        "desc": "XSS, SQL injection, Open redirect, CSRF"
+      },
+      {
+        "name": "My first bounty, IDOR + Self XSS [€3000]",
+        "url": "https://medium.com/@ladecruze/my-first-bounty-idor-self-xss-3000-cde89cbbc1b1",
+        "desc": "Self-XSS, IDOR"
+      },
+      {
+        "name": "My experience of Hacking The Dutch Government",
+        "url": "https://sanyamchawla1999.medium.com/my-experience-of-hacking-the-dutch-government-8c219c61c795",
+        "desc": "XSS"
+      },
+      {
+        "name": "A Peculiar Case of XSS and my first bug",
+        "url": "https://systemweakness.com/a-peculiar-case-of-xss-and-my-first-bug-19f2132390b6",
+        "desc": "XSS"
+      },
+      {
+        "name": "HackerOne report",
+        "url": "https://hackerone.com/reports/1392935",
+        "desc": "XSS, Host header injection"
+      },
+      {
+        "name": "How I Made $16,500 Hacking CDN Caching Servers — Part 1",
+        "url": "https://bxmbn.medium.com/how-i-made-15-000-by-hacking-caching-servers-part-1-5541712a61c3",
+        "desc": "Web cache poisoning, Stored XSS, Web cache deception"
+      },
+      {
+        "name": "Part 2",
+        "url": "https://bxmbn.medium.com/how-i-made-16-500-hacking-cdn-caching-servers-part-2-4995ece4c6e6",
+        "desc": "Web cache poisoning, Stored XSS, Web cache deception"
+      },
+      {
+        "name": "Stored Cross-Site Scripting in MediaWiki",
+        "url": "https://machevalia.blog/blog/stored-cross-site-scripting-in-mediawiki",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "First Valid BUG Finding At Microsoft And I Got the Acknowledgments Page Microsoft",
+        "url": "https://aidilarf.medium.com/first-valid-bug-finding-at-microsoft-and-i-got-the-acknowledgments-page-microsoft-a2c185c53074",
+        "desc": "XSS"
+      },
+      {
+        "name": "Critical XSS in chrome extension",
+        "url": "https://medium.com/@p3rr0x22/critical-xss-in-chrome-extension-b55757a2074",
+        "desc": "XSS, postMessage"
+      },
+      {
+        "name": "XSS Filter Evasion + IDOR",
+        "url": "https://systemweakness.com/xss-filter-evasion-idor-3d4624758ff0",
+        "desc": "XSS, IDOR"
+      },
+      {
+        "name": "Xiaomi Execute Arbitrary JavaScript",
+        "url": "https://nmochea.medium.com/xiaomi-arbitrary-javascript-vulnerability-327a6f3a9b0e",
+        "desc": "XSS, HTML injection, Android"
+      },
+      {
+        "name": "Facebook android webview vulnerability : Execute arbitrary javascript (xss) and load arbitrary website",
+        "url": "https://servicenger.com/mobile/facebook-android-webview-vulnerability/",
+        "desc": "XSS, Android"
+      },
+      {
+        "name": "Bug Hunting Journey of 2021",
+        "url": "https://infosecwriteups.com/bug-hunting-journey-of-2021-1fa60b28d949",
+        "desc": "Stored XSS, Open redirect, Token leak, CSRF, Logic flaw, Information disclosure, IDOR, Account takeover"
+      },
+      {
+        "name": "Google Cloud Shell XSS",
+        "url": "https://ndevtk.github.io/writeups/2021/12/30/cloud-shell-xss/",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS via file upload",
+        "url": "https://sharmajijvs.medium.com/xss-via-file-upload-a2bcc1e5d7f7",
+        "desc": "XSS, Unrestricted file upload"
+      },
+      {
+        "name": "XSS through image proxy using SVG image",
+        "url": "https://3bodymo.medium.com/xss-through-image-proxy-using-svg-image-49cdf955cf4f",
+        "desc": "XSS"
+      },
+      {
+        "name": "Stored XSS by bypassing signature",
+        "url": "https://amakki.me/stored-xss-by-bypassing-signature-61ebd83ece6",
+        "desc": "XSS, Unrestricted file upload"
+      },
+      {
+        "name": "Yes, fun browser extensions can have vulnerabilities too!",
+        "url": "https://palant.info/2021/12/20/yes-fun-browser-extensions-can-have-vulnerabilities-too/",
+        "desc": "XSS, Browser extension hacking, postMessage"
+      },
+      {
+        "name": "How I found XSS vulnerability in Amazon in 5 minutes using shodan",
+        "url": "https://medium.com/@mohamedtaha_42562/how-i-found-xss-vulnerability-in-amazon-in-5-minutes-using-shodan-50b583655297",
+        "desc": "XSS"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://motaha22.github.io/bugbounty/bounty/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Write Up – XSS Stored In files.slack.com Via XML/SVG File (iOS) – $1,000 USD",
+        "url": "https://omespino.com/write-up-xss-stored-in-files-slack-com-via-xml-svg-file-ios-1000-usd/",
+        "desc": "XSS"
+      },
+      {
+        "name": "AWS SageMaker Jupyter Notebook Instance Takeover",
+        "url": "https://blog.lightspin.io/aws-sagemaker-notebook-takeover-vulnerability",
+        "desc": "Self-XSS, CSRF, RCE"
+      },
+      {
+        "name": "SEC-596",
+        "url": "https://sh1yo.art/post/sec-596/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "How I Found My First XSS Bug",
+        "url": "https://medium.com/@thedarkwayg/how-i-found-my-first-xss-bug-96fb8e85a24c",
+        "desc": "XSS"
+      },
+      {
+        "name": "CVE-2021-40662 Chamilo LMS 1.11.14 RCE",
+        "url": "https://hacklido.com/d/90-cve-2021-40662-chamilo-lms-11114-rce",
+        "desc": "Stored XSS, CSRF, RCE"
+      },
+      {
+        "name": "Finding XSS on .apple.com and building a proof of concept to leak your PII information",
+        "url": "https://zseano.medium.com/finding-xss-on-apple-com-and-building-a-proof-of-concept-to-leak-your-pii-information-d7bc93cff2df",
+        "desc": "XSS"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://blog.bugbountyhunter.com/xss-on-apple/",
+        "desc": "XSS"
+      },
+      {
+        "name": "From Intigriti challenge to a Vue.js script gadget",
+        "url": "https://blog.xss.am/2021/11/vuejs-script-gadget-intigriti/",
+        "desc": "XSS, CSP bypass"
+      },
+      {
+        "name": "The tale of CVE-2021–34479 (VSCode XSS)",
+        "url": "https://medium.com/techiepedia/the-tale-of-cve-2021-34479-vscode-xss-b336ba6cf3d6",
+        "desc": "XSS, CSP bypass"
+      },
+      {
+        "name": "Write Up – Google VRP Bug Bounty: /etc/environment Local Variables Exfiltrated On Linux Google Earth Pro Desktop App – $1,337 USD",
+        "url": "https://omespino.com/write-up-google-vrp-bug-bounty-etc-environment-local-variables-exfiltrated-on-linux-google-earth-pro-desktop-app-1337-usd/",
+        "desc": "XSS"
+      },
+      {
+        "name": "How i made 500$ with XSS",
+        "url": "https://nassimchami.medium.com/stored-xss-to-account-take-over-45a7e09116a7",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "Write Up – XSS Stored In api.media.atlassian.com Via Doc File (iOS)",
+        "url": "https://omespino.com/write-up-xss-stored-in-api-media-atlassian-com-via-doc-file-ios/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Moodle - Stored XSS and blind SSRF possible via feedback answer text",
+        "url": "https://r0.haxors.org/posts?id=20",
+        "desc": "Stored XSS, SSRF"
+      },
+      {
+        "name": "Exploiting HTML-to-PDF Converters through HTML Imports",
+        "url": "https://mhmdiaa.com/blog/exploiting-html-imports/",
+        "desc": "XSS, LFI"
+      },
+      {
+        "name": "Stored XSS in the administrator’s panel due to misuse of MarkupSafe",
+        "url": "https://www.aeth.cc/public/Article-Pass-Culture/stored-xss-article-en.html",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "\"A tale of making internet pollution free\" - Exploiting Client-Side Prototype Pollution in the wild",
+        "url": "https://blog.s1r1us.ninja/research/PP",
+        "desc": "Prototype pollution, XSS"
+      },
+      {
+        "name": "Zero-Day: Hijacking iCloud Credentials with Apple Airtags (Stored XSS)",
+        "url": "https://medium.com/@bobbyrsec/zero-day-hijacking-icloud-credentials-with-apple-airtags-stored-xss-6997da43a216",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "$8,000 Bug Bounty Highlight: XSS to RCE in the Opera Browser",
+        "url": "https://blogs.opera.com/security/2021/09/8000-bug-bounty-highlight-xss-to-rce-in-the-opera-browser",
+        "desc": "XSS, RCE"
+      },
+      {
+        "name": "mXSS in support.mozilla.org",
+        "url": "https://gccybermonks.com/posts/mxss/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Weaponizing Reflected XSS to Account Takeover",
+        "url": "https://pwnsauc3.medium.com/weaponizing-reflected-xss-to-account-takeover-ae8aeea7aca3",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "How I was able to find 100+ XSS in United nations Bug Bounty Program",
+        "url": "https://mrpentestguy.medium.com/how-i-was-able-to-find-100-xss-in-united-nations-bug-bounty-program-a675573c006d",
+        "desc": "XSS"
+      },
+      {
+        "name": "Microsoft Azure Portal – Persistent Cross-Site Scripting",
+        "url": "https://www.y-security.de/news-en/microsoft-azure-portal-persistent-cross-site-scripting/index.html",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Mistuned Part 1: Client-side XSS to Calculator and More",
+        "url": "https://blog.chichou.me/2021/08/04/mistuned-part-i/",
+        "desc": "XSS, Memory corruption, iOS"
+      },
+      {
+        "name": "Mistuned Part 2: Butterfly Effect",
+        "url": "https://blog.chichou.me/2021/08/05/mistuned-part-ii/",
+        "desc": "XSS, Memory corruption, iOS"
+      },
+      {
+        "name": "Part 3",
+        "url": "https://blog.chichou.me/2021/09/10/mistuned-part-iii/",
+        "desc": "XSS, Memory corruption, iOS"
+      },
+      {
+        "name": "Account Takeover via XSS in e-signature feature worth 2500$",
+        "url": "https://medium.com/@gguzelkokar.mdbf15/xss-via-account-takeover-in-e-signature-feature-worth-2500-435f3f8325bf",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "Bug Bounty Guest Post: Local File Read via Stored XSS in The Opera Browser",
+        "url": "https://blogs.opera.com/security/2021/09/bug-bounty-guest-post-local-file-read-via-stored-xss-in-the-opera-browser/",
+        "desc": "Stored XSS, Local File Read"
+      },
+      {
+        "name": "5 Different Vulnerabilities in Google’s Threadit",
+        "url": "https://websecblog.com/vulns/google-threadit/",
+        "desc": "DOM XSS, Clickjacking, Privilege escalation, Information disclosure"
+      },
+      {
+        "name": "SQL injection in harvard subdomain",
+        "url": "https://noob3xploiter.medium.com/sql-injection-in-harvard-subdomain-be67a5dbf664",
+        "desc": "XSS, SQL injection"
+      },
+      {
+        "name": "chaining bugs from self XSS to account takeover",
+        "url": "https://medium.com/@behnam.yazdanpanah/chaining-bugs-from-self-xss-to-account-takeover-82d572136bdf",
+        "desc": "Self-XSS, WAF bypass, CSRF, Account takeover"
+      },
+      {
+        "name": "How I Found Multiple XSS in Hidden Legacy Pages",
+        "url": "https://marxchryz.medium.com/how-i-found-multiple-xss-in-hidden-legacy-pages-a57a25d8ff1f",
+        "desc": "XSS"
+      },
+      {
+        "name": "Hunting for XSS with CodeQL",
+        "url": "https://medium.com/codex/hunting-for-xss-with-codeql-57f70763b938",
+        "desc": "XSS"
+      },
+      {
+        "name": "Cache Poisoning via SelfXSS + Path Parameter",
+        "url": "https://web.archive.org/web/20210829191303/https://0u.ma/5",
+        "desc": "XSS, Web cache poisoning"
+      },
+      {
+        "name": "Reflective XSS via search box [Bypassing Cloudflare WAF].",
+        "url": "https://medium.com/@friendly_/reflective-xss-via-search-box-bypassing-cloudflare-waf-841ed420b7f",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "MonkeyType.com Stored Cross-Site Scripting",
+        "url": "https://web.archive.org/web/20210909040725/https://obsrva.org/2021/08/22/monkeytype-disclosure.html",
+        "desc": "Stored XSS, Authentication bypass, IDOR"
+      },
+      {
+        "name": "How to Hack Apple ID",
+        "url": "https://zemnmez.medium.com/how-to-hack-apple-id-f3cc9b483a41",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "OVE-20210809-0001 Visual Studio Code .ipynb Jupyter Notebook XSS (Arbitrary File Read)",
+        "url": "https://github.com/justinsteven/advisories/blob/master/2021_vscode_ipynb_xss_arbitrary_file_read.md",
+        "desc": "XSS, Arbitrary file read"
+      },
+      {
+        "name": "How I got Reflected Cross Site Scripting(RXSS) on Manchester Metropolitan University",
+        "url": "https://santoshdbobade.medium.com/how-i-got-reflected-cross-site-scripting-rxss-on-manchester-metropolitan-university-700b36cb4f53",
+        "desc": "XSS"
+      },
+      {
+        "name": "PostMessage Xss vulnerability on private program",
+        "url": "Youghourta Ghannei (@YoughartaG)",
+        "desc": "XSS, postMessage"
+      },
+      {
+        "name": "Tale of XSS in Angular",
+        "url": "https://medium.com/@sicks3c/tale-of-xss-in-angular-c5c057a56156",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Multi Domain DOM Cross Site Scripting",
+        "url": "https://coffeejunkie.me/Multi-Domain-DOM-Cross-Site-Scripting/",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "How I escalate my Self-Stored XSS to Account Takeover with the help of IDOR",
+        "url": "https://gonzx.medium.com/how-i-escalate-my-self-stored-xss-to-account-takeover-with-the-help-of-idor-f20733ecdbe9",
+        "desc": "Self-XSS, IDOR, Account takeover"
+      },
+      {
+        "name": "How I bypassed website using Akamai waf",
+        "url": "https://web.archive.org/web/20210824230504/https://medium.com/@yusifceferov_/how-i-bypassed-website-using-akamai-waf-e4e907aeb161",
+        "desc": "XSS"
+      },
+      {
+        "name": "Account takeover via stored xss",
+        "url": "https://medium.com/@vikramroot/account-takeover-via-stored-xss-b774f7a2a3ab",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "XSS-Special-Cases: XSS That Works only in mobile Devices",
+        "url": "https://web.archive.org/web/20210927021132/https://0xdln.ml/XSS-Special-Cases/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Mattermost Server v5.32 > v5.36 Reflected XSS in OAuth flow",
+        "url": "https://www.shielder.it/advisories/mattermost-server-reflected-xss-oauth/",
+        "desc": "Reflected XSS, OAuth"
+      },
+      {
+        "name": "HackerOne report",
+        "url": "https://hackerone.com/reports/1216203",
+        "desc": "Reflected XSS, OAuth"
+      },
+      {
+        "name": "eBay XSS demo and guide to spear phishing",
+        "url": "https://0x80dotblog.wordpress.com/2021/07/24/ebay-xss-demo-and-guide-to-spear-phishing/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Escalating Self-XSS To Stored XSS via Image injection + IDOR",
+        "url": "https://www.r29k.com/articles/bb/self-xss-to-stored-xss",
+        "desc": "Self-XSS, Stored XSS, IDOR"
+      },
+      {
+        "name": "XSS-Through-Fuzzing-Default-IIS",
+        "url": "https://web.archive.org/web/20210924032932/https://0xdln.ml/XSS-Through-Fuzzing-Default-IIS/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "How I Bypassed a tough WAF to steal user cookies using XSS!",
+        "url": "https://melotover.medium.com/how-i-bypassed-a-tough-waf-to-steal-user-cookies-using-xss-da75f28108e4",
+        "desc": "XSS, WAF bypass"
+      },
+      {
+        "name": "How i was able to bypass Cloudflare for XSS!",
+        "url": "https://infosecwriteups.com/how-i-was-able-to-bypass-cloudflare-for-xss-e94cd827a5d6",
+        "desc": "XSS"
+      },
+      {
+        "name": "($380) XSS STORED in Bigo Bug Bounty Program",
+        "url": "https://aidilarf.medium.com/380-xss-stored-in-bigo-bug-bounty-program-a8b9529adcc4",
+        "desc": "XSS"
+      },
+      {
+        "name": "Reflected XSS Through Insecure Dynamic Loading",
+        "url": "https://infosecwriteups.com/reflected-xss-through-insecure-dynamic-loading-dbf4d33611e0",
+        "desc": "XSS"
+      },
+      {
+        "name": "Solarwinds Serv-U 15.2.3 Share URL XSS (CVE-2021-32604)",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/solarwinds-serv-u-1523-share-url-xss-cve-2021-32604/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Blind XSS in Apple School- Enrollment Data Disclosure",
+        "url": "https://hackrzvijay.medium.com/blind-xss-in-apple-school-enrollment-data-disclosure-a94c1da5bf54",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "Escalating XSS to Arbitrary File Read",
+        "url": "https://www.pethuraj.com/blog/escalating-xss-to-arbitrary-file-read/",
+        "desc": "XSS, LFI"
+      },
+      {
+        "name": "A supply-chain breach: Taking over an Atlassian account",
+        "url": "https://research.checkpoint.com/2021/a-supply-chain-breach-taking-over-an-atlassian-account/",
+        "desc": "XSS, CSRF"
+      },
+      {
+        "name": "Stored XSS via Invite leading to Mass Account Takeover at Opera.",
+        "url": "https://sm4rty.medium.com/stored-xss-via-invite-leading-to-mass-account-takeover-at-opera-a85ed257dd12",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "How We Are Able To Hack Any Company By Sending Message - $20,000 Bounty [CVE-2021–34506]",
+        "url": "https://cyberxplore.medium.com/how-we-are-able-to-hack-any-company-by-sending-message-including-facebook-google-microsoft-b7773626e447",
+        "desc": "Universal XSS"
+      },
+      {
+        "name": "Video PoC",
+        "url": "https://www.youtube.com/watch?v=XfTN7fPtB1s",
+        "desc": "Universal XSS"
+      },
+      {
+        "name": "How We Are Able To Hack Any Company By Sending Message – $20,000 Bounty [CVE-2021–34506]",
+        "url": "https://blog.cyberxplore.com/how-we-are-able-to-hack-any-company-by-sending-message-20000-bounty-cve-2021-34506/",
+        "desc": "Universal XSS"
+      },
+      {
+        "name": "Pop-Ups in a good-world",
+        "url": "https://gccybermonks.com/posts/popups/",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS in the AWS Console",
+        "url": "https://frichetten.com/blog/xss_in_aws_console/",
+        "desc": "XSS, CSP bypass, CSTI"
+      },
+      {
+        "name": "Stored XSS with two different parameters",
+        "url": "https://joelmcg1993.medium.com/stored-xss-with-two-different-parameters-d9243cae3e6a",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Chaining XSS with authentication issues to turn it into full account takeover",
+        "url": "https://n1ghtmar3.medium.com/chaining-xss-with-authentication-issues-to-turn-it-into-full-account-takeover-ae886ac696bb",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "XSS via postMessage in chat.mozilla.org",
+        "url": "https://keerok.github.io/2021/05/09/XSS-via-postMessage-in-chat-mozilla-org-CVE-2021-21320/",
+        "desc": "XSS, postMessage"
+      },
+      {
+        "name": "Edmodo Bug Bounty Writeup",
+        "url": "https://www.pethuraj.com/blog/edmodo-bug-bounty-writeup/",
+        "desc": "XSS"
+      },
+      {
+        "name": "One-click reflected XSS in www.instagram.com due to unfiltered URI schemes leads to account takeover",
+        "url": "https://ysamm.com/?p=695",
+        "desc": "Reflected XSS, Account takeover"
+      },
+      {
+        "name": "Blind XSS on Google Internal System",
+        "url": "https://kailashbohara.com.np/blog/2021/05/13/Google-blind-XSS/",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "How I find my first Stored XSS",
+        "url": "https://filipaze.medium.com/how-i-find-my-first-stored-xss-c6f57155cc1a",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Stored XSS to Organisation Takeover",
+        "url": "https://infosecwriteups.com/stored-xss-to-organisation-takeover-6eaaa2fdcd5b",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Apple Bug bounty writeups XSS(2021)",
+        "url": "https://takashi-suzuki.medium.com/apple-bug-bounty-xss-2021-78c2f4fc4106",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS Through Parameter Pollution",
+        "url": "https://saajan.bhujel.cyou/blog/web/2021-05-05-xss-through-parameter-pollution",
+        "desc": "XSS, HTTP parameter pollution"
+      },
+      {
+        "name": "Reflected DOM-based XSS on DomaiNesia",
+        "url": "https://n45ht.or.id/post/reflected-dom-xss-on-domainesia/en",
+        "desc": "XSS"
+      },
+      {
+        "name": "Exploiting XSS via Markdown on Xiaomi",
+        "url": "https://n45ht.or.id/post/exploiting-xss-via-markdown-on-xiaomi/en",
+        "desc": "XSS"
+      },
+      {
+        "name": "Reflected XSS on Microsoft",
+        "url": "https://n45ht.or.id/post/reflected-xss-on-microsoft/en",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "How I found Cross-Site-Scripting (Reflected) on more than 300 systems!",
+        "url": "https://mrsinister1501.medium.com/how-i-found-cross-site-scripting-reflected-on-more-than-300-systems-81d8118d9de5",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Telegram bug bounties: XSS, privacy issues, official bot exploitation and more…",
+        "url": "https://davtur19.medium.com/telegram-bug-bounties-xss-privacy-issues-official-bot-exploitation-and-more-5277fa78435",
+        "desc": "XSS, Broken authorization, DoS"
+      },
+      {
+        "name": "How I was able to inject XSS payload into any user's mailbox",
+        "url": "https://noobx.in/blogs/how-i-was-able-to-inject-xss-payload-into-any-user-s-mailbox",
+        "desc": "XSS"
+      },
+      {
+        "name": "Pwning your assignments: Stored XSS via GraphQL endpoint",
+        "url": "https://infosecwriteups.com/pwning-your-assignments-stored-xss-via-graphql-endpoint-6dd36c8a19d5",
+        "desc": "Stored XSS, GraphQL"
+      },
+      {
+        "name": "XSS via Exif Data - The P2 Elevator",
+        "url": "https://shahjerry33.medium.com/xss-via-exif-data-the-p2-elevator-d09e7b7fe9b9",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "How I earned $$$$ through Stored XSS",
+        "url": "https://pharish4948.medium.com/how-i-earned-3200-in-4hours-through-stored-xss-38597877d3e1",
+        "desc": "Stored XSS, CSTI"
+      },
+      {
+        "name": "How I got 9000 USD by hacking into iCloud",
+        "url": "https://fernale.blogspot.com/2021/04/how-i-got-9000-usd-by-hacking-into.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "Stored XSS on the DuckDuckGo search results page",
+        "url": "https://monke.ie/duckduckgoxss/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "(CRITICAL) Blind Storage XSS — My first Bug Bounty 💰",
+        "url": "https://gatolouco.medium.com/critical-blind-storage-xss-my-first-bug-bounty-d318f6ba570c/",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "Breaking GitHub Private Pages for $35k",
+        "url": "https://robertchen.cc/blog/2021/04/03/github-pages-xss",
+        "desc": "XSS, CRLF injection, Web cache poisoning"
+      },
+      {
+        "name": "Journeys in Quoteless and Multi Reflection XSS",
+        "url": "https://bendtheory.medium.com/journeys-in-quoteless-and-multi-reflection-xss-b1d67bb0c5dd",
+        "desc": "XSS"
+      },
+      {
+        "name": "Automate Cache Poisoning Vulnerability - Nuclei",
+        "url": "https://blog.melbadry9.xyz/fuzzing/nuclei-cache-poisoning",
+        "desc": "Web cache poisoning, Stored XSS"
+      },
+      {
+        "name": "Bragging Rights: Let’s head back to bug bucket",
+        "url": "https://infosecwriteups.com/bragging-rights-lets-head-back-to-bug-bucket-88c94730b6fa",
+        "desc": "XSS, IDOR, 2FA / MFA bypass"
+      },
+      {
+        "name": "XSS in Large Messenger and Payment App - a Shout Out to Parameter Guessing",
+        "url": "https://security.lauritz-holtmann.de/post/xss-parameter-guessing/",
+        "desc": "XSS, HTML injection"
+      },
+      {
+        "name": "A weird XSS",
+        "url": "https://infosecwriteups.com/a-weird-xss-77c13d135c9f",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Encrypted Payload -> Decrypted Execution ($600) : Stored XSS",
+        "url": "https://shrirangdiwakar.medium.com/encrypted-payload-decrypted-execution-600-stored-xss-3e517cea8f13",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "How I leveraged XSS to make Privilege Escalation to be Super Admin!",
+        "url": "https://melotover.medium.com/how-i-leveraged-xss-to-make-privilege-escalation-to-be-super-admin-e120b6090451",
+        "desc": "XSS, Privilege escalation"
+      },
+      {
+        "name": "A short story about an XSS in chat.mozilla.org (CVE-2021-21320)",
+        "url": "https://gccybermonks.com/posts/xss-mozilla/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Chaining bugs for the greater good",
+        "url": "https://med-mahmoudi26.medium.com/chaining-bugs-for-the-greater-good-664412ae85f8",
+        "desc": "Blind XSS, CSRF"
+      },
+      {
+        "name": "Finding keys under the door",
+        "url": "https://naveenprakaasam.medium.com/finding-keys-under-the-door-5cea8758ce86",
+        "desc": "Stored XSS, Unrestricted file upload"
+      },
+      {
+        "name": "[Google VRP] How I Get Blind XSS At Google With Dork (First Bounty and HOF )",
+        "url": "https://apapedulimu.click/google-vrp-how-i-get-blind-xss-at-google-with-dork-first-bounty-and-hof/",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "Chain of Low Level Bugs and Misconfigurations Leads to Account Takeover",
+        "url": "https://infosecwriteups.com/chain-of-low-level-bugs-and-misconfigurations-leads-to-account-takeover-de248fc4e481",
+        "desc": "Reflected XSS, Clickjacking, Account takeover"
+      },
+      {
+        "name": "Exploiting HTTP Request Smuggling (TE.CL)— XSS to website takeover",
+        "url": "https://kleiton0x00.github.io/posts/Exploiting-HTTP-Request-Smuggling-(TE.CL)-XSS-to-website-takeover/",
+        "desc": "HTTP request smuggling, XSS"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://infosecwriteups.com/exploiting-http-request-smuggling-te-cl-xss-to-website-takeover-c0fc634a661b",
+        "desc": "HTTP request smuggling, XSS"
+      },
+      {
+        "name": "Stored XSS in Google Ads Android Application— $3133.70",
+        "url": "https://ashketchum.medium.com/stored-xss-in-google-ads-android-application-3133-70-373f6c361ff3",
+        "desc": "Stored XSS, HTML injection"
+      },
+      {
+        "name": "Leveraging Template injection to takeover an account.",
+        "url": "https://infosecwriteups.com/leveraging-template-injection-to-takeover-an-account-1dba7c4ae315",
+        "desc": "CSTI, XSS"
+      },
+      {
+        "name": "Poisoning your Cache for 1000$ - Approach to Exploitation Walkthrough",
+        "url": "https://web.archive.org/web/20230726020446/https://galnagli.com/Cache_Poisoning/",
+        "desc": "Web cache poisoning, Stored XSS"
+      },
+      {
+        "name": "Security and Privacy of Social Logins (II): PostMessage Security in Single Sign-On",
+        "url": "https://web-in-security.blogspot.com/2021/02/security-and-privacy-of-social-logins-part2.html",
+        "desc": "DOM XSS, postMessage, DOM XSS"
+      },
+      {
+        "name": "XSS in Facebook CDN due to improper filtering of uploaded files extensions",
+        "url": "https://ysamm.com/?p=632",
+        "desc": "XSS"
+      },
+      {
+        "name": "Story of a very lethal IDOR.",
+        "url": "https://vedanttekale20.medium.com/idor-that-allowed-me-to-takeover-any-users-account-129e55871d8",
+        "desc": "XSS, IDOR, Account takeover"
+      },
+      {
+        "name": "Stored XSS in icloud.com — $5000",
+        "url": "https://vbharad.medium.com/stored-xss-in-icloud-com-5000-998b8c4b2075",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "My first bounty (stored-xss)",
+        "url": "https://karansh491.medium.com/my-first-bounty-stored-xss-96dea41fd9cf",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Hacking Chess.com and Accessing 50 Million Customer Records",
+        "url": "https://samcurry.net/hacking-chesscom/",
+        "desc": "Reflected XSS, Information disclosure, Account takeover"
+      },
+      {
+        "name": "An Accidental XSS on uu.nl",
+        "url": "https://santoshdbobade.blogspot.com/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Self-XSS to rXSS via Uploaded File Name",
+        "url": "https://enfinlay.github.io//xss/selfxss/upload/bugbounty/2021/02/09/selfxss-to-rxss-via-file-name.html",
+        "desc": "Self-XSS, Reflected XSS"
+      },
+      {
+        "name": "Reflected XSS on a Public Program",
+        "url": "https://thevillagehacker.medium.com/reflected-xss-on-a-public-program-e8c0416daca1",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Redwood Report2Web XSS and Frame injection",
+        "url": "https://vict0ni.me/redwood-report2web-xss-and-frame-injection/",
+        "desc": "Reflected XSS, Frame injection"
+      },
+      {
+        "name": "Broken Access Control & Stored XSS - Easy Hunt",
+        "url": "https://web.archive.org/web/20210201180254/https://www.cysek.org/post/bac-sxss",
+        "desc": "Stored XSS, IDOR"
+      },
+      {
+        "name": "Destroying Armies and Villages through Cross-Site Scripting - Bug Bounty Write-up",
+        "url": "https://0xfabiof.github.io/stored-xss-tw/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Chaining a self XSS to Account Takeover",
+        "url": "https://github.com/tess-ss/writeups/blob/main/bug.md",
+        "desc": "Self-XSS, Reflected XSS, Account takeover"
+      },
+      {
+        "name": "Insertion Of Malicious Links For Execution In Profile Picture - Unvalidated User Input In MS Sharepoint 2019 (CVE-2020-1456)",
+        "url": "https://slashcrypto.org/2021/01/15/CVE-2020-1456/",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I managed to trigger a Stored-XSS in an online store with the help of Cache Poisoning",
+        "url": "https://web.archive.org/web/20210730144815/https://www.cysek.org/post/sxss-by-cache-poison-attack",
+        "desc": "Web cache poisoning, Stored XSS"
+      },
+      {
+        "name": "Blind XSS in Google Analytics Admin Panel — $3133.70",
+        "url": "https://ashketchum.medium.com/blind-xss-in-google-analytics-admin-panel-3133-70-2185d1cce82a",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "Stored XSS on Product Description [HIGH] — $400",
+        "url": "https://emanuel-beni.medium.com/stored-xss-on-product-description-high-400-2f078fd70fd2",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "XSS on forums.oculusvr.com leads to Oculus and Facebook account takeovers",
+        "url": "https://ysamm.com/?p=525",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "[Google VRP] Hijacking Google Docs Screenshots",
+        "url": "https://blog.geekycat.in/google-vrp-hijacking-your-screenshots/",
+        "desc": "postMessage, XSS"
+      },
+      {
+        "name": "EN | Account Takeover via Web Cache Poisoning based Reflected XSS",
+        "url": "https://lutfumertceylan.com.tr/posts/acc-takeover-web-cache-xss/",
+        "desc": "Reflected XSS, Web cache poisoning, Account takeover"
+      },
+      {
+        "name": "Cookie Tossing to RCE on Google Cloud JupyterLab",
+        "url": "https://blog.s1r1us.ninja/research/cookie-tossing-to-rce-on-google-cloud-jupyter-notebooks",
+        "desc": "Self-XSS, DoS, CSRF, RCE"
+      },
+      {
+        "name": "Security Study of Service Worker Cross-Site Scripting.",
+        "url": "https://dl.acm.org/doi/fullHtml/10.1145/3427228.3427290",
+        "desc": "XSS, Service worker based XSS"
+      },
+      {
+        "name": "Content-Security-Policy Bypass to perform XSS using MIME sniffing",
+        "url": "https://kurtikleiton.medium.com/content-security-policy-bypass-to-perform-xss-3c8dd0d40c2e",
+        "desc": "XSS, CSP bypass"
+      },
+      {
+        "name": "Story of the best vulnerability I’ve found so far…",
+        "url": "https://medium.com/@vedanttekale20/story-of-the-best-vulnerability-ive-found-so-far-5e3b0e02b47e",
+        "desc": "Self-XSS, Blind XSS, Account takeover"
+      },
+      {
+        "name": "[CVE-2019-17674 & CVE-2020-11025] Stored XSS through navigation menu item edited in Customizer in Wordpress (Write Up)",
+        "url": "https://blog.evanricafort.com/2020/12/cve-2019-17674-wordpress-stored-xss.html",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Opera Browser Cross Site Scripting (XSS)",
+        "url": "https://nmochea.medium.com/this-post-is-about-an-reflected-xss-that-i-found-on-opera-browser-application-which-could-have-been-39823a22045d",
+        "desc": "XSS, Android"
+      },
+      {
+        "name": "Cross Site Scripting (XSS) Reflected in one of the subdomains of “General Motors”(Bugbounty)",
+        "url": "https://securitytrooper.com/en/cross-site-scripting-xss-reflected-in-one-of-the-subdomains-of-general-motorsbugbounty",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Reflected Cross Site Scripting on REDACTED Program (Bounty: 750$)",
+        "url": "https://medium.com/bugbountywriteup/reflected-cross-site-scripting-on-private-program-bounty-750-34cc67a931f1",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Escalating XSS to Account Takeover",
+        "url": "https://cirius.medium.com/escalating-xss-to-account-takeover-ffde08624937",
+        "desc": "Reflected XSS, Account takeover"
+      },
+      {
+        "name": "Weird (im)possible XSS on error page",
+        "url": "https://komradz86.medium.com/weird-im-possible-xss-on-error-page-a0b943ead41",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "2 Reflected XSS In Razer",
+        "url": "https://mostafa-mano.medium.com/2-reflected-xss-in-razer-74783ae5ee53",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Microsoft Bug Bounty Writeup – Stored XSS Vulnerability",
+        "url": "https://www.pethuraj.com/blog/microsoft-bug-bounty-writeup-stored-xss-vulnerability/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Smuggling an (Un)exploitable XSS",
+        "url": "https://www.rcesecurity.com/2020/11/Smuggling-an-un-exploitable-xss/",
+        "desc": "HTTP request smuggling, XSS"
+      },
+      {
+        "name": "Evernote: Universal-XSS, theft of all cookies from all sites, and more",
+        "url": "https://blog.oversecured.com/Evernote-Universal-XSS-theft-of-all-cookies-from-all-sites-and-more/",
+        "desc": "Universal XSS"
+      },
+      {
+        "name": "Facebook DOM Based XSS using postMessage",
+        "url": "https://ysamm.com/?p=493",
+        "desc": "DOM XSS, postMessage"
+      },
+      {
+        "name": "Automating xss identification with Dalfox & Paramspider",
+        "url": "https://medium.com/bugbountywriteup/automating-xss-identification-with-dalfox-paramspider-e14283bb7916",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Weaponizing XSS For Fun & Profit",
+        "url": "https://saadahmedx.medium.com/weaponizing-xss-for-fun-profit-a1414f3fcee9",
+        "desc": "XSS, CSRF"
+      },
+      {
+        "name": "I had fun with this XSS",
+        "url": "https://blog.yappare.com/2020/10/i-had-fun-with-this-xss.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I find my first P1 level Bug. $$$",
+        "url": "https://medium.com/@merry6607/how-i-find-my-first-p1-level-bug-5a6dd9587203",
+        "desc": "XSS"
+      },
+      {
+        "name": "Leveraging XSS to Read Internal Files",
+        "url": "https://blog.dixitaditya.com/leveraging-xss-to-read-internal-files/",
+        "desc": "XSS, LFI"
+      },
+      {
+        "name": "CVE-2018–5230 | JIRA Cross Site Scripting",
+        "url": "https://medium.com/@parasarora06/cve-2018-5230-jira-cross-site-scripting-59ec96b3d75f",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Spend more time doing recon, you’ll find more BUGS.",
+        "url": "https://medium.com/@vedanttekale20/spend-more-time-doing-recon-youll-get-more-bugs-e7ffd5bf9202",
+        "desc": "Reflected XSS, Information disclosure"
+      },
+      {
+        "name": "Write Up – Google Bug Bounty: XSS To Cloud Shell Instance Takeover (Rce As Root) – $5,000 USD",
+        "url": "https://omespino.com/write-up-google-bug-bounty-xss-to-cloud-shell-instance-takeover-rce-as-root-5000-usd/",
+        "desc": "XSS, RCE"
+      },
+      {
+        "name": "Forcing Firefox to Execute XSS Payloads during 302 Redirects",
+        "url": "https://www.gremwell.com/firefox-xss-302",
+        "desc": "XSS"
+      },
+      {
+        "name": "Chains on Chains: Chaining multiple low-level vulns into a Critical.",
+        "url": "https://medium.com/@masonhck357/chains-on-chains-chaining-multiple-low-level-vulns-into-a-critical-8b88db29738e",
+        "desc": "Blind XSS, CSP bypass, Lack of rate limiting, Exposed JWT generation endpoint, JWT"
+      },
+      {
+        "name": "$25K Instagram Almost XSS Filter Link — Facebook Bug Bounty",
+        "url": "https://medium.com/@alonnsoandres/25k-instagram-almost-xss-filter-link-facebook-bug-bounty-798b10c13b83",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Reflected XSS via a hidden parameter on Dutch Gov. website",
+        "url": "https://supras.io/reflected-xss-via-a-hidden-parameter-on-dutch-gov-website/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Exploiting a \"Useless\" Cookie-Based XSS and Making it Useful",
+        "url": "https://blog.long.lat/2020/09/16/exploiting-a-useless-cookie-based-xss-and-making-it-useful/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Universal XSS in Android WebView (CVE-2020-6506)",
+        "url": "https://alesandroortiz.com/articles/uxss-android-webview-cve-2020-6506/",
+        "desc": "Universal XSS"
+      },
+      {
+        "name": "XSS->Fix->Bypass: 10000$ bounty in Google Maps",
+        "url": "https://www.ehpus.com/post/xss-fix-bypass-10000-bounty-in-google-maps",
+        "desc": "XSS"
+      },
+      {
+        "name": "Never Give Up, The Story Behind a Dupe-To-Triaged",
+        "url": "https://medium.com/@soyelmago/never-give-up-the-story-behind-a-dupe-to-a-triaged-43b72debb6c9",
+        "desc": "XSS, OAuth, Account takeover"
+      },
+      {
+        "name": "XSS that can pay your Bills :)",
+        "url": "https://medium.com/@smilehackerofficial/xss-that-can-pay-your-bills-9377eff1fd0d",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "My Story With XSS",
+        "url": "https://medium.com/@soufianehabti/my-story-with-xss-ed017bdc44c4",
+        "desc": "XSS"
+      },
+      {
+        "name": "Stop scratching the surface, and hack the dependencies",
+        "url": "https://medium.com/@reiss.r/stop-scratching-the-surface-and-hack-the-dependencies-fe4c26cd8ea",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "The Importance of keeping up to date, or how I found an interesting bug thanks to a tweet",
+        "url": "https://medium.com/bugbountywriteup/the-importance-of-keeping-up-to-date-or-how-i-found-an-interesting-bug-thanks-to-a-tweet-2ec6ba9a5e1e",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "How I Found My First Bug Stored Xss and Earned My First Bounty 1000$",
+        "url": "https://medium.com/@0xnazmul/how-i-found-my-first-bug-stored-xss-and-earned-my-first-bounty-1000-33556678d1ed",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "(Shopify.com) Blind Stored XSS Via Staff Name $$$$",
+        "url": "https://apapedulimu.click/shopify-com-blind-stored-xss-via-staff-name/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Stealing your data using XSS",
+        "url": "https://medium.com/bugbountywriteup/stealing-your-data-using-xss-bf7e4a31e6ee",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I got 450$ just in one Google search (SQLi + RXSS)?",
+        "url": "https://medium.com/@z.x/how-i-got-450-just-in-one-google-search-sqli-rxss-8c7c28ceba79",
+        "desc": "XSS, SQL injection"
+      },
+      {
+        "name": "Bug Hunting with Param Miner: Cache poisoning with XSS, a peculiar case",
+        "url": "https://medium.com/bugbountywriteup/cache-poisoning-with-xss-a-peculiar-case-eb5973850814",
+        "desc": "XSS, Web cache poisoning"
+      },
+      {
+        "name": "Reflected XSS in Facebook’s mirror websites",
+        "url": "https://medium.com/bugbountywriteup/reflected-xss-in-facebooks-mirror-websites-4384b4eb3e11",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Reflected XSS at fotoservice.hema.nl",
+        "url": "https://medium.com/@jonathanbouman/reflected-xss-at-fotoservice-hema-nl-af344ef63433",
+        "desc": "Reflected XSS, Open redirect"
+      },
+      {
+        "name": "Stored XSS on Slack, Bug Bounty",
+        "url": "https://medium.com/@tommysuriel/stored-xss-on-slack-bug-bounty-88fe167d75df",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Look at what i found in Comodo",
+        "url": "https://maordayanofficial.medium.com/look-at-what-i-found-in-comodo-57d62af2f263",
+        "desc": "Stored XSS, Reflected XSS"
+      },
+      {
+        "name": "XSS, RCE & HTML File Upload in same endpoint",
+        "url": "https://sa1tama0.medium.com/xss-rce-html-file-upload-in-same-endpoint-4a03348445f4",
+        "desc": "XSS, RCE, Unrestricted file upload"
+      },
+      {
+        "name": "The $1,000 worth cookie",
+        "url": "https://medium.com/bugbountywriteup/the-1-000-worth-cookie-6cf48af08e08",
+        "desc": "XSS"
+      },
+      {
+        "name": "Hunting postMessage Vulnerabilities",
+        "url": "https://web.archive.org/web/20211016075506/https://insight.claranet.co.uk/technical-blogs/hunting-postmessage-vulnerabilities",
+        "desc": "postMessage, DOM XSS"
+      },
+      {
+        "name": "Exploiting Imported Libraries to Bypass WAF",
+        "url": "https://medium.com/bugbountywriteup/exploiting-imported-libraries-to-bypass-cloudflare-waf-7aed99186c5a",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Self stored xss to full account takeover",
+        "url": "https://medium.com/@nandwanajatin25/self-stored-xss-to-full-account-takeover-fe8e71471795",
+        "desc": "XSS, Account takeover"
+      },
+      {
+        "name": "XSS in Zoom.us Signup Flow",
+        "url": "https://github.com/google/security-research/security/advisories/GHSA-fpgp-vrmv-v8f2",
+        "desc": "XSS"
+      },
+      {
+        "name": "Issue 1040755: Security: Another \"universal\" XSS via copy&paste",
+        "url": "https://bugs.chromium.org/p/chromium/issues/detail?id=1040755",
+        "desc": "Universal XSS, Browser hacking"
+      },
+      {
+        "name": "BBC Bug Bounty Write-up | XSS Vulnerability",
+        "url": "https://pethuraj.com/blog/bbc-bug-bounty-write-up-xss-vulnerability/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Copy Drag — Paste Drop",
+        "url": "https://medium.com/@renwa/copy-drag-paste-drop-2fd4613ad1d1",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I got hall of fame in Microsoft",
+        "url": "https://medium.com/@noneofyou/how-i-got-hall-of-fame-in-microsoft-9b507dec3860",
+        "desc": "XSS"
+      },
+      {
+        "name": "Blast from the past: Cross Site Scripting on the AWS Console",
+        "url": "https://embracethered.com/blog/posts/2020/aws-xss-cross-site-scripting-vulnerability/",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "Art of bug bounty: a way from JS file analysis to XSS",
+        "url": "https://research.securitum.com/art-of-bug-bounty-a-way-from-js-file-analysis-to-xss/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Stored XSS with Password Recovery Page",
+        "url": "https://lutfumertceylan.com.tr/posts/stored-xss-with-password-recovery-page/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Vulnerability in Electron-based Application: Unintentionally Giving Malicious Code Room to Run",
+        "url": "https://certik.io/blog/technology/vulnerability-electron-based-application-malicious-code-execution",
+        "desc": "XSS, RCE"
+      },
+      {
+        "name": "Story of stealing mail conversation, contacts in mail.ru and myMail iOS applications via XSS",
+        "url": "https://medium.com/kminthein/story-of-stealing-mail-conversation-contacts-in-mail-ru-and-mymail-ios-applications-via-xss-1e49c4ed560",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "How I hacked a bank their application using it for hacking another bank company — 10K XSS",
+        "url": "https://medium.com/@hgreal/how-i-hacked-a-bank-their-application-using-it-for-hacking-another-bank-company-10-k-xss-b9cc801a675",
+        "desc": "XSS"
+      },
+      {
+        "name": "An attempt to escalate a low-impact hidden input XSS",
+        "url": "https://officialaimm.medium.com/an-attempt-to-escalate-a-low-impact-hidden-input-xss-9f4b9c88f19c",
+        "desc": "XSS"
+      },
+      {
+        "name": "Simple story of some complicated XSS on Facebook",
+        "url": "https://medium.com/@win3zz/simple-story-of-some-complicated-xss-on-facebook-8a9c0d80969d",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "A subtle stored-XSS in WordPress core",
+        "url": "https://pentest.co.uk/labs/research/subtle-stored-xss-wordpress-core/",
+        "desc": "Stored XSS, RCE"
+      },
+      {
+        "name": "How I made more than $30K with Jolokia CVEs",
+        "url": "https://wss.sh/en/blog/how-i-made-more-than-30k-with-jolokia-cves/",
+        "desc": "Reflected XSS, RCE, Information disclosure"
+      },
+      {
+        "name": "Reflected User Input == XSS!",
+        "url": "https://medium.com/bugbountywriteup/reflected-user-input-xss-c3e681710e74",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "The Frustrating XSS",
+        "url": "https://medium.com/@__mr_beast__/the-frustrating-xss-33607894a071",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS to Database Credential Leakage & Database Access — Story of total luck!",
+        "url": "https://medium.com/bugbountywriteup/xss-to-database-credential-leakage-database-access-story-of-total-luck-77c990be8ab2",
+        "desc": "Reflected XSS, Information disclosure"
+      },
+      {
+        "name": "Local file read via XSS using PDF generate functionality",
+        "url": "https://echopwn.com/local-file-read-via-xss-using-pdf-generate-functionality/",
+        "desc": "XSS, LFI"
+      },
+      {
+        "name": "The Curious Case of Copy & Paste – on risks of pasting arbitrary content in browsers",
+        "url": "https://research.securitum.com/the-curious-case-of-copy-paste/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Double URL-encoded XSS",
+        "url": "https://web.archive.org/web/20200807155244/https://vict0ni.me/double-url-encoding-xss/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Information disclosure and reflected XSS on Tokopedia",
+        "url": "https://medium.com/bugbountywriteup/information-disclosure-and-reflected-xss-on-tokopedia-1b3a00ec64c6",
+        "desc": "Reflected XSS, Information disclosure"
+      },
+      {
+        "name": "How I leveraged an interesting CSRF vulnerability to turn self XSS into a persistent attack?",
+        "url": "https://medium.com/bugbountywriteup/how-i-leveraged-an-interesting-csrf-vulnerability-to-turn-self-xss-into-a-persistent-attack-b780824042d2",
+        "desc": "Self-XSS, CSRF"
+      },
+      {
+        "name": "Cross-site scripting: The power of the hidden parameters.",
+        "url": "https://medium.com/@kassihmouhssine/cross-site-scripting-the-power-of-the-hidden-parameters-259a4d2c4c09",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "XSS Stored On Messages In [ Outlook Web — Outlook Android App ]",
+        "url": "https://elmahdi.tistory.com/m/2",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Bypassing WAF to perform XSS",
+        "url": "https://medium.com/bugbountywriteup/bypassing-waf-to-perform-xss-2d2f5a4367f3",
+        "desc": "XSS"
+      },
+      {
+        "name": "iOS Outlook Stored XSS Write-Up($3000)",
+        "url": "https://medium.com/@kminthein/ios-outlook-stored-xss-write-up-ce34d7da192b",
+        "desc": "XSS"
+      },
+      {
+        "name": "Stored XSS in Microsoft outlook",
+        "url": "https://medium.com/@kminthein/stored-xss-in-microsoft-outlook-ebce9ff9e45b",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Stored XSS in Yahoo mail IOS app($3500)",
+        "url": "https://medium.com/@kminthein/stored-xss-in-yahoo-mail-ios-app-3500-6b40e86358b9",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Parsing the DOM elements of Other pages via XSS: A Bug Bounty Story",
+        "url": "https://medium.com/@ciph3r7r0ll/parsing-the-dom-elements-of-other-pages-via-xss-bug-bounty-story-46d517e6711d",
+        "desc": "XSS, Information disclosure"
+      },
+      {
+        "name": "Stored XSS Leads to Plaintext Password Disclosure",
+        "url": "https://www.bad5ect0r.sh/posts/stored-xss-leads-to-plaintext-password-disclosure/",
+        "desc": "Stored XSS, Information disclosure, Unrestricted file upload"
+      },
+      {
+        "name": "How I got my first swag on Edmodo with a simple XSS.",
+        "url": "http://hack4bounty.com/how-i-got-my-first-swag-on-edmodo-with-a-simple-xss/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Bypass XSS filter using HTML Escape",
+        "url": "https://medium.com/@adonkidz7/bypass-xss-filter-using-html-escape-f2e06bebc8c3",
+        "desc": "XSS"
+      },
+      {
+        "name": "$20000 Facebook DOM XSS",
+        "url": "https://vinothkumar.me/20000-facebook-dom-xss/",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "I Found XSS Security Flaws in Rails – Here's What Happened.",
+        "url": "https://chefsecure.com/blog/i-found-xss-security-flaws-in-rails-heres-what-happened",
+        "desc": "XSS"
+      },
+      {
+        "name": "DOM-Based XSS at accounts.google.com by Google Voice Extension.",
+        "url": "https://twitter.com/missoum1307/status/1258472717453582336",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "DOM XSS Walkthrough",
+        "url": "https://medium.com/@youssefla/dom-xss-walkthrough-4d60c45ffb21",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "DOM XSS in Gmail with a little help from Chrome",
+        "url": "https://opnsec.com/2020/05/dom-xss-in-gmail-with-a-little-help-from-chrome",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "Stealing the Trello token by abusing a cross-iframe XSS on the Butler Plugin",
+        "url": "https://hethical.io/stealing-the-trello-token-by-abusing-a-cross-iframe-xss-on-the-butler-plugin/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Indirect UXSS issue on a private Android target app",
+        "url": "https://medium.com/@kunal94/indirect-uxss-issues-on-a-private-integrated-browser-219f6b809b6c",
+        "desc": "Universal XSS"
+      },
+      {
+        "name": "Bitrix WAF bypass",
+        "url": "https://blog.deteact.com/bitrix-waf-bypass/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "XSS in Peerio 2 Windows Application (Write Up)",
+        "url": "https://blog.evanricafort.com/2020/04/xss-in-peerio-2-windows-application.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "The Secret sauce of bug bounty",
+        "url": "https://web.archive.org/web/20200513210337/https://medium.com/bugbountywriteup/the-secret-sauce-of-bug-bounty-bdcc2e2d45af",
+        "desc": "CSTI, Stored XSS, CORS misconfiguration"
+      },
+      {
+        "name": "$3133.7 Google Bug Bounty Writeup- XSS Vulnerability!",
+        "url": "https://pethuraj.com/blog/google-bug-bounty-writeup/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Executing scripts in Safari Reader Mode to CSP Bypass",
+        "url": "https://payatu.com/blog/nikhil-mittal/executing-scripts-in-safari-reader-mode--to-csp-bypass",
+        "desc": "XSS, CSP bypass"
+      },
+      {
+        "name": "The Ticklish XSS",
+        "url": "https://adnanmalik.info/blog/the-ticklish-xss%EF%BF%BC/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Where is my Train : Tracking to Hacking !",
+        "url": "https://medium.com/@aniltom/where-is-my-train-tracking-to-hacking-d388e4b97225",
+        "desc": "Reflected XSS, SQL injection"
+      },
+      {
+        "name": "How I Earned $1750 at Shopify Bug Bounty Program",
+        "url": "https://medium.com/@ashketchum/how-i-earned-1750-at-shopify-bug-bounty-program-ca7821990d08",
+        "desc": "XSS, Open redirect"
+      },
+      {
+        "name": "Google Ads Self-XSS & Html Injection $5000",
+        "url": "https://medium.com/@adonkidz7/google-ads-self-xss-html-injection-5000-52280da76c80",
+        "desc": "Self-XSS, HTML injection"
+      },
+      {
+        "name": "Stored-XSS-on-groups-google-com",
+        "url": "https://web.archive.org/web/20200513211717/https://mrss4nd0x.000webhostapp.com/Stored-XSS-on-groups-google-com.php",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Reflected XSS In AT&T",
+        "url": "https://web.archive.org/web/20200505142429/https://medium.com/@godofdarkness.msf/reflected-xss-in-at-t-7f1bdd10d8f7",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "My First Bounty From Google.",
+        "url": "https://medium.com/@adonkidz7/my-first-bounty-from-google-d9f1f3f5787a",
+        "desc": "Self-XSS, HTML injection"
+      },
+      {
+        "name": "Popping Alerts in Mixmax Chrome Extension (Write Up)",
+        "url": "https://blog.evanricafort.com/2020/02/popping-alerts-in-mixmax-chrome.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "Critical Security Flaw Found in WhatsApp Desktop Platform Allowing Cybercriminals Read From The File System Access",
+        "url": "https://www.perimeterx.com/tech-blog/2020/whatsapp-fs-read-vuln-disclosure/",
+        "desc": "Stored XSS, CSP bypass, Open redirect, RCE"
+      },
+      {
+        "name": "Escalating reflected XSS with HTTP Smuggling",
+        "url": "https://web.archive.org/web/20200825001615/https://hazana.xyz/posts/escalating-reflected-xss-with-http-smuggling/",
+        "desc": "Reflected XSS, HTTP request smuggling"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://hazanasec.github.io/2021-02-11-Escalating-reflected-XSS-with-HTTP-Smuggling/",
+        "desc": "Reflected XSS, HTTP request smuggling"
+      },
+      {
+        "name": "The Bug That Exposed Your PayPal Password",
+        "url": "https://medium.com/@alex.birsan/the-bug-that-exposed-your-paypal-password-539fc2896da9",
+        "desc": "XSSI"
+      },
+      {
+        "name": "Bug Hunting Journey of 2019",
+        "url": "https://medium.com/@sudhanshur705/bug-hunting-journey-of-2019-95e5190aca7c",
+        "desc": "XSS, Privilege escalation, Information disclosure"
+      },
+      {
+        "name": "How did I earn $3133.70 from Google Translator?",
+        "url": "https://medium.com/monetary/how-did-i-earn-3133-70-from-google-translator-9becf942dbdc",
+        "desc": "XSS"
+      },
+      {
+        "name": "Drop the mic?! no! Drop the connection ;)",
+        "url": "https://sasi2103.blogspot.com/2019/12/drop-mic-no-drop-connection.html",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "XSS Is Love <3 !",
+        "url": "https://nirmaldahal.com.np/posts/2019/12/xss-is-love/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Microsoft Edge (Chromium) - EoP via XSS to Potential RCE",
+        "url": "https://leucosite.com/Edge-Chromium-EoP-RCE/",
+        "desc": "XSS, RCE"
+      },
+      {
+        "name": "Get pwned by scanning QR Code",
+        "url": "https://payatu.com/blog/nikhil-mittal/firefox-ios-qr-code-reader-xss-(cve-2019-17003)",
+        "desc": "XSS, CSP bypass"
+      },
+      {
+        "name": "HTML Injection to XSS bypass in [REDACTED.com]",
+        "url": "https://blog.evanricafort.com/2019/12/html-injection-to-xss-bypass-in.html",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Reflected XSS in graph.facebook.com leads to account takeover in IE/Edge",
+        "url": "https://ysamm.com/?p=343",
+        "desc": "Reflected XSS, Account takeover"
+      },
+      {
+        "name": "Bug Hunting: Xss On Cookie Popup Warning",
+        "url": "https://web.archive.org/web/20191211081434/https://victoni.github.io/bug-hunting-xss-on-cookie-popup-warning/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://0x00sec.org/t/xss-on-cookie-pop-up/19580",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "ONEPLUS XSS vulnerability in Customer Support Portal",
+        "url": "https://web.archive.org/web/20191218184636/https://medium.com/@tech96bot/oneplus-xss-vulnerability-in-customer-support-portal-d5887a7367f4",
+        "desc": "XSS"
+      },
+      {
+        "name": "Admin hijacked by Sea Surf Pirates",
+        "url": "https://gauravnarwani.com/admin-hijacked-by-sea-surf-pirates/",
+        "desc": "Stored XSS, CSRF, Account takeover"
+      },
+      {
+        "name": "DOM Based XSS in Private Program",
+        "url": "https://web.archive.org/web/20201222140349/https://www.mohamedharon.com/2019/09/dom-based-xss-in-private-program.html",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "Google Cloud Blog platform vulnerability",
+        "url": "https://www.loosebyte.com/google-cloud-vulnerability/",
+        "desc": "XSS"
+      },
+      {
+        "name": "How i was able to exploit the same endpoint 2 times ( multiple xss & open Redirection on 10 subdomain)",
+        "url": "https://medium.com/@ratnadip1998/how-i-was-able-to-exploit-the-same-endpoint-2-times-multiple-xss-open-redirection-on-10-5d12886f823d",
+        "desc": "XSS, Open redirect"
+      },
+      {
+        "name": "Cookie worth a fortune",
+        "url": "https://gauravnarwani.com/cookie-worth-a-fortune/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Reporting - Amazon 1 click device XSS",
+        "url": "https://github.com/sneakerhax/Posts/blob/2454456529ddeedb17237b4e9678f7d58d0ffdca/posts/Amazon_1_click_device_XSS.md",
+        "desc": "XSS"
+      },
+      {
+        "name": "Writing my Medium blog to complete account takeover",
+        "url": "https://medium.com/@reiss.r/writing-my-medium-blog-to-complete-account-takeover-e65d455c16b",
+        "desc": "Stored XSS, Account takeover"
+      },
+      {
+        "name": "self XSS to stored XSS [ think out the box]",
+        "url": "https://medium.com/@protostar0/self-xss-to-stored-xss-think-out-the-box-44b094f113f9",
+        "desc": "Self-XSS, Stored XSS"
+      },
+      {
+        "name": "Reposted [2017]: LinkedIn Hacker’s Experience",
+        "url": "https://medium.com/@dekeeu/reposted-2017-linkedin-hackers-experience-8465c1848c88",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Microsoft Office 365 - Outlook XSS",
+        "url": "https://leucosite.com/Microsoft-Office-365-Outlook-XSS/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Cracking my windshield and earning $10,000 on the Tesla Bug Bounty Program",
+        "url": "https://samcurry.net/cracking-my-windshield-and-earning-10000-on-the-tesla-bug-bounty-program/",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "How I Hacked the Microsoft Outlook Android App and Found CVE-2019-1105",
+        "url": "https://www.f5.com/labs/articles/threat-intelligence/how-i-hacked-the-microsoft-outlook-android-app-and-found-cve-2019-1105",
+        "desc": "XSS"
+      },
+      {
+        "name": "A Fight For Duplicate Marked Bug: Story of BBC Hall Of Fame",
+        "url": "https://medium.com/@dr.spitfire/a-fight-for-duplicate-marked-bug-story-of-bbc-hall-of-fame-16f9c8215315?sk=9269454dd3557dc8ea9c1ec26be033dd",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS Filter Evasion",
+        "url": "https://m0z.co/XSS-Filter-Evasion/",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I was able to get private ticket response panel and FortiGate web panel via blind XSS",
+        "url": "https://web.archive.org/web/20200928091625/https://pwnsec.ninja/2019/06/06/how-i-was-able-to-get-private-ticket-response-panel-and-fortigate-web-panel-via-blind-xss/",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "Exploiting File Uploads Pt. 1 – MIME Sniffing to Stored XSS #bugbounty",
+        "url": "https://anotherhackerblog.com/exploiting-file-uploads-pt1/",
+        "desc": "Stored XSS, MIME sniffing"
+      },
+      {
+        "name": "Multiple xss in *.skype.com",
+        "url": "https://medium.com/@jayateerthag/multiple-xss-in-skype-com-81d65919ed24",
+        "desc": "XSS"
+      },
+      {
+        "name": "Spokeo Bug bounty Experience",
+        "url": "https://medium.com/@nuraalamdipu/spokeo-bug-bounty-experience-3f5caba52416",
+        "desc": "XSS"
+      },
+      {
+        "name": "Target Finds Cross-Site Scripting in Microsoft SharePoint",
+        "url": "https://tech.target.com/2019/03/15/SharePoint-Cross-Site-Scripting.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "[Still work] Redirect Yahoo Subdomain XSS Reflected from americangreetings.com",
+        "url": "https://web.archive.org/web/20200929000850/https://www.mohamedharon.com/2019/02/still-work-redirect-yahoo-subdomain-xss.html",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Swiss_E-Voting_Publications",
+        "url": "https://github.com/setuid0-sec/Swiss_E-Voting_Publications",
+        "desc": "XSS, XXE, RCE, Missing authentication, Broken authentication, Hardcoded credentials"
+      },
+      {
+        "name": "Uploading files to api.techprep.fb.com",
+        "url": "https://ysamm.com/?p=12",
+        "desc": "XSS, File upload"
+      },
+      {
+        "name": "Gaining access to Uber's user data through AMPScript evaluation",
+        "url": "https://blog.assetnote.io/bug-bounty/2019/01/14/gaining-access-to-ubers-user-data-through-ampscript-evaluation/",
+        "desc": "AMPScript injection"
+      },
+      {
+        "name": "Turning Self XSS to good XSS via access control",
+        "url": "https://hacklad.github.io/blog/2019/01/13/Xss-it.html",
+        "desc": "Stored XSS, Self-XSS"
+      },
+      {
+        "name": "Tips for bug bounty beginners from a real life experience",
+        "url": "https://renaudmarti.net/posts/first-bug-bounty-submission/",
+        "desc": "XSS, SQL injection"
+      },
+      {
+        "name": "Self XSS to Interesting Stored XSS",
+        "url": "https://nahoragg.github.io/bugbounty/2018/12/15/Self-XSS-to-Interesting-Stored-XSS.html",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Proof Of Concept Nokia Cross Site Scripting",
+        "url": "https://web.archive.org/web/20191219015356/https://medium.com/@adeshkolte/proof-of-concept-nokia-cross-site-scripting-5bb47c3b9529",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS to XXE in Prince v10 and below (CVE-2018-19858)",
+        "url": "https://corben.io/blog/18-12-5-XSS-to-XXE-in-Prince",
+        "desc": "XSS, XXE"
+      },
+      {
+        "name": "Story about my first bug bounty",
+        "url": "https://medium.com/@sudhanshur705/story-about-my-first-bug-bounty-9fe710be8241",
+        "desc": "XSS"
+      },
+      {
+        "name": "Story of Stored Xss",
+        "url": "https://medium.com/@hossainwalid93/story-of-store-xss-d24c3ab862f0",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS on Facebook’s acquisition Oculus CDN",
+        "url": "https://www.amolbaikar.com/xss-on-facebooks-acquisition-oculus-cdn/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Edmodo XSS Bug",
+        "url": "https://web.archive.org/web/20200907110700/https://medium.com/@sameerphad72/edmodo-xss-bug-9c0fc9bdd0bf",
+        "desc": "XSS"
+      },
+      {
+        "name": "New technique to find Blind-XSS",
+        "url": "https://medium.com/@renwa/new-technique-to-find-blind-xss-c2efcd377cc2",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "[POC] Cross-Site Scripting on Garuda Indonesia Website",
+        "url": "https://medium.com/@ariffadhlullah2310/poc-cross-site-scripting-on-garuda-indonesia-website-452f4864f615",
+        "desc": "XSS"
+      },
+      {
+        "name": "HackenProof Customer Story: Uklon",
+        "url": "https://blog.hackenproof.com/customer-stories/hackenproof-customer-story-uklon/",
+        "desc": "XSS, IDOR, Blind XSS, Account takeover"
+      },
+      {
+        "name": "How Outdated JIRA Instances suffers from multiple security vulnerabilities?",
+        "url": "https://medium.com/@Skylinearafat/how-outdated-jira-instances-suffers-from-multiple-security-vulnerabilities-6a88c45e9ec6",
+        "desc": "XSS, SSRF"
+      },
+      {
+        "name": "Chain exploitation of XSS",
+        "url": "https://mike-n1.github.io/Chain_XSS",
+        "desc": "DOM XSS, Clickjacking, CSRF"
+      },
+      {
+        "name": "OLX Reflected XSS on Resend Code link !!",
+        "url": "http://blog.h4rsh4d.com/2018/03/olx-reflected-xss-on-resend-code-link.html",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Evernote For Windows Read Local File and Command Execute Vulnerabilities",
+        "url": "https://paper.seebug.org/737/",
+        "desc": "Stored XSS, LFI, RCE"
+      },
+      {
+        "name": "Stored XSS in Bug Bounty",
+        "url": "https://medium.com/bugbountywriteup/stored-xss-in-bug-bounty-13c08e6f5636",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "A Story of mishandling the Chunked Data (CVE-2018-17082)",
+        "url": "https://github.com/cymtrick/lol/blob/d17ed765129b26a1bf8060757e5aebd4e237c908/_posts/2018-10-20-CVE-2018-17082-PHP-XSS-A-Story-of-Chunked-Requests.md",
+        "desc": "XSS"
+      },
+      {
+        "name": "Original report",
+        "url": "https://bugs.php.net/bug.php?id=76582",
+        "desc": "XSS"
+      },
+      {
+        "name": "Persistent XSS (Unvalidated oEmbed) at Medium.com",
+        "url": "https://medium.com/@jonathanbouman/stored-xss-unvalidated-embed-at-medium-com-528b0d6d4982",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Applying a small bypass to steal Facebook Session tokens in Uber",
+        "url": "https://medium.com/@saamux/applying-a-small-bypass-to-steal-facebook-session-tokens-in-uber-5b9638b7a18c",
+        "desc": "XSS, CSP bypass, OAuth"
+      },
+      {
+        "name": "How i found Stored xss on your-domain.redacted.com",
+        "url": "https://rudr4sarkar.blogspot.com/2018/10/how-i-found-stored-xss-on-your.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "R-XSS -> CSRF bypass to account takeover/",
+        "url": "https://nirmaldahal.com.np/posts/2019/11/r-xss-leading-csrf-bypass-to-account-takeover/",
+        "desc": "Reflected XSS, CSRF"
+      },
+      {
+        "name": "How i bypassed AKAMAI KONA WAF , XSS in overstock.com !",
+        "url": "https://web.archive.org/web/20190320205543/https://medium.com/@0ktavandi/how-i-bypassed-akamai-kona-waf-xss-in-overstock-com-f205b0e71a0d",
+        "desc": "XSS"
+      },
+      {
+        "name": "Persistent Cross-Site Scripting on redacted worth $2,000",
+        "url": "https://web.archive.org/web/20200811013311/https://medium.com/@protector47/persistent-cross-site-scripting-on-redacted-worth-2-000-1e760617ccab",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Hacking your own antivirus for fun and profit (Safe browsing gone wrong)",
+        "url": "https://medium.com/@Mthirup/hacking-your-own-antivirus-for-fun-and-profit-safe-browsing-gone-wrong-365db9d1d3f7",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Write-up - Love story, from closed as informative to $3,500 USD, XSS stored in Yahoo! iOS MaiL app",
+        "url": "http://omespino.com/write-up-lovestory-from-closed-as-informative-to-xx00-usd-in-yahoo-ios-mail-app/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Reflected Swf XSS at ( https://plugins.svn.wordpress.org )",
+        "url": "https://web.archive.org/web/20200929004149/https://www.mohamedharon.com/2018/08/wordpressXSS.html",
+        "desc": "Flash XSS, Reflected XSS"
+      },
+      {
+        "name": "Pwned Together: Hacking dev.to",
+        "url": "https://dev.to/antogarand/pwned-together-hacking-devto-hkd",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "$100 Bounty in 300 seconds isn’t bad !!!",
+        "url": "https://medium.com/@rohanchavan/100-bounty-in-300-seconds-isnt-bad-4f4112c102ef",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Reflected XSS in Django REST Framework Api at MapBox Subdomain",
+        "url": "https://web.archive.org/web/20200929012934/https://www.mohamedharon.com/2018/08/mapboxxss.html",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "An XSS Story",
+        "url": "https://swisskyrepo.github.io/An-XSS-Story/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Blind-XSS in Chrome Experiments - Google (Write Up)",
+        "url": "https://blog.evanricafort.com/2018/08/blind-xss-in-chrome-experiments-google.html",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "Microsoft Office 365 Stored XSS",
+        "url": "https://www.youtube.com/watch?v=0oKHov6y6mw",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Google Assistant Bug Worth $3133.7 !",
+        "url": "https://medium.com/bug-bounty-hunting/google-assistant-bug-worth-3133-7-830a03724a04",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Take Advantage of Out-of-Scope Domains in Bug Bounty Programs",
+        "url": "https://ahussam.me/Take-Advantage-of-Out-of-Scope-Domains-in-Bug-Bounty/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Fastest Fix on Open Bug Bounty Platform",
+        "url": "https://kongwenbin.com/fastest-fix-on-open-bug-bounty-platform",
+        "desc": "Reflected XSS, CSRF"
+      },
+      {
+        "name": "How i found blind XSS in Apple",
+        "url": "https://web.archive.org/web/20191217223802/https://medium.com/@tahasmily2013m/how-i-found-blind-xss-in-apple-c890775e745a",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "Reflected XSS in 360totalsecurity",
+        "url": "https://web.archive.org/web/20191219011308/https://medium.com/@tahasmily2013m/i-have-found-vulnerability-in-360totalsecurity-is-reflected-xss-in-3a6bd602bb5a",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Reflected XSS in Yahoo Subdomain ( hk.movies.yahoo.com )",
+        "url": "https://web.archive.org/web/20200929003129/https://www.mohamedharon.com/2018/05/reflected-xss-in-hk-yahoo.html",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Fastest Fix on Open Bug Bounty Platform",
+        "url": "https://medium.com/@kongwenbin/fastest-fix-on-open-bug-bounty-platform-4bb03ff846e8",
+        "desc": "XSS, CSRF"
+      },
+      {
+        "name": "Internet Safety for Kids & Families — Trend Micro Bypass DOM XSS",
+        "url": "https://medium.com/@honcbb/internet-safety-for-kids-families-trend-micro-dom-xss-db34c9bbb120",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "DOM XSS in Google VRView library",
+        "url": "http://blog.mindedsecurity.com/2018/04/dom-based-cross-site-scripting-in.html",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "Please email me your password",
+        "url": "https://web.archive.org/web/20191217083137/http://blog.jr0ch17.com/2018/Please-email-me-your-password/",
+        "desc": "Blind XSS, Blind SQL injection, SMTP injection, Account takeover"
+      },
+      {
+        "name": "Reflected XSS on www.zomato.com By Mustafa Hasan",
+        "url": "https://web.archive.org/web/20200929003337/https://www.mohamedharon.com/2018/04/reflected-xss-on-wwwzomatocom-by.html",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "How I caught Multiple vulnerabilities in Udemy.com, But not rewarded for serious XSS vulnerability :(",
+        "url": "https://medium.com/@satboy.fb/how-i-caught-multiple-vulnerabilities-in-udemy-com-14012a8a1421",
+        "desc": "XSS, HTML injection"
+      },
+      {
+        "name": "XSS in Yahoo Subdomain",
+        "url": "https://web.archive.org/web/20200929004520/https://www.mohamedharon.com/2018/03/xss-in-subdomain-httpsyefgrantsyahoocom.html",
+        "desc": "Flash XSS"
+      },
+      {
+        "name": "XSS In sports.tw.campaign.yahoo.net",
+        "url": "https://web.archive.org/web/20200928235353/https://www.mohamedharon.com/2018/03/xss-in-sportstwcampaignyahoonet.html",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "How I hacked one cryptocurrency service",
+        "url": "https://medium.com/@valeriyshevchenko/how-i-hacked-one-cryptocurrency-service-db3cb0f81d6c",
+        "desc": "Blind XSS, Reflected XSS, CSRF"
+      },
+      {
+        "name": "Reflected XSS Moogaloop SWF ( Version < 6.2.x )",
+        "url": "https://web.archive.org/web/20200929015014/https://www.mohamedharon.com/2018/03/reflected-xss-moogaloop-swf-version-62x.html",
+        "desc": "Flash XSS, Reflected XSS"
+      },
+      {
+        "name": "Stored XSS, and SSRF in Google using the Dataset Publishing Language",
+        "url": "https://s1gnalcha0s.github.io/dspl/2018/03/07/Stored-XSS-and-SSRF-Google.html",
+        "desc": "Stored XSS, SSRF"
+      },
+      {
+        "name": "Google bugs stories and the shiny pixelbook.",
+        "url": "https://bughunt1307.herokuapp.com/googlebugs.html",
+        "desc": "DOM XSS, Stored XSS, Logic flaw, Reflected XSS, CSRF"
+      },
+      {
+        "name": "Oracle Cross Site Scripting Vulnerability -Adesh Kolte",
+        "url": "https://web.archive.org/web/20200818084242/https://medium.com/@adeshkolte/oracle-cross-site-scripting-vulnerability-adesh-kolte-ddc5d9f279be",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "How I was able to Download Any file from Web server!",
+        "url": "https://blog.securitybreached.org/2018/01/27/how-i-was-able-to-download-any-file-from-web-server/",
+        "desc": "XSS, IDOR"
+      },
+      {
+        "name": "How I got 22000$ worth ethereum",
+        "url": "https://web.archive.org/web/20210122102751/https://www.guptashubham.com/how-i-got-22000-worth-ethereum/",
+        "desc": "Blind XSS"
+      },
+      {
+        "name": "Reflected XSS + Possible Server Side Template Injection in HubSpot CMS ( All Websites Uses HubSpot was affected )",
+        "url": "https://web.archive.org/web/20201207232241/https://www.mohamedharon.com/2018/01/reflected-xss-possible-server-side.html",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Jumping to the hell with 10 attempts to bypass devil's WAF",
+        "url": "https://medium.com/bugbountywriteup/jumping-to-the-hell-with-10-attempts-to-bypass-devils-waf-4275bfe679dd",
+        "desc": "XSS"
+      },
+      {
+        "name": "Microsoft SharePoint's 'Follow' Feature XSS (CVE-2017–8514) -Adesh Kolte",
+        "url": "https://web.archive.org/web/20200920204426/https://medium.com/@adeshkolte/microsoft-sharepoints-follow-feature-xss-cve-2017-8514-adesh-kolte-d78d701cd064",
+        "desc": "XSS"
+      },
+      {
+        "name": "Multiple Plone Cross-Site Scripting Vulnerabilities",
+        "url": "https://www.fortinet.com/blog/threat-research/multiple-plone-cross-site-scripting-vulnerabilities",
+        "desc": "XSS, CSRF"
+      },
+      {
+        "name": "Get your Microsoft account hijacked by simply clicking connect button -Adesh Kolte",
+        "url": "https://web.archive.org/web/20200825165420/https://medium.com/@adeshkolte/get-your-microsoft-account-hijacked-by-simply-clicking-connect-button-adesh-kolte-cc0b335b0221",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Non-persistent XSS at Microsoft -Adesh Kolte",
+        "url": "https://web.archive.org/web/20200819161548/https://medium.com/@adeshkolte/non-persistent-xss-at-microsoft-adesh-kolte-ad36b1b4a325",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "DOM XSS – auth.uber.com",
+        "url": "https://web.archive.org/web/20180704183048/http://stamone-bug-bounty.blogspot.com/2017/10/dom-xss-auth_14.html",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "Craft CMS – Why case matters",
+        "url": "https://markus-krell.de/craft-cms-why-case-matters/",
+        "desc": "Reflected XSS, Content injection"
+      },
+      {
+        "name": "Exploiting a Single Request for Multiple Vulnerabilities",
+        "url": "https://www.ansariosama.com/2017/09/exploiting-single-request-for-multiple.html",
+        "desc": "Stored XSS, Reflected XSS, SSRF, OS command injection"
+      },
+      {
+        "name": "Uber XSS via Cookie",
+        "url": "http://zhchbin.github.io/2017/08/30/Uber-XSS-via-Cookie/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Cracking the lens: targeting HTTP's hidden attack-surface",
+        "url": "https://portswigger.net/research/cracking-the-lens-targeting-https-hidden-attack-surface",
+        "desc": "Reflected XSS, SSRF"
+      },
+      {
+        "name": "How we tookover shopify accounts with one single click",
+        "url": "https://wesecureapp.com/blog/how-we-tookover-shopify-accounts-with-one-single-click",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Coinbase AngularJS DOM XSS via Kiteworks",
+        "url": "https://web.archive.org/web/20180827025910/http://www.paulosyibelo.com/2017/07/coinbase-angularjs-dom-xss-via-kiteworks.html",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "Making an XSS triggered by CSP bypass on Twitter.",
+        "url": "https://web.archive.org/web/20190718104640/https://medium.com/@tbmnull/making-an-xss-triggered-by-csp-bypass-on-twitter-561f107be3e5",
+        "desc": "XSS, CSP bypass"
+      },
+      {
+        "name": "Stored XSS in Bandcamp",
+        "url": "https://corben.io/blog/17-06-30-bandcamp-xss",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Stored XSS, CSRF And Clickjacking Vulnerabilities in Opera",
+        "url": "https://www.rafaybaloch.com/2017/06/stored-xss-csrf-and-clickjacking.html",
+        "desc": "Stored XSS, CSRF, Clickjacking"
+      },
+      {
+        "name": "DOM Based XSS In Microsoft",
+        "url": "https://www.rafaybaloch.com/2017/06/dom-based-xss-in-microsoft.html",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "XSS on Google{5.000$}-Google Vulnerability Reward Program (VRP)",
+        "url": "https://blog.fraktal.fi/comparing-cloud-wafs-in-2024-61b689b1b0e1",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Pivoting from blind SSRF to RCE with HashiCorp Consul",
+        "url": "http://www.kernelpicnic.net/2017/05/29/Pivoting-from-blind-SSRF-to-RCE-with-Hashicorp-Consul.html",
+        "desc": "Blind XSS, RCE"
+      },
+      {
+        "name": "One company: 262 bugs, 100% acceptance, 2.57 priority, millions of user details saved.",
+        "url": "https://medium.com/@sean.roesner/one-company-262-bugs-100-acceptance-2-57-priority-300million-user-details-saved-dd88ecb10f6f",
+        "desc": "Stored XSS, Blind XSS, CSRF, Account takeover, IDOR"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://blog.bugbountyhunter.com/one-company-262-bugs/",
+        "desc": "Stored XSS, Blind XSS, CSRF, Account takeover, IDOR"
+      },
+      {
+        "name": "From RSS to XXE: feed parsing on Hootsuite",
+        "url": "https://ysx.me.uk/from-rss-to-xxe-feed-parsing-on-hootsuite/",
+        "desc": "XSS, XXE"
+      },
+      {
+        "name": "Stealing passwords from McDonald's users",
+        "url": "https://tij.me/blog/stealing-passwords-from-mcdonalds-users/",
+        "desc": "Reflected XSS, AngularJS sandbox bypass"
+      },
+      {
+        "name": "Cross-site-scripting on one of the largest Dutch franchisors",
+        "url": "https://tij.me/blog/xss-on-hema-one-of-the-largest-dutch-franchisors/",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "Bypassing Ebay XSS Protection to launch XSS by Nirmal Dahal",
+        "url": "https://medium.com/pentesternepal/bypassing-ebay-xss-protection-8cf73466ba0f",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "gif it time it'll come to you - Finding More Holes in The Hub",
+        "url": "https://blog.zsec.uk/gif-time-pornhub/",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS Vulnerability in Twitter [https://twitter.com] (Write Up)",
+        "url": "https://blog.evanricafort.com/2016/09/xss-vulnerability-in-twitter.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "Persisting on Pornhub",
+        "url": "https://blog.zsec.uk/persisting-pornhub/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "Blind XSS in Spotify's Salesforce Integration",
+        "url": "https://mhmdiaa.com/blog/spotify-blind-xss/",
+        "desc": "Blind XSS, Salesforce"
+      },
+      {
+        "name": "Medium Full Account Takeover By One Click",
+        "url": "https://ahussam.me/Medium-full-account-takeover/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Sleeping stored Google XSS Awakens a $5000 Bounty",
+        "url": "https://wss.sh/en/blog/bugbounty-sleeping-stored-google-xss-awakens-a-5000-bounty/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "XSS without HTML: Client-Side Template Injection with AngularJS",
+        "url": "https://portswigger.net/research/xss-without-html-client-side-template-injection-with-angularjs",
+        "desc": "CSTI, XSS"
+      },
+      {
+        "name": "Local File XSS Vulnerability in Wordpress.com (Write Up)",
+        "url": "https://web.archive.org/web/20210511011807/https://blog.evanricafort.com/2015/12/local-file-xss-vulnerability-in.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "XSS to RCE in Atlassian Hipchat",
+        "url": "https://maustin.net/2015/11/12/hipchat_rce.html",
+        "desc": "XSS, RCE"
+      },
+      {
+        "name": "XSS vulnerability in Google image search",
+        "url": "http://mahmoudsec.blogspot.com/2015/09/how-i-found-xss-vulnerability-in-google.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "Papyal XML Upload Cross Site Scripting Vulnerability",
+        "url": "https://wss.sh/en/blog/bugbounty-papyal-xml-upload-cross-site-scripting-vulnerability/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Reflected Cross Site Scripting at Paypal.com",
+        "url": "https://wss.sh/en/blog/bugbounty-reflected-cross-site-scripting-at-paypal-com/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "AliExpress XSS vulnerability - take over any seller account",
+        "url": "https://quitten.github.io/Aliexpress/",
+        "desc": "XSS"
+      },
+      {
+        "name": "Google Bug Bounty: Nice Catch on Google Cloud Platform Live",
+        "url": "https://www.rcesecurity.com/2014/11/google-bug-bounty-nice-catch-on-google-cloud-platform-live",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Reflected Cross Site Scripting BillMeLater",
+        "url": "https://wss.sh/en/blog/bugbounty-reflected-cross-site-scripting-billmelater/",
+        "desc": "Reflected XSS"
+      },
+      {
+        "name": "Paypal stored XSS + Security bypass",
+        "url": "https://wss.sh/en/blog/bugbounty-paypal-stored-xss-security-bypass/",
+        "desc": "Stored XSS"
+      },
+      {
+        "name": "The 5000$ Google XSS",
+        "url": "https://wss.sh/en/blog/bugbounty-the-5000-google-xss/",
+        "desc": "XSS"
+      },
+      {
+        "name": "A Tale of 7 Vulnerabilities",
+        "url": "https://wss.sh/en/blog/a-tale-of-7-vulnerabilities-paypal-bug-bounty/",
+        "desc": "Stored XSS, Reflected XSS, Default credentials, Privilege escalation"
+      },
+      {
+        "name": "Google Sites: A Tale of Five Vulnerabilities",
+        "url": "https://bitquark.co.uk/blog/2013/12/30/google_sites_a_tale_of_five_vulnerabilities",
+        "desc": "XSS, LFI, HTML injection"
+      },
+      {
+        "name": "Imgur xss",
+        "url": "http://blog.shashank.co/2013/12/imgur-xss.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "Flickr XSS (Stored / DOM XSS)",
+        "url": "https://maustin.net/articles/2013-12/flickr_xss",
+        "desc": "XSS"
+      },
+      {
+        "name": "Nokia email app pwnage",
+        "url": "http://blog.shashank.co/2013/10/nokia-email-app-pwnage.html",
+        "desc": "XSS"
+      },
+      {
+        "name": "How I found my way into Instagram's Ganglia, and a bug with Facebook likes.",
+        "url": "https://josipfranjkovic.blogspot.com/2013/07/how-i-found-my-way-into-instagrams.html",
+        "desc": "Reflected XSS, IDOR"
+      },
+      {
+        "name": "DOM Based XSS In AVG",
+        "url": "http://www.rafayhackingarticles.net/2013/02/dom-based-xss-in-avg.html",
+        "desc": "DOM XSS"
+      },
+      {
+        "name": "Google.com cross site scripting and privilege escalation in Consumer Surveys",
+        "url": "https://josipfranjkovic.blogspot.com/2013/01/googlecom-cross-site-scripting-and.html",
+        "desc": "Stored XSS, Broken authorization"
+      },
+      {
+        "name": "Hacking Facebook with FBML and DOM",
+        "url": "https://maustin.net/articles/2010-07/facebook_fbml_xss",
+        "desc": "XSS"
+      },
+      {
+        "name": "Facebook XSS via Cross-Origin Resource Sharing",
+        "url": "https://maustin.net/articles/2010-07/facebook_html5",
+        "desc": "XSS"
+      },
+      {
         "name": "From P5 to P2 to 100 BXSS",
         "url": "https://medium.com/@mohameddaher/from-p5-to-p5-to-p2-from-nothing-to-1000-bxss-4dd26bc30a82",
         "desc": "Cross-Site Scripting (XSS) vulnerability"
