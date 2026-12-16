@@ -6,9 +6,183 @@ window.__changelogData = {
   dateAr: "10 أكتوبر 2026",
   releases: [
     {
-      version: "2.14.0",
+      version: "2.14.5",
       tag: "Latest",
       tagAr: "الأحدث",
+      date: "November 19, 2026",
+      dateAr: "19 نوفمبر 2026",
+      summary: "AI Security Resources & CyberSec Visual Refresh",
+      summaryAr: "موارد أمان الذكاء الاصطناعي وتحديث الهوية البصرية لـ CyberSec",
+      sections: [
+        {
+          title: "AI Security Resources (/ai-tools)",
+          titleAr: "موارد أمن الذكاء الاصطناعي (/ai-tools)",
+          color: "#8eafff",
+          icon: "🛡️",
+          items: [
+            "Expanded the AI security collection with Strix, Shannon, OpenCrawler, xss-specialist, and the PentesterFlow Burp integration for AI-assisted testing and vulnerability research.",
+            "Added offensive AI workflows and learning resources: Pentest AI Agents, Claude-Red, SecuritySkills, Prompt-Hunting, and 800+ Cybersecurity Skills for Agents.",
+            "Added OffensiveSET for security dataset generation and otpkit for temporary email and SMS in AI workflows."
+          ],
+          itemsAr: [
+            "توسيع موارد أمن الذكاء الاصطناعي بأدوات Strix وShannon وOpenCrawler وxss-specialist وإضافة PentesterFlow لـ Burp للتحليل الأمني واختبار الثغرات بمساعدة الذكاء الاصطناعي.",
+            "إضافة أدوات ومسارات تعلم هجومية تشمل Pentest AI Agents وClaude-Red وSecuritySkills وPrompt-Hunting وأكثر من 800 مهارة أمنية لوكلاء البرمجة.",
+            "إضافة OffensiveSET لتوليد مجموعات البيانات الأمنية وotpkit للبريد والرسائل المؤقتة ضمن سير عمل الذكاء الاصطناعي."
+          ]
+        },
+        {
+          title: "Visual Identity & Site-wide Polish",
+          titleAr: "الهوية البصرية وتحسينات الموقع",
+          color: "#8eafff",
+          icon: "🎨",
+          items: [
+            "Unified dark and light themes with the steel-blue palette across page backgrounds, navigation, cards, and interactive states.",
+            "Recolored 12 local artwork, sharing, and logo assets while preserving their original imagery; saved the originals in a local Git-excluded backup.",
+            "Refined home-page imagery, cursor and loading colors, floating hero label, compact scroll navigation, and footer hover states."
+          ],
+          itemsAr: [
+            "توحيد الوضعين الداكن والفاتح بدرجات الأزرق في خلفيات الصفحات والناف والبطاقات وحالات التفاعل.",
+            "تحديث ألوان 12 صورة وشعاراً محلياً مع الحفاظ على تفاصيلها، وحفظ النسخ الأصلية في نسخة احتياطية محلية مستثناة من Git.",
+            "تحسين صور الصفحة الرئيسية وألوان المؤشر واللودينج والعنوان العائم والناف المنكمش عند التمرير وحالات التفاعل في الفوتر."
+          ]
+        },
+        {
+          title: "Homepage About & Ecosystem",
+          titleAr: "قسم عن المشروع ومخطط المنظومة في الصفحة الرئيسية",
+          color: "#8eafff",
+          icon: "🔗",
+          items: [
+            "Reworked the About section with concise project details: open source, built with Astro and React, and curated by x606.",
+            "Added an animated ecosystem diagram connecting resources, hands-on labs, writeups, and AI security; the motion respects reduced-motion settings."
+          ],
+          itemsAr: [
+            "إعادة صياغة قسم «عن المشروع» باختصار، مع توضيح أن المشروع مفتوح المصدر ومبني بـ Astro وReact ومن تنسيق x606.",
+            "إضافة مخطط متحرك يربط الموارد بالمعامل العملية والـ writeups وأمن الذكاء الاصطناعي، مع احترام إعداد تقليل الحركة."
+          ]
+        }
+      ],
+    },
+    {
+      version: "2.14.3",
+      tag: "Previous",
+      tagAr: "السابق",
+      date: "November 1, 2026",
+      dateAr: "1 نوفمبر 2026",
+      summary: "YouTube Channels Library + Featured Security Videos",
+      summaryAr: "مكتبة قنوات يوتيوب + فيديوهات أمنية مختارة",
+      sections: [
+        {
+          title: "YouTube Channels Category (/resources)",
+          titleAr: "قسم قنوات يوتيوب (/resources)",
+          color: "#10b981",
+          icon: "📺",
+          items: [
+            "<strong>New dedicated category:</strong> Added a “YouTube Channels” category to the Security Resources page with 28 curated channels for bug bounty hunting, live hacking, and hands-on security training.",
+            "<strong>Global hunters & educators:</strong> NahamSec, Jhaddix, InsiderPhD, Bug Bounty Reports Explained, Medusa0xf, For Bug Hunters, rs0n Live, reconless, ZACK0X01, 0xrood, Magn4, APT Spyder, Deepak Hack World, Lostsec, BePractical, Virdoex, BSides Ahmedabad, Linux by Vikku, and AKDK SQL Injection.",
+            "<strong>Arabic-language channels:</strong> AmrSec, Binary Vault, ARABSECLAB, Karem Elsqary, OrwaGodFather, muh404med, The Hunterz, Ahmex000, and Khaled El Nabet for Arabic bug bounty & cybersecurity content."
+          ],
+          itemsAr: [
+            "<strong>قسم جديد مخصص:</strong> إضافة قسم «قنوات يوتيوب» إلى صفحة موارد الأمن السيبراني يضم 28 قناة مختارة في تصييد الثغرات والهاكث المباشر والتدريب الأمني العملي.",
+            "<strong>قنوات عالمية:</strong> NahamSec وJhaddix وInsiderPhD وBug Bounty Reports Explained وMedusa0xf وFor Bug Hunters وrs0n Live وreconless وZACK0X01 و0xrood وMagn4 وAPT Spyder وDeepak Hack World وLostsec وBePractical وVirdoex وBSides Ahmedabad وLinux by Vikku وAKDK SQL Injection.",
+            "<strong>قنوات عربية:</strong> AmrSec وBinary Vault وARABSECLAB وKarem Elsqary وOrwaGodFather وmuh404med وThe Hunterz وAhmex000 وKhaled El Nabet لمحتوى تصييد الثغرات والأمن السيبراني بالعربي."
+          ]
+        },
+        {
+          title: "Featured Security Videos (/resources)",
+          titleAr: "فيديوهات أمنية مختارة (/resources)",
+          color: "#10b981",
+          icon: "🎬",
+          items: [
+            "<strong>NahamCon2023 talk:</strong> Added “Bugs Exposed: Unveiling Effective Strategies for Bug Bounty Programs” — practical strategies for running bug bounty programs.",
+            "<strong>Recon walkthrough:</strong> Added “Bug Hunting: Recon to Find Bugs” following the OrwaGodFather methodology — from deep recon and Shodan to finding real bugs."
+          ],
+          itemsAr: [
+            "<strong>محاضرة NahamCon2023:</strong> إضافة «Bugs Exposed: Unveiling Effective Strategies for Bug Bounty Programs» — استراتيجيات عملية لإدارة برامج تصييد الثغرات.",
+            "<strong>شرح Recon:</strong> إضافة «Bug Hunting: Recon to Find Bugs» بمنهجية OrwaGodFather — من الـ recon العميق وShodan لحد إيجاد ثغرات حقيقية."
+          ]
+        }
+      ]
+    },
+    {
+      version: "2.14.2",
+      tag: "Previous",
+      tagAr: "السابق",
+      date: "October 26, 2026",
+      dateAr: "26 أكتوبر 2026",
+      summary: "OSINT Challenges & CTFs Directory + AI Agents Videos",
+      summaryAr: "دليل تحديات ومسابقات OSINT + فيديوهات بناء وكلاء الذكاء الاصطناعي",
+      sections: [
+        {
+          title: "OSINT Challenges & CTFs (/osint)",
+          titleAr: "قسم تحديات ومسابقات OSINT (/osint)",
+          color: "#10b981",
+          icon: "🚩",
+          items: [
+            "<strong>New dedicated section:</strong> Added an “OSINT Challenges & CTFs” category to the OSINT Arsenal with nine hands-on practice platforms.",
+            "<strong>Curated platforms:</strong> Bellingcat Challenge, OSINT Industries CTF, UK OSINT Community, Sofia Santos | Gralhix OSINT Exercises, CTF OSINT, Investiga OSINT, OSINT Newsletter CTF, Michael's OSINT CTF, and Mrs. OSINT geolocation challenges."
+          ],
+          itemsAr: [
+            "<strong>قسم جديد مخصص:</strong> إضافة قسم «تحديات ومسابقات OSINT» إلى ترسانة OSINT يضم تسع منصات تدريب عملية.",
+            "<strong>منصات مختارة:</strong> Bellingcat Challenge وOSINT Industries CTF وUK OSINT Community وتمارين Sofia Santos | Gralhix وCTF OSINT وInvestiga OSINT وOSINT Newsletter CTF وMichael's OSINT CTF وتحديات تحديد المواقع من Mrs. OSINT."
+          ]
+        },
+        {
+          title: "AI Agents Videos (/ai-tools)",
+          titleAr: "فيديوهات بناء وكلاء الذكاء الاصطناعي (/ai-tools)",
+          color: "#10b981",
+          icon: "🎬",
+          items: [
+            "<strong>New live session:</strong> Added “Building AI Agents — Live with Ahmed Elheny” to the Videos & Tutorials section on the AI Tools page.",
+            "<strong>Updated episode titles:</strong> The two-part series now carries its full titles — “How to Build & Use AI Agents for Real Bug Bounty Hunting” Ep. 1 (My Own Experiment) and Ep. 2 (Practical Lesson)."
+          ],
+          itemsAr: [
+            "<strong>جلسة مباشرة جديدة:</strong> إضافة «Building AI Agents — Live with Ahmed Elheny» إلى قسم الفيديوهات والشروحات في صفحة أدوات الذكاء الاصطناعي.",
+            "<strong>تحديث عناوين الحلقات:</strong> توحيد عناوين السلسلة المكونة من حلقتين بالعناوين الكاملة — «How to Build & Use AI Agents for Real Bug Bounty Hunting» الحلقة 1 (تجربتي الخاصة) والحلقة 2 (درس عملي)."
+          ]
+        }
+      ]
+    },
+    {
+      version: "2.14.1",
+      tag: "Previous",
+      tagAr: "السابق",
+      date: "October 22, 2026",
+      dateAr: "22 أكتوبر 2026",
+      summary: "CyberSec Brand Refresh & Home Category Artwork",
+      summaryAr: "تحديث هوية CyberSec وصور أقسام الصفحة الرئيسية",
+      sections: [
+        {
+          title: "Home Category Visual Refresh (/)",
+          titleAr: "تحديث صور أقسام الصفحة الرئيسية",
+          color: "#10b981",
+          icon: "🖼️",
+          items: [
+            "<strong>Custom category artwork:</strong> Added eight emerald-and-charcoal background images for Resources, Free Labs, HTB & AD Labs, Top 100 Tools, OSINT, AI Tools, Bug Bounty Writeups, and Bug Bounty & Freelance."
+          ],
+          itemsAr: [
+            "<strong>صور مخصصة للأقسام:</strong> إضافة ثماني صور خلفية بدرجات الأسود والأخضر الزمردي لأقسام Resources وFree Labs وHTB & AD Labs وTop 100 Tools وOSINT وAI Tools وBug Bounty Writeups وBug Bounty & Freelance."
+          ]
+        },
+        {
+          title: "CyberSec Brand Identity",
+          titleAr: "الهوية البصرية لـ CyberSec",
+          color: "#10b981",
+          icon: "🛡️",
+          items: [
+            "<strong>New CyberSec logo:</strong> Introduced a shield, open-book, and circuit motif with an x606 signature to represent cybersecurity resources and hands-on learning.",
+            "<strong>Updated brand assets:</strong> Applied the new mark and emerald palette to the site logo, browser favicon, Apple touch icon, downloadable share card, and social preview image."
+          ],
+          itemsAr: [
+            "<strong>شعار جديد لـ CyberSec:</strong> تصميم يجمع الدرع والكتاب المفتوح والمسارات الإلكترونية مع توقيع x606، للتعبير عن موارد الأمن السيبراني والتعلم العملي.",
+            "<strong>تحديث أصول الهوية:</strong> تطبيق الشعار الجديد وألوانه الزمردية على شعار الموقع وأيقونة المتصفح وأيقونة Apple وصورة المشاركة القابلة للتنزيل وصورة معاينة الروابط الاجتماعية."
+          ]
+        }
+      ]
+    },
+    {
+      version: "2.14.0",
+      tag: "Previous",
+      tagAr: "السابق",
       date: "October 10, 2026",
       dateAr: "10 أكتوبر 2026",
       summary: "Global Bug Bounty & Security Ecosystem: 200+ Platforms, Government VDPs, Web3 Audits, AI Safety Arenas, Freelance Networks, AI Agents, Certification Prep & Full-Stack Fundamentals",
