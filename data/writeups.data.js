@@ -20865,6 +20865,796 @@ window.__cyberData = [
     "theme": "cat-lfi",
     "links": [
       {
+        "name": "Directory Traversal, SQL Injection and Server-Side Request Forgery",
+        "url": "https://research.aurainfosec.io/disclosure/sagecrm2/",
+        "desc": "Path traversal, SQL injection, SSRF"
+      },
+      {
+        "name": "IIS welcome page to source code review to LFI!",
+        "url": "https://medium.com/@omarahmed_13016/iis-welcome-page-to-source-code-review-to-lfi-23ec581049f5",
+        "desc": "LFI, Blind SSRF"
+      },
+      {
+        "name": "Front-End Frameworks: When Bypassing Built-in Sanitization Might Backfire",
+        "url": "https://www.sonarsource.com/blog/front-end-frameworks-when-bypassing-built-in-sanitization-might-backfire/",
+        "desc": "Client-side Path Traversal, XSS"
+      },
+      {
+        "name": "Oracle Retail Xstore Suite: Pre-authenticated Path Traversal",
+        "url": "https://www.synacktiv.com/advisories/oracle-retail-xstore-suite-pre-authenticated-path-traversal",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Path Traversal and Code Execution in CSLA.NET (CVE-2024-28698)",
+        "url": "https://www.intruder.io/research/path-traversal-and-code-execution-in-csla-net-cve-2024-28698",
+        "desc": "Path traversal, RCE"
+      },
+      {
+        "name": "Firmware Security: Alcatel-Lucent ALE-DeskPhone",
+        "url": "https://blog.syss.com/posts/voip-deskphone-firmware-security/",
+        "desc": "VoIP hacking, Hardware hacking, Reverse engineering, Arbitrary file read, TOCTOU, Local Privilege Escalation"
+      },
+      {
+        "name": "Securing Developer Tools: Unpatched Code Vulnerabilities in Gogs (2/2)",
+        "url": "https://www.sonarsource.com/blog/securing-developer-tools-unpatched-code-vulnerabilities-in-gogs-2/",
+        "desc": "Path traversal, Arbitrary file delete, Argument injection"
+      },
+      {
+        "name": "CVE-2024-29511 – Abusing Ghostscript’s OCR device",
+        "url": "https://codeanlabs.com/blog/research/cve-2024-29511-abusing-ghostscripts-ocr-device/",
+        "desc": "Arbitrary file read, Arbitrary file write"
+      },
+      {
+        "name": "Exploiting Client-Side Path Traversal to Perform Cross-Site Request Forgery - Introducing CSPT2CSRF",
+        "url": "https://blog.doyensec.com/2024/07/02/cspt2csrf.html",
+        "desc": "Client-side Path Traversal, CSRF"
+      },
+      {
+        "name": "Exploiting Steam: Usual and Unusual Ways in the CEF Framework",
+        "url": "https://www.darknavy.org/blog/exploiting_steam_usual_and_unusual_ways_in_the_cef_framework/",
+        "desc": "Browser hacking, Thick client, RCE, OS command injection, Arbitrary file read, Arbitrary file creation"
+      },
+      {
+        "name": "Zip Slip meets Artifactory: A Bug Bounty Story",
+        "url": "https://karmainsecurity.com/zip-slip-meets-artifactory-a-bug-bounty-story",
+        "desc": "Zip Slip attack, Path traversal"
+      },
+      {
+        "name": "Cache Me If You Can: Local Privilege Escalation in Zscaler Client Connector (CVE-2023-41973)",
+        "url": "https://spaceraccoon.dev/zscaler-client-connector-local-privilege-escalation/",
+        "desc": "Path traversal, Authentication bypass, Arbitrary file delete, DLL Hijacking, Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "ZSATrayManager Arbitrary File Deletion (CVE-2023-41969)",
+        "url": "https://medium.com/csg-govtech/catch-me-if-you-can-local-privilege-escalation-in-zscaler-client-connector-7ad997bd7058",
+        "desc": "Path traversal, Authentication bypass, Arbitrary file delete, DLL Hijacking, Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "Bypassing WAFs to Exploit CSPT Using Encoding Levels",
+        "url": "https://matanber.com/blog/cspt-levels",
+        "desc": "Client-side Path Traversal"
+      },
+      {
+        "name": "Devfile file write vulnerability in GitLab",
+        "url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/security-research-tech-notes/devfile/",
+        "desc": "Path traversal, Arbitrary file write, RCE, Parser diffentials"
+      },
+      {
+        "name": "Dangerous Import: SourceForge Patches Critical Code Vulnerability",
+        "url": "https://www.sonarsource.com/blog/dangerous-import-sourceforge-patches-critical-code-vulnerability",
+        "desc": "Arbitrary file read, RCE"
+      },
+      {
+        "name": "Hacking the Dutch Government",
+        "url": "https://medium.com/@jackson_80133/hacking-the-dutch-government-153678a191c0",
+        "desc": "Path traversal, 40x bypass, Nginx misconfiguration"
+      },
+      {
+        "name": "Multiple vulnerabilities in Ivanti Connect Secure",
+        "url": "https://www.synacktiv.com/sites/default/files/2024-01/synacktiv-pulseconnectsecure-multiple-vulnerabilities.pdf",
+        "desc": "Path traversal, RCE, Local Privilege Escalation"
+      },
+      {
+        "name": "MobSF Remote code execution (via CVE-2024-21633)",
+        "url": "https://github.com/0x33c0unt/CVE-2024-21633",
+        "desc": "Arbitrary file write, RCE"
+      },
+      {
+        "name": "Technical Advisory – Multiple Vulnerabilities in PandoraFMS Enterprise",
+        "url": "https://research.nccgroup.com/2024/01/02/technical-advisory-multiple-vulnerabilities-in-pandorafms-enterprise/",
+        "desc": "Account takeover, Information disclosure, RCE, Unrestricted file upload, Stored XSS, Arbitrary file read, Local Privilege Escalation"
+      },
+      {
+        "name": "The power of Client-Side Path Traversal: How I found and escalated 2 bugs through “../”",
+        "url": "https://medium.com/@Nightbloodz/the-power-of-client-side-path-traversal-how-i-found-and-escalated-2-bugs-through-670338afc90f",
+        "desc": "Client-side Path Traversal, CSRF, Self-XSS, XSS"
+      },
+      {
+        "name": "From an Innocent Client-Side Path Traversal to Account Takeover",
+        "url": "https://kapytein.nl/from-an-innocent-client-side-path-traversal-to-account-takeover",
+        "desc": "Client-side Path Traversal, Account takeover"
+      },
+      {
+        "name": "So you found Auth0 secrets, now what?",
+        "url": "https://blog.prodefense.io/so-you-found-auth0-secrets-now-what-0945642ac09b",
+        "desc": "LFI, Auth0, Azure AD"
+      },
+      {
+        "name": "Multiple Vulnerabilities In Extreme Networks ExtremeXOS",
+        "url": "https://rhinosecuritylabs.com/research/extreme-networks-extremexos-vulnerabilities/",
+        "desc": "Arbitrary file read, Arbitrary file write, SSRF, RCE, Privilege escalation, Local Privilege Escalation, CSRF"
+      },
+      {
+        "name": "Unmasking an RFI to LFI Escalation",
+        "url": "https://laburity.com/unmasking-an-rfi-to-lfi-escalation/",
+        "desc": "RFI, LFI, DoS"
+      },
+      {
+        "name": "CVE-2023-33466 - Exploiting Healthcare Servers with Polyglot Files",
+        "url": "https://www.shielder.com/blog/2023/10/cve-2023-33466-exploiting-healthcare-servers-with-polyglot-files/",
+        "desc": "DICOM, RCE, Arbitrary file overwrite, Arbitrary file upload, Patch diffing"
+      },
+      {
+        "name": "Wind River VxWorks tarExtract directory traversal vulnerability (CVE-2023-38346)",
+        "url": "https://www.pentagrid.ch/en/blog/wind-river-vxworks-tarextract-directory-traversal-vulnerability/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Weird LFI and escalating the impact from High to Critical",
+        "url": "https://medium.com/@snoopy101/weird-lfi-and-escalating-the-impact-from-high-to-critical-3e804f5366e9",
+        "desc": "LFI"
+      },
+      {
+        "name": "Blog: CVE-2023-4634 - Tricky Unauthenticated RCE on Wordpress Media Library Assistant Plugin using a good old Imagick",
+        "url": "https://patrowl.io/blog-wordpress-media-library-rce-cve-2023-4634/",
+        "desc": "LFI, RCE"
+      },
+      {
+        "name": "When URL parsers disagree (CVE-2023-38633)",
+        "url": "https://www.canva.dev/blog/engineering/when-url-parsers-disagree-cve-2023-38633/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Leaking Jupyter instance auth token chaining CVE-2023-39968, CVE-2024-22421 and a chromium bug",
+        "url": "https://blog.xss.am/2023/08/cve-2023-39968-jupyter-token-leak/",
+        "desc": "Client-side Path Traversal, Open redirect"
+      },
+      {
+        "name": "Leaking File Contents with a Blind File Oracle in Flarum",
+        "url": "https://blog.assetnote.io/2023/08/28/leaking-file-contents-with-a-blind-file-oracle-in-flarum/",
+        "desc": "PHP filter chain, Arbitrary file read, LFI"
+      },
+      {
+        "name": "Exploitation of Openfire CVE-2023-32315",
+        "url": "https://vulncheck.com/blog/openfire-cve-2023-32315",
+        "desc": "Path traversal, Authentication bypass, RCE"
+      },
+      {
+        "name": "Authenticated Arbitrary File Download (Path Traversal)",
+        "url": "https://research.aurainfosec.io/disclosure/papercut/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "One LFI bypass to rule them all (using base64)",
+        "url": "https://matan-h.com/one-lfi-bypass-to-rule-them-all-using-base64/",
+        "desc": "LFI"
+      },
+      {
+        "name": "Partial File Read in phpList <= 3.6.12 (CVE-2023-35834)",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-07/synacktiv-phplist-partial-file-read.pdf",
+        "desc": "Arbitrary file read, PHP filter chain"
+      },
+      {
+        "name": "Hunting for Nginx Alias Traversals in the wild",
+        "url": "https://labs.hakaioffsec.com/nginx-alias-traversal/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "RCE via Path Traversal vulnerability in Onlyoffice CommunityServer < 12.5.2 (CVE-2023-34939)",
+        "url": "https://github.com/firsov/onlyoffice/blob/main/CVE-2023-34939-PoC.md",
+        "desc": "Path traversal, RCE"
+      },
+      {
+        "name": "LibreOffice Arbitrary File Write (CVE-2023-1883)",
+        "url": "https://secfault-security.com/blog/libreoffice.html",
+        "desc": "Arbitrary file write, Thick client"
+      },
+      {
+        "name": "Vulnerabilities In Apache Commons-Text 1.10.0",
+        "url": "https://mc0wn.blogspot.com/2023/05/vulnerabilities-in-apache-commons-text.html",
+        "desc": "Path traversal, XXE"
+      },
+      {
+        "name": "CVE-2023-2825 Analysis And Exploit",
+        "url": "https://occamsec.com/exploit-for-cve-2023-2825/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Avast Anti-Virus privileged arbitrary file create on virus restore (CVE-2023-1586)",
+        "url": "https://the-deniss.github.io/posts/avast-privileged-arbitrary-file-create-on-restore/",
+        "desc": "TOCTOU, Arbitrary file write, Local Privilege Escalation"
+      },
+      {
+        "name": "Pimcore: One click, two security vulnerabilities",
+        "url": "https://www.sonarsource.com/blog/pimcore-one-click-two-security-vulnerabilities/",
+        "desc": "Path traversal, SQL injection, Arbitrary file write, RCE"
+      },
+      {
+        "name": "Avast Anti-Virus privileged arbitrary file create on virus quarantine (CVE-2023-1585 and CVE-2023-1587)",
+        "url": "https://the-deniss.github.io/posts/2023/04/26/avast-privileged-arbitrary-file-create-on-quarantine.html",
+        "desc": "TOCTOU, NULL pointer dereference, Arbitrary file write, Local Privilege Escalation"
+      },
+      {
+        "name": "Pretalx Vulnerabilities: How to get accepted at every conference",
+        "url": "https://www.sonarsource.com/blog/pretalx-vulnerabilities-how-to-get-accepted-at-every-conference/",
+        "desc": "Arbitrary file read, Arbitrary file write, RCE"
+      },
+      {
+        "name": "A short tell of LFI from PDF link → Professor the Hunter",
+        "url": "https://medium.com/@bughuntar/a-short-tell-of-lfi-from-pdf-link-professor-the-hunter-43a8be853e",
+        "desc": "LFI"
+      },
+      {
+        "name": "The curl quirk that exposed Burp Suite & Google Chrome",
+        "url": "https://portswigger.net/research/the-curl-quirk-that-exposed-burp-suite-amp-google-chrome",
+        "desc": "LFI"
+      },
+      {
+        "name": "PHP Filter Chains: File Read From Error-based Oracle",
+        "url": "https://www.synacktiv.com/publications/php-filter-chains-file-read-from-error-based-oraclel",
+        "desc": "Arbitrary file read, LFI, PHP filter chain"
+      },
+      {
+        "name": "Parallels Desktop Toolgate Vulnerability",
+        "url": "https://blog.impalabs.com/2303_advisory_parallels-desktop_toolgate.html",
+        "desc": "Path traversal, Arbitrary file write, Thick client"
+      },
+      {
+        "name": "Directory Traversal and LFI worth $400",
+        "url": "https://medium.com/@hritkmjth/directory-traversal-and-lfi-worth-400-c4422785d3bd",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "LFI - An Interesting Tweak",
+        "url": "https://shahjerry33.medium.com/lfi-an-interesting-tweak-9c5638dbdd1b",
+        "desc": "LFI"
+      },
+      {
+        "name": "Attacking .NET Web Services",
+        "url": "https://www.securifera.com/blog/2023/03/06/attacking-net-web-services/",
+        "desc": "Arbitrary file read, Arbitrary file write, SSRF"
+      },
+      {
+        "name": "How I Earned $$$ for Excessive Data Exposure Through Directory Traversal Leads to Product Price Manipulation",
+        "url": "https://mshibilmp.medium.com/how-i-earned-for-excessive-data-exposure-through-directory-traversal-leads-to-product-price-4582e5371774",
+        "desc": "Path traversal, Information disclosure, Payment bypass"
+      },
+      {
+        "name": "A New Vector For “Dirty” Arbitrary File Write to RCE",
+        "url": "https://blog.doyensec.com/2023/02/28/new-vector-for-dirty-arbitrary-file-write-2-rce.html",
+        "desc": "Arbitrary file write, RCE"
+      },
+      {
+        "name": "Escaping well-configured VSCode extensions (for profit)",
+        "url": "https://blog.trailofbits.com/2023/02/23/escaping-well-configured-vscode-extensions-for-profit/",
+        "desc": "Electron, Webview, Path traversal"
+      },
+      {
+        "name": "What the Vuln: Zimbra",
+        "url": "https://bishopfox.com/blog/what-the-vuln-zimbra",
+        "desc": "Zip Slip attack, Path traversal"
+      },
+      {
+        "name": "Multiple vulnerabilities in Nokia BTS Airscale ASIKA",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-02/Synacktiv-Nokia-BTS-AirScale-Asika-Multiple-Vulnerabilities.pdf",
+        "desc": "Base transceiver station, Path traversal, Hardcoded private key, Local Privilege Escalation, Security misconfiguration"
+      },
+      {
+        "name": "Unauthenticated Configuration Export in Multiple WAGO Products",
+        "url": "https://onekey.com/blog/security-advisory-wago-unauthenticated-config-export-vulnerability/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "PandoraFMS - Pre-Auth Remote Code Execution",
+        "url": "https://3sjay.github.io/2023/01/06/pandoraFMS-Pre-Auth-RCE.html",
+        "desc": "RCE, Path traversal, Arbitrary file upload, LFI"
+      },
+      {
+        "name": "Hacking a .NET API in the real world",
+        "url": "https://danaepp.com/hacking-a-net-api-in-the-real-world",
+        "desc": "LFI"
+      },
+      {
+        "name": "How I found multiple critical bugs in Red Bull",
+        "url": "https://bergee.it/blog/how-i-found-multiple-critical-bugs-in-red-bull/",
+        "desc": "Authentication bypass, HTTP response manipulation, Path traversal, LFI, XSS, SQL injection, RCE, Unrestricted file upload, RFI"
+      },
+      {
+        "name": "Directory Traversal Vulnerability in Huawei HG255s Products",
+        "url": "https://infosecwriteups.com/directory-ttraversal-vulnerability-in-huawei-hg255s-products-dce941a1d015",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Drupal H5P Module <= 2.0.0 (isValidPackage) Zip Slip Vulnerability",
+        "url": "https://karmainsecurity.com/KIS-2022-06",
+        "desc": "Zip Slip attack, Path traversal, Source code disclosure"
+      },
+      {
+        "name": "Bypassing The Client Side Encryption To Read Internal Windows Server Files",
+        "url": "https://abhishekmorla.medium.com/bypassing-the-client-side-encryption-to-read-internal-windows-server-files-e832da8b4ac8",
+        "desc": "Client-side encryption bypass, LFI"
+      },
+      {
+        "name": "Path Traversal Vulnerability in Payara Platform",
+        "url": "https://sec-consult.com/vulnerability-lab/advisory/path-traversal-vulnerability-in-payara-platform/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "From Shodan Dork to Grafana 📊Local File Inclusion",
+        "url": "https://varmaanu001.medium.com/from-shodan-dork-to-grafana-local-file-inclusion-e77dc4cfc264",
+        "desc": "LFI, Old components with known vulnerabilities"
+      },
+      {
+        "name": "Directory traversal in PDF viewing application. Leading to full database takeover",
+        "url": "https://medium.com/@wrinnsec/directory-traversal-in-pdf-viewing-application-leading-to-full-database-takeover-376e68eadd86",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Toner Deaf – Printing your next persistence (Hexacon 2022)",
+        "url": "https://research.nccgroup.com/2022/10/17/toner-deaf-printing-your-next-persistence-hexacon-2022/",
+        "desc": "Path traversal, Arbitrary file write, RCE, Printer hacking"
+      },
+      {
+        "name": "It’s the Little Things : Breaking an AI",
+        "url": "https://infosecwriteups.com/its-the-little-things-breaking-an-ai-40c30ae85f37",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Pwning ManageEngine — From Endpoint to Exploit: A deep dive into CVE-2021–42847",
+        "url": "https://medium.com/@erik.wynter/pwning-manageengine-from-endpoint-to-exploit-bc5793836fd",
+        "desc": "Arbitrary file write, XXE, RCE"
+      },
+      {
+        "name": "Breaking Parser Logic: Gain Access To NGINX Plus API — Read/Write Upstreams.",
+        "url": "https://cyberlix.io/breaking-parser-logic-gain-access-to-nginx-plus-api-read-write-upstreams/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Exploiting Distroless Images",
+        "url": "https://www.form3.tech/engineering/content/exploiting-distroless-images",
+        "desc": "Command injection, Arbitrary file read, Arbitrary file write, Container escape"
+      },
+      {
+        "name": "Tarfile: Exploiting the World With a 15-Year-Old Vulnerability",
+        "url": "https://www.trellix.com/en-us/about/newsroom/stories/research/tarfile-exploiting-the-world.html",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Tarfile: Exploiting the World With a 15-Year-Old Vulnerability",
+        "url": "https://www.trellix.com/en-us/about/newsroom/stories/threat-labs/tarfile-exploiting-the-world.html",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "CVE-2022-26113: FortiClient Arbitrary File Write As SYSTEM",
+        "url": "https://rhinosecuritylabs.com/research/cve-2022-26113-forticlient-arbitrary-file-write-as-system/",
+        "desc": "Arbitrary file write, Local Privilege Escalation"
+      },
+      {
+        "name": "Useless path traversals in Zyxel admin interface (CVE-2022-2030)",
+        "url": "https://security.humanativaspa.it/useless-path-traversals-in-zyxel-admin-interface-cve-2022-2030/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "How I earned a $6000 bug bounty from Cloudflare",
+        "url": "https://web.archive.org/web/20220812183449/https://deb0con.medium.com/how-i-earned-a-6000-bug-bounty-from-cloudflare-db6949e39cf7",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Path Traversal / Arbitrary File Write",
+        "url": "https://labs.jumpsec.com/zoho-manageengine-desktop-central-path-traversal-arbitrary-file-write/",
+        "desc": "SQL injection, Arbitrary file write, Path traversal"
+      },
+      {
+        "name": "Arris / Arris-variant DSL/Fiber router critical vulnerability exposure",
+        "url": "https://derekabdine.com/blog/2022-arris-advisory",
+        "desc": "Path traversal, Memory corruption"
+      },
+      {
+        "name": "Write-up: BlogEngine .NET - 0day Discovery",
+        "url": "https://www.0xlanks.me/blog/blogengine-writeup",
+        "desc": "Path traversal, XXE"
+      },
+      {
+        "name": "Local File Inclusion (interesting method)",
+        "url": "https://captainhoook.medium.com/local-file-inclusion-interesting-method-8263c2cb7cd2",
+        "desc": "LFI"
+      },
+      {
+        "name": "Pwning ManageEngine — From PoC to Exploit: A deep dive into CVE-2020–11531 and CVE-2020–11532",
+        "url": "https://medium.com/@erik.wynter/pwning-manageengine-from-poc-to-exploit-cfe5adb8c175",
+        "desc": "Path traversal, RCE, Authentication bypass"
+      },
+      {
+        "name": "Unrar Path Traversal Vulnerability affects Zimbra Mail",
+        "url": "https://blog.sonarsource.com/zimbra-pre-auth-rce-via-unrar-0day/",
+        "desc": "Path traversal, Arbitrary file write, RCE"
+      },
+      {
+        "name": "External Authentication bypass in ingress-nginx",
+        "url": "https://xvnpw.github.io/posts/external_authentication_bypass_in_ingress_nginx/",
+        "desc": "Path traversal, Authentication bypass"
+      },
+      {
+        "name": "Breaking Reverse Proxy Parser Logic",
+        "url": "https://www.secjuice.cz0idsecom/breaking-parser-logic-gain-access-to-nginx-plus-api-read-write-upstreams/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Leaking Your GitHub Repositories With Snyk Code",
+        "url": "https://breakpoint.sh/posts/snyk-code-broken-access-control",
+        "desc": "Path traversal, Broken Access Control"
+      },
+      {
+        "name": "Hacking a Bank by Finding a 0day in DotCMS",
+        "url": "https://blog.assetnote.io/2022/05/03/hacking-a-bank-using-dotcms-rce/",
+        "desc": "Directory traversal, Unrestricted file upload, RCE"
+      },
+      {
+        "name": "Bypassing WAF for $2222",
+        "url": "https://divyanshsharma2401.medium.com/bypassing-waf-for-2222-f99b80cfdb9b",
+        "desc": "WAF bypass, Path traversal"
+      },
+      {
+        "name": "Bypass Apple Corp SSO on Apple Admin Panel",
+        "url": "https://medium.com/@StealthyBugs/bypass-apple-corp-sso-on-apple-admin-panel-dbfb72c7e634",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "AWS RDS Vulnerability Leads to AWS Internal Service Credentials",
+        "url": "https://blog.lightspin.io/aws-rds-critical-security-vulnerability",
+        "desc": "LFI"
+      },
+      {
+        "name": "Joomla! <= 4.1.0 (Tar.php) Zip Slip Vulnerability",
+        "url": "https://karmainsecurity.com/KIS-2022-05",
+        "desc": "Zip Slip attack, Path traversal, Source code disclosure"
+      },
+      {
+        "name": "Technical Advisory – Apple macOS XAR – Arbitrary File Write (CVE-2022-22582)",
+        "url": "https://research.nccgroup.com/2022/03/15/technical-advisory-apple-macos-xar-arbitrary-file-write-cve-2022-22582/",
+        "desc": "Arbitrary file write"
+      },
+      {
+        "name": "How I access other domains in infinityfree.net using Directory Traversal",
+        "url": "https://xkurtph.medium.com/how-i-access-other-domains-in-infinityfree-net-using-directory-traversal-4625692d6a2d",
+        "desc": "Directory traversal"
+      },
+      {
+        "name": "How I Hacked A Crypto Company And Could Steal 1 Million Dollars Worth of Bitcoin",
+        "url": "https://zoidsec.medium.com/how-i-hacked-a-crypto-company-and-could-steal-1-million-dollars-worth-of-bitcoin-3174434b382c",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://cyberlix.io/how-i-hacked-a-crypto-company-and-could-steal-1-million-dollars-worth-of-bitcoin/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Analyzing a PJL directory traversal vulnerability – exploiting the Lexmark MC3224i printer (part 2)",
+        "url": "https://research.nccgroup.com/2022/02/18/analyzing-a-pjl-directory-traversal-vulnerability-exploiting-the-lexmark-mc3224i-printer-part-2/",
+        "desc": "Arbitrary file write, Race condition, Printer hacking"
+      },
+      {
+        "name": "QRCDR ZeroDay Path Traversal Vulnerability",
+        "url": "https://n0lsec.medium.com/qrcdr-path-traversal-vulnerability-bb89acc0c100",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "How I hacked Google to read files from their servers for free!",
+        "url": "https://medium.com/@harishhacker3010/how-i-hacked-google-to-read-files-from-their-servers-for-free-e0486a674912",
+        "desc": "Arbitrary file read"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://www.synack.com/blog/path-traversal-paradise/",
+        "desc": "Path traversal, LFI"
+      },
+      {
+        "name": "Breaking Parser Logic: Gain Access To NGINX Plus API — Read/Write Upstreams.",
+        "url": "https://zoidsec.medium.com/breaking-parse-logic-gain-access-to-nginx-api-read-write-upstreams-1cb062aa44ca",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "GHSL-2021-1053: Path traversal in Grafana REST API - CVE-2021-43813, CVE-2021-43815",
+        "url": "https://securitylab.github.com/advisories/GHSL-2021-1053_Grafana/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "CVE-2021-43798 - Path Traversal Vulnerability In Grafana",
+        "url": "https://j0vsec.com/post/cve-2021-43798/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "How I found the Grafana zero-day Path Traversal exploit that gave me access to your logs",
+        "url": "https://labs.detectify.com/2021/12/15/zero-day-path-traversal-grafana/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "VMware vCenter earlier versions (7.0.2.00100) has unauthorized arbitrary file read + ssrf + xss vulnerability",
+        "url": "https://github.com/l0ggg/VMware_vCenter",
+        "desc": "LFI, SSRF, XSS, Arbitrary file read"
+      },
+      {
+        "name": "Write Up – Apple N/A: PII Information, Full Contact List, Main Phone No. And Main Icloud Email Extracted; Bug Patched: Arbitrary Local File Read Via Zip File And Symlinks On Ios Files App.",
+        "url": "https://omespino.com/write-up-apple-bug-bounty-n-a-arbitrary-local-file-read-via-zip-file-and-symlinks-usd/",
+        "desc": "Arbitrary file read"
+      },
+      {
+        "name": "Apple XAR – Arbitrary File Write (CVE-2021-30833)",
+        "url": "https://research.nccgroup.com/2021/10/28/technical-advisory-apple-xar-arbitrary-file-write-cve-2021-30833/",
+        "desc": "Arbitrary file write"
+      },
+      {
+        "name": "Riding The Inforail To Exploit Ivanti Avalanche  Part 2",
+        "url": "https://www.zerodayinitiative.com/blog/2022/9/7/riding-the-inforail-to-exploit-ivanti-avalanche-part-2",
+        "desc": "RCE, Insecure deserialization, Path traversal, Authentication bypass, Unrestricted file upload, Arbitrary file write, Arbitrary file read"
+      },
+      {
+        "name": "Why u should use burp to test Path Traversal Vulnerability and also get RXSS",
+        "url": "https://infosecwriteups.com/why-u-should-use-burp-to-test-path-traversal-vulnerability-and-also-get-rxss-2743cbb16a3c",
+        "desc": "Path traversal, XSS, CSRF, Account takeover"
+      },
+      {
+        "name": "Why dynamic code loading could be dangerous for your apps: a Google example",
+        "url": "https://blog.oversecured.com/Why-dynamic-code-loading-could-be-dangerous-for-your-apps-a-Google-example/",
+        "desc": "Arbitrary file write, Insecure intent, Android"
+      },
+      {
+        "name": "Two weeks of securing Samsung devices: Part 1",
+        "url": "https://blog.oversecured.com/Two-weeks-of-securing-Samsung-devices-Part-1/",
+        "desc": "Arbitrary file write, Insecure intent, Android"
+      },
+      {
+        "name": "Android: Exploring vulnerabilities in WebResourceResponse",
+        "url": "https://blog.oversecured.com/Android-Exploring-vulnerabilities-in-WebResourceResponse/",
+        "desc": "Arbitrary file read, Android"
+      },
+      {
+        "name": "Bypassing LFI (Local File Inclusion)",
+        "url": "https://medium.com/@abhishake21/bypassing-lfi-local-file-inclusion-ebf4274e7027",
+        "desc": "LFI"
+      },
+      {
+        "name": "GitLab Arbitrary File Read & Write through Kroki - CVE-2021-22203",
+        "url": "https://ledz1996.gitlab.io/blog/writeups/CVE-2021-22203-gitlab-arbitrary-file-read-write-through-kroki",
+        "desc": "Arbitrary file read"
+      },
+      {
+        "name": "Path Traversal in MobileSafari",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0006",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "CVE-2020-35580",
+        "url": "https://hateshape.github.io/general/2021/05/11/CVE-2020-35580.html",
+        "desc": "LFI"
+      },
+      {
+        "name": "Brave — Stealing your cookies remotely",
+        "url": "https://infosecwriteups.com/brave-stealing-your-cookies-remotely-1e09d1184675",
+        "desc": "Arbitrary file read"
+      },
+      {
+        "name": "Bug Bounty - Information Disclosure through error message + WAF Bypass led to Local File Inclusion",
+        "url": "https://arben.sh/bugbounty/Local-File-Inclusion/",
+        "desc": "LFI, Information disclosure"
+      },
+      {
+        "name": "Intro to Open-source Bug Bounty",
+        "url": "https://huntr.dev/blog/intro-to-open-source-bug-bounty/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "PHP fopen() function to local file inclusion",
+        "url": "https://xhzeem.me/posts/PHP-fopen-function-to-local-file-inclusion/read/",
+        "desc": "LFI"
+      },
+      {
+        "name": "Facebook Messenger Desktop App Arbitrary File Read",
+        "url": "https://medium.com/@renwa/facebook-messenger-desktop-app-arbitrary-file-read-db2374550f6d",
+        "desc": "Arbitrary file read"
+      },
+      {
+        "name": "$10,000 for a vulnerability that doesn’t exist",
+        "url": "https://krevetk0.medium.com/10-000-for-a-vulnerability-that-doesnt-exist-9dbc63684e94",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "How i got my First Bug Bounty in Intersting Target (LFI to SXSS)",
+        "url": "https://ph-hitachi.medium.com/how-i-got-my-first-bug-bounty-in-intersting-target-lfi-to-sxss-58fa5c4f5882",
+        "desc": "LFI, Stored XSS"
+      },
+      {
+        "name": "Arbitrary File Write On Client By ADB Pull",
+        "url": "https://daeken.svbtle.com/arbitrary-file-write-by-adb-pull",
+        "desc": "Arbitrary file write"
+      },
+      {
+        "name": "OpenEMR 5.0.1.3 Arbitrary File Actions",
+        "url": "https://jsecu.github.io/2020/11/17/openemr/",
+        "desc": "Arbitrary file write, Arbitrary file read"
+      },
+      {
+        "name": "Firefox: How a website could steal all your cookies",
+        "url": "https://medium.com/@kanytu/firefox-and-how-a-website-could-steal-all-of-your-cookies-581fe4648e8d",
+        "desc": "Arbitrary file read"
+      },
+      {
+        "name": "Watch your requests! Open redirect to a complete account takeover",
+        "url": "https://ninetyn1ne.github.io/2020-10-05-open-redir-to-ato/",
+        "desc": "Path traversal, Open redirect, SSRF, Account takeover"
+      },
+      {
+        "name": "Leveraging LFI to RCE in a website with +20000 users",
+        "url": "https://medium.com/bugbountywriteup/leveraging-lfi-to-rce-in-a-website-with-20000-users-129050f9982b",
+        "desc": "LFI, RCE"
+      },
+      {
+        "name": "How I hacked redbus [An online bus-ticketing application]",
+        "url": "https://medium.com/bugbountywriteup/how-i-hacked-redbus-an-online-bus-ticketing-application-24ef5bb083cd",
+        "desc": "LFI, SSRF"
+      },
+      {
+        "name": "$$ Bounties for Unauthenticated file read in Cisco ASA CVE-2020–3452",
+        "url": "https://infosecwriteups.com/bounties-for-unauthenticated-file-read-in-cisco-asa-cve-2020-3452-9a0b9143370e",
+        "desc": "LFI"
+      },
+      {
+        "name": "How I was able to find easy P1 just by doing Recon",
+        "url": "https://medium.com/@kirtanpatel9111998/how-i-was-able-to-find-easy-p1-just-by-doing-recon-fdef0c689362",
+        "desc": "LFI"
+      },
+      {
+        "name": "Hacking Starbucks and Accessing Nearly 100 Million Customer Records",
+        "url": "https://samcurry.net/hacking-starbucks/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Magic of the Back Slash",
+        "url": "https://medium.com/@aniltom/magic-of-the-back-slash-d868e66b532a",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "ManageEngine ServiceDesk Plus: Arbitrary File Upload",
+        "url": "https://medium.com/@ducanhbui/manageengine-servicedesk-plus-arbitrary-file-upload-4bab0bd00425",
+        "desc": "Arbitrary file upload, RCE"
+      },
+      {
+        "name": "Analysis of CVE-2019-14994 – Jira Service Desk Path Traversal leads to Massive Information Disclosure",
+        "url": "https://samcurry.net/analysis-of-cve-2019-14994/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Client, not client!",
+        "url": "https://medium.com/@tungpun/client-not-client-aa448cfdedd2",
+        "desc": "LFI"
+      },
+      {
+        "name": "Bug Bounty - Information Disclosure through error message + WAF Bypass led to Local File Inclusion",
+        "url": "https://spenkk.github.io/bugbounty/Local-File-Inclusion/",
+        "desc": "WAF bypass, LFI, Information disclosure"
+      },
+      {
+        "name": "Chaining multiple low-impact bugs to arbitrary file read in GitLab",
+        "url": "https://blog.nyangawa.me/security/GitLab-Local-File-Read/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Simple PathTraversal bypass",
+        "url": "https://medium.com/@frostnull/hi-guys-again-here-bringing-an-experience-to-share-with-you-as-usual-i-will-overshadow-some-f85a1d5a8d8c",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Local File Inclusion in peering.google.com",
+        "url": "https://www.updatelap.com/2019/05/local-file-inclusion-in-peeringgooglecom.html",
+        "desc": "LFI"
+      },
+      {
+        "name": "Chain of hacks leading to Database Compromise!",
+        "url": "https://medium.com/@logicbomb_1/chain-of-hacks-leading-to-database-compromise-b2bc2b883915",
+        "desc": "LFI, SSRF"
+      },
+      {
+        "name": "Remote Code Execution via Path Traversal in the Device Metadata Authoring Wizard",
+        "url": "https://posts.specterops.io/remote-code-execution-via-path-traversal-in-the-device-metadata-authoring-wizard-a0d5839fc54f",
+        "desc": "Path traversal, RCE"
+      },
+      {
+        "name": "Reverse RDP Attack: Code Execution on RDP Clients",
+        "url": "https://research.checkpoint.com/reverse-rdp-attack-code-execution-on-rdp-clients/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Remote Code Execution on a Facebook server",
+        "url": "https://blog.scrt.ch/2018/08/24/remote-code-execution-on-a-facebook-server/",
+        "desc": "LFI, RCE, CSRF"
+      },
+      {
+        "name": "Unauthenticated RSFTP to Command Injection",
+        "url": "http://codegrazer.com/blog/rsftp-to-command-injection.html",
+        "desc": "Path traversal, RCE"
+      },
+      {
+        "name": "CVE-2018-11759 – Apache mod_jk access control bypass",
+        "url": "https://www.immunit.ch/blog/2018/11/01/cve-2018-11759-apache-mod_jk-access-bypass/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Arbitrary File Read in one of the largest CRMs",
+        "url": "https://medium.com/@mantissts/arbitrary-file-read-in-one-of-the-largest-crms-658caa2f05d2",
+        "desc": "LFI"
+      },
+      {
+        "name": "Local file inclusion at IKEA.com",
+        "url": "https://medium.com/@jonathanbouman/local-file-inclusion-at-ikea-com-e695ed64d82f",
+        "desc": "LFI"
+      },
+      {
+        "name": "Traversing the Path to RCE",
+        "url": "https://blog.hawkeyesecurity.com/2018/08/27/traversing-the-path-to-rce/",
+        "desc": "Path traversal, RCE"
+      },
+      {
+        "name": "5k$ for path traversal on *.paypal-corp.com subdomain",
+        "url": "https://twitter.com/0x01alka/status/1001763583447969792",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "#BugBounty — API keys leakage, Source code disclosure in India’s largest e-commerce health care company.",
+        "url": "https://medium.com/bugbountywriteup/bugbounty-api-keys-leakage-source-code-disclosure-in-indias-largest-e-commerce-health-care-c75967392c7e",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "How I gained access to Sony’s database",
+        "url": "https://medium.com/bugbountywriteup/how-i-gained-access-to-sonys-database-f3ba08d0e035",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "No RCE? Then SSH to the box!",
+        "url": "http://blog.jr0ch17.com/2018/No-RCE-then-SSH-to-the-box/",
+        "desc": "LFI, Path traversal, RCE"
+      },
+      {
+        "name": "LFI to 10 servers pwn",
+        "url": "https://nirmaldahal.com.np/posts/2017/12/lfi-to-10-servers-pwn/",
+        "desc": "LFI, RCE"
+      },
+      {
+        "name": "Upgrade from LFI to RCE via PHP Sessions",
+        "url": "https://web.archive.org/web/20220818204507/https://www.rcesecurity.com/2017/08/from-lfi-to-rce-via-php-sessions/",
+        "desc": "LFI, RCE"
+      },
+      {
+        "name": "One Cloud-based Local File Inclusion = Many Companies affected",
+        "url": "http://panchocosil.blogspot.com/2017/05/one-cloud-based-local-file-inclusion.html",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Reading local files from Facebook's server (fixed)",
+        "url": "https://josipfranjkovic.blogspot.com/2014/12/reading-local-files-from-facebooks.html",
+        "desc": "LFI, Unrestricted file upload"
+      },
+      {
+        "name": "Prezi (map.prezi.com) Path Traversal",
+        "url": "https://wss.sh/en/blog/bug-bounty-prezi-map-prezi-com-path-traversal/",
+        "desc": "Path traversal"
+      },
+      {
+        "name": "Heroku Directory Transversal",
+        "url": "http://blog.shashank.co/2013/12/heroku-directory-transversal.html",
+        "desc": "Path traversal"
+      },
+      {
         "name": "RFI LFI Writeup",
         "url": "https://hassankhanyusufzai.com/RFI_LFI_writeup/",
         "desc": "Local File Inclusion (LFI)"
