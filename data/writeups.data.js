@@ -29536,6 +29536,341 @@ window.__cyberData = [
     "theme": "cat-2fa",
     "links": [
       {
+        "name": "When Certificates Fail: A Story of Bypassed MFA in Remote Access",
+        "url": "https://edermi.github.io/post/2024/mfa_bypass_mtls/",
+        "desc": "2FA / MFA bypass, Citrix"
+      },
+      {
+        "name": "Instagram and Meta 2FA Bypass by Unprotected Backup Code Retrieval in Accounts Center",
+        "url": "https://medium.com/@scriptshuva/instagram-and-meta-2fa-bypass-by-unprotected-backup-code-retrieval-in-accounts-center-c735ff650f10",
+        "desc": "2FA / MFA bypass, Account takeover"
+      },
+      {
+        "name": "2FA Bypass - IDN Mischief",
+        "url": "https://shahjerry33.medium.com/2fa-bypass-idn-mischief-157f06cb6904",
+        "desc": "2FA / MFA bypass, IDN homograph attack"
+      },
+      {
+        "name": "How I Got $150 on HackerOne for My First Bug",
+        "url": "https://medium.com/@likithteki76/how-i-got-150-on-hackerone-for-my-first-bug-8af0ed515e79",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "Tricky 2FA Bypass Leads to 4 digit Bounty $$$$",
+        "url": "https://medium.com/@roohaa_n/tricky-2fa-bypass-leads-to-4-digit-bounty-3a148bc7d4a",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "Bypass Two-Factor Authentication of Facebook Accounts ($25,300)",
+        "url": "https://medium.com/@bazzounbassem/bypass-two-factor-authentication-of-facebook-accounts-25-300-7ae152d7836a",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "From Revealing Emails to Taking Over Accounts (Hacking Telecom)",
+        "url": "https://ahmdhalabi.medium.com/from-revealing-emails-to-taking-over-accounts-hacking-telecom-ead1fcbffc32",
+        "desc": "OTP bypass, Password reset, HTTP response manipulation, Account takeover"
+      },
+      {
+        "name": "2FA Bypass Using Custom Cookie Parameter",
+        "url": "https://medium.com/@sharp488/2fa-bypass-using-custom-cookie-parameter-cb270c8557d2",
+        "desc": "2FA / MFA bypass, Android"
+      },
+      {
+        "name": "Netflix — Bypassing Multi-Factor Authentication (MFA)",
+        "url": "https://ltsirkov.medium.com/netflix-bypassing-multi-factor-authentication-mfa-53135c9d6d50",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "No Portals Needed",
+        "url": "https://medium.com/cyesec/no-portals-needed-79995d8f7e62",
+        "desc": "2FA / MFA bypass, Security misconfiguration"
+      },
+      {
+        "name": "Bypassing the 2FA /MFA — An Easy win",
+        "url": "https://medium.com/@mehtashobhit98/bypassing-the-2fa-mfa-an-easy-win-9b059bf0ac75",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "Mass Account takeover by bypassing 2 FA",
+        "url": "https://z-sec.co/mass-account-takeover",
+        "desc": "2FA / MFA bypass, IDOR, Account takeover"
+      },
+      {
+        "name": "My First And Second Bugs Are — 2FA Bypass",
+        "url": "https://medium.com/@nireshpandian19/my-first-and-second-bugs-are-2fa-bypass-1f6fd823b467",
+        "desc": "2FA / MFA bypass, HTTP response manipulation, Information disclosure"
+      },
+      {
+        "name": "mfa bypass in private program, the abdulsec way",
+        "url": "https://abdulsec.medium.com/mfa-bypass-in-private-program-the-abdulsec-way-f677fea209f7",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "2FA Bypass Do Re Mi",
+        "url": "https://medium.com/@ashlyn.lau_17206/2fa-bypass-do-re-mi-cfcfc3775d2e",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "2FA Bypass via Google Identity & OAuth Login",
+        "url": "https://medium.com/@sharp488/2fa-bypass-via-google-identity-oauth-login-6c991ac837af",
+        "desc": "2FA / MFA bypass, Account takeover"
+      },
+      {
+        "name": "2FA Bypass via Basic Authentication on private bug bounty program",
+        "url": "https://medium.com/@sharp488/2fa-bypass-via-basic-authentication-on-private-bug-bounty-program-93bb457cd065",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "Abusing Facebook’s feature for a permanent account confusion(logic vulnerability)",
+        "url": "https://medium.com/@terminatorLM/abusing-facebooks-feature-for-a-permanent-account-confusion-logic-vulnerability-d7f5160f373a",
+        "desc": "2FA / MFA bypass, DoS, Logic flaw"
+      },
+      {
+        "name": "2FA Bypass on private bug bounty program due to improper caching mechanism",
+        "url": "https://medium.com/@sharp488/2fa-bypass-on-private-bug-bounty-program-due-to-improper-caching-mechanism-212c5912bd00",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "2FA Bypass on private bug bounty program due to CSRF token misconfiguration",
+        "url": "https://medium.com/@sharp488/2fa-bypass-on-private-bug-bounty-program-due-to-csrf-token-misconfiguration-5a9c82151a1",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "Account verification code bypass lead to a $4000 bounty",
+        "url": "https://mokhansec.medium.com/account-verification-code-bypass-lead-to-a-4000-bounty-b31dda6f3011",
+        "desc": "OTP bypass"
+      },
+      {
+        "name": "2FA Secret value disclosure leads to 2FA Bypass - Bug Bounty Writeup",
+        "url": "https://www.cyberick.com/post/2fa-secret-value-disclosure-leads-to-2fa-bypass-bug-bounty-writeup",
+        "desc": "2FA / MFA bypass, Information disclosure"
+      },
+      {
+        "name": "How I Bypassed 2FA while Resetting Password",
+        "url": "https://infosecwriteups.com/how-i-bypass-2fa-while-resetting-password-3f73bf665728",
+        "desc": "2FA / MFA bypass, Password reset"
+      },
+      {
+        "name": "Threat Evasion for aws:multifactorAuthPresent condition using Cloudshell",
+        "url": "https://falcnix.medium.com/threat-evasion-for-aws-multifactorauthpresent-condition-using-cloudshell-8296b34ecad4",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "How I could’ve bypassed the 2FA security of Instagram once again?",
+        "url": "https://infosecwriteups.com/how-i-couldve-bypassed-the-2fa-security-of-instagram-once-again-43c05cc9b755",
+        "desc": "2FA / MFA bypass, Logic flaw"
+      },
+      {
+        "name": "Missing rate-limiting. How I was able to add any unowned phone number to my Facebook account? (Bounty: 5000 USD)",
+        "url": "https://theshubh77.medium.com/write-up-missing-rate-limiting-how-i-was-able-to-add-any-unowned-phone-number-to-my-fb-account-fe4d7e67cf10",
+        "desc": "OTP bruteforce, Lack of rate limiting"
+      },
+      {
+        "name": "2fa Bypass by changing Request method",
+        "url": "https://medium.com/@arthbajpai277/2fa-bypass-by-changing-request-method-to-delete-500fd0ed12b8",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "Mixed Messages: Busting Box’s MFA Methods",
+        "url": "https://www.varonis.com/blog/box-mfa-bypass-sms",
+        "desc": "OTP bypass, 2FA / MFA bypass"
+      },
+      {
+        "name": "2FA bypass by reading the documentation",
+        "url": "https://noob3xploiter.medium.com/2fa-bypass-by-reading-the-documentation-3260a372d8a8",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "How I earned $$$ by bypassing 2FA",
+        "url": "https://medium.com/@mohamedtaha_42562/how-i-earned-by-bypassing-2fa-b5487942a86d",
+        "desc": "2FA / MFA bypass, Forced browsing"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://motaha22.github.io/bugbounty/2fa-bounty/",
+        "desc": "2FA / MFA bypass, Forced browsing"
+      },
+      {
+        "name": "How I managed to hack User accounts of a billion-dollar sport platform",
+        "url": "https://medium.com/@vishnu0002/how-i-managed-to-hack-into-a-billion-dollar-sport-platform-7cc667081229",
+        "desc": "OTP bypass, Bruteforce, Lack of rate limiting"
+      },
+      {
+        "name": "500$ Bug: Sensitive Data Exposure to Broken Access Control leads, How I able to take over any account of India’s Biggest College Ever.👨‍💻",
+        "url": "https://gowtham-naidu.medium.com/500-bug-sensitive-data-exposure-to-broken-access-control-leads-how-i-able-to-take-over-any-33658f16e265",
+        "desc": "OTP bypass, Account takeover, Password reset"
+      },
+      {
+        "name": "How I found bug on Google Cloud",
+        "url": "https://medium.com/@anuragbhoir06/hello-everyone-this-is-anurag-bhoir-and-its-my-first-writeup-d8904d539ad2",
+        "desc": "OTP bypass"
+      },
+      {
+        "name": "Bypassing 2-Factor Authentication for Facebook Business Manager (Bounty: 1000 USD)",
+        "url": "https://theshubh77.medium.com/bypassing-2-factor-authentication-for-facebook-business-manager-bounty-1000-usd-c78c858459d6",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "Bypassing 2FA using OpenID Misconfiguration",
+        "url": "https://youst.in/posts/bypassing-2fa-using-openid-misconfiguration/",
+        "desc": "2FA / MFA bypass, Broken authentication"
+      },
+      {
+        "name": "403 Forbidden Bypass",
+        "url": "https://dewangpanchal98.medium.com/403-forbidden-bypass-fc8b5df109b7",
+        "desc": "OTP bypass, Exposed registration page, XSS"
+      },
+      {
+        "name": "How I turned 0000 into $600: Phone Verification Bypass",
+        "url": "https://shrirangdiwakar.medium.com/how-i-turned-0000-into-600-phone-verification-bypass-b1c0f6eb568e",
+        "desc": "OTP bypass"
+      },
+      {
+        "name": "2FA Bypass via Forced Browsing",
+        "url": "https://infosecwriteups.com/2fa-bypass-via-forced-browsing-9e511dfdb8df",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "2FA Verification Bypass in Shapeshift [shapeshift.com] (Write Up)",
+        "url": "https://blog.evanricafort.com/2021/05/2fa-verification-bypass-in-shapeshift.html",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "Business Logic Error on Registration Leads to SMS Validation Bypass",
+        "url": "https://infosecwriteups.com/business-logic-error-on-registration-leads-to-sms-validation-bypass-80380b3ff629",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "OTP Bypass Account Takeover to Admin Panel — Ft. Header Injection",
+        "url": "https://logicbomb.medium.com/otp-bypass-account-takeover-to-admin-panel-ft-header-injection-16f2982a0136",
+        "desc": "OTP bypass, Account takeover"
+      },
+      {
+        "name": "BMW Bug Bounty – Account Verification Bypass writeup",
+        "url": "https://www.pethuraj.com/blog/bmw-bugbounty-writeup/",
+        "desc": "OTP bypass, Bruteforce, Lack of rate limiting"
+      },
+      {
+        "name": "Rate Limit Bypassing Allowing Identity Spoofing",
+        "url": "https://0xt4144t.medium.com/rate-limit-bypassing-allowing-identity-spoofing-789b2fe2efa8",
+        "desc": "Rate limiting bypass, OTP bypass"
+      },
+      {
+        "name": "How I By-pass the login page and 2FA authentication…..",
+        "url": "https://medium.com/@merry6607/how-i-by-pass-the-login-page-and-2fa-authentication-3f33b06838c",
+        "desc": "Authentication bypass, OTP bypass, 2FA / MFA bypass"
+      },
+      {
+        "name": "Account takeover by OTP bypass",
+        "url": "https://medium.com/@bhavarth33/how-i-was-able-to-takeover-any-account-by-otp-bypass-bba698a725f",
+        "desc": "OTP bypass"
+      },
+      {
+        "name": "How response Manipulation got me a little, but sweet Bounty",
+        "url": "https://infosecwriteups.com/how-response-manipulation-got-me-a-little-but-sweet-bounty-38b515ca0910",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "Bug Bounty Failsx101[4]",
+        "url": "https://medium.com/@leviwof/bug-bounty-failsx101-4-b601616fbe9f",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "Cracking the 2FA",
+        "url": "https://medium.com/@rushikesh12gaikwad/cracking-the-2fa-215d24ccb29b",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "Bypassing OTP via reset password",
+        "url": "https://medium.com/bugbountywriteup/bypassing-otp-via-reset-password-f004a29020c",
+        "desc": "OTP bypass"
+      },
+      {
+        "name": "How I bypassed 2fa in a 3 years old private program!",
+        "url": "https://shivangx01b.github.io/2fa_bypass/",
+        "desc": "2FA / MFA bypass, Bruteforce, Lack of rate limiting"
+      },
+      {
+        "name": "Phone number validation bypass through url path manipulation .",
+        "url": "https://medium.com/@ben.aymen.182/phone-number-validation-bypass-through-url-path-manipulation-c03721cf3676",
+        "desc": "OTP bypass"
+      },
+      {
+        "name": "Account Takeover via OTP Bruteforce (Apigee API)",
+        "url": "https://medium.com/@vishnu0002/account-takeover-via-otp-bruteforce-apigee-api-9b5481c642df",
+        "desc": "OTP bypass, Bruteforce, Lack of rate limiting"
+      },
+      {
+        "name": "Story About OTP Bypass To Stored XSS",
+        "url": "https://medium.com/@pallabjyoti218/story-about-otp-bypass-to-stored-xss-81bfd735c709",
+        "desc": "OTP bypass, Stored XSS"
+      },
+      {
+        "name": "My First Bug Bounty — 2 Factor Authentication Bypass",
+        "url": "https://medium.com/@talatmehmood1995/my-first-bug-bounty-2-factor-authentication-bypass-b034812c8243",
+        "desc": "OTP bypass"
+      },
+      {
+        "name": "Two Factor Authentication Bypass [ $50 ]",
+        "url": "https://medium.com/@aungpyaehackeronetester/two-factor-authentication-bypass-50-5b397e68cfed",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "OTP Verification Bypass",
+        "url": "https://medium.com/@rat010/otp-verification-bypass-ee17d68f8425",
+        "desc": "OTP bypass"
+      },
+      {
+        "name": "Hacking a Telecommunication company(MTN)",
+        "url": "https://medium.com/@afolicdaralee/hacking-a-telecommunication-company-mtn-c46696451fed",
+        "desc": "OTP bypass, Bruteforce"
+      },
+      {
+        "name": "How I was able to verify any contact number for my account?",
+        "url": "https://medium.com/@parasarora06/how-i-was-able-to-verify-any-contact-number-for-my-account-57c939dab202",
+        "desc": "OTP bypass, 2FA / MFA bypass"
+      },
+      {
+        "name": "Razer mobile PIN verification bypass $1k Bug",
+        "url": "https://web.archive.org/web/20200317103909/https://medium.com/sourav-sahana/razer-mobile-pin-verification-bypass-1k-bug-2eb1485796b3",
+        "desc": "OTP bypass, 2FA / MFA bypass"
+      },
+      {
+        "name": "OTP Bypass - Developer’s Check",
+        "url": "https://medium.com/@shahjerry33/otp-bypass-developers-check-5786885d55c6",
+        "desc": "OTP bypass"
+      },
+      {
+        "name": "2FA Bypass via Logical Rate Limiting Bypass",
+        "url": "https://web.archive.org/web/20200506144651/https://medium.com/@jeppe.b.weikop/2fa-bypass-via-logical-rate-limiting-bypass-25ae2a4e1835",
+        "desc": "2FA / MFA bypass, Logic flaw"
+      },
+      {
+        "name": "How I was able to bypass OTP code requirement in Razer [The story of a critical bug]",
+        "url": "https://medium.com/bugbountywriteup/how-i-was-able-to-bypass-otp-token-requirement-in-razer-the-story-of-a-critical-bug-fc63a94ad572",
+        "desc": "OTP bypass"
+      },
+      {
+        "name": "How I bypassed 2 Factor Authentication",
+        "url": "https://medium.com/@manralhemant10/how-i-bypassed-2-factor-authentication-899750421331",
+        "desc": "2FA / MFA bypass"
+      },
+      {
+        "name": "OTP Manipulation",
+        "url": "https://kishanchoudhary.com/OTP/otp_manipulation.html",
+        "desc": "OTP bypass"
+      },
+      {
+        "name": "#BugBounty — How I could book cab using your wallet money in India’s largest auto transportation company!",
+        "url": "https://medium.com/bugbountywriteup/bugbounty-how-i-could-book-cab-using-your-wallet-money-in-indias-largest-auto-transportation-e0c4252ca1a3",
+        "desc": "OTP bypass"
+      },
+      {
+        "name": "How I bypassed State Bank of India OTP.",
+        "url": "https://hackernoon.com/how-i-bypassed-state-bank-of-india-otp-f145469a9f1d",
+        "desc": "OTP bypass"
+      },
+      {
         "name": "2FA Bypass via logical rate limiting Bypass",
         "url": "https://medium.com/@jeppe.b.weikop/2fa-bypass-via-logical-rate-limiting-bypass-25ae2a4e1835",
         "desc": "Security or Authentication Bypass"
