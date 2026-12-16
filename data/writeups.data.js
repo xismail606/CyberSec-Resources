@@ -6003,6 +6003,1196 @@ window.__cyberData = [
     "theme": "cat-injection",
     "links": [
       {
+        "name": "Data Theft in Salesforce: Manipulating Public Links",
+        "url": "https://www.varonis.com/blog/manipulating-salesforce-public-links",
+        "desc": "SOQL injection"
+      },
+      {
+        "name": "SSTI in Bug Bounty Program: The Time I Played with Handlebars and Broke Stuff",
+        "url": "https://medium.com/@ali.zamini/ssti-in-bug-bounty-program-the-time-i-played-with-handlebars-and-broke-stuff-7dc1f9834a3d",
+        "desc": "SSTI"
+      },
+      {
+        "name": "WPML Multilingual CMS Authenticated Contributor+ Remote Code Execution (RCE) via Twig Server-Side Template Injection (SSTI)",
+        "url": "https://sec.stealthcopter.com/wpml-rce-via-twig-ssti/",
+        "desc": "SSTI, RCE"
+      },
+      {
+        "name": "Another 1500$: CR/LF Injection",
+        "url": "https://medium.com/@a13h1/1500-cr-lf-injection-59152daaf413",
+        "desc": "CRLF injection"
+      },
+      {
+        "name": "500$ From Meta by reporting a HTMLi(Accidental Bug)",
+        "url": "https://armx64.medium.com/500-from-meta-by-reporting-a-htmli-accidental-bug-fef2e5a0f4c4",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "Git-Syncing into Trouble: Exploring Command Injection Flaws in Kubernetes",
+        "url": "https://www.akamai.com/blog/security-research/2024/aug/2024-august-kubernetes-gitsync-command-injection-defcon",
+        "desc": "Command injection"
+      },
+      {
+        "name": "No Database No Table, how do you do MSSQL Injection?",
+        "url": "https://cyku.tw/no-database-mssql-injection/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Hacking a Secure Industrial Remote Access Gateway",
+        "url": "https://blog.syss.com/posts/hacking-a-secure-industrial-remote-access-gateway/",
+        "desc": "OS command injection, XSS, Hardcoded secrets, Industrial system (OT)"
+      },
+      {
+        "name": "The PDF Trojan Horse: Leveraging HTML Injection for SSRF and Internal Resource Access",
+        "url": "https://uchihamrx.medium.com/the-pdf-trojan-horse-leveraging-html-injection-for-ssrf-and-internal-resource-access-fbf69efcb33d",
+        "desc": "HTML injection, SSRF"
+      },
+      {
+        "name": "Securing Developer Tools: Unpatched Code Vulnerabilities in Gogs (1/2)",
+        "url": "https://www.sonarsource.com/blog/securing-developer-tools-unpatched-code-vulnerabilities-in-gogs-1/",
+        "desc": "Argument injection"
+      },
+      {
+        "name": "Discovering a CRLF Injection Vulnerability: My Journey into the MSRC Blog Website",
+        "url": "https://ibrahimxss.medium.com/discovering-a-crlf-injection-vulnerability-my-journey-into-the-msrc-blog-website-5285169adddb",
+        "desc": "CRLF injection"
+      },
+      {
+        "name": "Beyond the @ Symbol: Exploiting the Flexibility of Email Addresses For Offensive Purposes",
+        "url": "https://modzero.com/en/blog/beyond_the_at_symbol/",
+        "desc": "OS command injection, Stored XSS"
+      },
+      {
+        "name": "Pentest report (PDF)",
+        "url": "https://modzero.com/static/MZ-24-01_modzero_MailCleaner.pdf",
+        "desc": "OS command injection, Stored XSS"
+      },
+      {
+        "name": "Relative Path File Injection: The Next Evolution in RPO",
+        "url": "https://blog.ionatomics.org/2024/05/08/relative-path-file-injection-the-next-evolution-in-rpo/",
+        "desc": "Relative Path Overwrite (RPO), Relative Path File Injection (RPFI)"
+      },
+      {
+        "name": "Code Injection to RCE with .NET",
+        "url": "https://blog.stratumsecurity.com/2024/04/29/code-injection-to-rce-with-net/",
+        "desc": "Code injection, RCE"
+      },
+      {
+        "name": "CVE-2024-2448: Authenticated Command Injection In Progress Kemp LoadMaster",
+        "url": "https://rhinosecuritylabs.com/research/cve-2024-2448-kemp-loadmaster/",
+        "desc": "OS command injection, CSRF"
+      },
+      {
+        "name": "BatBadBut: You can't securely execute commands on Windows",
+        "url": "https://flatt.tech/research/posts/batbadbut-you-cant-securely-execute-commands-on-windows/",
+        "desc": "OS command injection, Windows"
+      },
+      {
+        "name": "1500$: CR/LF Injection",
+        "url": "https://medium.com/@a13h1/1500-cr-lf-injection-0d2a75f02ef3",
+        "desc": "CRLF injection"
+      },
+      {
+        "name": "CVE-2024-1212: Unauthenticated Command Injection In Progress Kemp LoadMaster",
+        "url": "https://rhinosecuritylabs.com/research/cve-2024-1212unauthenticated-command-injection-in-progress-kemp-loadmaster/",
+        "desc": "OS command injection, RCE, Reverse engineering"
+      },
+      {
+        "name": "CRLF Injection Shenanigans",
+        "url": "https://moopinger.github.io/blog/crlf/injection/2024/03/12/CRLF-Injection-Shenanigans.html",
+        "desc": "CRLF injection"
+      },
+      {
+        "name": "CVE-2023-36049: Microsoft .NET CRLF Injection Arbitrary File Write/deletion Vulnerability",
+        "url": "https://www.zerodayinitiative.com/blog/2024/3/6/cve-2023-36049-microsoft-net-crlf-injection-arbitrary-file-writedeletion-vulnerability",
+        "desc": "CRLF injection, FTP"
+      },
+      {
+        "name": "From CRLF Injection to XSS: Elevating the Stakes in Apple iTunes Security",
+        "url": "https://xelkomy.medium.com/from-crlf-injection-to-xss-elevating-the-stakes-in-apple-itunes-security-597dc435fd82",
+        "desc": "CRLF injection, XSS"
+      },
+      {
+        "name": "Security Vulnerabilities in Apex Code Could Leak Salesforce Data",
+        "url": "https://www.varonis.com/blog/apex-code-vulnerabilities",
+        "desc": "Salesforce, SOQL injection"
+      },
+      {
+        "name": "Null Byte on Steroids",
+        "url": "https://medium.com/@0xold/null-byte-on-steroids-23f8104a25ec",
+        "desc": "Null-Byte injection, Account takeover, Password reset, SQL injection, Path traversal, XSS, WAF bypass"
+      },
+      {
+        "name": "CVE-2023-5372 - Post-auth blind Python code injection vulnerabilities in Zyxel’s NAS326 and NAS542 devices",
+        "url": "https://bugprove.com/knowledge-hub/cve-2023-5372-post-auth-blind-python-code-injection-vulnerabilities-in-zyxel-s-nas-326-and-nas-542-devices/",
+        "desc": "Code injection, RCE"
+      },
+      {
+        "name": "A christmas tale: pwning GTB Central Console (CVE-2024-22107 & CVE-2024-22108)",
+        "url": "https://adepts.of0x.cc/gtbcc-pwned/",
+        "desc": "DLP software, SQL injection, OS command injection, RCE"
+      },
+      {
+        "name": "CVE-2024–22720 / HTML Injection Vulnerability in Kanboard Group Management",
+        "url": "https://cupc4k3.medium.com/html-injection-vulnerability-in-kanboard-group-management-d9fe5154bb1b",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "SSH ProxyCommand == unexpected code execution (CVE-2023-51385)",
+        "url": "https://vin01.github.io/piptagole/ssh/security/openssh/libssh/remote-code-execution/2023/12/20/openssh-proxycommand-libssh-rce.html",
+        "desc": "OS command injection, RCE"
+      },
+      {
+        "name": "Apache Lucene Injection on Auth0 Integration",
+        "url": "https://blog.stratumsecurity.com/2023/12/18/apache-lucene-injection-on-auth0-implementation/",
+        "desc": "Lucene injection"
+      },
+      {
+        "name": "OS Command Injection in cPH2 Charging Station <2.0.0 (CVE-2023-46359 and CVE-2023-46360)",
+        "url": "https://www.offensity.com/en/blog/os-command-injection-in-cph2-charging-station-200-cve-2023-46359-and-cve-2023-46360/",
+        "desc": "OS command injection"
+      },
+      {
+        "name": "Blind CSS Exfiltration: exfiltrate unknown web pages",
+        "url": "https://portswigger.net/research/blind-css-exfiltration",
+        "desc": "Blind CSS exfiltration, Blind HTML injection"
+      },
+      {
+        "name": "Argument injection vulnerability in multiple Atos Unify OpenScape products",
+        "url": "https://sec-consult.com/vulnerability-lab/advisory/argument-injection-vulnerability-in-multiple-atos-unify-openscape-products/",
+        "desc": "Argument injection, RCE, Authentication bypass"
+      },
+      {
+        "name": "CVE-2023-37927 & CVE-2023-37928 - Multiple post-auth blind OS command and Python code injection vulnerabilities in Zyxel’s NAS326 devices",
+        "url": "https://bugprove.com/knowledge-hub/cve-2023-37927-and-cve-2023-37928-multiple-post-auth-blind-os-command-and-python-code-injection-vulnerabilities-in-zyxel-s-nas-326-devices/",
+        "desc": "Code injection, OS command injection, RCE"
+      },
+      {
+        "name": "Magento Template Engine, A Story Of CVE-2022-24086",
+        "url": "https://www.synacktiv.com/publications/magento-template-engine-a-story-of-cve-2022-24086",
+        "desc": "SSTI, RCE"
+      },
+      {
+        "name": "$9240 Bounty in 30 days Hunt Challenge",
+        "url": "https://blog.voorivex.team/9240-bounty-in-30-days-hunt-challenge",
+        "desc": "Information disclosure, Reflected XSS, Account takeover, CORS misconfiguration, Web cache deception, Logic flaw, CSV injection"
+      },
+      {
+        "name": "Uncovering a Command Injection, $2400 Bounty",
+        "url": "https://blog.voorivex.team/uncovering-a-command-injection-2400-bounty",
+        "desc": "OS command injection, RCE, File upload, Weak credentials"
+      },
+      {
+        "name": "[CVE-2023–38743] ManageEngine ADManager Command Injection",
+        "url": "https://petrusviet.medium.com/cve-2023-38743-manageengine-admanager-command-injection-6afccbb196fe",
+        "desc": "OS command injection"
+      },
+      {
+        "name": "XPATH Injection - Exploiting Error-based SQL Injection",
+        "url": "https://sklnhunt.github.io/posts/xpathinjectionerrorbased/",
+        "desc": "XPATH injection, SQL injection"
+      },
+      {
+        "name": "$1,250 worth of Host Header Injection",
+        "url": "https://medium.com/@salman_bugskipper/1-250-worth-of-host-header-injection-96563a2ac7e8",
+        "desc": "Host header injection, Web cache poisoning, Account takeover, Password reset"
+      },
+      {
+        "name": "CVE-2023-35150: Arbitrary Code Injection In XWiki.Org XWiki",
+        "url": "https://www.zerodayinitiative.com/blog/2023/8/22/cve-2023-35150-arbitrary-code-injection-in-xwikiorg-xwiki",
+        "desc": "Code injection"
+      },
+      {
+        "name": "Chained to hit: Discovering new vectors to gain remote and root access in SAP Enterprise Software",
+        "url": "https://i.blackhat.com/BH-US-23/Presentations/US-23-Genuer-chained-to-hit-discovering-new-vectors-to-gain-remote-and-root-access-in-sap-enterprise-software-wp.pdf",
+        "desc": "SAP, Java RMI, RCE, JNDI Injection, SQL injection, DoS, SSRF, Missing authentication, HTTP header injection, Privilege escalation"
+      },
+      {
+        "name": "BBP Writeup Series #1 – Turning “useless” HTMLi on [REDACTED] into a P1",
+        "url": "https://0x80dotblog.wordpress.com/2023/08/07/bbp-writeup-series-1-turning-useless-htmli-on-redacted-into-a-p1/",
+        "desc": "HTML injection, CSS injection"
+      },
+      {
+        "name": "Opinions are like Bugs - Every Spec has one.",
+        "url": "https://bountyplz.xyz/bugbounty/2023/07/24/Opinions-are-like-bugs.html",
+        "desc": "HTML injection, RCE"
+      },
+      {
+        "name": "Multiple vulnerabilities on Chamilo 1.11.18",
+        "url": "https://www.randorisec.fr/chamilo-1.11.18-multiple-vulnerabilities",
+        "desc": "OS command injection, RCE, SSRF, IDOR, XSS, CSRF"
+      },
+      {
+        "name": "Server-side Template Injection Leading to RCE on Google VRP",
+        "url": "https://neupanemizzle.medium.com/server-side-template-injection-leading-to-rce-on-google-vrp-75f0a4bc6ebc",
+        "desc": "SSTI, RCE"
+      },
+      {
+        "name": "Libcurl CRLF",
+        "url": "https://github.com/W0rty/libcurl-crlf",
+        "desc": "CRLF injection, SSRF"
+      },
+      {
+        "name": "Process Mockingjay: Echoing RWX In Userland To Achieve Code Execution",
+        "url": "https://www.securityjoes.com/post/process-mockingjay-echoing-rwx-in-userland-to-achieve-code-execution",
+        "desc": "DLL injection, EDR bypass, Process injection, Windows"
+      },
+      {
+        "name": "Unleashing the Power of Recon: How I Earned $2500 in 5 Minutes",
+        "url": "https://infosecwriteups.com/unleashing-the-power-of-recon-how-i-earned-2500-in-5-minutes-cve-2017-5638-ognl-injection-23ece4811f14",
+        "desc": "OGNL injection, RCE, Components with known vulnerabilities"
+      },
+      {
+        "name": "Taking Entire server control Part 2 of How I Earned $2500 in 5 Minutes | CVE-2017–5638 | OGNL injection | RCE",
+        "url": "https://medium.com/@karthithehacker/taking-entire-server-control-part-2-of-how-i-earned-2500-in-5-minutes-cve-2017-5638-ognl-92f4213ca219",
+        "desc": "OGNL injection, RCE, Components with known vulnerabilities"
+      },
+      {
+        "name": "HTTP Request Splitting vulnerabilities exploitation",
+        "url": "https://offzone.moscow/upload/iblock/11a/sagouc86idiapdb8f29w41yaupqv6fwv.pdf",
+        "desc": "HTTP request splitting, CRLF injection, Nginx misconfiguration"
+      },
+      {
+        "name": "CVE-2023-33733 reportlab RCE",
+        "url": "https://github.com/c53elyas/CVE-2023-33733",
+        "desc": "Code injection, RCE"
+      },
+      {
+        "name": "an offensive look at docker desktop extensions",
+        "url": "https://sensepost.com/blog/2023/an-offensive-look-at-docker-desktop-extensions/",
+        "desc": "OS command injection, Container security"
+      },
+      {
+        "name": "Multiple vulnerabilities in Danfoss Storeview Web",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-05/Synacktiv-Danfoss-Storeview-Multiple-Vulnerabilities.pdf",
+        "desc": "OS command injection, Path traversal"
+      },
+      {
+        "name": "CVE 2023 25690 - Proof of Concept",
+        "url": "https://github.com/dhmosfunk/CVE-2023-25690-POC",
+        "desc": "HTTP request smuggling, HTTP request splitting, CRLF injection"
+      },
+      {
+        "name": "Blind OS Command Injection via Activation Request",
+        "url": "https://medium.com/@alb-soul/blind-os-command-injection-via-activation-request-66dc25377bf4",
+        "desc": "OS command injection"
+      },
+      {
+        "name": "Stored Iframe Injection & Permanent Open Redirection - Zero Day",
+        "url": "https://shahjerry33.medium.com/stored-iframe-injection-permanent-open-redirection-zero-day-ce7cd15903ac",
+        "desc": "HTML injection, Open redirect"
+      },
+      {
+        "name": "CSS Injection via PostMessages to stealing Credit Card Info",
+        "url": "https://castilho.onrender.com/",
+        "desc": "postMessage, CSS injection"
+      },
+      {
+        "name": "When you're so bored, you start debugging someone else's code: bug hunting in a random Cloud-Native project",
+        "url": "https://blog.onsec.io/when-youre-so-bored-you-start-debugging-someone-elses-code/",
+        "desc": "SSTI, RCE"
+      },
+      {
+        "name": "Placeholder for Dayzzz: Abusing placeholders to extract customer informations",
+        "url": "https://ophionsecurity.com/blog/placeholder-for-dayzzz",
+        "desc": "SSTI, Information disclosure"
+      },
+      {
+        "name": "(CVE-2023-2017) Shopware 6 Server-side Template Injection (SSTI) via Twig Security Extension",
+        "url": "https://starlabs.sg/advisories/23/23-2017/",
+        "desc": "SSTI, RCE"
+      },
+      {
+        "name": "From payload to 300$ bounty: A story of CRLF injection and responsible disclosure on HackerOne",
+        "url": "https://infosecwriteups.com/from-payload-to-300-bounty-a-story-of-crlf-injection-and-responsible-disclosure-on-hackerone-eeff74aff422",
+        "desc": "CRLF injection"
+      },
+      {
+        "name": "CVE-2023-1877 / RCE with Server-Side Template Injection in Microweber",
+        "url": "https://cupc4k3.medium.com/cve-2023-1877-rce-with-server-side-template-injection-in-microweber-89da6a0e2603",
+        "desc": "SSTI, RCE"
+      },
+      {
+        "name": "Exploiting Hibernate Injection in \"Order by\" Clause (Oracle database)",
+        "url": "https://www.mannulinux.org/2023/03/exploiting-hibernate-injection-in-order.html",
+        "desc": "HQL injection"
+      },
+      {
+        "name": "SSTI leads to RCE on PyroCMS",
+        "url": "https://cupc4k3.lol/ssti-leads-to-rce-on-pyrocms-7515be27c811",
+        "desc": "SSTI, RCE"
+      },
+      {
+        "name": "Abusing Hop-by-Hop Header to Chain A CRLF Injection Vulnerability",
+        "url": "https://redshark1802.com/blog/2023/03/01/abusing-hopy-by-hop-header-crlf-injection/",
+        "desc": "CRLF injection, Hop-by-hop header, XSS"
+      },
+      {
+        "name": "Empowering weak primitives: file truncation to code execution with Git",
+        "url": "https://www.sonarsource.com/blog/empowering-weak-primitives-file-truncation-to-code-execution-with-git/",
+        "desc": "Argument injection, RCE"
+      },
+      {
+        "name": "[Tips & Tricks] Exfiltrating User's Data Through CSV Injection",
+        "url": "https://blog.rehack.xyz/2023/02/tips-tricks-exfiltrating-users-data.html",
+        "desc": "CSV injection"
+      },
+      {
+        "name": "Exploiting an HTML injection with dangling markup",
+        "url": "https://www.vaadata.com/blog/exploiting-an-html-injection-with-dangling-markup/",
+        "desc": "HTML injection, Dangling Markup Injection"
+      },
+      {
+        "name": "Multiple vulnerabilities in Dell Unisphere for PowerMax vApp, VASA Provider vApp and Solutions Enabler vApp CVE-2022-45103 / CVE-2022-45104",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-02/Synacktiv-Security_Advisory-Dell_EMC_vApp_Manager-Multiple_Vulnerabilities.pdf",
+        "desc": "Parameter injection, Arbitrary file read, RCE"
+      },
+      {
+        "name": "I Got United Nation’s Hall Of Fame With This Simple Technique!",
+        "url": "https://faiyazhacks.medium.com/i-got-united-nations-hall-of-fame-with-this-simple-technique-3d9a021e4a5d",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "A-Salt: attacking SaltStack",
+        "url": "https://skylightcyber.com/2023/02/09/a-salt-attacking-saltstack/",
+        "desc": "SSTI, Security misconfiguration, Information disclosure, RCE"
+      },
+      {
+        "name": "Code Injection via Python Sandbox Escape — how I got a shell inside a network.",
+        "url": "https://medium.com/@mares.viktor/code-injection-via-python-sandbox-escape-how-i-got-a-shell-inside-a-network-c977c35a82de",
+        "desc": "Code injection, RCE"
+      },
+      {
+        "name": "Memcached Command Injections at Pylibmc",
+        "url": "https://btlfry.gitlab.io/notes/posts/memcached-command-injections-at-pylibmc/",
+        "desc": "CRLF injection, Memcached command injection, Insecure deserialization, RCE"
+      },
+      {
+        "name": "Bypassing OGNL sandboxes for fun and charities",
+        "url": "https://github.blog/2023-01-27-bypassing-ognl-sandboxes-for-fun-and-charities/",
+        "desc": "OGNL injection"
+      },
+      {
+        "name": "Kamailio’s exec module considered harmful",
+        "url": "https://www.rtcsec.com/article/kamailio-exec-module-considered-harmful/",
+        "desc": "OS command injection, SIP"
+      },
+      {
+        "name": "CVE-2022-38627: A journey through SQLite Injection to compromise the whole enterprise building",
+        "url": "https://infosecwriteups.com/cve-2022-38627-a-journey-through-sqlite-injection-to-compromise-the-whole-enterprise-building-15cebd072ed6",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Exploring the World of ESI Injection",
+        "url": "https://sudhanshur705.medium.com/exploring-the-world-of-esi-injection-b86234e66f91",
+        "desc": "ESI injection, WAF bypass, XSS"
+      },
+      {
+        "name": "CRLF Injection — xxx$ — How was it possible for me to earn a bounty with the Cloudflare WAF?",
+        "url": "https://infosecwriteups.com/crlf-injection-xxx-how-was-it-possible-for-me-to-earn-a-bounty-with-the-cloudflare-waf-f581506f97f5",
+        "desc": "CRLF injection"
+      },
+      {
+        "name": "Puckungfu: A NETGEAR WAN Command Injection",
+        "url": "https://research.nccgroup.com/2022/12/22/puckungfu-a-netgear-wan-command-injection/",
+        "desc": "OS command injection"
+      },
+      {
+        "name": "Param Hunting to Injections",
+        "url": "https://infosecwriteups.com/param-hunting-to-injections-4365da5447cf",
+        "desc": "HTML injection, XSS"
+      },
+      {
+        "name": "Doing it the researcher’s way: How I Managed to Get SSTI (Server Side Template Injection) which lead to arbitrary file reading on One of the Leading Payment Systems in Asia",
+        "url": "https://medium.com/@jazdprince/doing-it-the-researchers-way-how-i-managed-to-get-ssti-server-side-template-injection-which-66b239ca0104",
+        "desc": "SSTI, WAF bypass"
+      },
+      {
+        "name": "The first step to PWN2OWN - A sad one",
+        "url": "https://blog.viettelcybersecurity.com/the-first-step-to-pwn2own-but-a-sad-one/",
+        "desc": "Command injection"
+      },
+      {
+        "name": "Cool Vulns Don't Live Long - Netgear And Pwn2Own",
+        "url": "https://www.synacktiv.com/publications/cool-vulns-dont-live-long-netgear-and-pwn2own.html",
+        "desc": "Code injection, RCE"
+      },
+      {
+        "name": "The Last Breath of Our Netgear RAX30 Bugs - A Tragic Tale before Pwn2Own Toronto 2022",
+        "url": "https://starlabs.sg/blog/2022/12-the-last-breath-of-our-netgear-rax30-bugs-a-tragic-tale-before-pwn2own-toronto-2022/",
+        "desc": "Command injection, RCE"
+      },
+      {
+        "name": "Bug Writeup: RCE via SSTI on Spring Boot Error Page with Akamai WAF Bypass",
+        "url": "https://www.pmnh.site/post/writeup_spring_el_waf_bypass/",
+        "desc": "SSTI, RCE, WAF bypass"
+      },
+      {
+        "name": "The most underrated injection of all time — CYPHER INJECTION. How I found and exploited it ?",
+        "url": "https://marvelmaniac.medium.com/the-most-underrated-injection-of-all-time-cypher-injection-fa2018ba0de8",
+        "desc": "Cypher injection, SSRF"
+      },
+      {
+        "name": "Command Injection in Asus M25 NAS",
+        "url": "https://onekey.com/blog/security-advisory-asus-m25-nas-vulnerability/",
+        "desc": "OS command injection, Source code disclosure"
+      },
+      {
+        "name": "A Real World Example Of Classic Remote Command Execution (RCE)",
+        "url": "https://bhashit.in/?p=117",
+        "desc": "OS command injection, XSS, RCE"
+      },
+      {
+        "name": "Able to Mass-change profile section leads to my first $BOUNTY$",
+        "url": "https://hacklido.com/d/93-able-to-mass-change-profile-section-leads-to-my-first-bounty",
+        "desc": "HTML injection, IDOR, CSRF"
+      },
+      {
+        "name": "CVE-2022–43781",
+        "url": "https://petrusviet.medium.com/cve-2022-43781-32bc29de8960",
+        "desc": "OS command injection, RCE"
+      },
+      {
+        "name": "Improper Access Control — My Third Finding on Hackerone!",
+        "url": "https://mehedishakeel.medium.com/improper-access-control-my-third-finding-on-hackerone-1455e95b6c8c",
+        "desc": "HTML injection, Broken Access Control"
+      },
+      {
+        "name": "A 250$ CSS Injection — My First Finding on Hackerone!",
+        "url": "https://medium.com/@dsonbacker/a-250-css-injection-my-first-finding-on-hackerone-8863ad253560",
+        "desc": "CSS injection"
+      },
+      {
+        "name": "GL.iNET GL-MT300N-V2 Router Vulnerabilities and Hardware Teardown",
+        "url": "https://boschko.ca/glinet-router/",
+        "desc": "OS command injection, Arbitrary file read, Information disclosure, Account takeover, Stored XSS, Lack of rate limiting, Weak credentials"
+      },
+      {
+        "name": "$6000 with Microsoft Hall of Fame | Microsoft Firewall Bypass | CRLF to XSS | Microsoft Bug Bounty",
+        "url": "https://infosecwriteups.com/6000-with-microsoft-hall-of-fame-microsoft-firewall-bypass-crlf-to-xss-microsoft-bug-bounty-8f6615c47922",
+        "desc": "CRLF injection, XSS"
+      },
+      {
+        "name": "Securing Developer Tools: A New Supply Chain Attack on PHP",
+        "url": "https://blog.sonarsource.com/securing-developer-tools-a-new-supply-chain-attack-on-php/",
+        "desc": "Argument injection, RCE, Supply chain attack"
+      },
+      {
+        "name": "Escalating SSTI to Reflected XSS using curly braces {}",
+        "url": "https://sagarsajeev.medium.com/escalating-ssti-to-reflected-xss-using-curly-braces-825685bd93ec",
+        "desc": "SSTI, XSS"
+      },
+      {
+        "name": "Getting Paid With Just Picking Color — Bug Bounty",
+        "url": "https://medium.com/@rdzsp/getting-paid-with-just-picking-color-bug-bounty-d3dbbac277fa",
+        "desc": "CSS injection"
+      },
+      {
+        "name": "Security Advisory: NETGEAR Routers FunJSQ Vulnerabilities",
+        "url": "https://onekey.com/blog/security-advisory-netgear-routers-funjsq-vulnerabilities/",
+        "desc": "OS command injection, RCE, MiTM"
+      },
+      {
+        "name": "AngularJS Client-Side Template Injection: The orderBy Filter.",
+        "url": "https://medium.com/@xJay/angularjs-client-side-template-injection-the-orderby-filter-20002ca2a0e8",
+        "desc": "CSTI"
+      },
+      {
+        "name": "Blind Exploits To Rule Watchguard Firewalls",
+        "url": "https://www.ambionics.io/blog/hacking-watchguard-firewalls",
+        "desc": "XPath injection, Memory corruption, Local Privilege Escalation, RCE"
+      },
+      {
+        "name": "Out-Of-Bond Remote code Execution(RCE) on De Nederlandsche Bank N.V. with burp-suite collaborator",
+        "url": "https://infosecwriteups.com/out-of-bond-remote-code-execution-rce-on-de-nederlandsche-bank-n-v-with-burp-suite-collaborator-2ce50260e2e4",
+        "desc": "OS command injection, RCE"
+      },
+      {
+        "name": "Improper Input Validation Leads To Email Spamming",
+        "url": "https://akshayravic09yc47.medium.com/improper-input-validation-leads-to-email-spamming-5d1a53b2a579",
+        "desc": "Email content injection"
+      },
+      {
+        "name": "Securing Developer Tools: Argument Injection in Visual Studio Code",
+        "url": "https://blog.sonarsource.com/securing-developer-tools-argument-injection-in-vscode/",
+        "desc": "Argument injection, RCE"
+      },
+      {
+        "name": "UN United Nations Host Header Injection leads to any Full Account Takeover (ATO)",
+        "url": "https://medium.com/@Bishoo97x/un-united-nations-host-header-injection-leads-to-any-full-account-takeover-ato-795bc9ebc670",
+        "desc": "Host header injection, Password reset, Account takeover"
+      },
+      {
+        "name": "Google Cloud Shell - Command Injection",
+        "url": "https://bugra.ninja/posts/cloudshell-command-injection/",
+        "desc": "OS command injection, RCE, Cloud"
+      },
+      {
+        "name": "Advisory: Cisco Small Business RV Series Routers Web Filter Database Update Command Injection Vulnerability",
+        "url": "https://onekey.com/blog/advisory-cisco-small-business-rv-series-routers-web-filter-database-update-command-injection-vulnerability/",
+        "desc": "OS command injection, RCE"
+      },
+      {
+        "name": "QNAP Poisoned XML Command Injection (Silently Patched)",
+        "url": "https://www.rapid7.com/blog/post/2022/08/04/qnap-poisoned-xml-command-injection-silently-patched/",
+        "desc": "OS command injection, RCE"
+      },
+      {
+        "name": "How I Earned €150 in 2 Minutes | HTML injection in email",
+        "url": "https://medium.com/@whitehatcyber404/how-i-earned-150-in-2-minutes-html-injection-in-email-3f26f27d3822",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "My Second CVE (CVE-2022-31855)",
+        "url": "https://y0ungdst.medium.com/my-second-cve-cve-2022-31855-6c071c4fb9d9",
+        "desc": "OS command injection, Local Privilege Escalation"
+      },
+      {
+        "name": "Zero-day XSS",
+        "url": "https://infosecwriteups.com/zero-day-xss-309916922ea6",
+        "desc": "HTML injection, Open redirect, XSS"
+      },
+      {
+        "name": "CVE-2022-31813: Forwarding Addresses Is Hard",
+        "url": "https://www.synacktiv.com/publications/cve-2022-31813-forwarding-addresses-is-hard.html",
+        "desc": "Host header injection, DoS, IP address spoofing"
+      },
+      {
+        "name": "HTML and Hyperlink Injection via Share Option In Microsoft Onenote Application",
+        "url": "https://infosecwriteups.com/html-and-hyperlink-injection-via-share-option-in-microsoft-onenote-application-47e94d0e6478",
+        "desc": "HTML injection, Phishing"
+      },
+      {
+        "name": "Hyperlink Injection On IRC Cloud",
+        "url": "https://medium.com/@deepmarketer/hyperlink-injection-on-irc-cloud-809e5243406f",
+        "desc": "Hyperlink injection"
+      },
+      {
+        "name": "CVE-2022-31749: WatchGuard Authenticated Arbitrary File Read/Write (Fixed)",
+        "url": "https://www.rapid7.com/blog/post/2022/06/23/cve-2022-31749-watchguard-authenticated-arbitrary-file-read-write-fixed/",
+        "desc": "Argument injection"
+      },
+      {
+        "name": "Zimbra Email - Stealing Clear-Text Credentials via Memcache injection",
+        "url": "https://www.sonarsource.com/blog/zimbra-mail-stealing-clear-text-credentials-via-memcache-injection/",
+        "desc": "Memcache injection, CRLF injection"
+      },
+      {
+        "name": "De-Anonymization attacks against Proton services",
+        "url": "https://www.reversemode.com/2022/06/de-anonymization-attacks-against-proton.html",
+        "desc": "Privacy issue, Information disclosure, HTML injection, Local Privilege Escalation"
+      },
+      {
+        "name": "Security Vulnerability in GitLab: Sending Arbitrary Requests through Jupyter Notebooks",
+        "url": "https://liman.io/blog/gitlab-security-vulnerability-jupyter-notebooks",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "Multiple vulnerabilities in Zyxel zysh",
+        "url": "https://security.humanativaspa.it/multiple-vulnerabilities-in-zyxel-zysh/",
+        "desc": "OS command injection, Memory corruption"
+      },
+      {
+        "name": "Cloudflare Pages, part 1: The fellowship of the secret",
+        "url": "https://www.assetnote.io/resources/research/cloudflare-pages-part-1-the-fellowship-of-the-secret",
+        "desc": "Command injection, Container escape, Bash Path injection, RCE, Local Privilege Escalation, Information disclosure"
+      },
+      {
+        "name": "Part 2: The two privescs",
+        "url": "https://www.assetnote.io/resources/research/cloudflare-pages-part-2-the-two-privescs",
+        "desc": "Command injection, Container escape, Bash Path injection, RCE, Local Privilege Escalation, Information disclosure"
+      },
+      {
+        "name": "Part 3: The return of the secrets",
+        "url": "https://www.assetnote.io/resources/research/cloudflare-pages-part-3-the-return-of-the-secrets",
+        "desc": "Command injection, Container escape, Bash Path injection, RCE, Local Privilege Escalation, Information disclosure"
+      },
+      {
+        "name": "Cloudflare writeup",
+        "url": "https://blog.cloudflare.com/pages-bug-bounty/",
+        "desc": "Command injection, Container escape, Bash Path injection, RCE, Local Privilege Escalation, Information disclosure"
+      },
+      {
+        "name": "iTop – Template Injection inside customer Portal",
+        "url": "https://markus-krell.de/itop-template-injection-inside-customer-portal/",
+        "desc": "SSTI, RCE"
+      },
+      {
+        "name": "Parameter Pollution - Zero Day",
+        "url": "https://shahjerry33.medium.com/parameter-pollution-zero-day-3feb86ee8a02",
+        "desc": "HTTP parameter pollution"
+      },
+      {
+        "name": "Party time: Injecting code into Teleparty extension",
+        "url": "https://palant.info/2022/03/14/party-time-injecting-code-into-teleparty-extension/",
+        "desc": "HTML injection, Open redirect, Browser extension hacking"
+      },
+      {
+        "name": "How i made 15k$ from Remote Code Execution Vulnerability",
+        "url": "https://amakki.me/how-i-made-15k-from-remote-code-execution-vulnerability-2e1b14b3902a",
+        "desc": "Code injection, RCE, Self-XSS"
+      },
+      {
+        "name": "Demo",
+        "url": "https://www.youtube.com/watch?v=O1uK_b1Tmts",
+        "desc": "Code injection, RCE, Self-XSS"
+      },
+      {
+        "name": "WordPress < 5.8.3 - Object Injection Vulnerability",
+        "url": "https://blog.sonarsource.com/wordpress-object-injection-vulnerability",
+        "desc": "Object injection, RCE"
+      },
+      {
+        "name": "Host Header Injection Lead To Account Takeovers",
+        "url": "https://systemweakness.com/host-header-injection-lead-to-account-takeover-2f025a645d13",
+        "desc": "Host header injection, Password reset, Account takeover"
+      },
+      {
+        "name": "Microsoft Azure Portal – CSV Injection",
+        "url": "https://www.y-security.de/news-en/microsoft-azure-portal-csv-injection/index.html",
+        "desc": "CSV injection"
+      },
+      {
+        "name": "Microsoft Teams – CSV Injection",
+        "url": "https://www.y-security.de/news-en/microsoft-teams-csv-injection/index.html",
+        "desc": "CSV injection"
+      },
+      {
+        "name": "HTTP Header Injection In Citrix ADC And Citrix Gateway (CVE-2020-8300, CVE-2021-22927)",
+        "url": "https://certitude.consulting/blog/en/citrix-header-injection-2/",
+        "desc": "Host header injection, XSS"
+      },
+      {
+        "name": "How I found Command Injection via Obsolete PHPThumb",
+        "url": "https://sushant-kamble.medium.com/how-i-found-command-injection-via-obsolete-phpthumb-p1-vulnerability-e4811248ce12",
+        "desc": "OS command injection, RCE"
+      },
+      {
+        "name": "A short story of Content Spoofing to HTML Injection in Apple using Dangling Markup Injection",
+        "url": "https://rishuranjanofficial.medium.com/html-injection-in-itunesconnect-apple-com-3f8a898f21ee",
+        "desc": "HTML injection, Dangling Markup Injection"
+      },
+      {
+        "name": "Improper Spring @Query Usage Allows N1QL Injection",
+        "url": "https://www.gremwell.com/spring-n1ql-injection",
+        "desc": "N1QL injection, NoSQL injection"
+      },
+      {
+        "name": "PowerShell script, Unicode quotes and ウィンドウズ - a story of uncommon command injection",
+        "url": "https://blog.stmcyber.com/powershell-unicode-quotes-and-command-injection/",
+        "desc": "PowerShell injection, RCE"
+      },
+      {
+        "name": "What would you do if Oracle’s mailing server sent you this?",
+        "url": "https://medium.com/@iambroot/what-would-you-do-if-oracles-mailing-server-sent-you-this-bc275b1bf967",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "Bypass Google Captcha+Parameter Pollution Leads to send email to any user on behalf of “Organization” with any desired content",
+        "url": "https://medium.com/@viralbhatt100/bypass-google-captcha-parameter-pollution-leads-to-send-email-to-any-user-on-behalf-of-9013aebbabae",
+        "desc": "HTTP parameter pollution, Captcha bypass"
+      },
+      {
+        "name": "Taking Over Employee Accounts by Managers with Zero Employee Interaction",
+        "url": "https://medium.com/@chaitanyarajhans024/simple-html-injection-to-250-895b760409ed",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "Exploiting Auto-save Functionality To Steal Login Credentials",
+        "url": "https://saadahmedx.medium.com/exploiting-auto-save-functionality-to-steal-login-credentials-bf4c7e1594da",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "HTML Injection and a dream in Google Chrome for Linux (Write Up)",
+        "url": "https://blog.evanricafort.com/2021/06/html-injection-and-a-dream.html",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "Blind Command Injection - It hurts",
+        "url": "https://shahjerry33.medium.com/blind-command-injection-it-hurts-9f396c1f63f2",
+        "desc": "Command injection, RCE"
+      },
+      {
+        "name": "CVE-2021-29084: Exploiting CRLF Header Injection in Synology NAS for Unauthenticated File Downloads",
+        "url": "https://justintaft.com/blog/2021/06/01/cve-2021-29084-synology-crlf-unauthenticated-file-downloads",
+        "desc": "CRLF injection"
+      },
+      {
+        "name": "Account Takeover via iFrame Injection",
+        "url": "https://github.com/xbforce/Blog/blob/main/writeup/account-takeover-via-iframe-injection.md",
+        "desc": "Iframe injection, Account takeover"
+      },
+      {
+        "name": "The beauty of chaining client-side bugs",
+        "url": "https://master-sec.medium.com/the-beauty-of-chaining-client-side-bugs-759e1091eabf",
+        "desc": "CRLF injection, XSS, CSP bypass, DoS, CSTI"
+      },
+      {
+        "name": "MSSQL Injection In JSON Request",
+        "url": "https://kailashbohara.com.np/blog/2021/05/16/MSSQL-Injection-in-JSON-request/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Injecting Punycode URL Within the Arbitrary Text via Comment Box In Google Photo Sharing Option",
+        "url": "https://justm0rph3u5.medium.com/injecting-punycode-url-within-the-arbitrary-text-via-comment-box-in-google-photos-sharing-option-8b424065deb3",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "PHP Supply Chain Attack on Composer",
+        "url": "https://blog.sonarsource.com/php-supply-chain-attack-on-composer/",
+        "desc": "Argument injection, RCE, Supply chain attack"
+      },
+      {
+        "name": "Code execution as root via AT commands on the Quectel EG25-G modem",
+        "url": "https://nns.ee/blog/2021/04/03/modem-rce.html",
+        "desc": "OS command injection, RCE"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://infosecwriteups.com/password-reset-token-leak-via-x-forwarded-host-4ed3e33dca31",
+        "desc": "Host header injection, Account takeover, Password reset"
+      },
+      {
+        "name": "Hijacking Reset Password Link in https://www.niteflirt.com/ via Host Header Poising (Write Up)",
+        "url": "https://blog.evanricafort.com/2021/02/hijacking-reset-password-link-in.html",
+        "desc": "Host header injection, Account takeover, Password reset"
+      },
+      {
+        "name": "Dropping a shell in Google’s Cloud SQL (the speckle-umbrella story)",
+        "url": "https://irsl.medium.com/dropping-a-shell-in-googles-cloud-sql-the-speckle-umbrella-story-f9375bd4960d",
+        "desc": "Configuration file injection, RCE"
+      },
+      {
+        "name": "Analysing Crash Messages To Achieve Blind Root Command Injection",
+        "url": "https://www.shawarkhan.com/2021/01/analysing-crash-messages-to-achieve.html",
+        "desc": "OS command injection"
+      },
+      {
+        "name": "Regular expression injection, a code review low hanging fruit",
+        "url": "https://blog.deesee.xyz/regex/security/2020/12/27/regular-expression-injection.html",
+        "desc": "ReDoS"
+      },
+      {
+        "name": "SSTI in Google Maps",
+        "url": "https://www.ehpus.com/post/ssti-in-google-maps",
+        "desc": "SSTI"
+      },
+      {
+        "name": "Hacking — Tamper with the URL Parameters, especially if they modify the page",
+        "url": "https://medium.com/the-volatile-triad/hacking-tamper-with-the-url-parameters-especially-if-they-modify-the-page-7edf158c8db9",
+        "desc": "HTTP parameter pollution"
+      },
+      {
+        "name": "SSTI to Local File Read",
+        "url": "https://www.r29k.com/articles/bb/ssti",
+        "desc": "SSTI, LFI"
+      },
+      {
+        "name": "RCE via Server-Side Template Injection",
+        "url": "https://cyc10n3.medium.com/rce-via-server-side-template-injection-ad46f8e0c2ae",
+        "desc": "SSTI, RCE"
+      },
+      {
+        "name": "Chaining password reset link poisoning, IDOR, and information leakage to achieve account takeover at api.redacted.com",
+        "url": "https://medium.com/bugbountywriteup/chaining-password-reset-link-poisoning-idor-account-information-leakage-to-achieve-account-bb5e0e400745",
+        "desc": "HTTP header injection"
+      },
+      {
+        "name": "Beyond the wall: command injection still alive.",
+        "url": "https://a-constant.medium.com/beyond-the-wall-command-injection-still-alive-577a898df0b5",
+        "desc": "OS command injection"
+      },
+      {
+        "name": "How i got 250$ in 5 munites using my phone",
+        "url": "https://hamzadzworm.medium.com/how-i-got-250-in-5-munites-using-my-phone-91c9b2258282",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "Fun with Header and Forget Password",
+        "url": "https://medium.com/bugbountywriteup/fun-with-header-and-forget-password-without-that-nasty-twist-cbf45e5cc8db",
+        "desc": "HTTP header injection"
+      },
+      {
+        "name": "How to contact Google SRE: Dropping a shell in cloud SQL",
+        "url": "https://offensi.com/2020/08/18/how-to-contact-google-sre-dropping-a-shell-in-cloud-sql/",
+        "desc": "SQL injection, Privilege escalation, Parameter injection, RCE"
+      },
+      {
+        "name": "Disclosing wifi password via content provider injection in Xiaomi",
+        "url": "https://vishwarajbhattrai.wordpress.com/2020/08/16/disclosing-wifi-password-via-content-provider-injection-in-xiaomi/",
+        "desc": "Content provider injection, Vulnerable Android content provider, Android"
+      },
+      {
+        "name": "Blind OS Command Injection",
+        "url": "https://medium.com/@ashikbhaskar94/blind-os-command-injection-87910f0d2276",
+        "desc": "OS command injection"
+      },
+      {
+        "name": "Bug HTML Injection On Tokopedia !",
+        "url": "https://medium.com/@jjowi/bug-html-injection-on-tokopedia-9a9b0534ceaa",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "HTTP Parameter Pollution - It’s Contaminated",
+        "url": "https://medium.com/@shahjerry33/http-parameter-pollution-its-contaminated-85edc0805654",
+        "desc": "HTTP parameter pollution"
+      },
+      {
+        "name": "From Host Header injection to SQL injection",
+        "url": "https://medium.com/@daoud_youssef/from-host-header-injection-to-sql-injection-e7c61a61b575",
+        "desc": "Host header injection, SQL injection"
+      },
+      {
+        "name": "SMTP Injection in Gsuite",
+        "url": "https://www.ehpus.com/post/smtp-injection-in-gsuite",
+        "desc": "SMTP injection"
+      },
+      {
+        "name": "The “P5” Link Injection Story",
+        "url": "https://medium.com/@silentbronco/the-p5-link-injection-story-2632e61f62b7",
+        "desc": "Hyperlink injection"
+      },
+      {
+        "name": "Cmd Hijack - a command/argument confusion with path traversal in cmd.exe",
+        "url": "https://hackingiscool.pl/cmdhijack-command-argument-confusion-with-path-traversal-in-cmd-exe/",
+        "desc": "OS command injection, Path traversal"
+      },
+      {
+        "name": "Different host header injection worth 2k",
+        "url": "https://medium.com/@imunissar786/awesome-host-header-injection-worth-2k-a7e5be1dbb1d",
+        "desc": "Host header injection"
+      },
+      {
+        "name": "From CRLF to Account Takeover",
+        "url": "https://medium.com/@valeriyshevchenko/from-crlf-to-account-takeover-a94d7aa0d74e",
+        "desc": "CRLF injection, HTTP response splitting, Reflected XSS, Account takeover"
+      },
+      {
+        "name": "Pentesting Cisco SD-WAN Part 2: Breaking Routers",
+        "url": "https://www.synacktiv.com/en/publications/pentesting-cisco-sd-wan-part-2-breaking-routers.html",
+        "desc": "OS command injection"
+      },
+      {
+        "name": "Limited freemarker ssti to arbitrary liql query and manage lithium cms",
+        "url": "https://blog.mert.ninja/freemarker-ssti-on-lithium-cms/",
+        "desc": "SSTI"
+      },
+      {
+        "name": "Pentesting Cisco SD-WAN Part 1: Attacking vManage",
+        "url": "https://www.synacktiv.com/publications/pentesting-cisco-sd-wan-part-1-attacking-vmanage.html",
+        "desc": "Cypher injection, Stored XSS"
+      },
+      {
+        "name": "How I earned $800 for Host Header Injection Vulnerability",
+        "url": "https://www.pethuraj.com/blog/how-i-earned-800-for-host-header-injection-vulnerability/",
+        "desc": "Host header injection, Password reset"
+      },
+      {
+        "name": "[Bug Bounty] Email Content Injection",
+        "url": "https://medium.com/@navne3t/bug-bounty-email-content-injection-544196d59e91",
+        "desc": "Email content injection"
+      },
+      {
+        "name": "Got Easiest Bounty with HTML injection via email confirmation!",
+        "url": "https://medium.com/cyberverse/got-easiest-bounty-with-html-injection-via-email-confirmation-b1b10575a105",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "Hyperlink Injection - Easy Money (sometimes)",
+        "url": "https://medium.com/@abhishake100/hyperlink-injection-easy-money-sometimes-cc1104655300",
+        "desc": "Hyperlink injection"
+      },
+      {
+        "name": "How I was able to take over any users account with host header injection",
+        "url": "https://medium.com/nassec-cybersecurity-writeups/how-i-was-able-to-take-over-any-users-account-with-host-header-injection-546fff6d0f2",
+        "desc": "Host header injection"
+      },
+      {
+        "name": "HTML Injection(Unique Exploitation)",
+        "url": "https://medium.com/@pratiky054/html-injection-unique-exploitation-a5c3d4e6fed8",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "Exploiting HTML Injection in Email",
+        "url": "https://footstep.ninja/posts/html-injection-in-email/",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "Multiple Host Header Attacks after bypassing protection with… a Header Attack",
+        "url": "https://web.archive.org/web/20200530191901/https://vict0ni.me/multiple-header-injections-bug-hunting/",
+        "desc": "Host header injection"
+      },
+      {
+        "name": "LDAP Admin Account Bypassed :)",
+        "url": "https://medium.com/@himanshu_pdy/ldap-admin-account-bypassed-2cc8b264d66e",
+        "desc": "LDAP injection, Authentication bypass"
+      },
+      {
+        "name": "Command Injection Through BLH",
+        "url": "https://medium.com/@trapp3rhat/command-injection-through-blh-3c32614bb395",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Keylogging users via Slack themes",
+        "url": "https://fletchto99.dev/2019/november/slack-vulnerability/",
+        "desc": "CSS injection"
+      },
+      {
+        "name": "How I hacked 50+ Companies in 6 hrs",
+        "url": "https://medium.com/vault-infosec/how-i-hacked-50-companies-in-6-hrs-7ec0368a9196",
+        "desc": "SSTI, RCE"
+      },
+      {
+        "name": "Spear texting via parameter injection",
+        "url": "https://b3nac.com/posts/2019-09-02-Spear-Texting-Via-Parameter-Injection.html",
+        "desc": "Parameter tampering"
+      },
+      {
+        "name": "Fuzzing {{7*7}} Till {{P1}}",
+        "url": "http://verneet.com/fuzzing-77-till-p1/",
+        "desc": "SSTI"
+      },
+      {
+        "name": "Pwn Them All #BugBounty",
+        "url": "https://medium.com/@bilalmerokhel/pwn-them-all-bugbounty-4ee60e13c83",
+        "desc": "Host header injection, Password reset"
+      },
+      {
+        "name": "Super Glamorous Recon with Intended Functionalities",
+        "url": "https://hateshape.github.io/general/2019/09/06/SuperGlamorousReconwithIntendedFunctionalities.html",
+        "desc": "SSTI, XSS"
+      },
+      {
+        "name": "CRLF injection allow => cookie injection in root domain & xss",
+        "url": "https://medium.com/@protostar0/crlf-injection-allow-cookie-injection-in-root-domain-xss-812cd807ba5b",
+        "desc": "CRLF injection"
+      },
+      {
+        "name": "Solr Injection by abusing Local Parameters on Zomato.com",
+        "url": "https://medium.com/@ronak_9889/solr-injection-by-abusing-local-parameters-on-zomato-com-a5cb7bef10d5",
+        "desc": "Solr injection"
+      },
+      {
+        "name": "Not a fancy bug, just HTML Injection in Clause - clause.io (Write Up)",
+        "url": "https://blog.evanricafort.com/2019/07/html-injection-in-clause-email.html",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "Injecting {{6*200}} to $1200",
+        "url": "https://gauravnarwani.com/injecting-6200-to-1200/",
+        "desc": "SSTI"
+      },
+      {
+        "name": "CSV injection at Comment Section.",
+        "url": "https://medium.com/@navne3t/csv-injection-at-comment-section-d5009ddd176",
+        "desc": "CSV injection"
+      },
+      {
+        "name": "Parameter Pollution issue in API resulting $XXX",
+        "url": "https://smaranchand.com.np/2019/06/parameter-pollution-issue-in-api-resulting-xxx/",
+        "desc": "HTTP parameter pollution"
+      },
+      {
+        "name": "Bypassing CSP with policy injection",
+        "url": "https://portswigger.net/blog/bypassing-csp-with-policy-injection",
+        "desc": "CSP bypass"
+      },
+      {
+        "name": "A base64 encoded parameter.",
+        "url": "https://medium.com/@navne3t/a-base64-encoded-parameter-c6fb6b177d68",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "ESI Injection Part 2: Abusing specific implementations",
+        "url": "https://www.gosecure.net/blog/2019/05/02/esi-injection-part-2-abusing-specific-implementations/",
+        "desc": "ESI injection, RCE, SSRF, HTTP header injection"
+      },
+      {
+        "name": "The neglected bug that can infect All Facebook users who pay for leads ads.",
+        "url": "https://medium.com/@heshamwatany/the-neglected-bug-that-can-infect-all-facebook-users-who-pay-for-leads-ads-8c374cd64d76",
+        "desc": "CSV injection"
+      },
+      {
+        "name": "Unauthenticated Account Takeover Through HTTP Leak",
+        "url": "https://medium.com/@mrnikhilsri/unauthenticated-account-takeover-through-http-leak-33386bb0ba0b",
+        "desc": "HTML injection, HTTP Leak, Account takeover"
+      },
+      {
+        "name": "Frappé Technologies ERPNext Server Side Template Injection",
+        "url": "https://medium.com/bugbountywriteup/frapp%C3%A9-technologies-erpnext-server-side-template-injection-74e1c95ec872",
+        "desc": "SSTI"
+      },
+      {
+        "name": "Command Injection PoC",
+        "url": "https://medium.com/bugbountywriteup/command-injection-poc-72cc3743f10d",
+        "desc": "OS command injection"
+      },
+      {
+        "name": "When Cookie Hijacking + HTML Injection become dangerous",
+        "url": "https://medium.com/bugbountywriteup/when-cookie-hijacking-html-injection-become-dangerous-3c649f7f6c88",
+        "desc": "Cookie hijacking, HTML injection"
+      },
+      {
+        "name": "Digging in to SCP Command Injection",
+        "url": "https://dylankatz.com/digging-in-to-scp-command-injection/",
+        "desc": "OS command injection"
+      },
+      {
+        "name": "Love Story Of A Account Takeover (Chaining Host Header Injection To Takeover Someones Account)",
+        "url": "https://chainlover.blogspot.com/2018/11/love-story-of-account-takeover-chaining.html",
+        "desc": "Host header injection"
+      },
+      {
+        "name": "How I Hacked Netflix users & Use it free forever",
+        "url": "https://medium.com/@vignesh4303/how-i-hacked-netflix-users-use-it-free-forever-9febb1427262",
+        "desc": "Cookie injection, Privilege escalation"
+      },
+      {
+        "name": "Collecting Shells by the Sea of NAS Vulnerabilities",
+        "url": "https://blog.securityevaluators.com/collecting-shells-by-the-sea-of-nas-vulnerabilities-155a0bd7c525",
+        "desc": "OS command injection, XSS, CSRF"
+      },
+      {
+        "name": "How I could have launched a spear phishing campaign with Starbucks email servers",
+        "url": "https://b3nac.github.io/bugs/2018/09/01/How-I-could-have-launched-a-spear-phishing-campaign-with-Starbucks-newsletter-signup.html",
+        "desc": "Host header injection"
+      },
+      {
+        "name": "Sending out phishing e-mails from @microsoft.com",
+        "url": "https://medium.com/bugbountywriteup/sending-out-phishing-e-mails-from-microsoft-com-84c3b918ada2",
+        "desc": "HTML injection"
+      },
+      {
+        "name": "CRLF Injection Into PHP’s cURL Options",
+        "url": "https://medium.com/@tomnomnom/crlf-injection-into-phps-curl-options-e2e0d7cfe545",
+        "desc": "CRLF injection"
+      },
+      {
+        "name": "Exfiltration via CSS Injection",
+        "url": "https://medium.com/@d0nut/exfiltration-via-css-injection-4e999f63097d",
+        "desc": "CSS injection"
+      },
+      {
+        "name": "Exploitation of Server Side Template Injection with Craft CMS plugin SEOmatic <=3.1.3 [CVE-2018-14716]",
+        "url": "http://ha.cker.info/exploitation-of-server-side-template-injection-with-craft-cms-plguin-seomatic/",
+        "desc": "SSTI"
+      },
+      {
+        "name": "#BugBounty - Compromising User Account- \"How I was able to compromise user account via HTTP Parameter Pollution(HPP)\"",
+        "url": "https://medium.com/@logicbomb_1/bugbounty-compromising-user-account-how-i-was-able-to-compromise-user-account-via-http-4288068b901f",
+        "desc": "HTTP parameter pollution, Password reset, Account takeover"
+      },
+      {
+        "name": "Unauthenticated Command Injection Vulnerability in VMware NSX SD-WAN by VeloCloud",
+        "url": "https://www.cyberonesecurity.com/blog/unauthenticated-command-injection-vulnerability-in-vmware-nsx-sd-wan-by-velocloud",
+        "desc": "OS command injection, RCE"
+      },
+      {
+        "name": "Setting arbitrary request headers in Chromium via CRLF injection",
+        "url": "https://blog.bentkowski.info/2018/06/setting-arbitrary-request-headers-in.html",
+        "desc": "CRLF injection"
+      },
+      {
+        "name": "Server-Side Spreadsheet Injection – Formula Injection to Remote Code Execution",
+        "url": "https://www.bishopfox.com/blog/2018/06/server-side-spreadsheet-injections/",
+        "desc": "CSV injection, Server side spreadsheet injection, Formula injection, RCE"
+      },
+      {
+        "name": "How I was able to list some internal information from PayPal #BugBounty",
+        "url": "https://medium.com/@adrien_jeanneau/how-i-was-able-to-list-some-internal-information-from-paypal-bugbounty-ca8d217a397c",
+        "desc": "Expression Language Injection (JSTL), Information disclosure"
+      },
+      {
+        "name": "Getting PHP Code Execution and leverage access to panels,databases,server",
+        "url": "http://www.shawarkhan.com/2018/06/getting-php-code-execution-and-leverage.html",
+        "desc": "Code injection"
+      },
+      {
+        "name": "reCAPTCHA bypass via HTTP Parameter Pollution",
+        "url": "https://andresriancho.com/recaptcha-bypass-via-http-parameter-pollution",
+        "desc": "Captcha bypass, HTTP parameter pollution"
+      },
+      {
+        "name": "Link injection on 2 Twitter Subdomain",
+        "url": "https://web.archive.org/web/20201123204445/https://www.mohamedharon.com/2018/04/link-injection-on-2-twitter-subdomain.html",
+        "desc": "Hyperlink injection"
+      },
+      {
+        "name": "Beyond XSS: Edge Side Include Injection",
+        "url": "https://www.gosecure.net/blog/2018/04/03/beyond-xss-edge-side-include-injection/",
+        "desc": "ESI injection, SSRF, XSS"
+      },
+      {
+        "name": "#BugBounty — Rewarded by securing vulnerabilities in Bookmyshow (India’s largest online movie & event booking portal)",
+        "url": "https://medium.com/@logicbomb_1/bugbounty-rewarded-by-securing-vulnerabilities-in-bookmyshow-indias-largest-online-movie-bb81dba9b82",
+        "desc": "Host header injection, IDOR"
+      },
+      {
+        "name": "#BugBounty — Exploiting CRLF Injection can lands into a nice bounty",
+        "url": "https://medium.com/bugbountywriteup/bugbounty-exploiting-crlf-injection-can-lands-into-a-nice-bounty-159525a9cb62",
+        "desc": "CRLF injection"
+      },
+      {
+        "name": "Facebook mailto injection leads to social engineering & spam attack",
+        "url": "https://medium.com/@kankrale.rahul/facebook-mailto-injection-leads-to-social-engineering-spam-attack-68b08e36764a",
+        "desc": "Mailto injection"
+      },
+      {
+        "name": "Facebook chat / dashboard content injection",
+        "url": "https://voidzone.me/facebook-chat-dashboard-content-injection",
+        "desc": "Content injection"
+      },
+      {
+        "name": "Tales of SugarCRM Security Horrors",
+        "url": "http://karmainsecurity.com/tales-of-sugarcrm-security-horrors",
+        "desc": "PHP object injection, SQL injection, Authentication bypass"
+      },
+      {
+        "name": "CRLF injection in blockchain.info",
+        "url": "http://blog.shashank.co/2017/11/crlf-injection-in-bockchaininfo.html",
+        "desc": "CRLF injection"
+      },
+      {
+        "name": "Type Juggling and PHP Object Injection, and SQLi, Oh My!",
+        "url": "https://foxglovesecurity.com/2017/02/07/type-juggling-and-php-object-injection-and-sqli-oh-my/",
+        "desc": "Type juggling, PHP object injection, Insecure deserialization, SQL injection"
+      },
+      {
+        "name": "Parameter pollution bug at twitter",
+        "url": "https://blog.mert.ninja/twitter-hpp-vulnerability/",
+        "desc": "HTTP parameter pollution"
+      },
+      {
+        "name": "Command Injection Without Spaces",
+        "url": "https://www.betterhacker.com/2016/10/command-injection-without-spaces.html",
+        "desc": "OS command injection"
+      },
+      {
+        "name": "Link Injection Manipulation at admin.google.com",
+        "url": "https://medium.com/@know.0nix/link-injection-manipulation-at-admin-google-com-6da3b15a2854",
+        "desc": "Hyperlink injection"
+      },
+      {
+        "name": "CSV Injection -> Meterpreter on Pornhub",
+        "url": "https://blog.zsec.uk/csvhub/",
+        "desc": "CSV injection"
+      },
+      {
+        "name": "Yahoo Login Protection Seal – Stored CSS Injection",
+        "url": "https://buer.haus/2016/04/18/yahoo-login-protection-seal-stored-css-injection/",
+        "desc": "CSS injection"
+      },
+      {
+        "name": "Command injection which got me \"6000$\" from #Google",
+        "url": "http://www.pranav-venkat.com/2016/03/command-injection-which-got-me-6000.html",
+        "desc": "OS command injection"
+      },
+      {
+        "name": "PayPal Bug Bounty: PayPaltech.com E-Mail Injection",
+        "url": "https://www.rcesecurity.com/2013/09/paypal-bug-bounty-paypaltech-com-e-mail-injection/",
+        "desc": "Email injection"
+      },
+      {
         "name": "Host Header Injection Lead To Account Takeover",
         "url": "https://m7arman.medium.com/host-header-injection-lead-to-account-takeover-2f025a645d13",
         "desc": "Account Takeover (ATO) vulnerability"
