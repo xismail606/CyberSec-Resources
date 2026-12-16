@@ -17374,6 +17374,81 @@ window.__cyberData = [
     "theme": "cat-ios",
     "links": [
       {
+        "name": "Bypassing iCloud Web Access Restriction",
+        "url": "https://ltsirkov.medium.com/bypassing-icloud-web-access-restriction-30cdf12b979c",
+        "desc": "HTTP response manipulation, iOS"
+      },
+      {
+        "name": "Part 3: Learning iOS App Pentesting and Application Security with Real-World Case Studies",
+        "url": "https://www.cobalt.io/blog/part-3-learning-ios-app-pentesting-and-application-security-with-real-world-case-studies",
+        "desc": "iOS, Insecure deserialization, SSL pinning bypass"
+      },
+      {
+        "name": "iOS App Pentesting and Security with Real-World Case Studies Part 2",
+        "url": "https://www.cobalt.io/blog/ios-app-pentesting-and-security-with-real-world-case-studies-part-2",
+        "desc": "iOS, Hardcoded credentials, Information disclosure"
+      },
+      {
+        "name": "Learning iOS App Pentesting and Security Part 1",
+        "url": "https://www.cobalt.io/blog/learning-ios-app-pentesting-and-security-part-1",
+        "desc": "iOS"
+      },
+      {
+        "name": "DER Entitlements: The (Brief) Return of the Psychic Paper",
+        "url": "https://googleprojectzero.blogspot.com/2023/01/der-entitlements-brief-return-of.html",
+        "desc": "iOS, MacOS, Local Privilege Escalation"
+      },
+      {
+        "name": "VPNs on iOS are a scam",
+        "url": "https://www.michaelhorowitz.com/VPNs.on.iOS.are.scam.php",
+        "desc": "Privacy issue"
+      },
+      {
+        "name": "iOS Privacy: Instagram and Facebook can track anything you do on any website in their in-app browser",
+        "url": "https://krausefx.com/blog/ios-privacy-instagram-and-facebook-can-track-anything-you-do-on-any-website-in-their-in-app-browser",
+        "desc": "Privacy issue"
+      },
+      {
+        "name": "Files.app Symbolic Link Following",
+        "url": "https://breakpoint.sh/posts/files.app-symbolic-link-following",
+        "desc": "iOS"
+      },
+      {
+        "name": "Apple Security Bounty: A personal experience",
+        "url": "https://medium.com/macoclock/apple-security-bounty-a-personal-experience-fe9a57a81943",
+        "desc": "Permission bypass, iOS"
+      },
+      {
+        "name": "Microsoft Edge Browser For IOS - Address Bar Spoofing Vulnerability",
+        "url": "https://www.rafaybaloch.com/2021/02/Microsoft-Edge-Browser-For-IOS-Address-Bar-Spoofing-Vulnerability.html",
+        "desc": "Address Bar Spoofing"
+      },
+      {
+        "name": "An iOS zero-click radio proximity exploit odyssey",
+        "url": "https://googleprojectzero.blogspot.com/2020/12/an-ios-zero-click-radio-proximity.html",
+        "desc": "iOS, Memory corruption, Buffer Overflow"
+      },
+      {
+        "name": "Facebook iOS address bar spoofing",
+        "url": "https://servicenger.com/blog/mobile/facebook-ios-address-bar-spoofing/",
+        "desc": "Address Bar Spoofing, iOS"
+      },
+      {
+        "name": "CVE-2020-9964 - An iOS infoleak",
+        "url": "https://muirey03.blogspot.com/2020/09/cve-2020-9964-ios-infoleak.html",
+        "desc": "iOS, Memory initialisation issue"
+      },
+      {
+        "name": "FB & Messenger for iOS : Address Bar spoofing using data uri",
+        "url": "https://servicenger.com/blog/mobile/facebook-for-ios-address-bar-spoofing/",
+        "desc": "Address Bar Spoofing, URL spoofing"
+      },
+      {
+        "name": "VPN bypass vulnerability in Apple iOS",
+        "url": "https://protonvpn.com/blog/apple-ios-vulnerability-disclosure/",
+        "desc": "Privacy issue"
+      },
+      {
         "name": "iOS Penetration Testing Cheat Sheet",
         "url": "https://github.com/ivan-sincek/ios-penetration-testing-cheat-sheet",
         "desc": "Mobile Application Security"
@@ -18640,6 +18715,66 @@ window.__cyberData = [
     "icon": "📡",
     "theme": "cat-iot",
     "links": [
+      {
+        "name": "Traeger Grill D2 Wi-Fi Controller, Version 2.02.04",
+        "url": "https://bishopfox.com/blog/traeger-wifi-controller-advisory",
+        "desc": "IoT, Broken authorization, Information disclosure"
+      },
+      {
+        "name": "Hacking a Smart Home Device",
+        "url": "https://jmswrnr.com/blog/hacking-a-smart-home-device",
+        "desc": "IoT, Android, Reverse engineering"
+      },
+      {
+        "name": "The Path to the Cloud is Filled with Holes: Exploiting 4G Edge Routers",
+        "url": "https://claroty.com/team82/research/the-path-to-the-cloud-is-filled-with-holes-exploiting-4g-edge-routers",
+        "desc": "IoT, RCE, MQTT"
+      },
+      {
+        "name": "Neighbourhood Watch - Hikvision Intercom Eavesdropping",
+        "url": "https://skylightcyber.com/2023/09/14/neighbourhood-watch-hikvision-intercom-eavesdropping/",
+        "desc": "IoT, UDP, SIP, DoS, Authentication bypass, Bruteforce, Restricted shell escape"
+      },
+      {
+        "name": "Hacking a Tapo TC60 Camera",
+        "url": "https://medium.com/@two06/hacking-a-tapo-tc60-camera-e6ce7ca6cad1",
+        "desc": "IoT, Hardware hacking, Reverse engineering"
+      },
+      {
+        "name": "Shambles: The Next-Generation IoT Reverse Engineering Tool to Discover 0-Day Vulnerabilities",
+        "url": "https://boschko.ca/shambles/",
+        "desc": "IoT, Buffer Overflow, Command injection, Reverse engineering"
+      },
+      {
+        "name": "Anatomy of an IoT Exploit, from Hands-On to RCE",
+        "url": "https://www.klogixsecurity.com/scorpion-labs-blog/anatomy-of-an-iot-exploit-from-hands-on-to-rce",
+        "desc": "IoT, RCE, Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "Hacking my “smart” toothbrush",
+        "url": "https://kuenzi.dev/toothbrush/",
+        "desc": "IoT, Reverse engineering, NFC"
+      },
+      {
+        "name": "How Misconfigured and Vulnerable Devices Could Expose Your Company to Physical and Cyber Threats",
+        "url": "https://blog.pretera.com/how-misconfigured-and-vulnerable-devices-could-expose-your-company-to-physical-and-cyber-threats-37d0e0d8d158",
+        "desc": "IoT, Default credentials, Internal pentest"
+      },
+      {
+        "name": "Triple Threat: Breaking Teltonika Routers Three Ways",
+        "url": "https://claroty.com/team82/research/triple-threat-breaking-teltonika-routers-three-ways",
+        "desc": "IoT, RCE, OS command injection, SSRF, XSS"
+      },
+      {
+        "name": "The Silent Spy Among Us: Modern Attacks Against Smart Intercoms",
+        "url": "https://claroty.com/team82/research/the-silent-spy-among-us-modern-attacks-against-smart-intercoms",
+        "desc": "IoT, OS command injection, Missing authentication, MiTM, SIP"
+      },
+      {
+        "name": "Hacking Smartwatches for Spear Phishing",
+        "url": "https://cybervelia.com/?p=1380",
+        "desc": "IoT, Phishing, Android"
+      },
       {
         "name": "Xiongmai IoT Exploitation",
         "url": "https://www.vulncheck.com/blog/xiongmai-iot-exploitation",
@@ -25265,6 +25400,106 @@ window.__cyberData = [
     "icon": "🖱️",
     "theme": "cat-clickjack",
     "links": [
+      {
+        "name": "Credential Disclosure in LastPass",
+        "url": "https://certitude.consulting/blog/en/credential-disclosure-in-lastpass/",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "Story of Clickjacking on Microsoft Leads To Privilege Escalation & Account Takeover Of Admin",
+        "url": "https://medium.com/@abdulparkar9554/story-of-clickjacking-in-microsoft-leads-to-privilege-escalation-account-takeover-of-admin-a04453ed47fc",
+        "desc": "Clickjacking, Privilege escalation, Account takeover"
+      },
+      {
+        "name": "How I Got +1000$ by Clickjacking",
+        "url": "https://medium.com/@mydudehello91/how-i-got-1000-by-clickacking-233e89d76ffd",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "How i made the multiple hall of fame in Nokia within 2 minutes",
+        "url": "https://systemweakness.com/how-i-made-the-multiple-hall-of-fame-in-nokia-within-2-minutes-535056fcb66d",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "Vulnerability In PayPal worth 200000$ bounty, Attacker can Steal Your Balance by One-Click",
+        "url": "https://medium.com/@h4x0r_dz/vulnerability-in-paypal-worth-200000-bounty-attacker-can-steal-your-balance-by-one-click-2b358c1607cc",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "Cookie Stealing via Clickjacking using Burp collaborator",
+        "url": "https://medium.com/@varmaanu001/cookie-stealing-via-clickjacking-using-burp-collaborator-ff6f4ac1c18b",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "Clickjacking in Nearby Devices Dashboard",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0005",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "Play a game, get Subscribed to my channel - YouTube Clickjacking Bug \\| #GoogleVRP",
+        "url": "https://sriram-offcl.medium.com/play-a-game-get-subscribed-to-my-channel-youtube-clickjacking-bug-googlevrp-6ce1d15542d3",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "Hijacking Google Drive Files (Documents, Photo & Video) Through Google Docs Sharing",
+        "url": "https://santuysec.com/2021/01/27/hijacking-google-drive-files-documents-photo-video-through-google-docs-sharing/",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "Apache Example Servlet leads to $$$$",
+        "url": "https://medium.com/@DK999/apache-example-servlet-leads-to-61a2720cac20",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "API Token Hijacking Through Clickjacking",
+        "url": "https://medium.com/bugbountywriteup/api-token-hijacking-through-clickjacking-2e36c02e6c48",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "Clickjacking to Account Takeover",
+        "url": "https://medium.com/@abhishake100/clickjacking-to-account-takeover-97e286f26b95",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "How I was able to make users loss of money on Google Pay",
+        "url": "https://santuysec.com/2020/05/16/how-i-was-able-to-make-users-loss-of-money-on-google-pay/",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "Google APIS ClickJacking ( $1337)",
+        "url": "https://web.archive.org/web/20200225040957/https://medium.com/@godofdarkness.msf/google-apis-clickjacking-1337-7a3a9f3eb8df",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "Vulnerability To Bypass Clickjacking Protection In Youtube",
+        "url": "https://spidersec.ninja/Youtube-X-frame-options-Bypass-Vulnerability",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "Kaspersky in the Middle – what could possibly go wrong?",
+        "url": "https://palant.info/2019/08/19/kaspersky-in-the-middle--what-could-possibly-go-wrong/",
+        "desc": "Clickjacking, Universal XSS, MiTM"
+      },
+      {
+        "name": "ctrl+c & ctrl+v to Steal SESSIONID",
+        "url": "https://medium.com/@arbazhussain/ctrl-d5ffc7b0640e",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "BMW Vulnerabilities – Hijack Cars ConnectedDrive™ Service!",
+        "url": "https://www.seekurity.com/blog/general/bmw-vulnerabilities-hijack-cars-connecteddrive-service/",
+        "desc": "Clickjacking, CSRF"
+      },
+      {
+        "name": "Google Docs 'ClickJacking' (Information Disclosure)",
+        "url": "https://maustin.net/google_docs",
+        "desc": "Clickjacking"
+      },
+      {
+        "name": "Framing, Part 1: Click-Jacking Etsy",
+        "url": "https://whitton.io/archive/framing-part-1-click-jacking-etsy",
+        "desc": "Clickjacking"
+      },
       {
         "name": "Google Bug bounty Clickjacking on Google payment",
         "url": "https://santuysec.com/2020/03/06/google-bug-bounty-clickjacking-on-google-payment-1337/",
