@@ -1272,6 +1272,2088 @@ window.__cyberData = [
     ]
   },
   {
+    "name": "Information Disclosure",
+    "icon": "🔎",
+    "theme": "cat-access",
+    "links": [
+      {
+        "name": "P3 (Medium) : How I Gain Access To NASA's Internal Workspace?!",
+        "url": "https://medium.com/@srishavinkumar/p3-medium-how-i-gain-access-to-nasas-internal-workspace-d0896fee563c",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I Got Bugs From Google Dorks",
+        "url": "https://ch44nd.medium.com/find-bugs-from-google-dorks-ec574c01471b",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I can easily get four P1 at NASA using Simple Google Dorking.",
+        "url": "https://k4tedu.medium.com/how-i-can-easily-get-four-p1-at-nasa-using-simple-google-dorking-d4457bec1971",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "NO_WILDCARD: How I discovered the Organization ID of any AWS Account",
+        "url": "https://tracebit.com/blog/no-wildcard-how-i-discovered-the-organization-id-of-any-aws-account",
+        "desc": "Information disclosure, Cloud"
+      },
+      {
+        "name": "Information Disclosure that made me $2000 in under 5 minutes",
+        "url": "https://medium.com/@sugamdangal52/information-disclosure-that-made-me-2000-in-under-5-minutes-63e1ce00ca07",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I Found and Bypassed a Spring Boot Actuator Information Disclosure Bug",
+        "url": "https://cametom006.medium.com/how-i-found-and-bypassed-a-spring-boot-actuator-information-disclosure-bug-c4930b740a50",
+        "desc": "Spring Boot, Information disclosure"
+      },
+      {
+        "name": "How I compromised 1500 accounts/month with no technical skill",
+        "url": "https://theclemvp.medium.com/how-i-compromised-1500-accounts-month-with-no-technical-skill-6a83ecd5c8eb",
+        "desc": "Privacy issue, Information disclosure"
+      },
+      {
+        "name": "Phantom Secrets: Undetected Secrets Expose Major Corporations",
+        "url": "https://www.aquasec.com/blog/undetected-hard-code-secrets-expose-corporations/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "AWS CloudQuarry: Digging For Secrets In Public AMIs",
+        "url": "https://securitycafe.ro/2024/05/08/aws-cloudquarry-digging-for-secrets-in-public-amis/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How i Find Database Credentials via Mass Recon & Recon Scoping on Gcash",
+        "url": "https://ph-hitachi.medium.com/how-i-find-database-credentials-via-mass-recon-recon-scoping-on-gcash-f43a0dae3ec1",
+        "desc": "Information disclosure, File disclosure"
+      },
+      {
+        "name": "How i Manage to Get Sensitive Informations via docker image",
+        "url": "https://ph-hitachi.medium.com/how-i-hacked-globe-gcash-services-and-manage-to-get-access-on-multiple-databases-including-ssh-9ca781348e8f",
+        "desc": "Information disclosure, Hardcoded credentials"
+      },
+      {
+        "name": "LeakyCLI: AWS and Google Cloud Command-Line Tools Can Expose Sensitive Credentials in Build Logs",
+        "url": "https://orca.security/resources/blog/leakycli-aws-google-cloud-command-line-tools-can-expose-sensitive-credentials-build-logs/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Leaking ObjRefs to Exploit HTTP .NET Remoting",
+        "url": "https://code-white.com/blog/leaking-objrefs-to-exploit-http-dotnet-remoting/",
+        "desc": "Information disclosure, RCE, .NET Remoting, ASP.NET"
+      },
+      {
+        "name": "Hacking into a Toyota/Eicher Motors insurance company by exploiting their premium calculator website",
+        "url": "https://eaton-works.com/2024/01/17/ttibi-email-hack/",
+        "desc": "Information disclosure, Android, Missing authentication"
+      },
+      {
+        "name": "Unveiling Vulnerabilities: Loose Permissions in Salesforce Lightning Pose Data Security Threats",
+        "url": "https://samshadow.medium.com/unveiling-vulnerabilities-loose-permissions-in-salesforce-lightning-pose-data-security-threats-41eaba372937",
+        "desc": "Information disclosure, Salesforce"
+      },
+      {
+        "name": "Out-of-Scope, Not Out-of-Impact: Unveiling Significant Sensitive Information Disclosure",
+        "url": "https://padsalatushal.medium.com/out-of-scope-not-out-of-impact-unveiling-significant-sensitive-information-disclosure-c8e76c1806e8",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Advisory CVE-2023-43042 – IBM Backup Products Superuser Information Disclosure",
+        "url": "https://labs.jumpsec.com/advisory-cve-2023-43042-ibm-backup-products-superuser-information-disclosure/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How One Bug Scored Me Double Rewards!",
+        "url": "https://anasbetis023.medium.com/how-one-bug-scored-me-double-rewards-355b8d02cdbf",
+        "desc": "Information disclosure, IDOR"
+      },
+      {
+        "name": "How i got $15000 Reward by Apple - Information Disclosure",
+        "url": "http://whitehathaji.blogspot.com/2023/12/how-i-got-15000-reward-by-apple.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "PII Disclosure Worth $750",
+        "url": "https://vijetareigns.medium.com/pii-disclosure-worth-750-758b72e7e8ca",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Identify Tor user across browser restarts",
+        "url": "https://ndevtk.github.io/writeups/2023/10/10/tor/",
+        "desc": "Information disclosure, Privacy issue"
+      },
+      {
+        "name": "From Oversight to Ownership: How I Discovered the Path to Root on ISP’s Multiple Servers",
+        "url": "https://medium.com/@hektoravdyli12/from-oversight-to-ownership-how-i-discovered-the-path-to-root-on-isps-multiple-servers-6f14fb55b4f",
+        "desc": "Information disclosure, File disclosure"
+      },
+      {
+        "name": "Leaked Database and SMTP credentials through .env file",
+        "url": "https://medium.com/bugbountywriteup/leaked-database-and-smtp-credentials-through-env-file-d003df418313",
+        "desc": "Information disclosure, File disclosure, 40x bypass"
+      },
+      {
+        "name": "4,500 of the Top 1 Million Websites Leaked Source Code, Secrets",
+        "url": "https://trufflesecurity.com/blog/4500-of-the-top-1-million-websites-leaked-source-code-secrets/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I was able to find the P4 vulnerability in the United States Department of Agriculture by phone.",
+        "url": "https://royzsec.medium.com/how-i-was-able-to-find-the-p4-vulnerability-in-the-united-states-department-of-agriculture-by-phone-a841fcfe7d1e",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "PII at Your Fingertips: How I Stumbled Upon an Easy-to-Find Data Leakage Vulnerability @ Swisscom",
+        "url": "https://medium.com/@husein.ayoub/pii-at-your-fingertips-how-i-stumbled-upon-an-easy-to-find-data-leakage-vulnerability-swisscom-b3c0cff47f24",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "HackerOne redacted usernames disclosure in “Export as .pdf” feature",
+        "url": "https://medium.com/pinoywhitehat/redacted-usernames-disclosure-in-export-as-pdf-feature-d00ce3f3e2fc",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Thirteen Years On: Advancing the Understanding of IIS Short File Name (SFN) Disclosure!",
+        "url": "https://soroush.me/blog/2023/07/thirteen-years-on-advancing-the-understanding-of-iis-short-file-name-sfn-disclosure/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I was Able To Bypass The Admin Panel",
+        "url": "https://medium.com/@mohameddiv77/how-i-was-able-to-bypass-the-admin-panel-9a5a81e2ec11",
+        "desc": "Information disclosure, Authentication bypass"
+      },
+      {
+        "name": "Getting email address of any HackerOne user worth $7,500",
+        "url": "https://medium.com/pinoywhitehat/getting-email-address-of-any-hackerone-user-worth-7-500-afb8076ee395",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How did I get 200$ with WordPress vulnerability!!!",
+        "url": "https://medium.com/@nguhuynh.148/how-did-i-get-200-with-wordpress-vulnerability-4ce80f106709",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I Unveiled a Critical Vulnerability: Exposing All Buyers’ Invoices PII with a Single Trick",
+        "url": "https://0xa1mn.medium.com/how-i-unveiled-a-critical-vulnerability-exposing-all-buyers-invoices-pii-with-a-single-trick-691fd410fd7a",
+        "desc": "Information disclosure, Hardcoded API keys"
+      },
+      {
+        "name": "PII Data Leakage and US$1500 Bounty",
+        "url": "https://medium.com/@ferferof/pii-data-leakage-and-us-1500-bounty-af676350fb76",
+        "desc": "Information disclosure, IDOR"
+      },
+      {
+        "name": "Hunting for Bitwarden master passwords stored in memory",
+        "url": "https://redmaple.tech/blogs/2023/extract-bitwarden-vault-passwords/",
+        "desc": "Information disclosure, Memory leak, Local Privilege Escalation"
+      },
+      {
+        "name": "Find out the IP address through a call to Telegram…",
+        "url": "https://medium.com/@ibederov_en/find-out-the-ip-address-through-a-call-to-telegram-a899441b1bac",
+        "desc": "Privacy issue, Information disclosure"
+      },
+      {
+        "name": "Ericsson Sensitive Data Exposure via Trace.axd",
+        "url": "https://checkmarx.com/blog/ericsson-sensitive-data-exposure-via-trace-axd/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Why You Should Always Check The Audit Log [Medium] — $500",
+        "url": "https://emanuel-beni.medium.com/why-you-should-always-check-the-audit-log-medium-500-80a778bfbcd6",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Exposing iCloud user’s Name, phone numbers, and email addresses.",
+        "url": "https://infosecwriteups.com/exposing-icloud-users-name-phone-numbers-and-email-addresses-d1f4a3786092",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "A $1,000,000 bounty? The KuCoin User Information Leak",
+        "url": "https://corben.io/blog/hacking-kucoin",
+        "desc": "Information disclosure, Zendesk, Broken authorization, Security misconfiguration"
+      },
+      {
+        "name": "Hacking HackerOne: How computer vision helped uncover hidden vulnerabilities?",
+        "url": "https://3bodymo.medium.com/hacking-hackerone-how-computer-vision-helped-uncover-hidden-vulnerabilities-858d03a6a67",
+        "desc": "Information disclosure, AI"
+      },
+      {
+        "name": "Unauthorized access to the admin panel via leaked credentials on the WayBackMachine",
+        "url": "https://infosecwriteups.com/unauthorized-access-to-the-admin-panel-via-leaked-credentials-on-the-waybackmachine-55c3307141c6",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Discord Rich Presence LeonardSSH.vscord",
+        "url": "https://github.com/Sudistark/advisories/blob/main/vscode-extension/Discord-Rich-Presence-LeonardSSH.vscord.md",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "From an Innocent api-key to PII data",
+        "url": "https://crypt0g30rgy.github.io/post/Journey2pII",
+        "desc": "Information disclosure, Hardcoded API keys"
+      },
+      {
+        "name": "Getting Root - A Technical Walkthrough",
+        "url": "https://occamsec.com/getting-root-a-technical-walkthrough/",
+        "desc": "Information disclosure, LFI, RCE, Local Privilege Escalation"
+      },
+      {
+        "name": "JS file enumeration for bug bounty hunters",
+        "url": "https://screamy7.github.io/posts/Javascript/",
+        "desc": "Information disclosure, IDOR"
+      },
+      {
+        "name": "Bug in Netflix with my automation",
+        "url": "https://medium.com/@mrxdevil404/bug-in-netflix-with-my-automation-1382d087078",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I got into Nokia HOF in 5 Mins",
+        "url": "https://sl4x0.medium.com/how-i-got-into-nokia-hof-in-5-mins-99ce16583bd4",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Information Disclosure Vulnerability in Adobe Experience Manager affecting multiple companies including Microsoft, Apple, Amazon, McDonald’s and many more.",
+        "url": "https://medium.com/@fattselimi/information-disclosure-vulnerability-in-adobe-experience-manager-affecting-multiple-companies-2fb0558cd957",
+        "desc": "Information disclosure, AEM"
+      },
+      {
+        "name": "Information disclosure or GDPR breach? A Google tale…",
+        "url": "https://medium.com/@lukeberner/information-disclosure-to-gdpr-breach-a-google-tale-f9e99fd5d648",
+        "desc": "Privacy issue, Information disclosure, Missing authentication"
+      },
+      {
+        "name": "A weird bug that leaked PII",
+        "url": "https://medium.com/@jawadmahdi/a-weird-bug-that-leaked-pii-9e2e91a8b8c8",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Broken Function Level Authorization leads to disclosing PII Information of all company users",
+        "url": "https://webresearcher007.medium.com/broken-function-level-authorization-leads-to-disclosing-pii-information-of-all-company-users-35aee60b287b",
+        "desc": "Broken Function Level Authorization, Information disclosure"
+      },
+      {
+        "name": "PHP Development Server <= 7.4.21 - Remote Source Disclosure",
+        "url": "https://blog.projectdiscovery.io/php-http-server-source-disclosure/",
+        "desc": "Source code disclosure, Information disclosure"
+      },
+      {
+        "name": "How i was able to get critical bug on google by get full access on [Google Cloud BI Hackathon]",
+        "url": "https://orwaatyat.medium.com/how-i-was-able-to-get-critical-bug-on-google-by-get-full-access-on-google-cloud-bi-hackathon-f779fce29900",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I identified and reported vulnerabilities in Oracle and the rewards of responsible disclosure:From Backup Leak to Hall of Fame",
+        "url": "https://medium.com/@Parag_Bagul/how-i-identified-and-reported-vulnerabilities-in-oracle-and-the-rewards-of-responsible-43ee5fea457f",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "From Error_Log File(P4) To Company Account Takeover(P1) and Unauthorized Actions On API",
+        "url": "https://medium.com/@mohanad.hussam23/from-error-log-file-p4-to-company-account-takeover-p1-and-unauthorized-actions-on-api-35e45e43273a",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Critical Vulnerability through OSINT only",
+        "url": "https://medium.com/@mares.viktor/critical-vulnerability-through-osint-only-56e56eb97516",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "I scanned every package on PyPi and found 57 live AWS keys",
+        "url": "https://tomforb.es/i-scanned-every-package-on-pypi-and-found-57-live-aws-keys/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Feedback Analyzer Exploitation",
+        "url": "https://medium.com/@kandar.souvik6/feedback-analyzer-exploitation-dc44a91b7fcc",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I Pwned 10 Admin Panels and got rewarded 8000$+?",
+        "url": "https://rashahacks.com/how-i-pwned-10-admin-panels-and-rewarded-8000/",
+        "desc": "Information disclosure, Credential stuffing"
+      },
+      {
+        "name": "Owning half of a government assets through AWS",
+        "url": "https://crypt0g30rgy.github.io/post/AWSTakeover",
+        "desc": "Information disclosure, Hardcoded API keys"
+      },
+      {
+        "name": "CVE-2022-20942: It's not old functionality, it's vintage",
+        "url": "https://www.secforce.com/blog/cve-2022-20942-its-not-old-functionality-its-vintage/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "PII data exfiltration within minutes",
+        "url": "https://0xmayankgarg.medium.com/pii-data-exfiltration-within-minutes-f06d4587d201",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "User names and email addresses are exposed to unprivileged admins in the Google Marketing Platform",
+        "url": "https://hopesamples.blogspot.com/2022/12/user-names-and-email-addresses-are.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Custom role details are exposed in Google groups.",
+        "url": "https://hopesamples.blogspot.com/2022/12/custom-role-details-are-exposed-in.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "STRIPE Live Key Exposed:: Bounty: $1000",
+        "url": "https://infosecwriteups.com/stripe-live-key-exposed-bounty-1000-dc670f2c5d9c",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How you can find your first bug using google",
+        "url": "https://medium.com/@shellyshubh/how-you-can-find-your-first-bug-using-google-c9327f82632e",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How we breached ZDFheute live on television",
+        "url": "https://medium.com/@cybercitizen.tech/how-we-breached-zdfheute-live-on-television-7530509b91be",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "OTP Leaking Through Cookie Leads to Account Takeover",
+        "url": "https://ag3n7.medium.com/otp-leaking-through-cookie-leads-to-account-takeover-4fb96f255e2f",
+        "desc": "Information disclosure, Account takeover"
+      },
+      {
+        "name": "Improper error handling leads to exposing internal tokens",
+        "url": "https://medium.com/@aa.pietruczuk/improper-error-handling-leads-to-exposing-internal-tokens-3355d6b43a32",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "urlscan.io's SOAR spot: Chatty security tools leaking private data",
+        "url": "https://positive.security/blog/urlscan-data-leaks",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I Found Three Credentials Leak on One Google Dork on Bugcrowd program",
+        "url": "https://medium.com/@ittipatjitrada_72022/how-i-found-three-credentials-leak-on-one-google-dork-on-bugcrowd-3dba9a23ace4",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "“Hey Siri, follow that car!” - How traffic cameras expose your location through parking apps.",
+        "url": "https://notmyplate.com/whitepaper/",
+        "desc": "Information disclosure, Session hijacking"
+      },
+      {
+        "name": "Turning Your Computer Into a GPS Tracker With Apple Maps",
+        "url": "https://breakpoint.sh/posts/turning-your-computer-into-a-gps-tracker-with-apple-maps",
+        "desc": "Privacy issue, Information disclosure"
+      },
+      {
+        "name": "Bug Bounty { How I found an Sensitive Information Disclosure( Reconnaissance ) }",
+        "url": "https://srahulceh.medium.com/bug-bounty-how-i-found-an-sensitive-information-disclosure-reconnaissance-542daf10dd19",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Contentful Access Token Disclosure in Android APK",
+        "url": "https://medium.com/@cyberali/contentful-access-token-disclosure-in-android-apk-ace5f7bdf98",
+        "desc": "Information disclosure, Android"
+      },
+      {
+        "name": "How I was able to see likes count even though is hidden by victim | YouTube",
+        "url": "https://bloggerrando.blogspot.com/2022/09/09-1.html",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "The Database Handover | A Dumb Mistake | Critical BUG",
+        "url": "https://mr23r0.medium.com/the-database-handover-a-dumb-mistake-critical-bug-f73c99e72e40",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "[CVE-2020-2733] JD Edwards EnterpriseOne Tools admin password not adequately protected",
+        "url": "https://redrays.io/cve-2020-2733-jd-edwards/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Monitoring Linux host metrics with the Node Exporter information disclosure $350",
+        "url": "https://medium.com/@Dhamuharker/monitoring-linux-host-metrics-with-the-node-exporter-information-disclosure-350-bab3baa75bdc",
+        "desc": "Information disclosure, Missing authentication"
+      },
+      {
+        "name": "Salesforce bug hunting to Critical bug",
+        "url": "https://infosecwriteups.com/salesforce-bug-hunting-to-critical-bug-b5da44789d3",
+        "desc": "Information disclosure, Salesforce"
+      },
+      {
+        "name": "403 Forbidden Bypass Leading to Admin Endpoint Access.",
+        "url": "https://medium.com/@engrdrayc/403-forbidden-bypass-leading-to-admin-endpoint-access-b696a36665ed",
+        "desc": "403 bypass, Information disclosure"
+      },
+      {
+        "name": "Elasticsearch A Easy Win For Bug Bounty Hunters || How To Find and Report",
+        "url": "https://tamimhasan404.medium.com/elasticsearch-a-easy-win-for-bug-bounty-hunters-how-to-find-and-report-ddd900395bcb",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "$$$ bounty in less 3 minutes from a google dork",
+        "url": "https://medium.com/@Steiner254/bounty-in-less-3-minutes-from-a-google-dork-54bd9bf3a650",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I was able to Take over a support chat using leaked Keys",
+        "url": "https://medium.com/@IroquoisPliskin/how-i-was-able-to-take-over-a-support-chat-using-leaked-keys-d5c4922bb3d4",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Logging Passwords in Plaintext in Azure Arc",
+        "url": "https://medium.com/tenable-techblog/logging-passwords-in-plaintext-in-azure-arc-2f94cb046a",
+        "desc": "Information disclosure, Local Privilege Escalation, Cloud"
+      },
+      {
+        "name": "Authomize Discovers PassBleed Password Stealing and Impersonation Risks in Okta",
+        "url": "https://www.authomize.com/blog/authomize-discovers-password-stealing-and-impersonation-risks-to-in-okta/",
+        "desc": "Sensitive data sent over an unencrypted channel, Broken authorization, Information disclosure"
+      },
+      {
+        "name": "Okta Response to Security Report",
+        "url": "https://www.okta.com/blog/2022/07/okta-response-to-security-report/",
+        "desc": "Sensitive data sent over an unencrypted channel, Broken authorization, Information disclosure"
+      },
+      {
+        "name": "A Story Of My First Bug Bounty",
+        "url": "https://medium.com/@rajqureshi07/a-story-of-my-first-bug-bounty-dda320db78d9",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Good Recon Leads To Senssitive Accounts",
+        "url": "https://medium.com/@milanjain7906/good-recon-leads-to-senssitive-accounts-a8abb6c21333",
+        "desc": "Information disclosure, Username enumeration"
+      },
+      {
+        "name": "Abusing URL Shortners for fun and profit",
+        "url": "https://infosecwriteups.com/abusing-url-shortners-for-fun-and-profit-c83c67713916",
+        "desc": "Information disclosure, Account takeover, IDOR"
+      },
+      {
+        "name": "How I earned 200$ in Bug Bounty Program",
+        "url": "https://medium.com/@idan_malihi/how-i-earned-200-in-bug-bounty-program-6d7225a7ff1a",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Penetration Testing Firebase Web Applications",
+        "url": "https://bhashit.in/?p=71",
+        "desc": "Firebase, Information disclosure"
+      },
+      {
+        "name": "Bug: Cisco IOS SNMPv3 ACL Issues",
+        "url": "https://medium.com/@gerrygosselin/cisco-ios-snmpv3-acl-issues-66dbab0bd138",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Account Takeover by OTP bypass",
+        "url": "https://codewithvamp.medium.com/account-takeover-by-otp-bypass-ec0cff67f516",
+        "desc": "Information disclosure, Client-side enforcement of server-side security, OTP bypass, Account takeover"
+      },
+      {
+        "name": "Personal Access Token Disclosure in Asana Desktop Application",
+        "url": "https://security.lauritz-holtmann.de/advisories/asana-desktop-credential-disclosure/",
+        "desc": "Information disclosure, Hardcoded credentials"
+      },
+      {
+        "name": "Bugcrowd report",
+        "url": "https://bugcrowd.com/disclosures/caf10f76-f1fb-4dea-8434-9ed2c56a40bb/asana-desktop-application-includes-personal-access-token",
+        "desc": "Information disclosure, Hardcoded credentials"
+      },
+      {
+        "name": "403 bypass on a fortune 100 financial institution (P3)",
+        "url": "https://medium.com/@damaidec/403-bypass-on-a-fortune-100-financial-institution-p3-156d33bc6ed",
+        "desc": "Information disclosure, Broken authorization, Forced browsing"
+      },
+      {
+        "name": "How I was able to access IBM internal documents",
+        "url": "https://medium.com/@mohamedtaha_42562/how-i-was-able-to-access-ibm-internal-documents-a33858387d30",
+        "desc": "Information disclosure, IDOR"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://motaha22.github.io/bugbounty/ibm-bounty/",
+        "desc": "Information disclosure, IDOR"
+      },
+      {
+        "name": "From Wayback to Account Takeover",
+        "url": "https://medium.com/@mohamedtaha_42562/from-wayback-to-account-takeover-ea7e80600188",
+        "desc": "Information disclosure, Account takeover"
+      },
+      {
+        "name": "Forging OAuth tokens using discovered client id and client secret",
+        "url": "https://basyounii.medium.com/forging-oauth-tokens-using-discovered-client-id-and-client-secret-d224e4e7892a",
+        "desc": "Information disclosure, Account takeover"
+      },
+      {
+        "name": "P1 Bug — PII information disclosure",
+        "url": "https://medium.com/@huntersherlock11/p1-bug-pii-information-disclosure-7669ebbb91a8",
+        "desc": "Information disclosure, IDOR"
+      },
+      {
+        "name": "The $16,000 Dev Mistake",
+        "url": "https://medium.com/@masonhck357/the-16-000-dev-mistake-13e516e86be6",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How We hacked (bypassed) Admin Panel just by JS file",
+        "url": "https://medium.com/@z.x/how-we-hacked-bypassed-admin-panel-just-by-js-file-eaa773b5cdb4",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How i found a vulnerability that leads to access any users’ sensitive data and got $500",
+        "url": "https://medium.com/@robert0/how-did-i-find-a-vulnerability-that-leads-to-access-any-users-sensitive-data-and-got-500-5cce1c21d86a",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Contact Point Deanonymization Vulnerability in Meta",
+        "url": "https://lokeshdlk77.medium.com/contact-point-deanonymization-vulnerability-in-meta-90d575c4d8ef",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Adventures Into The MeowCorp Bug Bounty Program",
+        "url": "https://www.tnirmal.com.np/2022/04/adventures-into-meowcorp-bug-bounty.html",
+        "desc": "Information disclosure, Weak credentials, SSRF, .git folder disclosure, RCE"
+      },
+      {
+        "name": "Gaining Unlimited access to graph AuditLogs endpoint using complex filters with non-privileged user account",
+        "url": "https://securecloud.blog/2022/04/21/microsoft-cloud-security-research-public-disclosure-gaining-unlimited-access-to-graph-auditlogs-endpoint-using-complex-filters-with-non-privileged-user-account/",
+        "desc": "Information disclosure, Privilege escalation"
+      },
+      {
+        "name": "XSLeaking with my best bud SOP",
+        "url": "https://blog.viettelcybersecurity.com/searching-against-the-flow/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "United Nations bug bounty[writeup]",
+        "url": "https://debprasadbanerjee502.medium.com/united-nations-bug-bounty-writeup-4bcfdefbb8d3",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "MY First Bug In Hackerone",
+        "url": "https://medium.com/@anjaneyulukanakatla1996/my-first-bug-in-hackerone-a68cf7b05510",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "NotGitBleed",
+        "url": "https://www.notgitbleed.com",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How i got access to 1600k Users PII Data $$$$",
+        "url": "https://gokulap.medium.com/how-i-got-access-to-1600k-users-pii-data-64a27a540963",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "New npm Flaws Let Attackers Better Target Packages for Account Takeover",
+        "url": "https://blog.aquasec.com/npm-supply-chain-attack",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "CVE-2022-22948: Sensitive Information Disclosure in VMware vCenter",
+        "url": "https://pentera.io/blog/information-disclosure-in-vmware-vcenter/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Google Maps API Key Unauthorized Use Case",
+        "url": "https://cupc4k3.co/caso-de-uso-não-autorizados-de-chave-da-api-do-google-maps-89498752cf7d",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I Made The BBC Hall Of Fame 3 Times",
+        "url": "https://medium.com/@tobydavenn/how-i-made-the-bbc-hall-of-fame-3-times-2c816fa515d7",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Some critical vulnerabilities found with passive analysis on bug bounty programs explained",
+        "url": "https://infosecwriteups.com/some-critical-vulnerabilities-found-with-passive-analysis-on-bug-bounty-programs-explained-1da8b01c11ad",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "[ Directory Traversal attack ] How did I find it using GitHub",
+        "url": "https://web.archive.org/web/20220306040035/https://medium.com/@1337Fenrir/how-did-i-find-directory-traversal-attack-using-github-9b051ed749ca",
+        "desc": "Information disclosure, Path traversal"
+      },
+      {
+        "name": "Skype extension: All functionality broken? Still exploitable!",
+        "url": "https://palant.info/2022/03/01/skype-extension-all-functionality-broken-still-exploitable/",
+        "desc": "Information disclosure, Privacy issue"
+      },
+      {
+        "name": "Instagram App Access Token",
+        "url": "https://philippeharewood.com/instagram-app-access-token/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "A Case Study of API Vulnerabilities",
+        "url": "https://monke.ie/api-vulns-casestudy/",
+        "desc": "Information disclosure, Account takeover, Broken Access Control"
+      },
+      {
+        "name": "Hacked Dutch Government Website. All I got was this l̶o̶u̶s̶y̶ cool T-Shirt.",
+        "url": "https://medium.com/@chander.romesh/hacked-dutch-government-website-all-i-got-was-this-l̶o̶u̶s̶y̶-cool-t-shirt-4fd62ed3e734",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "What I Found on Sony Vulnerability Disclosure Program",
+        "url": "https://www.cyberick.com/post/what-i-found-on-sony-vulnerability-disclosure-program",
+        "desc": "Information disclosure, Lack of rate limiting, Open redirect, IDOR, XSS"
+      },
+      {
+        "name": "Auth Bypass in Google Assistant",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0012",
+        "desc": "Information disclosure, Authentication bypass"
+      },
+      {
+        "name": "Write Up – Private Bug Bounty: RCE In EC2 Instance Via SSH With Private Key Exposed On Public Github Repository – $xx,000 USD",
+        "url": "https://omespino.com/write-up-private-bug-bounty-rce-in-ec2-instance-via-ssh-with-private-key-exposed-on-public-github-repository-xx000-usd/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I Tracked You Around The Globe 🌎",
+        "url": "https://web.archive.org/web/20220612235502/https://bugs.0xdroopy.live/bugs/how-i-tracked-you-around-the-globe/",
+        "desc": "Information disclosure, Privacy issue"
+      },
+      {
+        "name": "A story of leaking uninitialized memory from Fastly",
+        "url": "https://medium.com/@emil.lerner/leaking-uninitialized-memory-from-fastly-83327bcbee1f",
+        "desc": "HTTP/3, Memory leak, Information disclosure"
+      },
+      {
+        "name": "How I could have read your confidential bug reports by simple mail?",
+        "url": "https://infosecwriteups.com/how-i-could-have-read-your-confidential-bug-reports-by-simple-mail-cfd2e4f8e25c",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "Solarwinds Web Help Desk: When the Helpdesk is too Helpful",
+        "url": "https://blog.assetnote.io/2022/01/23/solarwinds-webhelpdesk-hsql-eval-harcoded-creds/",
+        "desc": "Information disclosure, Hardcoded credentials"
+      },
+      {
+        "name": "Hashing the Favicon.ico",
+        "url": "https://medium.com/@SkiMask0/hashing-the-favicon-ico-a498fc3d665b",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Here’s How I Could Read Anyone’s Apple ID Metrics Remotely.",
+        "url": "https://faizanwrites.medium.com/heres-how-i-could-read-anyone-s-iphone-metrics-remotely-28459943b898",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Information Disclosure leads to sensitive credential($$$)",
+        "url": "https://medium.com/@mamunwhh/information-disclosure-leads-to-sensitive-credential-35e779f6f4db",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Microsoft Vancouver leaking website credentials via overlooked DS_STORE file",
+        "url": "https://web.archive.org/web/20220823110821/https://cybernews.com/security/microsoft-vancouver-leaking-website-credentials-via-overlooked-ds-store-file/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Disclose Ad Accounts linked with Instagram Accounts",
+        "url": "https://www.yesnaveen.com/Instagram-ad-account-disclosure",
+        "desc": "Information disclosure, Logic flaw, GraphQL"
+      },
+      {
+        "name": "How I got my first bounty on financial sector gateway site by using Previous GraphQL vulnerabilities.",
+        "url": "https://medium.com/@thenighthawk0/how-i-got-my-first-bounty-on-financial-sector-gateway-site-by-using-previous-graphql-462cca7389ca",
+        "desc": "Information disclosure, GraphQL"
+      },
+      {
+        "name": "How I accidentally hacked many companies using N/A vulnerability in Atlassian Cloud",
+        "url": "https://krevetk0.medium.com/how-i-accidentally-hacked-many-companies-using-n-a-vulnerability-in-atlassian-cloud-d4ff8e7dbef1",
+        "desc": "Information disclosure, Broken authentication"
+      },
+      {
+        "name": "CVE-2021-42306 CredManifest: App Registration Certificates Stored in Azure Active Directory",
+        "url": "https://www.netspi.com/blog/technical/cloud-penetration-testing/azure-cloud-vulnerability-credmanifest/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I Found P1 bug Due to Sensitive data exposure And Earn $$$$",
+        "url": "https://piyushshuklabug.medium.com/how-i-found-p1-bug-due-to-sensitive-data-exposer-and-earn-99ebcb342bcd",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Exploiting CSP in Webkit to Break Authentication & Authorization",
+        "url": "https://threatnix.io/blog/exploiting-csp-in-webkit-to-break-authentication-authorization/",
+        "desc": "Information disclosure, CSP leak, Account takeover"
+      },
+      {
+        "name": "How I got $200 in 30 Seconds.",
+        "url": "https://medium.com/@yashhunter772/how-i-got-200-in-30-seconds-3dd742f60186",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "One misconfiguration to rule them all",
+        "url": "https://medium.com/@saurabh5392/one-misconfiguration-to-rule-them-all-b45f50fd3df4",
+        "desc": "Information disclosure, Debug mode enabled"
+      },
+      {
+        "name": "An Effective 5 min recon leads to a Hall of Fame",
+        "url": "https://renganathanofficial.medium.com/an-effective-5-min-recon-leads-to-a-hall-of-fame-ae7f20e5cf1a",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "The Speckle Umbrella story — part 2",
+        "url": "https://irsl.medium.com/the-speckle-umbrella-story-part-2-fcc0193614ea",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "Pulse Secure version number disclosure in error messages",
+        "url": "https://medium.com/@mehdi.alouache/pulse-secure-version-number-disclosure-in-error-messages-143aa76c90cd",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Power of Your Own Wordlist — Fuzz for Log File Leads to Information Leakage",
+        "url": "https://mikekitckchan.medium.com/power-of-your-own-wordlist-fuzz-for-log-file-leads-to-information-leakage-ad46958b4729",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Disclosure of three 0-day iOS vulnerabilities and critique of Apple Security Bounty program",
+        "url": "https://habr.com/en/post/579714/",
+        "desc": "Information disclosure, Local Privilege Escalation, Privacy issue"
+      },
+      {
+        "name": "A small change, and things go in your hand : Story of a $250 bounty",
+        "url": "https://fardeen-ahmed.medium.com/a-small-change-and-things-go-in-your-hand-story-of-a-250-bounty-5ddc43c31463",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "From Google Dorking to Information Disclosure",
+        "url": "https://mikekitckchan.medium.com/from-google-dorking-to-information-disclosure-5da4f1d771e5",
+        "desc": "Information disclosure, Missing authentication"
+      },
+      {
+        "name": "A Facebook bug that exposes email/phone number to your friends",
+        "url": "https://iamsaugat.medium.com/a-facebook-bug-that-exposes-email-phone-number-to-your-friends-a980d24e5ea8",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "Facebook email disclosure and account takeover",
+        "url": "https://rikeshbaniyaaa.medium.com/facebook-email-disclosure-and-account-takeover-ecdb44ee12e9",
+        "desc": "Information disclosure, Account takeover"
+      },
+      {
+        "name": "How i hacked BBC mail servers",
+        "url": "https://cyberguy0xd1.medium.com/how-i-hacked-bbc-mail-servers-e61bb6faed2d",
+        "desc": "Information disclosure, Open mail relay"
+      },
+      {
+        "name": "Information disclosure via api misconfiguration",
+        "url": "https://rizwansiddiqu1.medium.com/information-disclosure-via-api-misconfiguration-c05ed327f9d2",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Exploiting Devops -Leak Source codes",
+        "url": "https://medium.com/@hackrider/exploiting-devops-get-source-code-d4f5825eb373",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Vulnerability in Bumble dating app reveals any user's exact location",
+        "url": "https://robertheaton.com/bumble-vulnerability/",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "By Design: How Default Permissions on Microsoft Power Apps Exposed Millions",
+        "url": "https://www.upguard.com/breaches/power-apps",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I was able to get 1000$ bounty from a ds-store file?",
+        "url": "https://xelkomy.medium.com/how-i-was-able-to-get-1000-bounty-from-a-ds-store-file-dc2b7175e92c",
+        "desc": "Information disclosure, Debugging enabled"
+      },
+      {
+        "name": "Disclose WhatsApp Number of Instagram Accounts Despite Setting Set to be Hidden",
+        "url": "https://www.yesnaveen.com/whatsapp-number-disclosure",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "CVE-2021-22929 – Brave Browser 1.27 and below permanently logs the server connection time for all v2 tor domains to ~/.config/BraveSoftware /Brave-Browser/tor/data/tor.log",
+        "url": "https://sick.codes/sick-2021-109/",
+        "desc": "Privacy issue, Information disclosure"
+      },
+      {
+        "name": "View the country of a private Instagram User",
+        "url": "https://philippeharewood.com/view-the-country-of-a-private-instagram-user/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Bug bounty - PHI/PII critical data exposure",
+        "url": "https://molx32.github.io/blog/2021/Bug-bounty-00/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "The journey from Google Honorable Mention to Hall of Fame.",
+        "url": "https://medium.com/pentesternepal/the-journey-from-google-honorable-mention-to-hall-of-fame-f62d9d5882ea",
+        "desc": "Referer leakage, Information disclosure, Password reset"
+      },
+      {
+        "name": "Missing permission check for Facebook gaming community invites",
+        "url": "https://philippeharewood.com/missing-permission-check-for-facebook-gaming-community-invites/",
+        "desc": "Information disclosure, Broken authorization"
+      },
+      {
+        "name": "Gaining Access To GCP Of Google Stadia — 500$ Bounty",
+        "url": "https://medium.com/@sebastien.kaul/gaining-access-to-gcp-of-google-stadia-500-bounty-22f76ecc8e60",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Information Disclosure to Account Takeover",
+        "url": "https://sunilyedla.medium.com/information-disclosure-to-account-takeover-a21b2b54147a",
+        "desc": "Information disclosure, OAuth, Account takeover, Authentication bypass"
+      },
+      {
+        "name": "Not valid bug that leads to us a multiple Valid Report in Facebook",
+        "url": "https://medium.com/@Kntjrld/not-valid-bug-that-leads-to-us-a-multiple-valid-report-in-facebook-25a3fb8cb51",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "IIS-Default-Page-to-Information-Disclosure",
+        "url": "https://web.archive.org/web/20211017061704/https://0xdln.ml/IIS-Default-Page-to-Information-Disclosure/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Bulletin.com email address leak",
+        "url": "https://philippeharewood.com/bulletin-com-email-address-leak/",
+        "desc": "Information disclosure, GraphQL"
+      },
+      {
+        "name": "Disclose unconfirmed email/phone of a Facebook user",
+        "url": "https://ysamm.com/?p=700",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "From Information Disclosure to interesting Privilege Escalation",
+        "url": "https://dudy2kk.medium.com/from-information-disclosure-to-interesting-privilege-escalation-61ed3aaaf218",
+        "desc": "Information disclosure, Account takeover, Privilege escalation"
+      },
+      {
+        "name": "PII Leakage - Revealing Secrets",
+        "url": "https://shahjerry33.medium.com/pii-leakage-revealing-secrets-8b617071bd1c",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How i was able to get Appreciation from the organization of a website just by changing a sign..!!!",
+        "url": "https://fardeen-ahmed.medium.com/how-i-was-able-to-get-appreciation-from-the-organization-of-a-website-just-by-changing-a-sign-661042c97a98",
+        "desc": "Information disclosure, Source code disclosure"
+      },
+      {
+        "name": "Cracking Encrypted Credit Card Numbers Exposed By API",
+        "url": "https://craighays.com/cracking-encrypted-credit-card-numbers-exposed-by-api/",
+        "desc": "Information disclosure, Weak crypto"
+      },
+      {
+        "name": "User’s location diclosure in the “Nearby Friends” feature. $15,500 Bounty",
+        "url": "https://otmastimi.medium.com/users-location-diclosure-in-the-nearby-friends-feature-fabd24be05cb",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I was able to bypass the admin panel without the credentials.",
+        "url": "https://pratikkhalane91.medium.com/how-i-was-able-to-bypass-the-admin-panel-without-the-credentials-d65f90e0e1e4",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Admin Panel? Pwned!",
+        "url": "https://infosecwriteups.com/admin-panel-pwned-89db333f3836",
+        "desc": "Information disclosure, Hardcoded credentials"
+      },
+      {
+        "name": "Facebook Page Admin Disclosure",
+        "url": "https://infosecwriteups.com/facebook-page-admin-disclosure-7d8893a4a674",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Github, The Goldmine for P1s and P2s - Sensitive Information Exposure via Github by a Company Employee",
+        "url": "https://web.archive.org/web/20210621221618/https://savirsuda.github.io/Github-The-Goldmine-for-P1s-and-P2s-Sensitive-Information-Exposure-via-Github-by-a-Company-Employee/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Victim’s Anti CSRF Token could be exposed to Third-party Applications installed on user’s Device (500$)",
+        "url": "https://rohitcoder.medium.com/victims-anti-csrf-token-could-be-exposed-to-third-party-applications-installed-on-user-s-device-be8e40d511ba",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Microsoft bug bounty writeup",
+        "url": "https://dewangpanchal98.medium.com/microsoft-bug-bounty-writeup-5ee4a7264dbf",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Identify a Facebook user by his phone number despite privacy settings set",
+        "url": "https://ysamm.com/?p=691",
+        "desc": "Privacy issue, Information disclosure"
+      },
+      {
+        "name": "How I was able to Retrieve your Personal Documents using the Wayback Machine!",
+        "url": "https://web.archive.org/web/20210621213025/https://savirsuda.github.io/How-I-was-able-to-Retrieve-your-Personal-Documents-using-the-Wayback-Machine/",
+        "desc": "Privacy issue, Information disclosure"
+      },
+      {
+        "name": "De-anonymising Anonymous Animals in Google Workspace",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0003",
+        "desc": "Privacy issue, Information disclosure"
+      },
+      {
+        "name": "PrivateDrop: Breaking and Fixing Apple AirDrop",
+        "url": "https://privatedrop.github.io",
+        "desc": "Privacy issue, Information disclosure"
+      },
+      {
+        "name": "Download Facebook internal mobile builds",
+        "url": "https://philippeharewood.com/download-facebook-internal-mobile-builds/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Increasing impact of Information Disclosure — Full Account Takeover !",
+        "url": "https://abhisek3122.medium.com/increasing-impact-of-information-disclosure-full-account-takeover-2f12d8963d5c",
+        "desc": "Information disclosure, Password reset"
+      },
+      {
+        "name": "Finding My First Critical Vulnerability",
+        "url": "https://thexssrat.medium.com/how-i-found-my-first-critical-vulnerability-in-bug-bounties-f890d420764b",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Voice Confusion When Commenting On Watch Party",
+        "url": "https://www.pantaprakash.com.np/posts/categories/bugbounty-writeup/5.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "API Misconfiguration which leads to unauthorized access to servicedesk tickets",
+        "url": "https://noobx.in/blogs/API-Misconfiguration-which-leads-to-unauthorized-access-to-servicedesk-tickets",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook Group Members Disclosure.",
+        "url": "https://spongebhav.medium.com/facebook-group-members-disclosure-e53eb83df39e",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Finding Basic Authtoken in JAVASCRIPT file BY Full Automation",
+        "url": "https://notifybugme.medium.com/finding-basic-authtoken-in-javascript-file-by-full-automation-6188ca1b1f56",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Finding Hidden Login Endpoint Exposing Secret `Client ID`",
+        "url": "https://ahmdhalabi.medium.com/finding-hidden-login-endpoint-exposing-secret-client-id-88c3c2a1af45",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Secret Key Exposure in API Config Directory",
+        "url": "https://ahmdhalabi.medium.com/secret-key-exposure-in-api-config-directory-79cf7e7b976",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Somebody Call The Plumber, GraphQL is Leaking Again…",
+        "url": "https://n0ur5sec.medium.com/somebody-call-the-plumber-graphql-is-leaking-again-654bf1a38d26",
+        "desc": "Information disclosure, GraphQL"
+      },
+      {
+        "name": "Somebody Call The Plumber, GraphQL is Leaking Again…",
+        "url": "https://infosecwriteups.com/somebody-call-the-plumber-graphql-is-leaking-again-654bf1a38d26",
+        "desc": "Information disclosure, GraphQL"
+      },
+      {
+        "name": "Expose information about Partner accounts in Partner portal",
+        "url": "https://ysamm.com/?p=640",
+        "desc": "Information disclosure, GraphQL"
+      },
+      {
+        "name": "Expose Facebook object type (including private objects)",
+        "url": "https://ysamm.com/?p=642",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "Ability to find Facebook employee’s test accounts which lead to the disclosure of internal information.",
+        "url": "https://ysamm.com/?p=638",
+        "desc": "Information disclosure, GraphQL"
+      },
+      {
+        "name": "Disclose internal CMS objects content",
+        "url": "https://ysamm.com/?p=636",
+        "desc": "Information disclosure, Broken authorization"
+      },
+      {
+        "name": "Confirm if an invitation is sent to a specific email in Partners Portal / Possibility to resend the invitation",
+        "url": "https://ysamm.com/?p=634",
+        "desc": "Information disclosure, GraphQL"
+      },
+      {
+        "name": "Leak of internal categorySets names and employees test accounts.",
+        "url": "https://ysamm.com/?p=613",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Leaked Credentials gives access to internalfb.com",
+        "url": "https://philippeharewood.com/leaked-credentials-gives-access-to-internalfb-com/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Page Admin Disclosed In Groups Due To Improper Session Handling In Facebook Web",
+        "url": "https://medium.com/bugbountywriteup/page-admin-disclosed-in-groups-due-to-bad-session-handling-in-facebook-web-184514fafff9",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "1st Facebook Bug Bounty | Disclose page’s admin to mod/admin of group",
+        "url": "https://web.archive.org/web/20210204093332/https://nhiephon1337.medium.com/1st-facebook-bug-bounty-disclose-pages-admin-to-mod-admin-of-group-c3161c22c858",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Disclose the FB profile of Facebook employees who create official announcement messages (Bug Bounty)",
+        "url": "https://amineaboud.medium.com/disclose-the-fb-profile-of-facebook-employees-who-create-official-announcement-messages-bug-76554068caf7",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Android apk leaks access token to takeover the whole infrastructure",
+        "url": "https://notifybugme.medium.com/android-apk-leaks-access-token-to-takeover-the-whole-infrastructure-c979187f8fc8",
+        "desc": "Information disclosure, Hardcoded credentials, Android"
+      },
+      {
+        "name": "Page Admin Disclosure When Replying Comments",
+        "url": "https://www.pantaprakash.com.np/posts/categories/bugbounty-writeup/4.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Staff Information Disclosure on Support Ticketing System ($x,xxx)",
+        "url": "https://ph-hitachi.medium.com/staff-information-disclosure-on-support-ticketing-system-p2-x-xxx-a08960aea7b1",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "[Bug Bounty] 600$ Info Disclosure: obtain any user’s backup data",
+        "url": "https://medium.com/bugbountywriteup/bug-bounty-600-info-disclosure-a-token-is-not-the-same-on-all-endpoints-febf5b7ea745",
+        "desc": "Information disclosure, IDOR"
+      },
+      {
+        "name": "The Embedded YouTube Player Told Me What You Were Watching (and more)",
+        "url": "https://bugs.xdavidhu.me/google/2021/01/18/the-embedded-youtube-player-told-me-what-you-were-watching-and-more/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Let’s know How I have explored the buried secrets in React Native application",
+        "url": "https://secureitmania.medium.com/lets-know-how-i-have-explored-the-buried-secrets-in-react-native-application-6236728198f7",
+        "desc": "Information disclosure, Hardcoded credentials"
+      },
+      {
+        "name": "Tale of 2 TOOTB Bugs: Google and WhatsApp",
+        "url": "https://medium.com/bug-bounty-hunting/tale-of-2-tootb-bugs-google-and-whatsapp-3c0ad40d604c",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "UNEP Breached, 100K+ Employee Records Accessed",
+        "url": "https://johnjhacking.com/blog/unep-breach/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Information Disclosure through Signup Endpoint",
+        "url": "https://orthonviper.medium.com/information-disclosure-through-signup-endpoint-86d2d66dfef1",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Patch. Bypass. Repeat: Story of a FaceBook Page Admin Disclosure bug worth $5000",
+        "url": "https://savebreach.com/facebook-page-admin-identity-disclosure-through-document-edit-history/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Replying Comments On Someone’s Livestream From Page Is Posted As Personal Identity",
+        "url": "https://www.pantaprakash.com.np/posts/categories/bugbounty-writeup/1.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook page admin disclosure by \"Create doc\" button (Bounty: 5000 USD)",
+        "url": "https://theshubh77.medium.com/facebook-page-admin-disclosure-by-create-doc-button-bounty-5000-usd-2fd1ff615bf8",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook page admin disclosure by \"Message Seller\" button (Bounty: 1500 USD)",
+        "url": "https://theshubh77.medium.com/facebook-page-admin-disclosure-by-message-seller-button-bounty-1500-usd-caaa2eac4121",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "This is how I was able to view anyone’s private email and birthday on Instagram",
+        "url": "https://saugatpokharel.medium.com/this-is-how-i-was-able-to-view-anyones-private-email-and-birthday-on-instagram-1469f44b842b",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "Facebook bug Bounty -Finding the hidden members of the private events.",
+        "url": "https://vivekps143.medium.com/facebook-bug-bounty-finding-the-hidden-members-of-the-private-events-977dc1784ff9",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "Broken Access Control on samsung.com subdomain leads to Mass Account Takeover of Samsung employees application accounts",
+        "url": "https://web.archive.org/web/20221001135501/https://galnagli.com/Samsung_Exposure/",
+        "desc": "Information disclosure, Account takeover, Broken authorization"
+      },
+      {
+        "name": "How I hacked IBM and got full access on many services?",
+        "url": "https://medium.com/@3bodymo/how-i-hacked-ibm-and-got-full-access-on-many-services-ecf1dab4a054",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Confirm an email address belonging to a specific user",
+        "url": "https://medium.com/@yaala/confirm-an-email-address-belonging-to-a-specific-user-fe9c305e0af",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Leaking Credit card Activity in logs? Yes Sir!",
+        "url": "https://komradz86.medium.com/leaking-credit-card-activity-in-logs-yes-sir-b988bb6c0c2",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Leaking Browser URL/Protocol Handlers",
+        "url": "https://www.fortinet.com/blog/threat-research/leaking-browser-url-protocol-handlers",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Hacking — Always check out the Images",
+        "url": "https://medium.com/the-volatile-triad/hacking-always-check-out-the-images-99217e6cea",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Bcrypt — Account TakeOver Due To Weak Encryption — #HR51KDB",
+        "url": "https://medium.com/bugbountywriteup/bcrypt-account-takeover-due-to-weak-encryption-hr51kdb-4418f6e65907",
+        "desc": "Information disclosure, Account takeover"
+      },
+      {
+        "name": "How images on Github will leak your private information",
+        "url": "https://fuomag9.medium.com/how-images-on-github-will-leak-your-private-information-88f3b563e7d9",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Server Side Misconfigurartion - A Funny Fix",
+        "url": "https://shahjerry33.medium.com/server-side-misconfigurartion-a-funny-fix-63cc12b4c7fc",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Stealing User’s PII info by visiting API endpoint directly",
+        "url": "https://web.archive.org/web/20201116060315/https://medium.com/@kunal94/stealing-users-pii-info-by-visiting-api-endpoint-directly-5062e0147f67",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "Optimizing Hunting Results in VDP for use in Bug Bounty Programs - From Sensitive Information Disclosure to Accessing Hidden APIs which can be used to Retrieve Customer Data",
+        "url": "http://www.firstsight.me/2020/11/optimizing-hunting-results-in-vdp-for-use-in-bug-bounty-programs-from-sensitive-information-disclosure-to-accessing-hidden-apis-which-can-be-used-to-retrieve-customer-data/",
+        "desc": "Information disclosure, Broken Access Control, IDOR, SQL injection"
+      },
+      {
+        "name": "Exploiting API with AuthToken",
+        "url": "https://rafi-ahamed.medium.com/exploiting-api-with-authtoken-3bea7b1fb6a9",
+        "desc": "Token leak, Information disclosure"
+      },
+      {
+        "name": "How I Found The Facebook Messenger Leaking Access Token Of Million Users",
+        "url": "https://medium.com/@guhanraja/how-i-found-the-facebook-messenger-leaking-access-token-of-million-users-8ee4b3f1e5e3",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How a simple bug in Facebook Lite let me win my first bug bounty from Facebook",
+        "url": "https://samiparyal.medium.com/commenting-on-a-post-by-opening-it-via-pages-news-feed-goes-from-a-wrong-actor-i-e-56fab4cf5a91",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "User’s private watched videos/saved videos exposed through a messenger call from a locked smartphone.",
+        "url": "https://medium.com/@aryalsamipofficial59/users-private-watched-videos-list-saved-videos-etc-30faa8610b33",
+        "desc": "Information disclosure, Broken authorization"
+      },
+      {
+        "name": "How I found a Tor vulnerability in Brave Browser, reported it, watched it get patched, got a CVE (CVE-2020-8276) and a small bounty, all in one working day",
+        "url": "https://community.disclose.io/t/how-i-found-a-tor-vulnerability-in-brave-browser-reported-it-watched-it-get-patched-got-a-cve-cve-2020-8276-and-a-small-bounty-all-in-one-working-day/65",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Reveal the page admin that uploaded a video on the page in comment section",
+        "url": "https://lokeshdlk77.medium.com/reveal-the-page-admin-that-uploaded-a-video-on-the-page-in-comment-section-9760e4a31453",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "How i got 7000$ in Bug-Bounty for my Critical Finding.",
+        "url": "https://medium.com/@noobieboy1337/how-i-got-7000-in-bug-bounty-for-my-critical-finding-99326d2cc1ce",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "TikTok fixes privacy issue discovered by Check Point Research",
+        "url": "https://research.checkpoint.com/2021/tiktok-fixes-privacy-issue-discovered-by-check-point-research/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Link Previews: How a Simple Feature Can Have Privacy and Security Risks",
+        "url": "https://www.mysk.blog/2020/10/25/link-previews/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook Page Admin Disclosure",
+        "url": "https://servicenger.com/blog/mobile/facebook-page-admin-disclosure/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Back to 2019: Disclosure Employers PII and Credentials",
+        "url": "https://medium.com/@saneklarek22/back-to-2019-disclosure-employers-pii-and-credentials-bb7f344dcb08",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Disclose Emails, phone numbers, more For Facebook users who tried to add funds to their account",
+        "url": "https://medium.com/@mustafa0x2021/disclose-emails-phone-numbers-other-information-for-facebook-users-who-tried-to-add-funds-to-31aea5f973a5",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "JS is l0ve ❤️.",
+        "url": "https://medium.com/@sechunter/js-is-love-%EF%B8%8F-ca393a4849e9",
+        "desc": "Information disclosure, API key leakage"
+      },
+      {
+        "name": "Sensitive Info Leak in Curve App [Bug Bounty]",
+        "url": "https://praseudo.com/sensitive-info-leak-in-curve-app-bug-bounty/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Easy wins : verbose error worth Facebook HOF",
+        "url": "https://medium.com/@ironfisto/easy-wins-verbose-error-worth-facebook-hof-7d8a99dd920b",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "P1: Critical - Discovering and Foiling a Threat Actor",
+        "url": "https://johnjhacking.com/blog/p1-critical-discovering-and-foiling-a-threat-actor/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How often do we overlook vulnerabilities?",
+        "url": "https://medium.com/infosec/how-often-do-we-overlook-vulnerabilities-960a7c45f59",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Django debug mode to RCE in Microsoft acquisition",
+        "url": "https://medium.com/@syedabuthahir/django-debug-mode-to-rce-in-microsoft-acquisition-189d27d08971",
+        "desc": "Information disclosure, RCE"
+      },
+      {
+        "name": "Escalating a GitHub leak to takeover entire organization",
+        "url": "https://blog.shashank.co/2020/08/escalating-github-leak-to-takeover.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Leaking AWS Metadata - The Unusual Way",
+        "url": "https://medium.com/bugbountywriteup/leaking-aws-metadata-f5bc8de03284",
+        "desc": "Information disclosure, RCE"
+      },
+      {
+        "name": "How I was able to find page/personal account disclosure on Instagram",
+        "url": "https://medium.com/nassec-cybersecurity-writeups/how-i-was-able-to-find-page-personal-account-disclosure-on-instagram-d9607de4883f",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Hacking Zoom: Uncovering Tales of Security Vulnerabilities in Zoom",
+        "url": "https://mazinahmed.net/blog/hacking-zoom/",
+        "desc": "Information disclosure, RCE, Memory leak"
+      },
+      {
+        "name": "The feature works as intended, but what’s in the source?",
+        "url": "https://medium.com/@zseano/the-feature-works-as-intended-but-whats-in-the-source-d29f9401bcf6",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Using XAMPP and Burp Intruder when scanning for subdomains to look for interesting behaviour & code",
+        "url": "https://medium.com/@zseano/using-xampp-and-burp-intruder-when-scanning-for-subdomains-to-look-for-interesting-behaviour-code-f24c511d15ed",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "FFUF and my first bounty",
+        "url": "https://medium.com/bugbountywriteup/my-first-bug-bounty-21d3203ffdb0",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Disclose content of internal Facebook javascript modules ( Revisited )",
+        "url": "https://ysamm.com/?p=487",
+        "desc": "Information disclosure, Broken authorization"
+      },
+      {
+        "name": "I am able to see user’s sensitive data through JSON file.",
+        "url": "https://medium.com/@saurabhsanmane06/i-am-able-to-see-users-sensitive-data-from-json-file-905e330278df",
+        "desc": "Information disclosure, Broken authorization"
+      },
+      {
+        "name": "Admin ,Editor can disclose personnel email of other editor, admin on page(who created shop)",
+        "url": "https://medium.com/@yaala/admin-editor-can-disclose-personnel-email-of-other-editor-admin-on-page-who-created-shop-57c35ed9f9b7",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How An API Misconfiguration Can Lead To Your Internal Company Data",
+        "url": "https://www.secjuice.com/api-misconfiguration-data-breach/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "See whether a Hackercup Facebook participant allows recruitment contact",
+        "url": "https://philippeharewood.com/see-whether-a-hackercup-facebook-participant-allows-recruitment-contact/",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "How i was able to bypass Email Confirm — P4",
+        "url": "https://web.archive.org/web/20200821010435/https://medium.com/@Alone_Wwolf/how-i-was-able-to-bypass-email-confirm-p4-e17af66a4eb0",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Admin disclosure of Facebook verified pages/ Disclose Facebook employee assigned to help a verified page.",
+        "url": "https://ysamm.com/?p=479",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I made $1500 dollars using base64 decoder :)",
+        "url": "https://medium.com/@sprtndilip99/how-i-made-1500-dollars-using-base64-decoder-8da1a7672b",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How did i find information Disclosure on Facebook-Writeup",
+        "url": "https://alaa.blog/2020/06/how-did-i-found-information-disclosure-on-facebook-writeup/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "From Recon to Bypassing MFA Implementation in OWA by Using EWS Misconfiguration",
+        "url": "http://www.firstsight.me/2020/06/from-recon-to-bypassing-mfa-implementation-in-owa-by-using-ews-misconfiguration/",
+        "desc": "Information disclosure, 2FA / MFA bypass"
+      },
+      {
+        "name": "One Token to leak them all : The story of a $8000 NPM_TOKEN",
+        "url": "https://medium.com/@aseem.shrey/one-token-to-leak-them-all-the-story-of-a-8000-npm-token-79b13af182a3",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Replying on LiveStream leading to Page Admin Disclosure: Facebook Bug Bounty",
+        "url": "https://web.archive.org/web/20200814031536/https://medium.com/@saugatpokharel/replying-on-livestream-leading-to-page-admin-disclosure-facebook-bug-bounty-b24792a19638",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Hackerone Bug Bounty Report: Hinge",
+        "url": "https://tylerbutler.io/hackerone-hinge/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Disclose internal files related to testing of some Facebook tools",
+        "url": "https://ysamm.com/?p=450",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Disclose the Instagram account linked to a Facebook user account or page",
+        "url": "https://ysamm.com/?p=455",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Internal directories enumeration in www",
+        "url": "https://ysamm.com/?p=458",
+        "desc": "Information disclosure, Internal directories enumeration"
+      },
+      {
+        "name": "This is fine 🐶",
+        "url": "https://medium.com/@ricardoiramar/this-is-fine-6e032f497b8f",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I got my first big bounty payout with Tesla",
+        "url": "https://medium.com/heck-the-packet/how-i-got-my-first-big-bounty-payout-with-tesla-8d28b520162d",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Exploring macOS Calendar Alerts: Part 1 – Attempting to execute code",
+        "url": "https://research.nccgroup.com/2020/05/05/exploring-macos-calendar-alerts-part-1-attempting-to-execute-code/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Part 2 – Exfiltrating data (CVE-2020-3882)",
+        "url": "https://research.nccgroup.com/2020/05/28/exploring-macos-calendar-alerts-part-2-exfiltrating-data-cve-2020-3882/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I was able to see Private Video Uploader Via Facebook Rights Manager.[Responsible Disclosure]",
+        "url": "https://medium.com/@kishoretk/how-i-was-able-to-see-identity-of-a-private-video-up-loader-via-rights-manager-responsible-39d996517b6e",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I got 200$ in 5 minutes – Sensitive data leak",
+        "url": "http://hack4bounty.com/how-i-got-200-in-5-minutes-%f0%9f%98%9c-sensitive-data-leak-%f0%9f%98%9c/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "$3000 Bug Bounty Award from Mozilla for a successful targeted Credential Hunt",
+        "url": "https://embracethered.com/blog/posts/2020/mozilla-bug-bounty-credential-hunt-phabricator-token/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I made $10K in bug bounties from GitHub secret leaks",
+        "url": "https://tillsongalloway.com/finding-sensitive-information-on-github/index.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "A tale of verbose error message and a JWT token",
+        "url": "https://geleta.eu/2020/a-tale-of-verbose-error-message-and-jwt-token/",
+        "desc": "Information disclosure, Broken authorization"
+      },
+      {
+        "name": "Exposure of Facebook object type by knowing the object ID",
+        "url": "https://ysamm.com/?p=444",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Add draft subtitles to any Facebook video and Full Path Disclosure",
+        "url": "https://ysamm.com/?p=437",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Recon to Sensitive Information Disclosure in Minutes",
+        "url": "https://medium.com/@hbothra22/recon-to-sensitive-information-disclosure-in-minutes-503fc7ccdf0b",
+        "desc": "Information disclosure, Outdated component with a known vulnerability"
+      },
+      {
+        "name": "$3K Bounty For Elastic-Search Takeover",
+        "url": "https://medium.com/@D0rkerDevil/3k-bounty-for-elastic-search-takeover-70c0847d2e40",
+        "desc": "Elasticsearch Takeover, Information disclosure"
+      },
+      {
+        "name": "Page Admin Disclosure: Facebook Bug Bounty 2020",
+        "url": "https://web.archive.org/web/20200407121700/https://medium.com/nassec-cybersecurity-writeups/page-admin-disclosure-facebook-bug-bounty-2020-8a45cf911e24",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "iPhone Camera Hack",
+        "url": "https://www.ryanpickren.com/webcam-hacking-overview",
+        "desc": "Zero-Click Unauthorized Access to Sensitive Data"
+      },
+      {
+        "name": "Exploiting magic links, critical bugs are one line away",
+        "url": "https://0xsha.io/posts/exploiting-magic-links-critical-bugs-are-one-line-away",
+        "desc": "Information disclosure, Missing authentication"
+      },
+      {
+        "name": "What is your GCP infra worth?...about ~$700 [Bugbounty]",
+        "url": "http://carnal0wnage.attackresearch.com/2020/03/what-is-your-gcp-infra-worthabout-700.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "API secret key Leakage leads to disclosure of Employee’s Information",
+        "url": "https://medium.com/@spade.com/api-secret-key-leakage-leads-to-disclosure-of-employees-information-5ca4ce17e1ce",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I got access to critical data of a Company in no time ?",
+        "url": "https://medium.com/@kaustubhk80/how-i-got-access-to-critical-data-of-a-company-in-no-time-6c396aee21c0",
+        "desc": "Information disclosure, Lack of rate limiting, Bruteforce"
+      },
+      {
+        "name": "How I Get my first P1 (Sensitive Information Disclosure) using WPScan",
+        "url": "https://medium.com/@harrmahar/how-i-get-my-first-p1-sensitive-information-disclosure-using-wpscan-c2fba00ac361",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Hacking SMS API Service Provider of a Company |Android App Static Security Analysis | Bug Bounty POC",
+        "url": "https://blog.securitybreached.org/2020/02/19/hacking-sms-api-service-provider-of-a-company-android-app-static-security-analysis-bug-bounty-poc/",
+        "desc": "Information disclosure, Hardcoded credentials"
+      },
+      {
+        "name": "From Recon to Optimizing RCE Results – Simple Story with One of the Biggest ICT Company in the World",
+        "url": "http://www.firstsight.me/2020/02/from-recon-to-optimizing-rce-results-simple-story-with-one-of-the-biggest-ict-company-in-the-world/",
+        "desc": "Information disclosure, RCE"
+      },
+      {
+        "name": "Weird Vulnerabilities Happening on Load Balancers, Shallow Copies and Caches",
+        "url": "https://medium.com/@ozguralp/weird-vulnerabilities-happening-on-load-balancers-shallow-copies-and-caches-9194d4f72322",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "A step-by-step walk-through of an Invalid Endpoint",
+        "url": "https://medium.com/@mdisrail2468/a-step-by-step-walk-through-of-an-invalid-endpoint-acfbdc84b209",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I Made $600 in Bug Bounty in 15 Minutes with Contrast CE – CVE- 2019-8442",
+        "url": "https://www.contrastsecurity.com/security-influencers/i-made-600-with-contrast-ce-cve-2019-8442",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Disclose Facebook Business Account ID",
+        "url": "https://www.amolbaikar.com/disclose-facebook-business-account-id/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Saying Goodbye to my Favorite 5 Minute P1",
+        "url": "https://www.allysonomalley.com/2020/01/06/saying-goodbye-to-my-favorite-5-minute-p1/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook Bug bounty Story: $X000 for an Information Disclosure Bug",
+        "url": "https://medium.com/bug-bounty-hunting/facebook-bug-bounty-story-x000-for-an-information-disclosure-bug-f0c0d19d7815",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Full Account Takeover (Android Application)",
+        "url": "https://medium.com/@vbharad/full-account-takeover-android-application-78fa922f78c5",
+        "desc": "Information disclosure, Account takeover"
+      },
+      {
+        "name": "An experience with Daimler’s vulnerability reporting program",
+        "url": "https://eaton-works.com/2019/12/19/an-experience-with-daimlers-vulnerability-reporting-program/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Disclose the owner of a recruiting manager in Jobs Beta",
+        "url": "https://philippeharewood.com/disclose-the-owner-of-a-recruiting-manager-in-jobs-beta/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Million Users PII Leak Data Leak",
+        "url": "https://medium.com/bugbountywriteup/million-users-pii-leak-attack-288c5e37b283",
+        "desc": "Information disclosure, Blind XSS"
+      },
+      {
+        "name": "View the ranked messenger users for any page",
+        "url": "https://philippeharewood.com/view-the-ranked-messenger-users-for-any-page/",
+        "desc": "Information disclosure, Broken authorization"
+      },
+      {
+        "name": "GraphQL introspection leads to sensitive data disclosure.",
+        "url": "https://medium.com/@R0X4R/graphql-introspection-leads-to-sensitive-data-disclosure-714f1d9d9d4a",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "[Leak] Can I take the user information, please?!!",
+        "url": "https://flex0geek.blogspot.com/2019/10/leak-can-i-take-user-information-please.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Android Reddit App leaks images",
+        "url": "http://www.hydrogen18.com/blog/reddit-android-app-leaks-images.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "(POC) Disclose members in any closed Facebook group",
+        "url": "https://medium.com/@edmundaa222/poc-disclose-members-in-any-closed-facebook-group-259783fa4bf",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "EXIF Geolocation Data Not Stripped From Uploaded Images",
+        "url": "https://medium.com/@souravnewatia/exif-geolocation-data-not-stripped-from-uploaded-images-794d20d2fa7d",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "GraphQL Introspection leads to Sensitive Data Disclosure.",
+        "url": "https://medium.com/@pranaybafna/graphql-introspection-leads-to-sensitive-data-disclosure-65b385452d7f",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Information Disclosure at PayPal and Xoom (PayPal Acquisition) via Simple Google Dork - 1,000 USD",
+        "url": "https://medium.com/bugbountywriteup/information-disclosure-at-paypal-and-xoom-paypal-acquisition-via-simple-google-dork-1-000-usd-b726fe628a05",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "A Simple bypass of Registration Activation that Lead to many Bug -",
+        "url": "https://web.archive.org/web/20191214144210/https://medium.com/bugbountywriteup/a-simple-bypass-of-registration-activation-that-lead-to-many-bug-a-story-about-how-my-friend-5df0889f1062",
+        "desc": "Information disclosure, IDOR, CSRF"
+      },
+      {
+        "name": "Google Referer Leak Bug",
+        "url": "https://medium.com/@jayateerthag/google-referer-leak-bug-434f6293ce66",
+        "desc": "Referer leakage, Information disclosure"
+      },
+      {
+        "name": "I Could Have Hacked All Uber Accounts- But I Chose to Report it Instead",
+        "url": "https://hackernoon.com/how-i-could-have-hacked-all-uber-accounts-rtzl3z72",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Unauthorized access to all user information leaks",
+        "url": "https://medium.com/@cc1h2e1/unauthorized-access-to-all-user-information-leaks-5db95746aecf",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook employee internal tool and conversations leaked in Facebook video",
+        "url": "https://philippeharewood.com/facebook-employee-internal-tool-and-conversations-and-leaked-in-facebook-video/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Accessing 2 million Verizon Pay Monthly contracts",
+        "url": "https://web.archive.org/web/20191109194557/https://daleys.space/writeup/0day/2019/09/09/verizon-leak.html",
+        "desc": "Information disclosure, Authentication bypass, IDOR"
+      },
+      {
+        "name": "Exploiting JSONP and Bypassing Referer Check",
+        "url": "https://medium.com/@osamaavvan/exploiting-jsonp-and-bypassing-referer-check-2d6e40dfa24",
+        "desc": "Information disclosure, JSONP"
+      },
+      {
+        "name": "Finding Gem in Someone’s Report: Instant $500USD at HackerOne Platform",
+        "url": "https://medium.com/@hisokamorou12/finding-gem-in-someones-report-instant-500usd-at-hackerone-platform-9a1afa0df813",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Graphql Bug to Steal Anyone’s Address",
+        "url": "https://blog.usejournal.com/graphql-bug-to-steal-anyones-address-fc34f0374417",
+        "desc": "Information disclosure, GraphQL"
+      },
+      {
+        "name": "How to look for JS files Vulnerability for fun and profit?",
+        "url": "https://medium.com/@Skylinearafat/how-to-look-for-js-files-vulnerability-for-fun-and-profit-78bfdfbd6731",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "From Github Recon To Account Takeover",
+        "url": "https://addictivehackers.blogspot.com/2019/08/from-github-recon-to-account-takeover.html",
+        "desc": "Information disclosure, Account takeover"
+      },
+      {
+        "name": "One Bug To Rule Them All: Modern Android Password Managers and FLAG_SECURE Misuse",
+        "url": "https://blog.doyensec.com/2019/08/22/modern-password-managers-flag-secure.html",
+        "desc": "Information disclosure, Content leak"
+      },
+      {
+        "name": "Rights Manager Graph API Disclosure of business employee to non business employee",
+        "url": "https://www.updatelap.com/2019/08/Rights-Manager-Graph-API-Disclosure-of-business-employee-to-non-business-employee.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "U.S. Department of Defense - Info Disclosure and SQLi Writeup",
+        "url": "https://aaronesau.com/blog/posts/5",
+        "desc": "Information disclosure, SQL injection"
+      },
+      {
+        "name": "One Misconfig (JIRA) to Leak Them All- Including NASA and Hundreds of Fortune 500 Companies!",
+        "url": "https://medium.com/@logicbomb_1/one-misconfig-jira-to-leak-them-all-including-nasa-and-hundreds-of-fortune-500-companies-a70957ef03c7",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Internal path disclosure in Instagram server",
+        "url": "https://ysamm.com/?p=321",
+        "desc": "Internal path disclosure, Information disclosure"
+      },
+      {
+        "name": "Facebook BugBounty: Tale of an Instagram bug disclosing user’s phone number via checkpoint",
+        "url": "https://web.archive.org/web/20200826192345/https://pwnsec.ninja/2019/07/26/facebook-bugbounty-tale-of-an-instagram-bug-disclosing-users-phone-number-via-checkpoint/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Disclose any main and 3rd party contributors email address and movie local path thru XML file in Plex TV - plex.tv (Write Up)",
+        "url": "https://blog.evanricafort.com/2019/07/business-logic-plex-tv.html",
+        "desc": "Information disclosure, Internal path disclosure"
+      },
+      {
+        "name": "How I Could Get The Instagram Username of Anyone on Tinder",
+        "url": "https://medium.com/bugbountywriteup/wrong-swipe-tinder-29fe1eb0203c",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook Bug bounty page admin disclose bug {Facebook Android app}",
+        "url": "https://medium.com/@yusuffurkan/facebook-bug-bounty-page-admin-disclose-bug-facebook-android-app-c0fa50459177",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Finding hidden gems vol. 4: Rakefile a.k.a. how to get AWS keys again",
+        "url": "https://medium.com/@mateusz.olejarka/finding-hidden-gems-vol-4-rakefile-a-k-a-how-to-get-aws-keys-again-ed0d840e0ec",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "View Facebook payouts for any Facebook Trivia Game",
+        "url": "https://philippeharewood.com/view-facebook-payouts-for-any-facebook-trivia-game/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Sensitive Information Disclosure: Web Cache Deception Attack",
+        "url": "https://medium.com/@dr.spitfire/sensitive-information-disclosure-web-cache-deception-attack-bcac6cb9cd86?sk=a2557f0c557ff38876141c2d94b296dd",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Admin Account total Information Disclosure",
+        "url": "https://medium.com/@nishantrustlingup/admin-account-total-information-disclosure-72ec60da4a78",
+        "desc": "Source code disclosure, Information disclosure"
+      },
+      {
+        "name": "Don’t underestimates the Errors They can provide good $$$ Bounty!",
+        "url": "https://medium.com/@noob.assassin/dont-underestimates-the-errors-they-can-provide-good-bounty-d437ecca6596",
+        "desc": "Information disclosure, Internal path disclosure"
+      },
+      {
+        "name": "Instagram GitHub Token with public_scope found In Travis CI Build Logs",
+        "url": "https://philippeharewood.com/instagram-github-token-with-public_scope-found-in-travis-ci-build-logs/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Determine a Facebook user from an email address",
+        "url": "https://philippeharewood.com/determine-a-user-from-an-email-address/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "\"CI Knew There Would Be Bugs Here\" — Exploring Continuous Integration Services as a Bug Bounty Hunter",
+        "url": "https://edoverflow.com/2019/ci-knew-there-would-be-bugs-here/",
+        "desc": "Information disclosure, CI/CD"
+      },
+      {
+        "name": "for PayPal security team,“get user balances and transaction details” is not a vulnerability!",
+        "url": "https://medium.com/@tod4ro/for-paypal-security-team-get-user-balances-and-transaction-details-is-not-a-vulnerability-2e5b7f8780de",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "A picture that steals data",
+        "url": "https://medium.com/@iframe_h1/a-picture-that-steals-data-ff604ba1012",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Getting access to Zendesk’s Google Cloud and Artifactory from GitHub dotfile repos",
+        "url": "https://blog.assetnote.io/bug-bounty/2019/04/23/getting-access-zendesk-gcp/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Twitter - protected tweets exposure",
+        "url": "https://terjanq.github.io/Bug-Bounty/Twitter/protected-tweets-exposure-efvju8i785y1/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How i found credential enriched redis dump",
+        "url": "https://medium.com/@D0rkerDevil/how-i-found-credential-enriched-redis-dump-2b9e808024c4",
+        "desc": "File disclosure, Information disclosure"
+      },
+      {
+        "name": "Google Ads — Information Disclosure via null pointer exception",
+        "url": "https://www.valbrux.it/blog/2019/04/04/google-ads-information-disclosure-via-null-pointer-exception/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I was able to get your facebook private friend list [Responsible Disclosure]",
+        "url": "https://medium.com/@rajsek/how-i-was-able-to-get-your-facebook-private-friend-list-responsible-disclosure-91984606e682",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook Marketing Confidential Call Transcript",
+        "url": "https://philippeharewood.com/facebook-marketing-confidential-call-transcript/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Should you be concerned about LastPass uploading your passwords to its server?",
+        "url": "https://palant.info/2019/03/18/should-you-be-concerned-about-lastpass-uploading-your-passwords-to-its-server/",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "Facebook Messenger server random memory exposure through corrupted GIF image",
+        "url": "https://www.vulnano.com/2019/03/facebook-messenger-server-random-memory.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook exploit – Confirm website visitor identities",
+        "url": "http://www.tomanthony.co.uk/blog/facebook-bug-confirm-user-identities/",
+        "desc": "Information disclosure, IDOR"
+      },
+      {
+        "name": "Yet Another (unexpected) Hack for Bounty",
+        "url": "https://medium.com/@pumudu88/yet-another-unexpected-hack-for-bounty-295cee0ecc24",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Web Cache Deception Attack leads to user info disclosure",
+        "url": "https://medium.com/@kunal94/web-cache-deception-attack-leads-to-user-info-disclosure-805318f7bb29",
+        "desc": "Web cache deception, Information disclosure"
+      },
+      {
+        "name": "Abusing autoresponders and email bounces",
+        "url": "https://medium.com/intigriti/abusing-autoresponders-and-email-bounces-9b1995eb53c2",
+        "desc": "Information disclosure, Logic flaw"
+      },
+      {
+        "name": "Leakage of Client Secret, Server tokens of all Uber developer applications",
+        "url": "https://medium.com/@appsecure/leakage-of-client-secret-server-tokens-of-all-uber-developer-applications-657d9d7fd30e",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook/Workplace Bug Exposed Offsite Employee Events, Sensitive emails Putting Employees at Risk",
+        "url": "https://medium.com/@rohitcoder/facebook-workplace-bug-exposed-offsite-employee-events-sensitive-emails-putting-employees-at-risk-813d77a0c0ab",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Never Stop at Banner Grabbing",
+        "url": "https://gauravnarwani.com/never-stop-at-banner-grabbing/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Third Party Android App Storing Facebook Data Insecurely (Facebook Data Abuse Program)",
+        "url": "https://wwws.nightwatchcybersecurity.com/2019/02/14/third-party-android-app-storing-facebook-data-insecurely/",
+        "desc": "Information disclosure, Missing authentication"
+      },
+      {
+        "name": "Setting Up Gitrob and using it to find Leaking Repository of an Employee in a hackerone private program.",
+        "url": "https://medium.com/@pig.wig45/setting-up-gitrob-and-using-it-to-find-leaking-repository-of-an-employee-in-a-hackerone-private-e4c40da1bc85",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Internal paths disclosure due to improper exception handling",
+        "url": "https://ysamm.com/?p=158",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I hacked a website integrated w/ Facebook having 1.1 mil. users under 45 seconds.",
+        "url": "https://medium.com/@0x48piraj/how-i-hacked-a-website-integrated-w-facebook-having-1-1-mil-users-under-45-seconds-e4adcfe8ccd6",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Getting access to prompt debug dialog and serialized tool on main website facebook.com",
+        "url": "http://omespino.com/facebook-bug-bounty-getting-access-to-prompt-debug-dialog-and-serialized-tool-on-main-website-facebook-com/",
+        "desc": "Information disclosure, Debug mode enabled"
+      },
+      {
+        "name": "Facebook BugBounty — Disclosing page members",
+        "url": "https://medium.com/@tnirmalz/facebook-bugbounty-disclosing-page-members-1178595cc520",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook BugBounty - Disclosing page members",
+        "url": "https://www.tnirmal.com.np/2018/12/facebook-bugbounty-disclosing.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Accessing VoIP Internal service via Port 8009: Routing traffic through local Apache proxy",
+        "url": "https://medium.com/@ahmedasherif/accessing-voip-internal-service-via-port-8009-routing-traffic-through-local-apache-proxy-54a4ff539c5f",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I was Able To Bypass Email Verification",
+        "url": "https://blog.securitybreached.org/2018/12/08/how-i-was-able-to-bypass-email-verification/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "IRCTC — Millions of Passenger Details left at huge risk!",
+        "url": "https://medium.com/@logicbomb_1/irctc-millions-of-passenger-details-left-at-huge-risk-18c5ecc09d7f",
+        "desc": "Information disclosure, Lack of rate limiting"
+      },
+      {
+        "name": "Disclose contact_email of any Facebook application",
+        "url": "https://www.amolbaikar.com/disclose-contact_email-of-any-facebook-application/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "From CTFs to Bug Bounty Booty",
+        "url": "https://medium.com/@benjitobias/from-ctfs-to-bug-bounty-booty-81bab999b70d",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Disclose Page Admins via Gaming Dashboard Bans",
+        "url": "https://philippeharewood.com/disclose-page-admins-via-gaming-dashboard-bans/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Object name Exposure — ING Bank Responsible Disclosure Program",
+        "url": "https://medium.com/@rohitcoder/object-name-exposure-ing-bank-responsible-disclosure-program-1f8f808cc789",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I earned 5040$ from Twitter by showing a way to Harvest other users IP address",
+        "url": "https://medium.com/bugbountywriteup/how-i-earned-5040-from-twitter-by-showing-a-way-to-harvest-other-users-ip-address-e9f43c931e9a",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Finding hidden gems vol. 3: quick win with .sh file",
+        "url": "https://medium.com/@mateusz.olejarka/finding-hidden-gems-vol-3-quick-win-with-sh-file-722e58636ded",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "P1 Like a Boss | Information Disclosure via Github leads to Employee Account Takeover | Bug Bounty POC",
+        "url": "https://blog.securitybreached.org/2018/11/03/p1-like-a-boss-information-disclosure-via-github-leads-to-employee-account-takeover/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "It’s all in the detail: Email leak & Account takeover thanks to WayBackMachine & extensive knowledge about the program",
+        "url": "https://medium.com/@zseano/its-all-in-the-detail-email-leak-account-takeover-thanks-to-waybackmachine-extensive-4be365580dd7",
+        "desc": "Information disclosure, Authentication bypass, Account takeover"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://blog.bugbountyhunter.com/email-leak-with-wayback/",
+        "desc": "Information disclosure, Authentication bypass, Account takeover"
+      },
+      {
+        "name": "Journey through Google referer leakage bugs.",
+        "url": "https://thesecurityexperts.wordpress.com/2018/10/28/journey-through-google-referer-leakage-bugs/",
+        "desc": "Information disclosure, Referer leakage"
+      },
+      {
+        "name": "How I was able to takeover account's of an Earning App",
+        "url": "https://medium.com/@alexali5080/how-i-was-able-to-takeover-accounts-of-an-earning-app-c22d07d8ce9",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "P1 Vulnerability in 60 seconds",
+        "url": "https://medium.com/@Wh11teW0lf/p1-vulnerability-in-60-seconds-85ef93d42b99",
+        "desc": "Information disclosure, File disclosure"
+      },
+      {
+        "name": "https://medium.com/@mahitman1/i-own-your-customers-22e965761abd",
+        "url": "https://medium.com/@mahitman1/i-own-your-customers-22e965761abd",
+        "desc": "Information disclosure, Hardcoded credentials, AWS misconfiguration"
+      },
+      {
+        "name": "Finding hidden gems vol. 2: REAMDE.md, the story of a bit too helpful readme file",
+        "url": "https://medium.com/@mateusz.olejarka/finding-hidden-gems-vol-2-reamde-md-the-story-of-a-bit-too-helpful-readme-file-12d6bb51e77f",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "A $1000 Bounty",
+        "url": "https://gauravnarwani.com/a-1000-bounty/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "API key: The real goldmine",
+        "url": "https://medium.com/@YumiSec/api-key-the-real-goldmine-84490a56b7c4",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Misconfigured JIRA setting - Apigee",
+        "url": "https://www.tutorgeeks.net/2018/08/misconfigured-jira-setting-apigee.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "My Disclosed Report about Basic auth Api details at Reverb.com",
+        "url": "https://web.archive.org/web/20201006184247/https://www.mohamedharon.com/2018/08/reverb-api.html",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I gained commit access to Homebrew in 30 minutes",
+        "url": "https://medium.com/@vesirin/how-i-gained-commit-access-to-homebrew-in-30-minutes-2ae314df03ab",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Finding hidden gems vol. 1: forging OAuth tokens using discovered client id and client secret",
+        "url": "https://medium.com/@mateusz.olejarka/finding-hidden-gems-vol-1-forging-oauth-tokens-using-discovered-client-id-and-client-secret-467f1cd21714",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Hey Developer, Give me your API keys.!!",
+        "url": "https://medium.com/devanshwolf/hey-developer-give-me-your-api-keys-b8c99ab1c4f5",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Should this be public though?",
+        "url": "https://sites.google.com/securifyinc.com/secblogs/finding-leaked-sensitive-data",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "https://leigh-annegalloway.com/tumblr/",
+        "url": "https://leigh-annegalloway.com/tumblr/",
+        "desc": "Captcha bypass, Username enumeration, Information disclosure"
+      },
+      {
+        "name": "This popular Facebook app publicly exposed your data for years",
+        "url": "https://medium.com/@intideceukelaire/this-popular-facebook-app-publicly-exposed-your-data-for-years-12483418eff8",
+        "desc": "Information disclosure, Broken authorization"
+      },
+      {
+        "name": "How i got 100$ from one private website",
+        "url": "https://medium.com/@aayushpokhrel/how-i-got-100-from-one-private-website-3c62c27f6b5d",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Whatsapp user’s IP disclosure with Link Preview feature",
+        "url": "https://medium.com/@kankrale.rahul/whatsapp-users-ip-disclosure-with-link-preview-feature-39a477f54fba",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Getting any Facebook user's friend list and partial payment card details",
+        "url": "https://www.josipfranjkovic.com/blog/facebook-friendlist-paymentcard-leak",
+        "desc": "Information disclosure, IDOR"
+      },
+      {
+        "name": "The 2.5mins or 2.5k$ hawk-eye bug – A Facebook Pages Admins Disclosure Vulnerability!",
+        "url": "https://www.seekurity.com/blog/general/the-2-5mins-or-2-5k-hawk-eye-bug-a-facebook-pages-admins-disclosure-vulnerability/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Taking over Facebook accounts using Free Basics partner portal",
+        "url": "https://www.josipfranjkovic.com/blog/facebook-partners-portal-account-takeover",
+        "desc": "Information disclosure, IDOR"
+      },
+      {
+        "name": "Internal IPs disclosure",
+        "url": "http://omespino.com/nokia-internal-ips-disclosure",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "My Research on Misconfigured Jenkins Servers",
+        "url": "https://emtunc.org/blog/01/2018/research-misconfigured-jenkins-servers/",
+        "desc": "Information disclosure, Missing authentication, Exposed Jenkins instance"
+      },
+      {
+        "name": "Senstive Information Leak Lead To join any Organisation",
+        "url": "https://medium.com/bugbountywriteup/senstive-information-disclose-lead-to-join-any-organisation-40ab549011",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Sensitive data exposure by requesting a resource with a different content type",
+        "url": "https://medium.com/@yogendra_h1/sensitive-data-exposure-by-requesting-a-resource-with-a-different-content-type-27412a9d6e2f",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I was Able to see someone’s all private files with a single file share link through Atom feed & Never Give Up #togetherwehitharder HackerOne",
+        "url": "https://medium.com/bugbountywriteup/how-i-was-able-to-see-someones-all-private-files-with-a-single-file-share-link-through-atom-feed-7cde46d7e84d",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How i found massive information disclosure of 1500 famous people",
+        "url": "https://medium.com/@valeriyshevchenko/massive-information-disclosure-of-1500-famous-people-b1b950fa657",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How to find internal subdomains? YQL, Yahoo! and bug bounty.",
+        "url": "https://hackernoon.com/how-to-find-internal-subdomains-yql-yahoo-and-bug-bounty-d7730b374d77",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Critical information disclosure on Wappalyzer.com",
+        "url": "https://www.nc-lp.com/blog/critical-information-disclosure-on-wappalyzer-com",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Twitter's Vine Source code dump - $10080",
+        "url": "https://avicoder.me/2016/07/22/Twitter-Vine-Source-code-dump/",
+        "desc": "Source code disclosure, Information disclosure"
+      },
+      {
+        "name": "Why you shouldn’t share links on Facebook",
+        "url": "https://medium.com/intigriti/why-you-shouldnt-share-links-on-facebook-f317ba4aa58b",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Popping the Pornhub Cherry",
+        "url": "https://blog.zsec.uk/pwning-pornhub",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "When your privacy disclosure is a “feature” not a “bug” – Badoo & HotorNot failure!",
+        "url": "https://www.seekurity.com/blog/general/badoo-hotornot-privacy-disclosure-feature-not-a-bug",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook Invitees Email Address Disclosure",
+        "url": "https://medium.com/@albeckshahar/facebook-invitees-email-address-disclosure-25059ae93725",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Hacking Magento eCommerce For Fun And 17.000 USD",
+        "url": "http://karmainsecurity.com/hacking-magento-ecommerce-for-fun-and-17000-usd",
+        "desc": "Information disclosure, LFI, RFI"
+      },
+      {
+        "name": "Telegram App Store Secret-Chat Messages in Plain-Text Database",
+        "url": "https://blog.zimperium.com/telegram-hack/",
+        "desc": "Privacy issue, Information disclosure"
+      },
+      {
+        "name": "Yahoo phpinfo.php disclosure",
+        "url": "https://wss.sh/en/blog/bugbounty-yahoo-phpinfo-php-disclosure-2/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Google Exploit – Steal Account Login Email Addresses",
+        "url": "http://www.tomanthony.co.uk/blog/google-exploit-steal-login-email-addresses/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "How I was able to track the location of any Tinder user.",
+        "url": "https://blog.includesecurity.com/2014/02/how-i-was-able-to-track-the-location-of-any-tinder-user/",
+        "desc": "Information disclosure"
+      },
+      {
+        "name": "Facebook FBML DOM Traversal (Information Disclosure)",
+        "url": "https://maustin.net/articles/2011-08/FBML_dom_traversal",
+        "desc": "Information disclosure"
+      }
+    ]
+  },
+  {
     "name": "Cryptographic Issues / Bugs",
     "icon": "🔐",
     "theme": "cat-crypto",
