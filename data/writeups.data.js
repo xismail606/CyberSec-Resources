@@ -24861,6 +24861,356 @@ window.__cyberData = [
     "theme": "cat-subdomain",
     "links": [
       {
+        "name": "Dangling CNAME/Orphaned CNAME leads P2 on Google VRP",
+        "url": "https://medium.com/@jerryhackgather/dangling-cname-orphaned-cname-leads-p2-on-google-vrp-fca8964d983c",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain Takeover in Azure Trafficmanager for Fun & Profit",
+        "url": "https://padsalatushal.medium.com/subdomain-takeover-in-azure-trafficmanager-for-fun-profit-09c858ca3d0e",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Again? Subdomain takeover via ideanote.io",
+        "url": "https://kresec.medium.com/again-subdomain-takeover-via-ideanote-io-6c7221161ba",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain takeover via nolt.io",
+        "url": "https://kresec.medium.com/subdomain-takeover-via-nolt-io-be536c275974",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "How we tried to book a train ticket and ended up with a databreach with 245,000 records",
+        "url": "https://zerforschung.org/posts/freundschaftspass-en/",
+        "desc": "Subdomain takeover, Password reset, Logic flaw, Broken Access Control"
+      },
+      {
+        "name": "Bugging Out: My Experience of Earning $300 for Reporting an Unexpected Bug",
+        "url": "https://medium.com/@thelinuxboy/bugging-out-my-experience-of-earning-300-for-reporting-an-unexpected-bug-ec9f9b0054bc",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Mining Takeovers for Fun and Profit",
+        "url": "https://fireshellsecurity.team/mining-takeovers-for-fun-and-profit/",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Broken links hijacking and CDN takeover",
+        "url": "https://bergee.it/blog/broken-links-hijacking-and-cdn-takeover/",
+        "desc": "Broken link hijacking, Subdomain takeover"
+      },
+      {
+        "name": "How do I take over another user subdomain name worth $$$$",
+        "url": "https://parkerzanta.medium.com/how-do-i-take-over-another-user-subdomain-name-worth-c66bb0c3f2f7",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain Hijacking Of Any Qwilr’s Customer",
+        "url": "https://0xprial.com/subdomain-hijacking-of-any-qwilrs-customer/",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Fastly Subdomain Takeover $2000",
+        "url": "https://medium.com/@valluvarsploit/fastly-subdomain-takeover-2000-217bb180730f",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Hijacking AUR Packages by Searching for Expired Domains",
+        "url": "https://blog.nietaanraken.nl/posts/aur-packages-expired-domains/",
+        "desc": "Subdomain takeover, Supply chain attack"
+      },
+      {
+        "name": "Taking over the Medium subdomain using Medium",
+        "url": "https://smaranchand.com.np/2022/10/taking-over-the-medium-subdomain-using-medium/",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "One takeover to rule them all",
+        "url": "https://10degres.net/one-takeover-to-rule-them-all/",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "How I made 300 GitHub repos point to my blog using Azure subdomains takeover",
+        "url": "https://0xpwn.wordpress.com/2022/07/23/how-i-made-300-github-repos-point-to-my-blog-using-azure-subdomains-takeover/",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain takeover and Text injection on a 404 error page-$100 bounty",
+        "url": "https://medium.com/@the_null_kid/subdomain-takeover-and-text-injection-on-a-404-error-page-100-bounty-e47ccf359e6b",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Hall of Fame Vice Media ? hacking while sleepy…",
+        "url": "https://medium.com/@b0x_in/hall-of-fame-vice-media-hacking-while-sleepy-3eb931f124e1",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Hijacking Over 100k GoDaddy Websites",
+        "url": "https://labs.ingredous.com/2022/05/25/hijacking-over-100k-godaddy-websites/",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Passive Recon with Spyse (Part-II)",
+        "url": "https://remonsec.com/posts/passive-recon-with-spyse-part-II/",
+        "desc": "Subdomain takeover, AWS misconfiguration"
+      },
+      {
+        "name": "Part-I",
+        "url": "https://remonsec.com/posts/passive-recon-with-spyse-part-I/",
+        "desc": "Subdomain takeover, AWS misconfiguration"
+      },
+      {
+        "name": "Recon and YouTube, is that a thing?",
+        "url": "https://medium.com/@720922/recon-and-youtube-is-that-a-thing-5523b48c32e3",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "My First Bounty and How I Got It",
+        "url": "https://medium.com/@interc3pt3r/my-first-bounty-and-how-i-got-it-a6dba459c652",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain Takeover via Leadpages Services on Tiktok",
+        "url": "https://twitter.com/m7mdharon/status/1492204287295897600",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "How MarkMonitor left >60,000 domains for the taking",
+        "url": "https://ian.sh/markmonitor",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "How I found my first Subdomain Takeover vulnerability",
+        "url": "https://monish-basaniwal.medium.com/how-i-found-my-first-subdomain-takeover-vulnerability-b7d5c17b61fd",
+        "desc": "Subdomain takeover, CSRF"
+      },
+      {
+        "name": "Dangling DNS: Announcekit",
+        "url": "https://blog.melbadry9.xyz/dangling-dns/xyz-services/ddns-announcekit",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Second Order Subdomain Takeovers – They DO Exist!",
+        "url": "https://blogs.msmvps.com/alunj/2021/08/15/second-order-subdomain-takeovers-they-do-exist/",
+        "desc": "Subdomain takeover, Broken link hijacking"
+      },
+      {
+        "name": "Flywheel Subdomain Takeover",
+        "url": "https://smaranchand.com.np/2021/06/flywheel-subdomain-takeover/",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "CafeBazaar and Subdomain Takeover",
+        "url": "https://sinsinology.medium.com/cafebazaar-and-subdomain-takeover-a0ab61a19ce8",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "How i hijacked 12 Subdomains in one Program",
+        "url": "https://nvk0x.medium.com/how-i-hijacked-12-subdomains-in-one-program-eea468bcd64f",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain Takeover in AWS: making a PoC",
+        "url": "https://godiego.co/posts/STO-AWS/",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Dangling DNS: Worksites.net",
+        "url": "https://blog.melbadry9.xyz/dangling-dns/xyz-services/ddns-worksites",
+        "desc": "Dangling DNS records, Subdomain takeover"
+      },
+      {
+        "name": "Dangling DNS Records on surf-test.xwf.internet.org (Amazon EC2)!",
+        "url": "https://publish.whoisbinit.me/amazon-ec2-dangling-dns-records-on-surf-test-xwf-internet-org",
+        "desc": "Subdomain takeover, Dangling DNS records"
+      },
+      {
+        "name": "Dangling DNS: Amazon EC2 IPs (Current State)",
+        "url": "https://blog.melbadry9.xyz/ddns-ec2-ips-current-state",
+        "desc": "Dangling DNS records, Subdomain takeover"
+      },
+      {
+        "name": "Sub-domain Takeover on api.techprep.fb.com (AWS Elastic Beanstalk)!",
+        "url": "https://publish.whoisbinit.me/subdomain-takeover-on-api-techprep-fb-com-through-aws-elastic-beanstalk",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Fastest Subdomain Take Over & DNS Misconfiguration Hunt.",
+        "url": "https://web.archive.org/web/20210213062858/https://www.cysek.org/post/subdomain-dnsmiscon",
+        "desc": "Subdomain takeover, DNS zone transfer"
+      },
+      {
+        "name": "How I Got An Appreciation Letter From Harvard University",
+        "url": "https://santoshdbobade.medium.com/how-i-got-an-appreciation-letter-from-harvard-university-a3d19de69701",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain Take Over Worth 100£",
+        "url": "https://web.archive.org/web/20210106234354/https://medium.com/bugbountywriteup/subdomain-take-over-worth-100-ce822ed85ba0",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Incident Response during Christmas",
+        "url": "https://tmosh.medium.com/incident-response-during-christmas-33c7fabb1429",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "How I Was Able To Take Over One Of Dell’s Subdomains",
+        "url": "https://pyrrhon.medium.com/how-i-was-able-to-take-over-one-of-dells-subdomains-7e06b8516e41",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain Takeover in Azure: making a PoC",
+        "url": "https://godiego.co/posts/STO-Azure/",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Dangling DNS: AWS EC2",
+        "url": "https://medium.com/@mohamed.elbadry/dangling-dns-aws-ec2-e2d801701e8",
+        "desc": "Dangling DNS records, Subdomain takeover"
+      },
+      {
+        "name": "Taking over Azure DevOps Accounts with 1 Click",
+        "url": "https://blog.assetnote.io/2020/06/29/subdomain-takeover-to-account-takeover/",
+        "desc": "Subdomain takeover, Account takeover"
+      },
+      {
+        "name": "All *.intercom.help subdomains vulnerable to Subdomain Takeover from intercom Service",
+        "url": "https://web.archive.org/web/20201123204430/https://www.mohamedharon.com/2020/06/all-intercomhelp-subdomains-vulnerable.html",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Weird “Subdomain Take Over” pattern of Amazon S3",
+        "url": "https://medium.com/@secureITmania/weird-subdomain-take-over-pattern-of-amazon-s3-75165ab2e883",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "How we Hijacked 26+ Subdomains",
+        "url": "https://medium.com/@aishwaryakendle/how-we-hijacked-26-subdomains-9c05c94c7049",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "API DOCS takeover on Readme.io",
+        "url": "https://telegra.ph/API-DOCS-takeover-on-Readmeio-03-19",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "My Weirdest Bug Bounty — Getting PII from O365.",
+        "url": "https://medium.com/@omaidfaizyar/my-weirdest-bug-bounty-getting-pii-from-o365-b4477f4739e",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "The unexpected bounty: A story of Zendesk takeover on REDACTED.com",
+        "url": "https://medium.com/bugbountywriteup/the-unexpected-bounty-a-story-of-zendesk-takeover-on-redacted-com-f2aa96ce2026",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "How I Took Over 2 Subdomains with Azure CDN Profiles",
+        "url": "https://m0chan.github.io/2019/12/16/Subdomain-Takeover-Azure-CDN.html",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain Takeover via Campaignmonitor.com",
+        "url": "https://web.archive.org/web/20200929013918/https://www.mohamedharon.com/2019/11/subdomain-takeover-via.html",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "How I able to Takeover 10 subdomains in a Private Program ?",
+        "url": "https://web.archive.org/web/20201102112116/https://www.mohamedharon.com/2019/09/how-i-able-to-takeover-10-subdomains-in.html",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "From Sub domain Takeover to Open-Redirect",
+        "url": "https://medium.com/@aniltom/https-medium-com-aniltom-from-sub-domain-takeover-to-open-redirect-b5be4906e1a4",
+        "desc": "Subdomain takeover, Open redirect"
+      },
+      {
+        "name": "How Recon helped me to to find a Facebook domain takeover",
+        "url": "https://medium.com/@sudhanshur705/how-recon-helped-me-to-to-find-a-facebook-domain-takeover-58163de0e7d5",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain Misconfiguration lead to AWS S3 Buckets Reader",
+        "url": "https://web.archive.org/web/20200929003949/https://www.mohamedharon.com/2019/02/subdomain-aws-s3-buckets-reader.html",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "2 Subdomains Takeover via Unbounce in a Private Program",
+        "url": "https://web.archive.org/web/20201117123227/https://www.mohamedharon.com/2019/02/2-subdomains-takeover-via-unbounce-in.html",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain Takeover via Wufoo Service in a Private Program",
+        "url": "https://web.archive.org/web/20200929010534/https://www.mohamedharon.com/2019/02/subdomain-takeover-via-wufoo-service-in.html",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain Takeover via HubSpot",
+        "url": "https://web.archive.org/web/20200928234202/https://www.mohamedharon.com/2019/02/subdomain-takeover-via-hubspot.html",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Souq.com Subdomain Takeover via jazzhr.com service",
+        "url": "https://web.archive.org/web/20200929012457/https://www.mohamedharon.com/2019/02/souqcom-subdomain-takeover-via.html",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Microsoft Account Takeover Vulnerability Affecting 400 Million Users",
+        "url": "https://www.safetydetective.com/blog/microsoft-outlook/",
+        "desc": "Subdomain takeover, OAuth"
+      },
+      {
+        "name": "Taking over Google calendar of a company",
+        "url": "https://medium.com/bugbountywriteup/taking-over-google-calendar-of-a-company-1c49071f6a9",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "#bugbounty How I Takeover Microsoft Store.",
+        "url": "https://medium.com/@sadiqwest01/bugbounty-how-i-takeover-microsoft-store-a58c1b785aa0",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Subdomain Takeover via Shopify Vendor ( blog.exchangemarketplace.com ) with Steps",
+        "url": "https://web.archive.org/web/20200929001941/https://www.mohamedharon.com/2018/10/subdomain-takeover-via-shopify-vendor.html",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Shipt Subdomain TakeOver via HeroKu ( test.shipt.com )",
+        "url": "https://web.archive.org/web/20201022195925/https://www.mohamedharon.com/2018/08/Shipttakeover.html",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "$4500 bounty - How I got lucky",
+        "url": "https://medium.com/bugbountywriteup/4500-bounty-how-i-got-lucky-99d8bc933f75",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Hundreds of hundreds sub-secdomains hack3d! (including Hacker0ne)",
+        "url": "https://medium.com/bugbountywriteup/hundreds-of-hundreds-subdomains-hack3d-including-hacker0ne-ad3acd1c0a44",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "How I snooped into your private Slack messages [Slack Bug bounty worth $2,500]",
+        "url": "https://web.archive.org/web/20200817171403/https://whitehatnepal.tumblr.com/post/150381068912/how-i-snooped-into-your-private-slack-messages",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Reading Uber’s Internal Emails [Uber Bug Bounty report worth $10,000]",
+        "url": "https://web.archive.org/web/20200822010745/https://whitehatnepal.tumblr.com/post/149985438982/reading-ubers-internal-emails-uber-bug-bounty",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Floating Domains – Taking Over 20K DigitalOcean Domains via a Lax Domain Import System",
+        "url": "https://thehackerblog.com/floating-domains-taking-over-20k-digitalocean-domains-via-a-lax-domain-import-system/",
+        "desc": "Subdomain takeover"
+      },
+      {
+        "name": "Neglected DNS records exploited to takeover subdomains",
+        "url": "https://web.archive.org/web/20210423154459/https://yassineaboukir.com/blog/neglected-dns-records-exploited-to-takeover-subdomains/",
+        "desc": "Subdomain takeover"
+      },
+      {
         "name": "How I bought my way to subdomain takeover on tokopedia",
         "url": "https://medium.com/bugbountywriteup/how-i-bought-my-way-to-subdomain-takeover-on-tokopedia-8c6697c85b4d",
         "desc": "Subdomain Takeover vulnerability"
