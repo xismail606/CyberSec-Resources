@@ -9057,6 +9057,248 @@ window.__cyberData = [
     ]
   },
   {
+    "name": "File Upload Vulnerabilities",
+    "icon": "📤",
+    "theme": "cat-injection",
+    "links": [
+      {
+        "name": "Unrestricted File Upload Lead to Stored XSS at Microsoft main domain",
+        "url": "https://medium.com/@cavdarbashas/unrestricted-file-upload-lead-to-stored-xss-at-microsoft-main-domain-baa9cadac6bd",
+        "desc": "Unrestricted file upload, Stored XSS"
+      },
+      {
+        "name": "Revisiting an Old Bug: File Upload to Code Execution",
+        "url": "https://www.securifera.com/blog/2023/10/25/cve-2021-27198/",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "A deep-dive on Pluck CMS vulnerability CVE-2023-25828",
+        "url": "https://www.synopsys.com/blogs/software-security/a-deep-dive-on-pluck-cms-vulnerability-cve-2023-25828/",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "Bug Bounty: como encontrei o bug Unrestricted File Upload",
+        "url": "https://medium.com/@paulo_mota/bug-bounty-como-encontrei-o-bug-unrestricted-file-upload-dd1a61adc9fd",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "Zip bomb attack",
+        "url": "https://medium.com/@ramkumarnadar47/zip-bomb-attack-88d84a98be9f",
+        "desc": "Zip bomb, DoS, Unrestricted file upload"
+      },
+      {
+        "name": "Disabling js for the win",
+        "url": "https://infosecwriteups.com/disabling-js-for-the-win-9d13c606f910",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "Uploading the Webshell using filename of Content-Disposition Header Story!",
+        "url": "https://ymohagheghi.medium.com/uploading-the-webshell-using-filename-of-content-disposition-header-story-59ba87752311",
+        "desc": "Unrestricted file upload, Arbitrary file write"
+      },
+      {
+        "name": "Not usual CSP bypass case",
+        "url": "https://karol-mazurek95.medium.com/not-usual-csp-bypass-case-b538263e09d6",
+        "desc": "Unrestricted file upload, XSS, CSP bypass"
+      },
+      {
+        "name": "Unrestricted file upload in Rocket TRUfusion Enterprise <= 7.9.6.0",
+        "url": "https://www.synacktiv.com/sites/default/files/2022-11/trufusion_enterprise_unauthenticated_arbitrary_file_write.pdf",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "PENTEST TALES: EXIF Data Manipulation",
+        "url": "https://medium.com/@armandjasharaj/pentest-tales-exif-data-manipulation-b36beb291229",
+        "desc": "Unrestricted file upload, Stored XSS"
+      },
+      {
+        "name": "How I hacked into a Cambridge’s server and got appreciation letter.",
+        "url": "https://medium.com/@prathamrajgor/how-i-hacked-into-a-cambridges-server-and-got-appreciation-letter-d19a830756b2",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "Persistent PHP Payloads In PNGs: How To Inject PHP Code In An Image – And Keep It There !",
+        "url": "https://www.synacktiv.com/publications/persistent-php-payloads-in-pngs-how-to-inject-php-code-in-an-image-and-keep-it-there.html",
+        "desc": "Unrestricted file upload, Code injection, RCE"
+      },
+      {
+        "name": "File Upload Bypass to RCE == $$$$",
+        "url": "https://sagarsajeev.medium.com/file-upload-bypass-to-rce-76991b47ad8f",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "How I earned 500$ by uploading a file: write-up of one of my first bug bounty",
+        "url": "https://medium.com/@seeu-inspace/how-i-earned-500-by-uploading-a-file-write-up-of-one-of-my-first-bug-bounty-c174cf8ea553",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "Can analyzing javascript files lead to remote code execution?",
+        "url": "https://melotover.medium.com/can-analyzing-javascript-files-lead-to-remote-code-execution-f24112f1aa1f",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "Exploiting a File Upload Vulnerability — A Directory Traversal Attack",
+        "url": "https://systemweakness.com/exploiting-a-file-upload-vulnerability-a-directory-traversal-attack-419308cdb059",
+        "desc": "Unrestricted file upload, Path traversal"
+      },
+      {
+        "name": "SQL Injection - The File Upload Playground",
+        "url": "https://shahjerry33.medium.com/sql-injection-the-file-upload-playground-6580b089d013",
+        "desc": "Unrestricted file upload, SQL injection"
+      },
+      {
+        "name": "Diving into Open-source LMS Codebases",
+        "url": "https://starlabs.sg/blog/2021/11-diving-into-open-source-lms-ccodebases/",
+        "desc": "Insecure file upload, Insecure deserialization, RCE, CSRF, SQL injection, Reflected XSS"
+      },
+      {
+        "name": "Bypassed! and uploaded a sweet reverse shell",
+        "url": "https://infosecwriteups.com/bypassed-and-uploaded-a-sweet-reverse-shell-d15e1bbf5836",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "From Hobby to Hacking",
+        "url": "https://medium.com/@mumeido/from-hobby-to-hacking-5d8befb3adde",
+        "desc": "Unrestricted file upload, RCE, Missing authentication"
+      },
+      {
+        "name": "Exploiting File Upload Functionality in Unique Way.",
+        "url": "https://rohit-soni.medium.com/exploiting-file-upload-functionality-in-unique-way-6081b8f658dd",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "Account takeover via stored XSS with arbitrary file upload",
+        "url": "https://0xbadb00da.medium.com/account-takeover-via-stored-xss-with-arbitrary-file-upload-2774ec6cff51",
+        "desc": "Insecure file upload, XSS, Account takeover"
+      },
+      {
+        "name": "Exploiting Unrestricted File Upload to achieve Remote Code Execution on a bug bounty program",
+        "url": "https://mase289.medium.com/exploiting-unrestricted-file-upload-to-achieve-remote-code-execution-on-a-bug-bounty-program-85661516712",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "Bragging Rights: Killing File Uploads softly",
+        "url": "https://infosecwriteups.com/bragging-rights-killing-file-uploads-softly-fba35a4e485a",
+        "desc": "Unrestricted file upload, Stored XSS"
+      },
+      {
+        "name": "How I was rewarded a $1000 bounty after abusing File Upload functionality to Stored XSS Vulnerability leading to credential theft of a vistor in a website.",
+        "url": "https://kunalkhubchandani.medium.com/how-i-was-rewarded-a-1000-bounty-after-abusing-file-upload-functionality-to-stored-xss-945a40ac6f94",
+        "desc": "Unrestricted file upload, Stored XSS"
+      },
+      {
+        "name": "Unrestricted File Upload",
+        "url": "https://binamrapandey.medium.com/unrestricted-file-upload-e95e1c6fb80",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "Unauthenticated File upload Vulnerability on Synology Sub-domain",
+        "url": "https://blog.securelayer7.net/unauthenticated-file-upload-vulnerability-on-synology-sub-domain/",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "RCE via image upload functionality",
+        "url": "https://medium.com/@escapesequence89/rce-via-image-upload-functionality-925c902943b8",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "Guest Blog: From File Upload to RCE",
+        "url": "https://www.synack.com/blog/guest-blog-from-file-upload-to-rce/",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "The Accidental RCE",
+        "url": "https://medium.com/@__mr_beast__/the-accidental-rce-7ceef9cee179",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "Unrestricted CV File Upload",
+        "url": "https://web.archive.org/web/20200601005729/https://vict0ni.me/unrestricted-file-upload-on-pdf/",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "Exploitation of the CVE-2018-15961 – Unrestricted File Upload in Adobe ColdFusion",
+        "url": "https://supras.io/exploitation-of-the-cve-2018-15961-unrestricted-file-upload-in-adobe-coldfusion/",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "Remote Image Upload Leads to RCE (Inject Malicious Code to PHP-GD Image)",
+        "url": "https://asdqw3.medium.com/remote-image-upload-leads-to-rce-inject-malicious-code-to-php-gd-image-90e1e8b2aada",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "How I Gain Unrestricted File Upload Remote Code Execution Bug Bounty",
+        "url": "https://medium.com/@shayboy123/how-i-gain-unrestricted-file-upload-remote-code-execution-bug-bounty-381d0aab0dad",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "Arbitary File Upload too Stored XSS - Bug Bounty",
+        "url": "https://web.archive.org/web/20200515015005/https://m0chan.github.io/2020/02/04/Arbitary-File-Upload-Too-Stored-XSS.html",
+        "desc": "Arbitrary file upload, Stored XSS"
+      },
+      {
+        "name": "Tumblr Bug Bounty ( $200)",
+        "url": "https://web.archive.org/web/20200328011551/https://medium.com/@godofdarkness.msf/tumblr-bug-bounty-200-2051ba54e981",
+        "desc": "Unrestricted file upload, XSS, Broken authorization"
+      },
+      {
+        "name": "Dank Writeup On Broken Access Control On An Indian Startup",
+        "url": "https://medium.com/bugbountywriteup/dank-writeup-on-broken-access-control-on-an-indian-startup-d29132a1ecd",
+        "desc": "Unrestricted file upload, Broken authorization"
+      },
+      {
+        "name": "Exploiting File Uploads Pt. 2 – A Tale of a $3k worth RCE.",
+        "url": "https://anotherhackerblog.com/exploiting-file-uploads-pt-2/",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "Complete Web Server Access",
+        "url": "https://medium.com/@saadahmedx/complete-web-server-access-46d19279a2b",
+        "desc": "Unrestricted file upload, RCE"
+      },
+      {
+        "name": "From file upload to email:pass",
+        "url": "https://medium.com/@frostnull/from-file-upload-to-email-pass-dc7141aa1ff6",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "Abusing ACL Permissions to Overwrite other User’s Uploaded Files/Videos on s3 Bucket",
+        "url": "https://medium.com/@armaanpathan/abusing-acl-permissions-to-overwrite-other-users-uploaded-files-videos-on-s3-bucket-162c8877728",
+        "desc": "Unrestricted file upload, Broken authorization"
+      },
+      {
+        "name": "Spoofing file extensions on HackerOne",
+        "url": "https://cooltrickshome.blogspot.com/2018/11/spoofing-file-extensions-on-hackerone.html",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "How I hacked Apple.com (Unrestricted File Upload)",
+        "url": "https://medium.com/@jonathanbouman/how-i-hacked-apple-com-unrestricted-file-upload-bcda047e27e3",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "How I could have Hacked IIT Guwahati’s website",
+        "url": "https://medium.com/bugbountywriteup/how-i-could-have-hacked-iit-guwahatis-website-52dff319b056",
+        "desc": "Unrestricted file upload"
+      },
+      {
+        "name": "How I Hacked [Oculus] OAuth +Ebay +IBM",
+        "url": "https://ahussam.me/how-i-hacked-oculus-oauth-ebay-ibm/",
+        "desc": "Unrestricted file upload, XSS"
+      },
+      {
+        "name": "Arbitary File Upload Vulnerability in Google Nest (Write Up)",
+        "url": "https://blog.evanricafort.com/2015/12/arbitary-file-upload-vulnerability-in.html",
+        "desc": "Unrestricted file upload, Stored XSS"
+      },
+      {
+        "name": "Waze arbitrary file upload",
+        "url": "http://blog.shashank.co/2013/12/waze-arbitrary-file-upload.html",
+        "desc": "Unrestricted file upload, XSS"
+      }
+    ]
+  },
+  {
     "name": "Insecure Design",
     "icon": "🏗️",
     "theme": "cat-design",
