@@ -316,9 +316,44 @@ window.__cyberData = [
         desc: "Human-in-the-loop Agentic AI CLI for recon, enumeration, validation & reporting",
       },
       {
+        name: "PentesterFlow Burp Integration",
+        url: "https://github.com/PentesterFlow/Burp-Integration",
+        desc: "Burp Suite extension bridging live HTTP traffic, proxy history, and requests into PentesterFlow for automated AI analysis and exploit testing",
+      },
+      {
+        name: "OffensiveSET",
+        url: "https://github.com/PentesterFlow/OffensiveSET",
+        desc: "Offensive Security Dataset Generator MCP server producing multi-turn penetration testing conversations to fine-tune security LLMs",
+      },
+      {
+        name: "OpenCrawler",
+        url: "https://github.com/PentesterFlow/OpenCrawler",
+        desc: "High-performance web application crawler for security testing, SPAs, APIs, WebSockets & attack surface discovery",
+      },
+      {
+        name: "Strix",
+        url: "https://github.com/usestrix/strix",
+        desc: "Open-source autonomous AI penetration testing agent that maps attack surfaces, analyzes code, and executes real PoCs to verify vulnerabilities",
+      },
+      {
         name: "Shannon",
         url: "https://github.com/KeygraphHQ/shannon",
         desc: "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      },
+      {
+        name: "Pentest AI Agents",
+        url: "https://github.com/0xSteph/pentest-ai-agents",
+        desc: "Curated collection of 28+ specialized penetration testing and offensive security subagents for Claude Code across the full attack lifecycle",
+      },
+      {
+        name: "SecuritySkills",
+        url: "https://github.com/UnitOneAI/SecuritySkills",
+        desc: "Framework-grounded security skills and role bundles (OWASP, NIST, MITRE ATT&CK) for AI coding assistants and agentic workflows",
+      },
+      {
+        name: "Prompt-Hunting",
+        url: "https://github.com/LifeJiggy/Prompt-Hunting",
+        desc: "Advanced AI prompts, methodologies & learning framework for bug bounty hunters, ethical hackers, and vulnerability discovery",
       },
       {
         name: "Claude BugHunter",
@@ -329,6 +364,26 @@ window.__cyberData = [
         name: "Burp Suite MCP Server",
         url: "https://github.com/portswigger/mcp-server",
         desc: "Official PortSwigger Model Context Protocol (MCP) server enabling AI coding agents to control and query Burp Suite",
+      },
+      {
+        name: "otpkit",
+        url: "https://github.com/SecFathy/otpkit",
+        desc: "Model Context Protocol (MCP) server for temporary emails and SMS to receive OTPs & verification codes in AI workflows",
+      },
+      {
+        name: "xss-specialist",
+        url: "https://github.com/SecFathy/xss-specialist",
+        desc: "Specialized AI vulnerability analysis and XSS detection system combining fine-tuned reasoning with browser execution verification",
+      },
+      {
+        name: "Claude-Red",
+        url: "https://github.com/SnailSploit/Claude-Red",
+        desc: "Offensive security skill bundle for Claude Code covering red-team operations, ADCS abuse, EDR evasion & exploit development",
+      },
+      {
+        name: "Cybersecurity Skills for Agents",
+        url: "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+        desc: "800+ structured cybersecurity skills mapped to MITRE ATT&CK, NIST CSF 2.0 & ATLAS for Claude Code and coding agents",
       },
     ],
   },
