@@ -2360,6 +2360,1146 @@ window.__cyberData = [
     "theme": "cat-access",
     "links": [
       {
+        "name": "Authorization bypass due to cache misconfiguration",
+        "url": "https://rikeshbaniya.medium.com/authorization-bypass-due-to-cache-misconfiguration-fde8b2332d2d",
+        "desc": "Authorization bypass, Access control bypass, GraphQL"
+      },
+      {
+        "name": "Splitting the email atom: exploiting parsers to bypass access controls",
+        "url": "https://portswigger.net/research/splitting-the-email-atom",
+        "desc": "Web cache poisoning, Web cache deception"
+      },
+      {
+        "name": "Vestaboard: Exploring Broken Access Controls and Privilege Escalation",
+        "url": "https://rhinosecuritylabs.com/research/vestaboard-vulnerabilities/",
+        "desc": "Broken Access Control, Privilege escalation"
+      },
+      {
+        "name": "Leaking All Users Google Drive Files",
+        "url": "https://secreltyhiddenwriteups.blogspot.com/2024/07/leaking-all-users-google-drive-files.html",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Gudifu: Guided Differential Fuzzing for HTTP Request Parsing Discrepancies",
+        "url": "https://spaces-cdn.owlstown.com/blobs/exmixv7d3xutvlj6ksq80zkv4mot",
+        "desc": "Web cache poisoning, CPDoS, HTTP request smuggling, Access control bypass"
+      },
+      {
+        "name": "Hacking Moodle Apps Via External Functions",
+        "url": "https://medium.com/@dub-flow/hacking-moodle-apps-via-external-functions-1fc88a6d697c",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Bypassing Account Suspension Using Anonymous Posting | Facebook Bug Bounty",
+        "url": "https://ph-hitachi.medium.com/bypassing-account-suspension-using-anonymous-posting-facebook-bug-bounty-b204433c98d1",
+        "desc": "Authorization bypass"
+      },
+      {
+        "name": "Hacking Millions of Modems (and Investigating Who Hacked My Modem)",
+        "url": "https://samcurry.net/hacking-millions-of-modems",
+        "desc": "Authorization bypass, Cryptographic issues, TR-069 protocol"
+      },
+      {
+        "name": "Broken access control in GoAnywhere Admin portal",
+        "url": "https://blog.viettelcybersecurity.com/authentication-bypass-in-goanywhere-admin-portal/",
+        "desc": "Broken Access Control, Privilege escalation, Path traversal"
+      },
+      {
+        "name": "How I found a simple bug in Facebook events without any Test",
+        "url": "https://blog.flawminers.com/index.php/2024/01/30/how-i-found-a-simple-bug-in-facebook-events-without-any-test/",
+        "desc": "Broken Access Control, Logic flaw"
+      },
+      {
+        "name": "Disclose Instagram Personal Private Archived posts when switching to Professional account through creative hub",
+        "url": "https://blog.flawminers.com/index.php/2024/01/30/disclose-instagram-personal-private-archived-posts-when-switching-to-professional-account-through-creative-hub/",
+        "desc": "Privacy issue, Authorization bypass"
+      },
+      {
+        "name": "How I Earned My First Bug Bounty Reward of $600",
+        "url": "https://medium.com/@zikola1/how-i-earned-my-first-bug-bounty-reward-of-600-14c268f94bbd",
+        "desc": "Broken Access Control, Payment tampering"
+      },
+      {
+        "name": "500$ Access Control Bug: Performed Restricted Actions in Developer Settings by low level user.",
+        "url": "https://medium.com/@a13h1/500-access-control-bug-performed-restricted-actions-in-developer-settings-by-low-level-user-b4ecaa6d1aa1",
+        "desc": "Broken Access Control, Privilege escalation"
+      },
+      {
+        "name": "Writing Burp Bambda Filters Like a Boss",
+        "url": "https://danaepp.com/writing-burp-bambda-filters",
+        "desc": "JWT, Broken authorization"
+      },
+      {
+        "name": "Navigating the Sea, Exploiting DigitalOcean APIs",
+        "url": "https://www.imperva.com/blog/navigating-the-sea-exploiting-digitalocean-apis/",
+        "desc": "Broken Access Control, BFLA"
+      },
+      {
+        "name": "Hacking a Large Company in MINUTES by Reading Docs",
+        "url": "https://medium.com/@dan.lig/hacking-a-large-company-in-minutes-by-reading-docs-62dfafced22e",
+        "desc": "Broken Access Control, Authentication bypass"
+      },
+      {
+        "name": "Technical Details for CVE-2023-29301: Adobe ColdFusion Access Control Bypass for a CFAdmin Authentication Component",
+        "url": "https://hoyahaxa.blogspot.com/2023/08/technical-details-for-cve-2023-29301.html",
+        "desc": "Broken Access Control, Bruteforce, ColdFusion"
+      },
+      {
+        "name": "Spring WebFlux – CVE-2023-34034 – Write-Up and Proof-of-Concept",
+        "url": "https://jfrog.com/blog/spring-webflux-cve-2023-34034-write-up-and-proof-of-concept/",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "CVE-2023-38205: Adobe ColdFusion Access Control Bypass [FIXED]",
+        "url": "https://www.rapid7.com/blog/post/2023/07/19/cve-2023-38205-adobe-coldfusion-access-control-bypass-fixed/",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "CVE-2023-29298: Adobe ColdFusion Access Control Bypass",
+        "url": "https://www.rapid7.com/blog/post/2023/07/11/cve-2023-29298-adobe-coldfusion-access-control-bypass/",
+        "desc": "Broken Access Control, Logic flaw, ColdFusion"
+      },
+      {
+        "name": "Unveiling Access Control Flaws: How a Viewer Became an Editor",
+        "url": "https://amjadali110.medium.com/unveiling-access-control-flaws-how-a-viewer-became-an-editor-b4aa83a5a0ec",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "ServiceNow Insecure Access Control To Full Admin Takeover",
+        "url": "https://x64.sh/posts/ServiceNow-Insecure-access-control-to-admin/",
+        "desc": "Broken Access Control, Privilege escalation, Account takeover"
+      },
+      {
+        "name": "Taking Over an Entire Organization - A Journey Through Multiple Bugs",
+        "url": "https://hacktus.tech/taking-over-an-entire-organization",
+        "desc": "Broken Access Control, Privilege escalation, IDOR"
+      },
+      {
+        "name": "Kanboard - Spraying Malicious Tasks Across all Projects",
+        "url": "https://castilho.onrender.com/kanboard",
+        "desc": "Broken Access Control, Stored XSS, CSP bypass"
+      },
+      {
+        "name": "How Material Security Uncovered a Vulnerability in the Gmail API",
+        "url": "https://material.security/blog/how-material-security-uncovered-a-vulnerability-in-gmail-api",
+        "desc": "Broken Access Control, Broken authorization"
+      },
+      {
+        "name": "High severity vulnerability fixed in WordPress Elementor Pro plugin.",
+        "url": "https://blog.nintechnet.com/high-severity-vulnerability-fixed-in-wordpress-elementor-pro-plugin/",
+        "desc": "Broken Access Control, Privilege escalation"
+      },
+      {
+        "name": "The Time I Hacked Google’s Manual Actions Database",
+        "url": "https://www.tomanthony.co.uk/blog/googles-manual-actions-hack/",
+        "desc": "Broken Access Control, Broken authorization"
+      },
+      {
+        "name": "Clipchamp ( Microsoft Office Product) - Google IAP Authorization bypass allowed access to Internal Environment Leading to Zero Interaction Account takeover",
+        "url": "https://blog.agilehunt.com/blogs/security/msrc-critical-google-iap-authorization-bypass-allows-access-to-internal-envirnment-leading-to-zero-interaction-account-takeover",
+        "desc": "Authorization bypass, JWT, Account takeover"
+      },
+      {
+        "name": "30-Minute Heist: How I Bagged a $1500 Bounty in Just few Minutes!",
+        "url": "https://medium.com/@thelinuxboy/30-minute-heist-how-i-bagged-a-1500-bounty-in-just-few-minutes-48753eb2028e",
+        "desc": "Broken Access Control, Logic flaw"
+      },
+      {
+        "name": "How I Used JS files inspection and Fuzzing to do admins/supports stuff",
+        "url": "https://medium.com/@bag0zathev2/how-i-used-js-files-inspection-and-fuzzing-to-do-admins-supports-stuff-dd4f700605a",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Exploiting Parameter Pollution in Golang Web Apps",
+        "url": "https://medium.com/@rramgattie/exploiting-parameter-pollution-in-golang-web-apps-daca72b28ce2",
+        "desc": "Broken authorization, HTTP parameter pollution"
+      },
+      {
+        "name": "Exposing 185M+ Indians’ Personal Information and much more",
+        "url": "https://blog.robinjust.in/gov-in/2023/02/Exposing-Indian-Citizens-Sensitive-PII-and-more/",
+        "desc": "Broken Access Control, IDOR, Information disclosure"
+      },
+      {
+        "name": "http: properly reject empty http header field names",
+        "url": "https://github.com/haproxy/haproxy/commit/a8598a2eb11b6c989e81f0dbf10be361782e8d32",
+        "desc": "HTTP header attack, HTTP request smuggling, Access control bypass"
+      },
+      {
+        "name": "Full Team Takeover",
+        "url": "https://tuhin1729.medium.com/full-team-takeover-678c79842065",
+        "desc": "Broken Access Control, Logic flaw"
+      },
+      {
+        "name": "Broken access control + misconfiguration = Beautiful privilege escalation",
+        "url": "https://medium.com/@Hossam.Mesbah/broken-access-control-misconfiguration-beautiful-privilege-escalation-e4fdfd018efa",
+        "desc": "Broken Access Control, Privilege escalation"
+      },
+      {
+        "name": "Invitation Hijacking",
+        "url": "https://medium.com/@vflexo/invitation-hijacking-4d6467f418cc",
+        "desc": "Broken authorization, Privilege escalation"
+      },
+      {
+        "name": "Reverse Engineering the Apple Multipeer Connectivity Framework",
+        "url": "https://www.evilsocket.net/2022/10/20/Reverse-Engineering-the-Apple-MultiPeer-Connectivity-Framework/",
+        "desc": "Broken authorization, Reverse engineering, Networking"
+      },
+      {
+        "name": "Broken Access Control leads to full team takeover and privilege escalation",
+        "url": "https://abdelhameedghazy.medium.com/broken-access-control-leads-to-full-team-takeover-and-privilege-escalation-6f50174f29ce",
+        "desc": "Broken Access Control, Privilege escalation"
+      },
+      {
+        "name": "[Hacking Banks] Broken Access Control Vulnerability in Banking application [PART I]",
+        "url": "https://medium.com/@protostar0/hacking-banks-broken-access-control-vulnerability-in-banking-application-part-i-c442ed5ae170",
+        "desc": "Broken Access Control, Android"
+      },
+      {
+        "name": "[PART II]",
+        "url": "https://medium.com/@protostar0/hacking-bank-broken-access-control-vulnerability-in-banking-application-part-ii-89c8edc1baef",
+        "desc": "Broken Access Control, Android"
+      },
+      {
+        "name": "Tale of Easy P1 Bugs in Wild",
+        "url": "https://medium.com/@Cybervenom/tale-of-easy-p1-bugs-in-wild-1b7f5bf80eef",
+        "desc": "Forced browsing, 403 bypass, Information disclosure"
+      },
+      {
+        "name": "Cloning internal Google repos for fun and… info?",
+        "url": "https://medium.com/@lukeberner/cloning-internal-google-repos-for-fun-and-info-bf2c83d0ae00",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Attackers Can Bypass GitHub Required Reviewers to Submit Malicious Code",
+        "url": "https://www.legitsecurity.com/blog/bypassing-github-required-reviewers-to-submit-malicious-code",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Exploiting Improper Validation of Amazon Simple Notification Service SigningCertUrl",
+        "url": "https://spaceraccoon.dev/exploiting-improper-validation-amazon-simple-notification-service/",
+        "desc": "Broken authorization, Signature validation bypass"
+      },
+      {
+        "name": "How I earned $10,000 within the last 7 months — a 17y/o Edition",
+        "url": "https://gowtham-naidu.medium.com/how-i-earned-10-000-within-the-last-7-months-17y-o-edition-f566651cef82",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Reading Message from Microsoft’s Private Yammer Group",
+        "url": "https://mearegtu.medium.com/reading-message-from-microsofts-private-yammer-group-6be844639bca",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "CVE-2022–35909 / CVE-2022–35910, Incorrect Access Control and XSS Stored to Jellyfin",
+        "url": "https://medium.com/stolabs/cve-2022-35909-cve-2022-35910-incorrect-access-control-and-xss-stored-to-jellyfin-967359c91058",
+        "desc": "Broken Access Control, XSS"
+      },
+      {
+        "name": "We were vulnerable - how a security company could have vulns",
+        "url": "https://www.volkis.com.au/blog/we-were-vulnerable/",
+        "desc": "Broken Access Control, Broken authorization, Information disclosure"
+      },
+      {
+        "name": "$1500 Of Broken Access Controls",
+        "url": "https://medium.com/@tobydavenn/1500-of-broken-access-controls-503d8a5f56f5",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "CVE-2022-25262 | JetBrains Hub single-click SAML response takeover",
+        "url": "https://github.com/yuriisanin/CVE-2022-25262",
+        "desc": "Broken authorization, SAML, OAuth"
+      },
+      {
+        "name": "How I was able to see likes and dislikes count even though is hidden by victim | YouTube #4",
+        "url": "https://bloggerrando.blogspot.com/2022/04/15-1.html",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "[3/3] Cache Poisoning & Lateral Movement @ GitLab",
+        "url": "https://medium.com/@_ip_/3-3-cache-poisoning-lateral-movement-gitlab-9c6288708576",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Broken session control leads to access the admin panel even after revoking the access!! — #ZOHO",
+        "url": "https://naveenroy008.medium.com/broken-session-control-leads-to-access-the-admin-panel-even-after-revoking-the-access-zoho-db219b19d2dd",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Securing Easy Appointments and earning CVE-2022-0482",
+        "url": "https://opencirt.com/hacking/securing-easy-appointments-cve-2022-0482/",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "MSRC – Joint security research write up – Azure AD Consent bypass disclosure with Kim Jamia – Q1/2022",
+        "url": "https://securecloud.blog/2022/04/09/msrc-join-security-research-write-up-azure-ad-consent-bypass-disclosure-with-kim-jamia-q1-2022/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "CVE-2021-4119: [Bookstack] Email harvesting via SQL \"LIKE\" clause exploitation",
+        "url": "https://haxatron.gitbook.io/vulnerability-research/vr1",
+        "desc": "Broken Access Control, SQL injection"
+      },
+      {
+        "name": "Broken session control leads to access private videos using the shared link even after revoking the access for specific time!! — #GoogleVRP",
+        "url": "https://naveenroy008.medium.com/broken-session-control-leads-to-access-private-videos-using-the-shared-link-even-after-revoking-the-84e31ac16fe4",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "I can see the dislikes count even though is hidden by YouTube | YouTube ($500)",
+        "url": "https://bloggerrando.blogspot.com/2022/03/13-1.html",
+        "desc": "Broken Access Control, IDOR"
+      },
+      {
+        "name": "How Did I Leak 5.2k Customer Data From a Large Company? (via Broken Access Control)",
+        "url": "https://canmustdie.medium.com/how-did-i-leak-5-2k-customer-data-from-a-large-company-via-broken-access-control-709eb4027409",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "403 forbidden bypass & Accessing config files using a header",
+        "url": "https://medium.com/@vishnurajr/403-forbidden-bypass-accessing-config-files-using-a-header-4bd172c25ff1",
+        "desc": "403 bypass, Broken authorization"
+      },
+      {
+        "name": "How can I access the members-only video comment? | YouTube ($5,000)",
+        "url": "https://bloggerrando.blogspot.com/2022/02/how-can-i-access-members-only-video.html",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Access Control Violation – Wiki Page Creation",
+        "url": "https://web.archive.org/web/20221228134225/https://machevalia.blog/access-control-violation-wiki-page-creation/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "How I messed up my own profile data",
+        "url": "https://medium.com/@himmat1005/how-i-messed-up-my-own-profile-data-94a4b09cb54c",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "How i found “Broken Access Control Through out-of-sync setup” and got $1000",
+        "url": "https://medium.com/@robert0/how-i-found-broken-access-control-through-out-of-sync-setup-and-got-1000-9143fc5febdd",
+        "desc": "Broken Access Control, Broken authorization"
+      },
+      {
+        "name": "Authorization bypass — Gmail",
+        "url": "https://infosecwriteups.com/authorization-bypass-gmail-2949af041fb",
+        "desc": "Spoofing"
+      },
+      {
+        "name": "How i was able to bypass a Pin code Protection",
+        "url": "https://xko2x.medium.com/how-i-was-able-to-bypass-a-pin-code-protection-8352295bb4fb",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "My first Google HOF",
+        "url": "https://rv09.medium.com/my-first-google-hof-b66c54f6acfd",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Bypassing Identity-Aware Proxy - Google Cloud Vulnerability",
+        "url": "https://www.seblu.de/2021/12/iap-bypass.html",
+        "desc": "Broken authorization, Token leak, OAuth"
+      },
+      {
+        "name": "Hacked Google-Meet…??!",
+        "url": "https://infosecwriteups.com/hacked-google-meet-40f364bb8368",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "RocketChat - Monitor User Messages",
+        "url": "https://securifyinc.com/disclosures/rocketchat-monitor-messages",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Never leave this tip while you hunting Broken Access Control",
+        "url": "https://secureitmania.medium.com/never-leave-this-tip-while-you-hunting-broken-access-control-f63c00b1e96a",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Privilege Escalation, worth of €300",
+        "url": "https://medium.com/@kashyapherry147/privilege-escalation-worth-of-300-b9a6eac3b0fa",
+        "desc": "Broken Access Control, IDOR, Privilege escalation"
+      },
+      {
+        "name": "From URL dumps digging to IDOR , BAC, Massive Phishing in Udemy",
+        "url": "https://hector0x.medium.com/from-url-dumps-digging-to-idor-bac-massive-phishing-in-udemy-6fa7f94ef256",
+        "desc": "Broken Access Control, Information disclosure, IDOR, HTML injection"
+      },
+      {
+        "name": "Accessing Apple’s internal UAT Slackbot for fun and non-profit",
+        "url": "https://shail-official.medium.com/accessing-apples-internal-uat-slackbot-for-fun-and-non-profit-25b167605f38",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Force Browsing bug at Facebook business plan ($500 Bounty)",
+        "url": "https://dewcode.medium.com/force-browsing-bug-at-facebook-business-plan-500-bounty-73d1bb4883af",
+        "desc": "Broken authorization, Forced browsing"
+      },
+      {
+        "name": "Bypassing GCP Org Policy with Custom Metadata",
+        "url": "https://kattraxler.github.io/gcp/hacking/2021/09/10/gcp-org-policy-bypass-ai-notebooks.html",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "GCP AI Notebooks Vulnerability - Remediation",
+        "url": "https://kattraxler.github.io/gcp/hacking/2021/09/11/gcp-ai-notebooks-vulnerability-remediation-update.html",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "How did I earned 6000$ from tokens and scopes in one day",
+        "url": "https://infosecwriteups.com/how-did-i-earned-6000-from-tokens-and-scopes-in-one-day-12f95c6bf8aa",
+        "desc": "Broken authorization, Privilege escalation"
+      },
+      {
+        "name": "Access to CrowdTangle Deletion Framework API",
+        "url": "https://philippeharewood.com/access-to-crowdtangle-deletion-framework-api/",
+        "desc": "Broken authorization, GraphQL"
+      },
+      {
+        "name": "Facebook Vulnerability: $1500 for Removing Document Cover",
+        "url": "https://medium.com/@muhammadsholikhin/facebook-vulnerability-1500-for-removing-document-cover-9ffd0173877b",
+        "desc": "Broken authorization, IDOR"
+      },
+      {
+        "name": "Broken Access control bug : Bypassing 403’s by finding another endpoint that do the same thing.",
+        "url": "https://tomorrowisnew.com/posts/broken-access-control-bug-bypassing-403-s-by-finding-another-endpoint-that-do-the-same-thing/",
+        "desc": "Broken Access Control, 403 bypass"
+      },
+      {
+        "name": "Accessing Restricted Documents With Extra JSON Body Content",
+        "url": "https://imranhudaa.medium.com/accessing-restricted-documentswith-extra-json-body-content-c59bc7224189",
+        "desc": "Mass assignment, Broken authorization"
+      },
+      {
+        "name": "[Google VRP] Privilege escalation on https://dialogflow.cloud.google.com",
+        "url": "https://0x01alka.medium.com/google-vrp-privilege-escalation-on-https-dialogflow-cloud-google-com-599af6c4516d",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "How i was able to bypass parental pin of showmax",
+        "url": "https://infosecwriteups.com/how-i-was-able-to-bypass-parental-pin-of-showmax-e6d6ec3af92d",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "How I could have accessed all your private videos/photos saved inside your device without even unlocking it?",
+        "url": "https://samiparyal.medium.com/how-i-could-have-accessed-all-your-private-videos-photos-saved-inside-your-device-without-even-1a7e455ddcc8",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "How I was able to see likes and dislikes count even though is hidden by victim | YouTube #3",
+        "url": "https://bloggerrando.blogspot.com/2021/06/how-many-likes-and-dislikes-that-was.html",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Auth Bypass in https://nearbydevices-pa.googleapis.com",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0004",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Workplace by Facebook | Unauthorized access to companies environment — $27,5k",
+        "url": "https://mvinni.medium.com/workplace-by-facebook-unauthorized-access-to-companies-environment-27-5k-a593a57092f1",
+        "desc": "Broken authorization, Logic flaw, IDOR"
+      },
+      {
+        "name": "Unauthorized access to admin setpassword page BY bypassing 403 Forbidden",
+        "url": "https://notifybugme.medium.com/unauthorized-access-to-admin-setpassword-page-by-bypass-403-forbidden-f10bbb92ab35",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "(POC) Untrim any live video on Facebook",
+        "url": "https://edmundaa222.medium.com/poc-untrim-any-live-video-on-facebook-ad6b97bad7c0",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Gain write permission of repositories with a bug in GitHub Actions",
+        "url": "https://blog.tyage.net/posts/2021-04-02-improper-access-control-github-workflow/",
+        "desc": "Broken Access Control, Logic flaw"
+      },
+      {
+        "name": "I felt like there were no more bugs left after winning € 2000 … But an email worth €750 changed my mind",
+        "url": "https://thexssrat.medium.com/i-felt-like-there-were-no-more-bugs-left-after-winning-2000-but-an-email-worth-750-changed-my-c7a507649060",
+        "desc": "Broken Access Control, IDOR"
+      },
+      {
+        "name": "How I was able to see likes and dislikes count even though is hidden by victim | YouTube #1",
+        "url": "https://bloggerrando.blogspot.com/2021/03/bug-bounty-like-and-dislike-count.html",
+        "desc": "Broken Access Control, IDOR"
+      },
+      {
+        "name": "How I was able to see likes and dislikes count even though is hidden by victim | YouTube #2",
+        "url": "https://bloggerrando.blogspot.com/2021/03/bug-bounty-idor-in-youtube-bounty.html",
+        "desc": "Broken Access Control, IDOR"
+      },
+      {
+        "name": "Multiple Authorization bypass issues in Google's Richmedia Studio",
+        "url": "https://www.ehpus.com/post/multiple-authorization-bypass-issues-in-google-s-richmedia-studio",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Messing with GitHub's fork collaboration for fun and profit",
+        "url": "https://blog.teddykatz.com/2021/03/10/fork-collab-abuse.html",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Join Facebook Group With Unpublish Page",
+        "url": "https://gevakun.medium.com/join-facebook-group-with-unpublish-page-cb649a20fb0e",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "RocketChat - Unauthenticated access to messages",
+        "url": "https://securifyinc.com/disclosures/rocketchat-unauthenticated-access-to-messages",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://ophionsecurity.com/blog/rockethchat-unauthenticated-messages",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Access private information about SparkAR effect owners who has a publicly viewable portfolio",
+        "url": "https://ysamm.com/?p=621",
+        "desc": "Broken authorization, Information disclosure, GraphQL"
+      },
+      {
+        "name": "Delete linked payments accounts of a Facebook page (or user)",
+        "url": "https://ysamm.com/?p=609",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Unauthorized Access to OData Entities + $2K Bounty From Microsoft",
+        "url": "https://medium.com/bugbountywriteup/unauthorized-access-to-odata-entities-2k-bounty-from-microsoft-e070b2ef88c2",
+        "desc": "Broken authorization, Information disclosure"
+      },
+      {
+        "name": "JavaScript analysis leading to Admin portal access",
+        "url": "https://rikeshbaniyaaa.medium.com/javascript-analysis-leading-to-admin-portal-access-ea30f8328c8e",
+        "desc": "Broken authorization, Broken Access Control"
+      },
+      {
+        "name": "Disclosing the members of private Facebook Group as a non-member.",
+        "url": "https://baibhavjha.com.np/blogs/fblitegroupmemberdisclosure/",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Delete Any Photos In Facebook",
+        "url": "https://lokeshdlk77.medium.com/delete-any-photos-in-facebook-832dbe81cdc4",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "From a 500 error to Django admin takeover",
+        "url": "https://blog.shashank.co/2020/11/from-500-error-to-django-admin-takeover.html",
+        "desc": "Authorization bypass, Account takeover"
+      },
+      {
+        "name": "Forcing for a bounty$$",
+        "url": "https://rafi-ahamed.medium.com/forcing-for-a-bounty-b637c468d7bd",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Perform substring search for emails even if Workplace admin hides email profile field.",
+        "url": "https://servicenger.com/blog/mobile/perform-substring-search-for-emails-even-if-workplace-admin-hides-email-profile-field/",
+        "desc": "Broken Access Control, Broken authorization"
+      },
+      {
+        "name": "Weak Password Setting function on practo.com",
+        "url": "https://medium.com/@aakashadhikari786/weak-password-setting-function-on-practo-com-79df78245b81",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Exploiting Admin Panel Like a Boss",
+        "url": "https://medium.com/@sechunter/exploiting-admin-panel-like-a-boss-fc2dd2499d31",
+        "desc": "Authorization bypass, Weak credentials"
+      },
+      {
+        "name": "SVE-2020-18025: Unauthorised access to Samsung secure folder files",
+        "url": "https://servicenger.com/blog/mobile/sve-2020-18025-unauthorised-access-to-samsung-secure-folder-files/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "How could I Tag Photo to any user’s Scrapbook on Facebook",
+        "url": "https://medium.com/bugbountywriteup/how-could-i-tag-photo-to-any-users-scrapbook-on-facebook-23ab15e6e4b4",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "The Noob Way Of Taking Over Accounts",
+        "url": "https://medium.com/@mudassirsharief58/the-noob-way-of-taking-over-accounts-81aee783c064",
+        "desc": "Broken authorization, Account takeover, Homograph attack"
+      },
+      {
+        "name": "Authorization bypass in Google’s ticketing system (Google-GUTS)",
+        "url": "https://www.ehpus.com/post/authorization-bypass-in-google-s-ticketing-system",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Hunting Android Application Bugs Using Android Studio.",
+        "url": "https://co0nan.gitbook.io/wirteups/",
+        "desc": "Broken authorization, Client-side enforcement of server-side security, Information disclosure"
+      },
+      {
+        "name": "Global grant uri in Android 8.0-9.0 (2018 year)",
+        "url": "https://www.vulnano.com/2020/07/global-grant-uri-in-android-80-90-2018.html",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Case Study I - Browser Anomaly with Facebook Apps -1500$",
+        "url": "https://blog.easysiem.com/application-security/case-study-i-browser-anomaly-with-facebook-apps-1500usd",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Hinge Hackerone Writeup",
+        "url": "https://tbutler0x90.medium.com/hinge-hackerone-writeup-dd81fd410e0d",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "PDF report",
+        "url": "https://web.archive.org/web/20210827070751/https://tbutler.org/assets/pdf/Butler,Tyler-MAID-Hinge-BBR.pdf",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Bypassing Message Request inbox",
+        "url": "https://medium.com/@yaala/bypassing-message-request-inbox-cf54f859dd25",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Change any link at https://fbwat.ch/",
+        "url": "https://philippeharewood.com/change-any-link-at-https-fbwat-ch/",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Become member of close & public group",
+        "url": "https://medium.com/@yaala/become-member-of-close-public-group-9564c359c050",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Easy bounties with subdomain discovery - Using Project Sonar for bug bounty",
+        "url": "https://torbencapiau.be/?p=106",
+        "desc": "Broken Access Control, Broken authorization"
+      },
+      {
+        "name": "Change the profanity filter for any Facebook page",
+        "url": "https://philippeharewood.com/change-the-profanity-filter-for-any-facebook-page/",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Private Dashboards were accessible by other Admins in Analytics Dashboard",
+        "url": "https://medium.com/@rohitcoder/private-dashboards-were-accessible-by-other-admins-in-analytics-dashboard-558010a379ab",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Ok Google! bypass ‘flag_secure’",
+        "url": "https://pankajupadhyay.in/2020/05/01/ok-google-bypass-flag-secure/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Private giant chat app – Send message to victim while sender blocked",
+        "url": "https://servicenger.com/blog/mobile/private-bounty-sendmsg/",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Hiding ourself in close friend’s list and avoiding victim to remove us from his close friend’s list.",
+        "url": "https://baibhavjha.com.np/blogs/hidinginclosefriendlist/",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Generate valid signatures for files hosted in Facebook CDNs",
+        "url": "https://ysamm.com/?p=404",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Page Admin Disclosure via an Upgraded Page Post",
+        "url": "https://medium.com/@timpaxerror/page-admin-disclosure-via-an-upgraded-page-post-57863fb02c50",
+        "desc": "Broken authorization, Information disclosure"
+      },
+      {
+        "name": "Hunting Tesla Model Y Secrets in the Parts Catalog",
+        "url": "https://medium.com/@evan.connelly/hunting-tesla-model-y-secrets-in-the-parts-catalog-2f453f853dd8",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Hijacking shared report links in Google Data Studio",
+        "url": "https://medium.com/@sushiwushi2/hijacking-shared-report-links-in-google-data-studio-75eab320c391",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "How I get my first SWAG from SIDN (Sensitive Data Expose)",
+        "url": "https://medium.com/@mehedi1194/how-i-get-my-first-swag-from-sidn-sensitive-data-expose-fc8e202fef85",
+        "desc": "Broken Access Control, Information disclosure"
+      },
+      {
+        "name": "Adding a malicious notebook to be treated like a trusted notebook in Google Colab — 1337$",
+        "url": "https://medium.com/@raushanraj_65039/adding-a-malicious-notebook-to-be-treated-like-a-trusted-notebook-in-google-colab-1337-b84353a9f77",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Bypassing Brand Collabs Manager Eligibility on Facebook",
+        "url": "https://medium.com/nassec-cybersecurity-writeups/bypassing-brand-collabs-manager-eligibility-7d26523da816",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Authorization bug that every bug hunter missed on a popular program",
+        "url": "https://fellchase.blogspot.com/2019/12/authorization-bug-that-every-bug-hunter-missed-on-a-popular-program.html",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Getting access to disabled/hidden features with the help of Burpsuite Match and Replace settings",
+        "url": "https://medium.com/@johnssimon_6607/getting-access-to-disabled-hidden-features-with-the-help-of-burp-match-and-replace-e1d7b70d131e",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Reply To Instagram Stories where privacy of who can reply is set to ‘Nobody’. (Part 2)",
+        "url": "https://baibhavjha.com.np/blogs/instagramstory2/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Bypassing the patch for my previous Instagram bug.",
+        "url": "https://medium.com/bugbountywriteup/bypassing-the-fix-of-my-previous-instagram-bug-49ece4ea7e1d",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Bug Bounty: Broken API Authorization",
+        "url": "https://medium.com/@th3hidd3nmist/bug-bounty-broken-api-authorization-d30c940ccb42",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Whitehat test accounts can act as Hidden Admin with Business manager / Ad Accounts.",
+        "url": "https://medium.com/@rohitcoder/whitehat-test-accounts-can-act-as-hidden-admin-with-business-manager-ad-accounts-ce75ead5ffff",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Add users to roles on Facebook pages without an invitation consent",
+        "url": "https://philippeharewood.com/add-users-to-roles-on-facebook-pages-without-an-invitation-consent/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Subscribe to the list of requesters to join a Facebook live video using MQTT",
+        "url": "https://philippeharewood.com/subscribe-to-the-list-of-requesters-to-join-a-facebook-live-video-using-mqtt/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Add new user with Admin permission and takeover the organization",
+        "url": "https://medium.com/@tarekmohamed_20773/add-new-user-with-admin-permission-and-takeover-the-organization-6318ee10154a",
+        "desc": "Broken authorization, Privilege escalation"
+      },
+      {
+        "name": "Create living room polls as a Facebook page analyst",
+        "url": "https://philippeharewood.com/create-living-room-polls-as-a-facebook-page-analyst/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Sending Message as page being an analyst/ advertiser?",
+        "url": "https://medium.com/@baibhavanandjha/sending-message-as-page-being-an-analyst-advertiser-eb0317376f43",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "How I made my first $$$ from finding a bug in Facebook",
+        "url": "https://medium.com/@aayushpokhrel/how-i-made-my-first-from-finding-a-bug-in-facebook-da3b11e550f0",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Facebook Bug Bounty: Reading WhatsApp contacts list without unlocking the device",
+        "url": "https://medium.com/@ar_arvind/facebook-bug-bounty-reading-whatsapp-contacts-list-without-unlocking-the-device-a40e9c660a42",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "ByPassing fix of Domain Blocking feature in Business Manager",
+        "url": "https://medium.com/@rohitcoder/bypassing-fix-of-domain-blocking-feature-in-business-manager-41949a18460c",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "View orders and financial reports lists for any page shop.",
+        "url": "https://ysamm.com/?p=281",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Reposted [2019]: Hacking YouTube for #fun and #profit",
+        "url": "https://medium.com/@dekeeu/reposted-2019-hacking-youtube-for-fun-and-profit-8685dd475e30",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Subscribe to typing notifications for any Instagram user",
+        "url": "https://philippeharewood.com/subscribe-to-typing-notifications-for-any-instagram-user/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Get Page Inbox notifications for any Facebook page",
+        "url": "https://philippeharewood.com/get-page-inbox-notifications-for-any-facebook-page/",
+        "desc": "Broken authorization, Information disclosure"
+      },
+      {
+        "name": "Facebook Bug : Sending messages as a page with jobmanager permission",
+        "url": "https://medium.com/@0x01devansh/facebook-bug-sending-messages-as-a-page-with-jobmanager-permission-763dc0d8e32c",
+        "desc": "Broken authorization, Privilege escalation"
+      },
+      {
+        "name": "Hacking intoTinder’s Premium Model",
+        "url": "https://medium.com/@sansyrox/hacking-tinders-premium-model-43f9f699d44",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "A malicious editor of a page can support to a community action which can’t be unsupported by the admin!",
+        "url": "https://medium.com/@hazzaazi31/a-malicious-editor-of-a-page-can-support-to-a-community-action-which-cant-be-unsupported-by-the-f568c3762042",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Facebook BugBounty : Short story on Page admin disclosure",
+        "url": "https://web.archive.org/web/20200928092650/https://pwnsec.ninja/2019/06/28/facebook-bugbounty-short-story-on-page-admin-disclosure/",
+        "desc": "Broken authorization, Privilege escalation"
+      },
+      {
+        "name": "Toggle Group Rules Agreement as a non-member",
+        "url": "https://philippeharewood.com/toggle-group-rules-agreement-as-a-non-member/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Page Admin Disclosure | Facebook Bug Bounty 2019",
+        "url": "https://medium.com/@evilboyajay/page-admin-disclosure-facebook-bug-bounty-2019-ee9920e768eb",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Business user Employees could have applied block list to all ad accounts listed in the business manager.",
+        "url": "https://medium.com/@rohitcoder/business-user-employees-can-add-edit-change-or-apply-block-list-to-a-business-account-7b3e8aae667e",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Missing access control at play store",
+        "url": "https://vishwarajbhattrai.wordpress.com/2019/06/03/missing-access-control-at-play-store/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Multiple API issues due to Fixed Authorization token.",
+        "url": "https://medium.com/@mustafakhan_89646/multiple-api-issues-due-to-fixed-authorization-token-17365056f17a",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Reply To Instagram Stories where privacy of who can reply is set to ‘Nobody’.",
+        "url": "https://baibhavjha.com.np/blogs/instagramstory/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Broken Access: Posting to Google private groups through any user in the group",
+        "url": "https://medium.com/@elberandre/broken-access-posting-to-google-private-groups-through-any-user-in-the-group-3becfa818894",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Missing Authorization check while deleting App Review for Marketing API",
+        "url": "https://whitehatfamilyguy.blogspot.com/2019/04/missing-authorization-check-while.html",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Disclose the content of internal Facebook Javascript modules.",
+        "url": "https://ysamm.com/?p=256",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Responsible disclosure: improper access control in Gitlab private project.",
+        "url": "https://rpadovani.com/gitlab-responsible-disclosure",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Google Groups Authorization Bypass",
+        "url": "https://medium.com/@daniel.marad/post-komodosec-google-groups-authorization-bypass-500-bounty-adb371d16ab6",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "The Outlook Winner is Dash",
+        "url": "https://blog.ettic.ca/the-outlook-winner-is-dash-ac15dbc4098d",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Slack announcement-only channel post restriction bypass",
+        "url": "https://www.rodneybeede.com/security/slack-announcement-only-channel-post-restriction-bypass.html",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Fixed : Register any email address on Facebook Account",
+        "url": "https://medium.com/@addictrao20/fixed-register-any-email-address-on-facebook-account-c6d1c3eb810d",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "A simple Account takeover misusing JWT late expiration",
+        "url": "http://obsidianterminal.blogspot.com/2019/03/a-simple-account-takeover-misusing-jwt.html",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Download any organisation Data — S3 amazonaws Misconfiguration",
+        "url": "https://medium.com/@ChandSingh/download-any-organisation-data-s3-amazonaws-64059847e06",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Exploiting Google Calendars",
+        "url": "https://sites.google.com/securifyinc.com/secblogs/exploitingcalendars",
+        "desc": "Broken authorization, Information disclosure"
+      },
+      {
+        "name": "Bypass password confirmation in Facebook “DYI” feature",
+        "url": "https://ysamm.com/?p=240",
+        "desc": "Broken authorization, IDOR"
+      },
+      {
+        "name": "Export Facebook audience network reports of any business",
+        "url": "https://ysamm.com/?p=214",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "How I found a simple bug in Facebook without any Test",
+        "url": "https://medium.com/bugbountywriteup/how-i-found-a-simple-bug-in-facebook-without-any-test-3bc8cf5e2ca2",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Guest blog: Eray Mitrani - Hacking isn’t an exact science",
+        "url": "https://blog.detectify.com/2019/01/29/hacking-isnt-an-exact-science/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Unsecured access to personal data of a million Leo Express users",
+        "url": "https://websecblog.com/vulns/leoexpress-personal-data/",
+        "desc": "Broken authorization, XSS"
+      },
+      {
+        "name": "Modify users profiles of techprep.fb.com",
+        "url": "https://ysamm.com/?p=30",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Facebook PageAnalyst Could Add oneself as Moderator on Group",
+        "url": "https://www.symbo1.com/articles/2019/01/11/fb-pageanalyst-could-add-oneself-as-moderator-on-group.html",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "View the contact list for a Messenger Kid as a parent-approved contact",
+        "url": "https://philippeharewood.com/view-the-contact-list-for-a-messenger-kid-as-a-parent-approved-contact/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Facebook Android Application",
+        "url": "https://www.ash-king.co.uk/downloading-any-file-via-facebook-android.html",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Bypassing Access Control in a Program on Hackerone !!",
+        "url": "https://medium.com/@pig.wig45/bypassing-access-control-in-a-program-on-hackerone-ef213ab34703",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Unauthenticated user can upload an attachment at HackerOne",
+        "url": "https://medium.com/@modam3r5/unauthenticated-user-can-upload-an-attachment-at-hackerone-aff2a0c573b8",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Exploiting Two Endpoints to get Account Takeover",
+        "url": "https://medium.com/@hritik.3hs/exploiting-two-endpoints-to-get-account-takeover-651813d0a33b",
+        "desc": "Broken authorization, Privilege escalation"
+      },
+      {
+        "name": "Facebook WhiteHat: Able to access group plan even after leaving the group",
+        "url": "https://whitehatfamilyguy.blogspot.com/2018/12/able-to-access-facebook-group-plan-even.html",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "How I Managed to Create Unauthorized Comments on Facebook Live Stream",
+        "url": "https://www.askbuddie.com/blog/unauthorized-comments-on-facebook-live-stream/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Facebook Business Takeover",
+        "url": "https://philippeharewood.com/facebook-business-takeover/",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Shopify Athena Bug",
+        "url": "https://sites.google.com/securifyinc.com/secblogs/shopify-athena-bug",
+        "desc": "Broken authorization, Information disclosure"
+      },
+      {
+        "name": "Facebook Bug Bounty! {Permission Bug}",
+        "url": "https://medium.com/@alicanact60/facebook-bug-bounty-permission-bug-19c9358d2297",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "https://www.updatelap.com/2018/08/privileged-escalation-in-facebook-rooms.html",
+        "url": "https://www.updatelap.com/2018/08/privileged-escalation-in-facebook-rooms.html",
+        "desc": "Broken authorization, Privilege escalation"
+      },
+      {
+        "name": "Distorted and Undeletable Posts in Facebook Group",
+        "url": "https://medium.com/bugbountywriteup/distorted-and-undeletable-posts-in-facebook-group-9424e15f5551",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "[Twitter Bug Bounty] Misconfigured JSON endpoint on ads.twitter.com lead to Access control issue and Information Disclosure of role privileged users.",
+        "url": "https://web.archive.org/web/20191219011242/https://medium.com/@zk34911/twitter-bug-bounty-misconfigured-json-endpoint-on-ads-twitter-com-2771ec83a82",
+        "desc": "Broken authorization, Information disclosure"
+      },
+      {
+        "name": "FakesApp: A Vulnerability in WhatsApp",
+        "url": "https://research.checkpoint.com/2018/fakesapp-a-vulnerability-in-whatsapp/",
+        "desc": "Content spoofing, Broken authorization, Privacy issue"
+      },
+      {
+        "name": "Unauth meetings access",
+        "url": "https://sites.google.com/securifyinc.com/vrp-writeups/google-meet/authorization-bugs",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Bypass Admin approval, Mute Member and Posting Permissions for Only admins in Facebook groups",
+        "url": "https://medium.com/bugbountywriteup/bypass-admin-approval-mute-member-and-posting-permissions-for-only-admins-in-facebook-groups-ef476cb3d524",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Using a GitHub app to escalate to an organization owner for a $10,000 bounty",
+        "url": "https://medium.com/@cachemoney/using-a-github-app-to-escalate-to-an-organization-owner-for-a-10-000-bounty-4ec307168631",
+        "desc": "Broken authorization, IDOR"
+      },
+      {
+        "name": "AWS Security Flaw which can grant admin access!",
+        "url": "https://medium.com/ymedialabs-innovation/an-aws-managed-policy-that-allowed-granting-root-admin-access-to-any-role-51b409ea7ff0",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "How I used a simple Google query to mine passwords from dozens of public Trello boards",
+        "url": "https://medium.freecodecamp.org/discovering-the-hidden-mine-of-credentials-and-sensitive-information-8e5ccfef2724",
+        "desc": "Broken authorization, Information disclosure"
+      },
+      {
+        "name": "Asus Control Center – An Information Disclosure and a database connection Clear-Text password leakage Vulnerability",
+        "url": "https://www.seekurity.com/blog/general/asus-control-center-an-information-disclosure-and-a-database-connection-clear-text-password-leakage-vulnerability/",
+        "desc": "Broken authorization, Information disclosure"
+      },
+      {
+        "name": "Multiple security vulnerabilities in domains belonging to Google",
+        "url": "https://sysdream.com/news/lab/2018-04-30-multiple-security-vulnerabilities-in-domains-belonging-to-google/",
+        "desc": "Broken Access Control, Path traversal, Stored XSS"
+      },
+      {
+        "name": "Bypassing the Confirmation Email for Newsletter (bof.nl)",
+        "url": "https://medium.com/@mdisrail2468/bypassing-the-confirmation-email-for-newsletter-bof-nl-682c05cb927f",
+        "desc": "Broken authorization, IDOR"
+      },
+      {
+        "name": "Bypassing the Current Password Protection at PayPal TechSupport Portal",
+        "url": "https://medium.com/@YoKoKho/bypassing-the-current-password-protection-at-techsupport-portal-b9005ee17e64",
+        "desc": "Broken authorization, Account takeover"
+      },
+      {
+        "name": "How I hacked companies related to the crypto currency and earned $60,000",
+        "url": "https://medium.com/@iSecMax/how-i-hacked-companies-related-to-the-crypto-currency-and-earned-60-000-93e9b3299f4e",
+        "desc": "Broken authorization, CSRF, IDOR, Stored XSS, HTML injection"
+      },
+      {
+        "name": "Facebook BugBounty: Intercept incoming friend requests of Victim add/accept to your facebook account",
+        "url": "https://whitehatfamilyguy.blogspot.com/2019/04/hijacking-friend-requests-facebook.html",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "How I hacked 74k users of a website.",
+        "url": "https://medium.com/@agrawalsmart7/how-i-hacked-74k-users-of-a-website-869e8a0b319",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Facebook Bug Bounty Reports",
+        "url": "https://medium.com/@raushanraj_65039/facebook-bug-bounty-reports-1c1b8b55c050",
+        "desc": "Broken authorization, Logic flaw, Information disclosure"
+      },
+      {
+        "name": "[Yahoo Bug Bounty] Unauthorized Access to Unisphere Management Server Debugging Facility on https://bf1-uaddbcx-002.data.bf1.yahoo.com/Debug/",
+        "url": "https://web.archive.org/web/20191218054030/https://medium.com/@zk34911/yahoo-bug-bounty-unauthorized-access-to-unisphere-management-server-debugging-facility-on-448aeb6d0c94",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Using App Ads Helper as an Analytic User",
+        "url": "https://medium.com/@joshuaregio/using-app-ads-helper-as-an-analytic-user-e751fcf9c594",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Device Authorization Bypass!",
+        "url": "https://medium.com/bugbountywriteup/device-authorization-bypass-aa508c9193ed",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Luminate Internal Privilege Escalation — Admin to Owner",
+        "url": "https://medium.com/@rojanrijal/luminate-internal-privilege-escalation-admin-to-owner-2ca28e575985",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Bypassing Facebook Profile Picture Guard Security.",
+        "url": "https://hackernoon.com/bypassing-facebook-profile-picture-guard-security-f0676550f089",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "$10k host header",
+        "url": "https://web.archive.org/web/20200411123311/https://sites.google.com/site/testsitehacking/10k-host-header",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Missing Authorization check in Facebook Pages Manager",
+        "url": "https://medium.com/@arbazhussain/missing-authorization-check-in-facebook-pages-manager-9f7bd879ff33",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Fabric.io API permission apocalypse – Privilege Escalations",
+        "url": "https://wesecureapp.com/blog/fabric-io-api-permission-apocalypse-privilege-escalations",
+        "desc": "Broken authorization, Account takeover"
+      },
+      {
+        "name": "Posting on groups as people whenever their email was known by an attacker",
+        "url": "https://medium.com/@zahidali_93675/posting-on-groups-as-people-whenever-their-email-was-known-by-an-attacker-9dc8d7baf970",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Road to (unauthenticated) recovery: downloading GitHub SSO bypass codes",
+        "url": "https://ysx.me.uk/road-to-unauthenticated-recovery-downloading-github-saml-codes/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Vulnerabilities in Facebook Login Approval Form",
+        "url": "https://medium.com/@zahidali_93675/vulnerabilities-in-facebook-login-approval-form-dfa5fce92023",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Bypassed Facebook Phone Number Security",
+        "url": "https://medium.com/@zahidali_93675/bypassed-facebook-phone-number-security-9e2d34dc063b",
+        "desc": "Broken authorization, Logic flaw, Information disclosure"
+      },
+      {
+        "name": "Facebook Groups Hack",
+        "url": "https://medium.com/@zahidali_93675/hijack-facebook-groups-721c08526326",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Watch Paint Dry: How I got a game on the Steam Store without anyone from Valve ever looking at it.",
+        "url": "https://medium.com/swlh/watch-paint-dry-how-i-got-a-game-on-the-steam-store-without-anyone-from-valve-ever-looking-at-it-2e476858c753",
+        "desc": "Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Broken Access Control in bingmapsportal !!!",
+        "url": "https://medium.com/bugbountywriteup/broken-access-control-in-bingmapsportal-a012bffd2c43",
+        "desc": "Broken Access Control"
+      },
+      {
+        "name": "Hacking Facebook Pages",
+        "url": "https://thezerohack.com/hacking-facebook-pages",
+        "desc": "Broken authorization, Privilege escalation, Broken Access Control"
+      },
+      {
+        "name": "Bypass ad account roles vulnerability 2015",
+        "url": "https://blog.darabi.me/2015/03/facebook-bypass-ads-account-roles.html",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Removing Covers Images on Friendship Pages, on Facebook",
+        "url": "https://whitton.io/articles/removing-covers-images-on-friendship-pages-on-facebook/",
+        "desc": "Broken authorization"
+      },
+      {
+        "name": "Hijacking a Facebook Account with SMS",
+        "url": "https://whitton.io/articles/hijacking-a-facebook-account-with-sms/",
+        "desc": "Broken authorization, Account takeover"
+      },
+      {
+        "name": "Overwriting Banner Images on Etsy",
+        "url": "https://whitton.io/articles/overwriting-banner-images-on-etsy/",
+        "desc": "Broken authorization"
+      },
+      {
         "name": "Hx01 Abusing Data Protection Laws For D0xing & Account Takeovers",
         "url": "https://hx01.me/Abusing_Data_Protection_Laws_For_D0xing_and_Account_Takeovers.pdf",
         "desc": "Account Takeover (ATO) vulnerability"
