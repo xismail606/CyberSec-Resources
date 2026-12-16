@@ -15858,6 +15858,386 @@ window.__cyberData = [
     "theme": "cat-android",
     "links": [
       {
+        "name": "Finding Hidden Threats: How I Found Leaked AWS Credentials in an Android App API Using DAST",
+        "url": "https://blog.securitybreached.org/2024/06/28/finding-hidden-threats-how-i-found-leaked-aws-credentials-in-an-android-app-api-using-dast/",
+        "desc": "Android, Information disclosure"
+      },
+      {
+        "name": "20 Security Issues Found in Xiaomi Devices",
+        "url": "https://blog.oversecured.com/20-Security-Issues-Found-in-Xiaomi-Devices/",
+        "desc": "Android, OS command injection, Insecure intent, XSS, Memory corruption, Hardcoded private key"
+      },
+      {
+        "name": "BlackBerry MDM Has Some Authentication Flaws",
+        "url": "https://emptynebuli.github.io/tooling/2024/04/22/blackberryMDM.html",
+        "desc": "Android, Hardcoded API keys, Username enumeration"
+      },
+      {
+        "name": "Unsecured Content Provider leads to Account Takeover",
+        "url": "https://medium.com/@ahmedelmorsy312/unsecure-content-provider-led-to-account-takeover-1e45d716bd7c",
+        "desc": "Android, Account takeover, Improper Export of Android Application Components"
+      },
+      {
+        "name": "Element Android CVE-2024-26131, CVE-2024-26132 - Never Take Intents From Strangers",
+        "url": "https://www.shielder.com/blog/2024/04/element-android-cve-2024-26131-cve-2024-26132-never-take-intents-from-strangers/",
+        "desc": "Intent redirection, Insecure intent, Android"
+      },
+      {
+        "name": "How did we find the same vulnerability in 9 Android Apps",
+        "url": "https://medium.com/@ahmedelmorsy312/how-did-we-find-the-same-vulnerability-in-9-android-apps-caca254a5ba9",
+        "desc": "Android, Insecure deeplink"
+      },
+      {
+        "name": "Introducing MavenGate: a supply chain attack method for Java and Android applications",
+        "url": "https://blog.oversecured.com/Introducing-MavenGate-a-supply-chain-attack-method-for-Java-and-Android-applications/#vulnerable-dependencies-in-real-projects",
+        "desc": "Dependency hijacking, Android, Maven, Supply chain attack"
+      },
+      {
+        "name": "Android-based PAX POS vulnerabilities (Part 1)",
+        "url": "https://blog.stmcyber.com/pax-pos-cves-2023/",
+        "desc": "POS, Android, Local Privilege Escalation, Parameter injection"
+      },
+      {
+        "name": "How I Helped Indonesian Startup Company to Prevent Millions of PII Data Leaks",
+        "url": "https://medium.com/@blackarazi/how-i-helped-indonesian-startup-company-to-prevent-millions-of-pii-data-leaks-55ef3edbd35d",
+        "desc": "Android, Broken Access Control, Information disclosure"
+      },
+      {
+        "name": "Genie Aladdin Connect Retrofit Garage Door Opener: Multiple Vulnerabilities",
+        "url": "https://www.rapid7.com/blog/post/2024/01/03/genie-aladdin-connect-retrofit-garage-door-opener-multiple-vulnerabilities/",
+        "desc": "Android, XSS, Insecure data storage, Missing authentication, IDOR"
+      },
+      {
+        "name": "The ART of Chaining Vulnerabilities",
+        "url": "https://ahmdhalabi.medium.com/the-art-of-chaining-vulnerabilities-e65382b7c627",
+        "desc": "Android, WAF bypass, Bruteforce, Hardcoded credentials, RCE"
+      },
+      {
+        "name": "Hunting for Android Privilege Escalation with a 32 Line Fuzzer",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/hunting-for-android-privilege-escalation-with-a-32-line-fuzzer/",
+        "desc": "Android, Fuzzing, Memory corruption, Local Privilege Escalation"
+      },
+      {
+        "name": "You Are Not Where You Think You Are, Opera Browsers Address Bar Spoofing Vulnerabilities",
+        "url": "https://medium.com/@renwa/you-are-not-where-you-think-you-are-opera-browsers-address-bar-spoofing-vulnerabilities-aa36ad8321d8",
+        "desc": "Address Bar Spoofing, XSS, Android"
+      },
+      {
+        "name": "Uncovering a Critical Vulnerability in Samsung Mobile Security: A Bug Bounty Journey",
+        "url": "https://medium.com/@garkolym/uncovering-a-critical-vulnerability-in-samsung-mobile-security-a-bug-bounty-journey-95d614ba1841",
+        "desc": "Android, Account takeover"
+      },
+      {
+        "name": "Bypassing Hardened Android Applications",
+        "url": "https://notsosecure.com/bypassing-hardened-android-applications",
+        "desc": "Android"
+      },
+      {
+        "name": "Access of Android protected components via embedded intent | Android App Pentesting",
+        "url": "https://medium.com/@abhishek.karle92/access-of-android-protected-components-via-embedded-intent-android-app-pentesting-5618ae3cc9b2",
+        "desc": "Android, Improper Export of Android Application Components, XSS"
+      },
+      {
+        "name": "One mistake, Three bugs: Comprehensive android pentesting.",
+        "url": "https://medium.com/@kushjain0107/one-mistake-three-bugs-comprehensive-android-pentesting-a8fc68e36af5",
+        "desc": "Android, Bruteforce, Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "Leveraging Android Permissions: A Solver Approach",
+        "url": "https://blog.thalium.re/posts/leveraging-android-permissions/",
+        "desc": "Android, Local Privilege Escalation"
+      },
+      {
+        "name": "Hacking Chess.com: My Journey to Unlock Premium Bots on the Android App",
+        "url": "https://medium.com/@icebre4ker/hacking-chess-com-my-journey-to-unlock-premium-bots-on-the-android-app-d8cac9d25094",
+        "desc": "Android, Privilege escalation"
+      },
+      {
+        "name": "Testing a new encrypted messaging app's extraordinary claims",
+        "url": "https://crnkovic.dev/testing-converso/",
+        "desc": "Android, Firebase, Cryptographic issues, Privacy issue, Information disclosure"
+      },
+      {
+        "name": "Steal authentication token with one-click on misconfigured WebView.",
+        "url": "https://0xwise.medium.com/are-clicking-links-safe-f7cfcae2e421",
+        "desc": "Android, Webview, Account takeover"
+      },
+      {
+        "name": "How to avoid the aCropalypse",
+        "url": "https://blog.trailofbits.com/2023/03/30/acropalypse-polytracker-blind-spots/",
+        "desc": "Privacy issue, Information disclosure, Android"
+      },
+      {
+        "name": "Attacking Android Antivirus Applications",
+        "url": "https://blog.scrt.ch/2023/03/29/attacking-android-antivirus-applications/",
+        "desc": "Android, Improper Export of Android Application Components"
+      },
+      {
+        "name": "Exploiting aCropalypse: Recovering Truncated PNGs",
+        "url": "https://www.da.vidbuchanan.co.uk/blog/exploiting-acropalypse.html",
+        "desc": "Privacy issue, Information disclosure, Android"
+      },
+      {
+        "name": "How I Leak Other’s Access Token by Exploiting Evil Deeplink Flaw",
+        "url": "https://infosecwriteups.com/how-i-leak-others-access-token-by-exploiting-evil-deeplink-flaw-a0a566677639",
+        "desc": "Insecure deeplink, Android, Account takeover"
+      },
+      {
+        "name": "Protecting Android clipboard content from unintended exposure",
+        "url": "https://www.microsoft.com/en-us/security/blog/2023/03/06/protecting-android-clipboard-content-from-unintended-exposure/",
+        "desc": "Android"
+      },
+      {
+        "name": "The code that wasn’t there: Reading memory on an Android device by accident",
+        "url": "https://github.blog/2023-02-23-the-code-that-wasnt-there-reading-memory-on-an-android-device-by-accident/",
+        "desc": "Kernel hacking, Android, Memory leak, Memory corruption"
+      },
+      {
+        "name": "Access Twitter blue features using deeplink without a subscription.",
+        "url": "https://servicenger.com/mobile/android/access-twitter-blue-features-using-deeplink-without-a-paid-subscription/",
+        "desc": "Insecure deeplink, Android"
+      },
+      {
+        "name": "Found an URL in the android application source code which lead to an IDOR",
+        "url": "https://vengeance.medium.com/found-an-url-in-the-android-application-source-code-which-lead-to-an-idor-1b8768708756",
+        "desc": "Android, Information disclosure, IDOR"
+      },
+      {
+        "name": "Reversing UK mobile rail tickets",
+        "url": "https://eta.st/2023/01/31/rail-tickets.html",
+        "desc": "Reverse engineering, Android"
+      },
+      {
+        "name": "How I Found My First Bug in Android App",
+        "url": "https://medium.com/@severustalin/how-i-found-my-first-bug-in-android-41153093ba57",
+        "desc": "Android, Authentication bypass, Insecure intent"
+      },
+      {
+        "name": "Technical Advisory – Multiple Vulnerabilities in the Galaxy App Store (CVE-2023-21433, CVE-2023-21434)",
+        "url": "https://research.nccgroup.com/2023/01/20/technical-advisory-multiple-vulnerabilities-in-the-galaxy-app-store-cve-2023-21433-cve-2023-21434/",
+        "desc": "Android, Insecure intent, Insecure deeplink, URL validation bypass"
+      },
+      {
+        "name": "Instagram vulnerability : Turn off all type of message requests using deeplink (Android)",
+        "url": "https://servicenger.com/mobile/instagram-vulnerability-turn-off-message-requests-deeplink/",
+        "desc": "Insecure deeplink, Android"
+      },
+      {
+        "name": "Manipulating AES Traffic using a Chain of Proxies and Hardcoded Keys",
+        "url": "https://blog.dixitaditya.com/manipulating-aes-traffic-using-a-chain-of-proxies-and-hardcoded-keys",
+        "desc": "Android, Hardcoded credentials, Client-side encryption bypass"
+      },
+      {
+        "name": "[Hacking Bank] The Second Story of Finding Critical Vulnerabilities on Banking Application",
+        "url": "https://medium.com/@protostar0/hacking-bank-the-second-story-of-finding-critical-vulnerabilities-on-banking-application-ac20cd8f3dad",
+        "desc": "Android, Hardcoded credentials, IDOR"
+      },
+      {
+        "name": "Gcash Vulnerability Walkthrough",
+        "url": "https://nmochea.medium.com/gcash-vulnerability-walkthrough-c7c938163dfb",
+        "desc": "Android, Insecure deeplink, Insecure intent"
+      },
+      {
+        "name": "Shopping App Deeplink Arbitrary URLs",
+        "url": "https://nmochea.medium.com/shopping-app-deeplink-arbitrary-urls-91a143a45c11",
+        "desc": "Insecure deeplink, Android"
+      },
+      {
+        "name": "Vulnerability in TikTok Android app could lead to one-click account hijacking",
+        "url": "https://www.microsoft.com/security/blog/2022/08/31/vulnerability-in-tiktok-android-app-could-lead-to-one-click-account-hijacking/",
+        "desc": "Insecure deeplink, Android"
+      },
+      {
+        "name": "Identity Confusion in WebView-based Mobile App-in-app Ecosystems",
+        "url": "https://www.usenix.org/conference/usenixsecurity22/presentation/zhang-lei",
+        "desc": "Android, iOS"
+      },
+      {
+        "name": "Hacking into the worldwide Jacuzzi SmartTub network",
+        "url": "https://eaton-works.com/2022/06/20/hacking-into-the-worldwide-jacuzzi-smarttub-network/",
+        "desc": "SPA, Android, JWT, Privilege escalation, Mass assignment"
+      },
+      {
+        "name": "Impact of an Insecure DeepLink",
+        "url": "https://securityflow.io/impact-of-an-insecure-deep-link/",
+        "desc": "Insecure deeplink, Android"
+      },
+      {
+        "name": "Samsung Galaxy - Any App Can Install Any App In The Galaxy App Store",
+        "url": "https://labs.f-secure.com/advisories/samsung-galaxy-any-app-can-install-any-app/",
+        "desc": "Android, Insecure intent"
+      },
+      {
+        "name": "Samsung Flow - Any App Can Read The External Storage",
+        "url": "https://labs.f-secure.com/advisories/samsung-flow-any-app-can-read-the-external-storage/",
+        "desc": "Android, Insecure intent"
+      },
+      {
+        "name": "When Equal is Not, Another WebView Takeover Story",
+        "url": "https://valsamaras.medium.com/when-equal-is-not-another-webview-takeover-story-730be8d6e202",
+        "desc": "Android"
+      },
+      {
+        "name": "Write Up – Android Application Screen Lock Bypass Via ADB Brute Forcing",
+        "url": "https://omespino.com/write-up-private-bug-bounty-bypass-redacted-android-application-screen-lock-via-local-brute-forcing/",
+        "desc": "Android, Bruteforce, Authentication bypass"
+      },
+      {
+        "name": "Facebook android vulnerability: Launching internal/tighten deeplink onbehalf of user",
+        "url": "https://servicenger.com/mobile/facebook-android-vulnerability-launching-internal-tighten-deeplink-onbehalf-of-user/",
+        "desc": "Android, Insecure deeplink"
+      },
+      {
+        "name": "Facebook room deep linking vulnerability, allow malicious user to know the code for anyone’s meeting.",
+        "url": "https://medium.com/@quelperlado/facebook-room-deep-linking-vulnerability-allow-malicious-user-to-know-the-code-for-anyones-4761b93481f1",
+        "desc": "Insecure deeplink, Android"
+      },
+      {
+        "name": "Write Up – Private Bug Bounty: Firebase Database Exposed By Misconfiguration – $2,000 USD",
+        "url": "https://omespino.com/write-up-private-bug-bounty-firebase-database-exposed-by-misconfiguration-2000-usd/",
+        "desc": "Android, Insecure Firebase database"
+      },
+      {
+        "name": "WhatsApp for Android Retains Deleted Contacts Locally",
+        "url": "https://wwws.nightwatchcybersecurity.com/2021/12/30/whatsapp-for-android-retains-deleted-contacts-locally/",
+        "desc": "Privacy issue"
+      },
+      {
+        "name": "How I Hacked Billion Android Users Social And 3rd Party Account | A Story About 5000$ Bug",
+        "url": "https://medium.com/@cappriciosec/how-i-hacked-billion-android-users-social-and-3rd-party-account-a-story-about-5000-bug-c422ca43bd2",
+        "desc": "Android"
+      },
+      {
+        "name": "Facebook Messenger for android indirect thread deletion vulnerability.",
+        "url": "https://servicenger.com/blog/mobile/android/facebook-messenger-for-android-indirect-thread-deletion/",
+        "desc": "Insecure deeplink"
+      },
+      {
+        "name": "Hacking Xiaomi'S Android Apps - Part 1",
+        "url": "https://blog.takemyhand.xyz/2021/07/hacking-on-xiaomis-android-apps.html",
+        "desc": "Android, Information disclosure, Open redirect, Privacy issue"
+      },
+      {
+        "name": "Gaining access to protected components",
+        "url": "https://blog.mzfr.me/posts/2021-06-24-unexported-component/",
+        "desc": "Vulnerable Android content provider, Android"
+      },
+      {
+        "name": "Exploiting Activity in medium android app",
+        "url": "https://mrcyberwarrior.medium.com/exploiting-activity-in-medium-android-app-e2e6f3553eef",
+        "desc": "Insecure intent, Android"
+      },
+      {
+        "name": "Google Photos : Theft of Database & Arbitrary Files Android Vulnerability",
+        "url": "https://servicenger.com/blog/mobile/google-photos-theft-of-database-arbitrary-files-android-vulnerability/",
+        "desc": "Improper Export of Android Application Components, Android"
+      },
+      {
+        "name": "MobileIron MDM Contains Static Key Allowing Account Enumeration",
+        "url": "https://emptynebuli.github.io/tooling/2021/03/22/rustyiron.html",
+        "desc": "Android, Hardcoded API keys, Username enumeration"
+      },
+      {
+        "name": "Content Injection (RCE) in Yandex Browser for Android [2018]",
+        "url": "https://wwws.nightwatchcybersecurity.com/2021/03/03/content-injection-rce-in-yandex-browser-for-android-2018/",
+        "desc": "MiTM"
+      },
+      {
+        "name": "SHAREit Flaw Could Lead to Remote Code Execution",
+        "url": "https://www.trendmicro.com/en_us/research/21/b/shareit-flaw-could-lead-to-remote-code-execution.html",
+        "desc": "Android, RCE, MiTM, Man-in-the-Disk attack, Insecure intent, Vulnerable Android content provider"
+      },
+      {
+        "name": "Bigbasket Bug Bounty Writeup",
+        "url": "https://infosecwriteups.com/bigbasket-bug-bounty-writeup-9fedc490b814",
+        "desc": "Insecure data storage, Android"
+      },
+      {
+        "name": "ShazLocate! Abusing CVE-2019-8791 & CVE-2019-8792",
+        "url": "https://www.ash-king.co.uk/blog/Shazlocate-abusing-CVE-2019-8791-CVE-2019-8792",
+        "desc": "Insecure deeplink, Information disclosure, Android"
+      },
+      {
+        "name": "Full Address Bar Spoofing On Opera Mini Android",
+        "url": "https://0x48piraj.medium.com/full-address-bar-spoofing-on-opera-mini-android-597fafa60627",
+        "desc": "Address Bar Spoofing"
+      },
+      {
+        "name": "Abusing AirWatch MDM Services to Bypass MFA",
+        "url": "https://emptynebuli.github.io/tooling/2020/12/11/aircross.html",
+        "desc": "Android, 2FA / MFA bypass, Username enumeration"
+      },
+      {
+        "name": "Firefox for Android: LAN-Based Intent Triggering",
+        "url": "https://blog.mozilla.org/attack-and-defense/2020/11/10/firefox-for-android-lan-based-intent-triggering/",
+        "desc": "Insecure intent, Android"
+      },
+      {
+        "name": "Ability To Backdoor Facebook For Android",
+        "url": "https://ash-king.co.uk/blog/backdoor-android-facebook",
+        "desc": "Insecure deeplink, Android"
+      },
+      {
+        "name": "Firefox for Android: LAN Based Intent Triggering",
+        "url": "https://initblog.com/2020/firefox-android/",
+        "desc": "Insecure intent, Android"
+      },
+      {
+        "name": "Android : SOP Bypass to steal system files.",
+        "url": "https://servicenger.com/blog/mobile/android-sop-bypass-to-steal-system-files/",
+        "desc": "SOP bypass"
+      },
+      {
+        "name": "Exploiting Insecure Firebase Database!",
+        "url": "https://blog.securitybreached.org/2020/02/04/exploiting-insecure-firebase-database-bugbounty/",
+        "desc": "Insecure Firebase database, Android"
+      },
+      {
+        "name": "NFC Beaming Bypasses Security Controls in Android [CVE-2019-2114]",
+        "url": "https://wwws.nightwatchcybersecurity.com/2019/10/24/nfc-beaming-bypasses-security-controls-in-android-cve-2019-2114/",
+        "desc": "NFC, Android"
+      },
+      {
+        "name": "Address bar spoofing in Firefox Lite for Android ...and the idiocy that followed",
+        "url": "https://blog.0x48piraj.com/address-bar-spoofing-in-firefox-lite-for-android-and-the-idiocy-that-followed/",
+        "desc": "Address Bar Spoofing, URL spoofing"
+      },
+      {
+        "name": "How to hunt for Malvertising ads on Android",
+        "url": "https://b3nac.com/posts/2019-02-16-How-to-hunt-for-Malvertising-ads-on-Android.html",
+        "desc": "Android"
+      },
+      {
+        "name": "SHAREit Multiple Vulnerabilities Enable Unrestricted Access to Adjacent Devices’ Files",
+        "url": "https://blog.redforce.io/shareit-vulnerabilities-enable-unrestricted-access-to-adjacent-devices-files/",
+        "desc": "Android, Arbitrary file download, Authentication bypass"
+      },
+      {
+        "name": "How I was able to remotely crash any android user’s instagram app and was paid a mere 500$ for it.",
+        "url": "https://medium.com/bugbountywriteup/how-i-was-able-to-remotely-crash-any-android-users-instagram-app-and-was-paid-a-mere-500-for-it-d4420721290e",
+        "desc": "Android, DoS"
+      },
+      {
+        "name": "A Tale Of Another SOP Bypass In Android Browser < 4.4",
+        "url": "https://www.rafaybaloch.com/2017/06/a-tale-of-another-sop-bypass-in-android.html",
+        "desc": "SOP bypass"
+      },
+      {
+        "name": "Android Browser Same Origin Policy Bypass < 4.4 - CVE-2014-6041",
+        "url": "https://www.rafaybaloch.com/2017/06/android-browser-same-origin-policy.html",
+        "desc": "SOP bypass"
+      },
+      {
+        "name": "Android Browser All Versions - Address Bar Spoofing Vulnerability - CVE-2015-3830",
+        "url": "https://www.rafaybaloch.com/2017/06/android-browser-all-versions-address.html",
+        "desc": "Address Bar Spoofing"
+      },
+      {
+        "name": "Samsung Galaxy Apps MiTM vulnerabilities",
+        "url": "https://www.evilsocket.net/2016/08/17/Samsung-Galaxy-Apps-MITM-Vulnerabilities/",
+        "desc": "MiTM, Android"
+      },
+      {
         "name": "Getting started with Android Application Security",
         "url": "https://www.cobalt.io/blog/getting-started-with-android-application-security",
         "desc": "Mobile Application Security"
