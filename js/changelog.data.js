@@ -1,14 +1,89 @@
 // ===== CyberSec Platform Changelog Data =====
 window.__changelogData = {
-  version: "2026-10-10-v46", // Trigger notifications for all users
-  release: "Version 2.14.0",
-  date: "October 10, 2026",
-  dateAr: "10 أكتوبر 2026",
+  version: "2026-11-21-v53", // Trigger notifications for all users
+  release: "Version 2.15.0",
+  date: "November 21, 2026",
+  dateAr: "21 نوفمبر 2026",
   releases: [
     {
-      version: "2.14.5",
+      version: "2.15.0",
       tag: "Latest",
       tagAr: "الأحدث",
+      date: "November 21, 2026",
+      dateAr: "21 نوفمبر 2026",
+      summary: "My Vault: Personal Bookmarks & Learning Checklists",
+      summaryAr: "My Vault: إشارات مرجعية شخصية وقوائم إنجاز لكل أقسام الموقع",
+      sections: [
+        {
+          title: "My Vault Page (/my-vault)",
+          titleAr: "صفحة My Vault (/my-vault)",
+          color: "#8eafff",
+          icon: "🗂️",
+          items: [
+            "<strong>New page:</strong> My Vault collects every bookmarked tool and every completed lab, writeup, or resource in one place, grouped by section with live progress bars showing how far you are through each part of the arsenal.",
+            "Export your vault as a JSON backup and import it on any other browser or device — importing keeps whichever copy of each entry is newer, so progress is never lost.",
+            "Added a bookmark icon to the navigation bar with a live count of saved items, plus a Back button on the page so returning to where you came from takes one tap."
+          ],
+          itemsAr: [
+            "<strong>صفحة جديدة:</strong> تجمع My Vault كل الأدوات المحفوظة وكل ما تم إنجازه من معامل ورايت أبس في مكان واحد، مرتبة حسب القسم مع أشرطة تقدّم مباشرة توضح مدى تقدمك في كل جزء.",
+            "تصدير خزينتك كملف نسخة احتياطية JSON واستيراده على أي متصفح أو جهاز آخر — الاستيراد يحتفظ بالنسخة الأحدث من كل عنصر، فلا يضيع أي تقدم.",
+            "إضافة أيقونة الحفظ في شريط التنقل مع عدّاد مباشر لعدد العناصر المحفوظة، وزر رجوع في الصفحة للعودة إلى ما قبلك بضغطة واحدة."
+          ]
+        },
+        {
+          title: "Bookmarks & Completion Checklists (All Sections)",
+          titleAr: "الإشارات المرجعية وقوائم الإنجاز في كل الأقسام",
+          color: "#55cf8a",
+          icon: "✅",
+          items: [
+            "Every card across tools, labs, writeups, OSINT, AI tools, and platforms now has two quick actions: bookmark it for later and mark it as done once you finish it.",
+            "The same bookmark and done controls are available inside the detail modal, next to the launch button.",
+            "Category badges in the sidebar now show completed/total progress, and the stats panel gained a Done counter.",
+            "A first-visit animated tour walks new users through bookmarks, done-toggles, progress filters, and My Vault — replayable anytime from the help button next to the filters."
+          ],
+          itemsAr: [
+            "كل كارت في الأدوات والمعامل والرايت أبس وOSINT وأدوات الذكاء الاصطناعي والمنصات أصبح به إجرتان سريعتان: حفظ للرجوع إليه لاحقاً، وتحديد كمُنجز عند الانتهاء منه.",
+            "نفس أزرار الحفظ والإنجاز متاحة داخل نافذة التفاصيل بجوار زر الفتح.",
+            "شارات الأقسام في القائمة الجانبية تعرض التقدم (المنجز/الإجمالي)، ولوحة الإحصائيات أصبحت تتضمن عدّاد الإنجاز.",
+            "جولة متحركة في أول زيارة تشرح للمستخدم الجديد الإشارات المرجعية وأزرار الإنجاز وفلاتر التقدم وMy Vault — ويمكن إعادتها في أي وقت من زر المساعدة بجوار الفلاتر."
+          ]
+        },
+        {
+          title: "Writeups Library Expansion (7,000+ Writeups) (/writeups)",
+          titleAr: "توسعة مكتبة الـ Writeups (أكثر من 7000) (/writeups)",
+          color: "#8eafff",
+          icon: "📚",
+          items: [
+            "Grew the Bug Bounty Writeups library from 1,200 to over 7,000 real-world write-ups spanning 2010 through 2024, with a refined vulnerability taxonomy including six new dedicated categories: Information Disclosure, Privilege Escalation, Open Redirect, XXE, Cloud Security, and File Upload.",
+            "Newest research appears first in every category, so fresh 2024 material is right at the top.",
+            "The library loads automatically as you scroll — one lightweight category at a time, with a loading indicator at the bottom so you always know more is coming — keeping it fast and smooth on low-end devices and slow connections."
+          ],
+          itemsAr: [
+            "نمت مكتبة رايت أبز الـ Bug Bounty من 1200 إلى أكثر من 7000 رايت أب حقيقي تغطي من 2010 حتى 2024، مع تصنيف أدق للثغرات وستة تصنيفات جديدة: الإفصاح عن المعلومات، رفع الصلاحيات، Open Redirect، XXE، أمان السحابة، وثغرات رفع الملفات.",
+            "أحدث الأبحاث تظهر أولًا في كل تصنيف، فتكون المواد الجديدة لعام 2024 في أعلى القائمة.",
+            "المكتبة بتحمّل تلقائيًا أثناء التمرير — كل مرة تصنيف خفيف بحجمه، مع مؤشر تحميل واضح أسفل الصفحة يخبرك أن المزيد قادم — فتبقى سريعة وسلسة على الأجهزة الضعيفة والاتصالات البطيئة."
+          ]
+        },
+        {
+          title: "Smart Filters & Instant Sync",
+          titleAr: "فلاتر ذكية ومزامنة فورية",
+          color: "#8eafff",
+          icon: "⚡",
+          items: [
+            "New “Bookmarked” and “Completed” filters show only your saved or finished items on any listing page, and “Hide completed” keeps unfinished material in view.",
+            "Bookmarks and progress persist in your browser only — nothing is ever sent to a server — and stay in sync across open tabs instantly."
+          ],
+          itemsAr: [
+            "فلتَرَا «المحفوظة» و«المُنجزة» الجديدان يعرضان فقط العناصر التي حفظتها أو أنجزتها في أي صفحة، وفلتر «إخفاء المُنجز» يُبقي المواد غير المكتملة أمامك.",
+            "الإشارات المرجعية والتقدم تُحفظ في متصفحك فقط — لا يتم إرسال أي شيء لأي سيرفر — وتتزامن فوراً بين تبويبات المتصفح المفتوحة."
+          ]
+        }
+      ],
+    },
+    {
+      version: "2.14.5",
+      tag: "Previous",
+      tagAr: "السابق",
       date: "November 19, 2026",
       dateAr: "19 نوفمبر 2026",
       summary: "AI Security Resources & CyberSec Visual Refresh",
@@ -487,10 +562,12 @@ window.__changelogData = {
           items: [
             "<strong>Priority-Based Deduplication:</strong> Automated duplicate resolution across datasets (Top 100 Tool > Lab > AI Tool > OSINT > Writeup > Resource) with canonical URL normalization.",
             "<strong>Zero Collisions Guarantee:</strong> Enforces strict ID uniqueness and pruned 48 redundant items, standardizing the search index to 4,545 verified items.",
+            "<strong>Dedicated Verification Suite:</strong> Added 13 unit tests in <code>tests/searchIndexDedup.test.js</code> verifying normalization, priority resolution, and artifact integrity."
           ],
           itemsAr: [
             "<strong>إزالة التكرار حسب الأولوية:</strong> نظام آلي لمعالجة التكرار بين الأقسام مع توحيد الروابط المعيارية وحذف معلمات التتبع الإعلاني.",
             "<strong>ضمان خلو الفهرس من التعارض:</strong> ضمان حصرية المعرفات بالكامل وتنظيف 48 عنصراً مكرراً ليصل الفهرس إلى 4,545 عنصراً فريداً معتمداً.",
+            "<strong>مجموعة اختبارات مخصصة:</strong> إضافة 13 اختبار وحدة في <code>tests/searchIndexDedup.test.js</code> للتأكد من سلامة الفهرس في كل دورة بناء."
           ]
         }
       ]
