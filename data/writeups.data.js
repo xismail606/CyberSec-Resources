@@ -7116,6 +7116,236 @@ window.__cyberData = [
     "theme": "cat-crypto",
     "links": [
       {
+        "name": "Crypto bounty program got me $500 — Rate Limit Bypass",
+        "url": "https://mo9khu93r.medium.com/crypto-bounty-program-got-me-500-rate-limit-bypass-d573f7b7d390",
+        "desc": "Rate limiting bypass"
+      },
+      {
+        "name": "Hi Meta, WhatsApp with privacy?",
+        "url": "https://medium.com/@TalBeerySec/hi-meta-whatsapp-with-privacy-6d646c5aa3bc",
+        "desc": "Privacy issue, Information disclosure, Cryptographic issues"
+      },
+      {
+        "name": "Finding vulnerabilities in Swiss Post's e-voting system: part 3",
+        "url": "https://www.reversemode.com/2024/01/finding-vulnerabilities-in-swiss-posts.html",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "Attack of the week: Airdrop tracing",
+        "url": "https://blog.cryptographyengineering.com/2024/01/11/attack-of-the-week-airdrop-tracing/",
+        "desc": "Cryptographic issues, Privacy issue"
+      },
+      {
+        "name": "Terrapin Attack",
+        "url": "https://terrapin-attack.com",
+        "desc": "Downgrade attack, MiTM, Prefix truncation attack, Cryptographic issues"
+      },
+      {
+        "name": "Attacking Go's Lagged Fibonacci Generator",
+        "url": "https://www.leviathansecurity.com/blog/attacking-gos-lagged-fibonacci-generator",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "Reversing 'France Identité': the new French digital ID.",
+        "url": "https://www.reversemode.com/2023/10/reversing-france-identite-new-french.html",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "mTLS: When certificate authentication is done wrong",
+        "url": "https://github.blog/2023-08-17-mtls-when-certificate-authentication-is-done-wrong/",
+        "desc": "mTLS, Improper Certificate Validation, LDAP injection, SSRF"
+      },
+      {
+        "name": "“Please do not make it public” - Vulnerabilities in Sogou Keyboard encryption expose keypresses to network eavesdropping",
+        "url": "https://citizenlab.ca/2023/08/vulnerabilities-in-sogou-keyboard-encryption/",
+        "desc": "Cryptographic issues, Padding oracle attack, Windows, Android, iOS"
+      },
+      {
+        "name": "All your parcel are belong to us – Talk at Troopers 2023",
+        "url": "https://insinuator.net/2023/07/all-your-parcel-are-belong-to-us-talk-at-troopers-2023/",
+        "desc": "Privacy issue, Cryptographic issues"
+      },
+      {
+        "name": "On ColdFusion, AES, and Padding Oracle Attacks: Hic Sunt Dracones",
+        "url": "https://hoyahaxa.blogspot.com/2023/07/on-coldfusion-aes-and-padding-oracle.html",
+        "desc": "Padding oracle attack, ColdFusion, Cryptographic issues"
+      },
+      {
+        "name": "Beware of Java's String.getBytes",
+        "url": "https://www.reversemode.com/2023/03/beware-of-javas-stringgetbytes.html",
+        "desc": "Hash collision, Cryptographic issues"
+      },
+      {
+        "name": "Caveat Implementor! Key Recovery Attacks on MEGA",
+        "url": "https://mega-caveat.github.io",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "A Vulnerability in Implementations of SHA-3, SHAKE, EdDSA, and Other NIST-Approved Algorithms",
+        "url": "https://eprint.iacr.org/2023/331.pdf",
+        "desc": "Cryptographic issues, Buffer Overflow"
+      },
+      {
+        "name": "Technical Advisory – Azure B2C – Crypto Misuse and Account Compromise",
+        "url": "https://www.praetorian.com/blog/azure-b2c-crypto-misuse-and-account-compromise/",
+        "desc": "Cryptographic issues, JWT, Account takeover, Authentication bypass"
+      },
+      {
+        "name": "Cracking The Odd Case Of Randomness In Java",
+        "url": "https://www.elttam.com/blog/cracking-randomness-in-java/",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "Security and Privacy Failures in Popular 2FA Apps",
+        "url": "https://www.usenix.org/system/files/sec23summer_198-gilsenan-prepub.pdf",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "The Curious Case Of The Password Database",
+        "url": "https://www.trustedsec.com/blog/the-curious-case-of-the-password-database/",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "Yet Another Telerik UI Revisit",
+        "url": "https://blog.blacklanternsecurity.com/p/yet-another-telerik-ui-revisit",
+        "desc": "Cryptographic issues, RCE"
+      },
+      {
+        "name": "Microsoft Office 365 Message Encryption Insecure Mode of Operation",
+        "url": "https://labs.withsecure.com/advisories/microsoft-office-365-message-encryption-insecure-mode-of-operation",
+        "desc": "Weak crypto"
+      },
+      {
+        "name": "Weak private key generation in SSH.NET <= 2020.0.1",
+        "url": "https://www.synacktiv.com/sites/default/files/2022-10/SSH.NET_weak_private_key_generation_0.pdf",
+        "desc": "Weak crypto"
+      },
+      {
+        "name": "ECDSA Nonce Reuse",
+        "url": "https://labs.ingredous.com/2022/09/29/ecdsa-nonce-reuse/",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "Practically-exploitable Cryptographic Vulnerabilities in Matrix",
+        "url": "https://nebuchadnezzar-megolm.github.io",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "Whitepaper & Slides",
+        "url": "https://www.blackhat.com/eu-22/briefings/schedule/#practically-exploitable-cryptographic--vulnerabilities-in-matrix-29883",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "How to Decrypt Manage Engine PMP Passwords for Fun and Domain Admin - a Red Teaming Tale",
+        "url": "https://www.shielder.com/blog/2022/09/how-to-decrypt-manage-engine-pmp-passwords-for-fun-and-domain-admin-a-red-teaming-tale/",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "Hertzbleed Attack",
+        "url": "https://www.hertzbleed.com",
+        "desc": "Side-channel attack, Hardware hacking, Cryptographic issues"
+      },
+      {
+        "name": "Cryptographic Side-Channels (Timing Leaks) in JSBN",
+        "url": "https://github.com/andyperlitch/jsbn/issues/43",
+        "desc": "Cryptographic issues, Side-channel attack, Timing attack"
+      },
+      {
+        "name": "ed25519-unsafe-libs",
+        "url": "https://github.com/MystenLabs/ed25519-unsafe-libs",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "CVE-2022-21449: Psychic Signatures in Java",
+        "url": "https://neilmadden.blog/2022/04/19/psychic-signatures-in-java/",
+        "desc": "Signature bypass, Cryptographic issues"
+      },
+      {
+        "name": "A few clarifications about CVE-2022-21449",
+        "url": "https://neilmadden.blog/2022/04/25/a-few-clarifications-about-cve-2022-21449/",
+        "desc": "Signature bypass, Cryptographic issues"
+      },
+      {
+        "name": "Lab by @datadoghq",
+        "url": "https://github.com/DataDog/security-labs-pocs/tree/main/proof-of-concept-exploits/jwt-null-signature-vulnerable-app",
+        "desc": "Signature bypass, Cryptographic issues"
+      },
+      {
+        "name": "Lab by @SecCodeWarrior",
+        "url": "https://www.securecodewarrior.com/blog/psychic-signatures",
+        "desc": "Signature bypass, Cryptographic issues"
+      },
+      {
+        "name": "Request Smuggling In Major Crypto Site — road to disappointment",
+        "url": "https://medium.com/@oxygenne/request-smuggling-in-major-crypto-site-road-to-disappointment-a71a461f3b1f",
+        "desc": "HTTP Header Smuggling"
+      },
+      {
+        "name": "Pre-Account Takeover by Reversing a Weak Email Verification Token Algorithm",
+        "url": "https://craighays.com/pre-account-takeover-by-reversing-a-weak-email-verification-token-algorithm/",
+        "desc": "Weak crypto"
+      },
+      {
+        "name": "Kaspersky Password Manager: All your passwords are belong to us",
+        "url": "https://donjon.ledger.com/kaspersky-password-manager/",
+        "desc": "Weak crypto"
+      },
+      {
+        "name": "The False Oracle — Azure Functions Padding Oracle Issue",
+        "url": "https://polarply.medium.com/the-false-oracle-azure-functions-padding-oracle-issue-2025e0e6b8a",
+        "desc": "Padding oracle attack, Privilege escalation"
+      },
+      {
+        "name": "Hack crypto secrets from heap memory to exploit Android application",
+        "url": "https://secureitmania.medium.com/hack-crypto-secrets-from-heap-memory-to-exploit-android-application-728097fcda3",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "Pentest-Story: Empirum password decryption",
+        "url": "https://evait.medium.com/pentest-story-empirum-password-decryption-3a9e2530aba7",
+        "desc": "Weak crypto, Reverse engineering"
+      },
+      {
+        "name": "Weak Cryptography to Account Takeover’s",
+        "url": "https://medium.com/@vasuyadav0786/weak-cryptography-to-account-takeovers-87782224ed0d",
+        "desc": "Cryptographic issues, Account takeover, IDOR"
+      },
+      {
+        "name": "Attacks On GCM With Repeated Nonces",
+        "url": "https://www.elttam.com/blog/key-recovery-attacks-on-gcm/",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "Advisory: security issues in AWS KMS and AWS Encryption SDKs",
+        "url": "https://vnhacker.blogspot.com/2020/09/advisory-security-issues-in-aws-kms-and.html",
+        "desc": "Cryptographic issues, Information disclosure"
+      },
+      {
+        "name": "How Netgear meshed(*) up WiFi for Business",
+        "url": "https://www.modzero.com/modlog/archives/2020/05/18/how_netgear_meshed_up_wifi_for_business/index.html",
+        "desc": "Weak crypto, Broken authentication"
+      },
+      {
+        "name": "A mysterious bug in the firmware of Google's Titan M chip (CVE-2019-9465)",
+        "url": "https://alexbakker.me/post/mysterious-google-titan-m-bug-cve-2019-9465.html",
+        "desc": "Cryptographic issues"
+      },
+      {
+        "name": "Exploiting padding oracles with fixed IVs",
+        "url": "https://blog.teddykatz.com/2019/11/23/json-padding-oracles.html",
+        "desc": "Padding oracle attack, Account takeover"
+      },
+      {
+        "name": "Disclose files content from Facebook internal CDNs",
+        "url": "https://ysamm.com/?p=272",
+        "desc": "Weak encryption, Weak crypto"
+      },
+      {
+        "name": "POODLE SSLv3 bug on multiple twitter smtp servers",
+        "url": "http://omespino.com/write-up-twitter-bug-bounty-my-1st-bugbounty-poodle-sslv3-bug-on-multiple-twitter-smtp-servers/",
+        "desc": "Cryptographic issues"
+      },
+      {
         "name": "Making HTTP header injection critical via response queue poisoning",
         "url": "https://portswigger.net/research/making-http-header-injection-critical-via-response-queue-poisoning",
         "desc": "Security research and bug bounty writeup"
@@ -18155,6 +18385,201 @@ window.__cyberData = [
     "icon": "🤖",
     "theme": "cat-ai",
     "links": [
+      {
+        "name": "Unmasking Harmful Content in a Medical Chatbot: A Red Team Perspective",
+        "url": "https://www.synack.com/blog/unmasking-harmful-content-in-a-medical-chatbot-a-red-team-perspective/",
+        "desc": "AI, LLM Jailbreak, Chatbot"
+      },
+      {
+        "name": "Microsoft Copilot: From Prompt Injection to Exfiltration of Personal Information",
+        "url": "https://embracethered.com/blog/posts/2024/m365-copilot-prompt-injection-tool-invocation-and-data-exfil-using-ascii-smuggling/",
+        "desc": "AI, LLM, Prompt injection"
+      },
+      {
+        "name": "Google AI Studio: LLM-Powered Data Exfiltration Hits Again! Quickly Fixed.",
+        "url": "https://embracethered.com/blog/posts/2024/google-ai-studio-data-exfiltration-now-fixed/",
+        "desc": "AI, LLM, Prompt injection"
+      },
+      {
+        "name": "From MLOps to MLOops: Exposing the Attack Surface of Machine Learning Platforms",
+        "url": "https://jfrog.com/blog/from-mlops-to-mloops-exposing-the-attack-surface-of-machine-learning-platforms/",
+        "desc": "AI, RCE, XSS, Missing authentication, Container escape, Malicious AI model, Malicious datasets"
+      },
+      {
+        "name": "Unveiling Remote Code Execution in AI chatbot workflows 💵",
+        "url": "https://infosecwriteups.com/unveiling-remote-code-execution-in-ai-chatbot-workflows-3c7f633f63c3",
+        "desc": "AI, Chatbot, RCE"
+      },
+      {
+        "name": "CSWSH Meets LLM Chatbots",
+        "url": "https://medium.com/@r3vsh/cswsh-meets-llm-chatbots-3ab09af5ab6f",
+        "desc": "LLM, Chatbot, Websockets, Cross-Site WebSocket Hijacking (CSWH)"
+      },
+      {
+        "name": "Unveiling Remote Code Execution in AI chatbot workflows 💵",
+        "url": "https://varmaanu001.medium.com/unveiling-remote-code-execution-in-ai-chatbot-workflows-3c7f633f63c3",
+        "desc": "AI, Chatbot, RCE"
+      },
+      {
+        "name": "AI Under Siege: Discovering and Exploiting Vulnerabilities",
+        "url": "https://sallam.gitbook.io/sec-88/bug-bounty/ai-under-siege-discovering-and-exploiting-vulnerabilities",
+        "desc": "AI, Prompt injection, CSRF, Markdown injection, OAuth"
+      },
+      {
+        "name": "Jailbreak of Meta AI (Llama -3.1) revealing configuration details",
+        "url": "https://medium.com/@kiranmaraju/jailbreak-of-meta-ai-llama-3-1-revealing-configuration-details-9f0759f5006a",
+        "desc": "AI, LLM, Prompt injection, LLM Jailbreak"
+      },
+      {
+        "name": "Zeroday on Github Copilot",
+        "url": "https://gccybermonks.com/posts/github/",
+        "desc": "AI, LLM, Prompt injection"
+      },
+      {
+        "name": "SAPwned: SAP AI vulnerabilities expose customers’ cloud environments and private AI artifacts",
+        "url": "https://www.wiz.io/blog/sapwned-sap-ai-vulnerabilities-ai-security",
+        "desc": "AI, Cloud, Kubernetes, Privilege escalation, Missing authentication"
+      },
+      {
+        "name": "Sorry, ChatGPT Is Under Maintenance: Persistent Denial of Service through Prompt Injection and Memory Attacks",
+        "url": "https://embracethered.com/blog/posts/2024/chatgpt-persistent-denial-of-service/",
+        "desc": "AI, LLM, Prompt injection, DoS"
+      },
+      {
+        "name": "Shelltorch Explained: Multiple Vulnerabilities in Pytorch Model Server (Torchserve) (CVSS 9.9, CVSS 9.8) Walkthrough",
+        "url": "https://www.oligo.security/blog/shelltorch-explained-multiple-vulnerabilities-in-pytorch-model-server",
+        "desc": "AI, LLM, RCE, SSRF, Insecure deserialization, Zip Slip attack, Path traversal"
+      },
+      {
+        "name": "When Prompts Go Rogue: Analyzing a Prompt Injection Code Execution in Vanna.AI",
+        "url": "https://jfrog.com/blog/prompt-injection-attack-code-execution-in-vanna-ai-cve-2024-5565/",
+        "desc": "AI, LLM, RCE, Prompt injection"
+      },
+      {
+        "name": "Probllama: Ollama Remote Code Execution Vulnerability (CVE-2024-37032) – Overview and Mitigations",
+        "url": "https://www.wiz.io/blog/probllama-ollama-vulnerability-cve-2024-37032",
+        "desc": "AI, RCE, Path traversal, Arbitrary file write"
+      },
+      {
+        "name": "Preauth RCE on NVIDIA Triton Server",
+        "url": "https://sites.google.com/site/zhiniangpeng/blogs/Triton-RCE",
+        "desc": "AI, RCE, Arbitrary file write, Memory corruption"
+      },
+      {
+        "name": "GitHub Copilot Chat: From Prompt Injection to Data Exfiltration",
+        "url": "https://embracethered.com/blog/posts/2024/github-copilot-chat-prompt-injection-data-exfiltration/",
+        "desc": "LLM, AI, Prompt injection, Data leak"
+      },
+      {
+        "name": "Dumping a Database with an AI Chatbot",
+        "url": "https://www.synack.com/blog/dumping-a-database-with-an-ai-chatbot/",
+        "desc": "AI, LLM, Chatbot"
+      },
+      {
+        "name": "The risk in malicious AI models: Wiz Research discovers critical vulnerability in AI-as-a-Service provider, Replicate",
+        "url": "https://www.wiz.io/blog/wiz-research-discovers-critical-vulnerability-in-replicate",
+        "desc": "AI, Malicious AI model, RCE, Lateral movement, TCP injection"
+      },
+      {
+        "name": "My LLM Bug Bounty Journey on Hugging Face Hub via Protect AI",
+        "url": "https://medium.com/@zpbrent/my-llm-bug-bounty-journey-on-hugging-face-hub-via-protect-ai-9f3a1bc72c2e",
+        "desc": "LLM, Insecure deserialization, RCE"
+      },
+      {
+        "name": "Lethal Injection: How We Hacked Microsoft's Healthcare Chat Bot",
+        "url": "https://www.breachproof.net/blog/lethal-injection-how-we-hacked-microsoft-ai-chat-bot",
+        "desc": "Chatbot, Sandbox escape, Cross-tenant vulnerability, RCE, Memory leak"
+      },
+      {
+        "name": "LLM Pentest: Leveraging Agent Integration For RCE",
+        "url": "https://www.blazeinfosec.com/post/llm-pentest-agent-hacking/",
+        "desc": "LLM, Prompt leaking, Prompt injection, RCE, Code injection"
+      },
+      {
+        "name": "CVE-2024-20356: Jailbreaking a Cisco appliance to run DOOM",
+        "url": "https://labs.nettitude.com/blog/cve-2024-20356-jailbreaking-a-cisco-appliance-to-run-doom/",
+        "desc": "BIOS, Jailbreaking"
+      },
+      {
+        "name": "Google AI Studio Data Exfiltration via Prompt Injection - Possible Regression and Fix",
+        "url": "https://embracethered.com/blog/posts/2024/google-aistudio-mass-data-exfil/",
+        "desc": "LLM, AI, Prompt injection, Data leak"
+      },
+      {
+        "name": "Wiz Research finds architecture risks that may compromise AI-as-a-Service providers and consequently risk customer data; works with Hugging Face on mitigations",
+        "url": "https://www.wiz.io/blog/wiz-and-hugging-face-address-risks-to-ai-infrastructure",
+        "desc": "AI, Malicious AI model, Cloud, CI/CD, RCE, Insecure deserialization, Privilege escalation, Supply chain attack, Cross-tenant vulnerability"
+      },
+      {
+        "name": "From ChatBot To SpyBot: ChatGPT Post Exploitation",
+        "url": "https://www.imperva.com/blog/from-chatbot-to-spybot-chatgpt-post-exploitation/",
+        "desc": "AI, LLM, XSS, Data exfiltration, Post-exploitation"
+      },
+      {
+        "name": "Security Flaws within ChatGPT Ecosystem Allowed Access to Accounts On Third-Party Websites and Sensitive Data",
+        "url": "https://salt.security/blog/security-flaws-within-chatgpt-extensions-allowed-access-to-accounts-on-third-party-websites-and-sensitive-data",
+        "desc": "AI, LLM, Account takeover, OAuth"
+      },
+      {
+        "name": "New Google Gemini Vulnerability Enabling Profound Misuse",
+        "url": "https://hiddenlayer.com/research/new-google-gemini-content-manipulation-vulns-found/#Overview",
+        "desc": "AI, LLM, LLM Jailbreak, Indirect Prompt Injection, Prompt leaking"
+      },
+      {
+        "name": "We Hacked Google A.I. for $50,000",
+        "url": "https://www.landh.tech/blog/20240304-google-hack-50000/",
+        "desc": "LLM, AI, GraphQL, DoS, IDOR, CSP bypass"
+      },
+      {
+        "name": "Hijacking Safetensors Conversion On Hugging Face",
+        "url": "https://hiddenlayer.com/research/silent-sabotage/",
+        "desc": "Malicious AI model, Supply chain attack"
+      },
+      {
+        "name": "XSS Marks the Spot: Digging Up Vulnerabilities in ChatGPT",
+        "url": "https://www.imperva.com/blog/xss-marks-the-spot-digging-up-vulnerabilities-in-chatgpt/",
+        "desc": "AI, LLM, XSS, CSP bypass, Samesite cookie bypass, Mass assignment"
+      },
+      {
+        "name": "ChatGPT Account Takeover - Wildcard Web Cache Deception",
+        "url": "https://nokline.github.io/bugbounty/2024/02/04/ChatGPT-ATO.html",
+        "desc": "AI, LLM, Web cache deception, Account takeover, Path traversal, URL parsing issue"
+      },
+      {
+        "name": "Bypass instructions to manipulate Google Bard AI (Conversational generative AI chatbot) to reveal its security vulnerability i.e. configuration file details exposure",
+        "url": "https://medium.com/@kiranmaraju/bypass-instructions-to-manipulate-google-bard-ai-conversational-generative-ai-chatbot-to-reveal-ac23156d5eee",
+        "desc": "AI, LLM, LLM Jailbreak"
+      },
+      {
+        "name": "How I Bypassed A.i. Based Facial Detection Restriction With An Intended Feature On A Photo Sharing App ?",
+        "url": "https://medium.com/@Ishwar-Kumar/how-i-bypassed-a-i-6aa433370050",
+        "desc": "AI, Logic flaw, Facial recognition bypass"
+      },
+      {
+        "name": "AWS Fixes Data Exfiltration Attack Angle in Amazon Q for Business",
+        "url": "https://embracethered.com/blog/posts/2024/aws-amazon-q-fixes-markdown-rendering-vulnerability/",
+        "desc": "Indirect Prompt Injection, LLM, Data leak, Chatbot"
+      },
+      {
+        "name": "Hacking Google Bard - From Prompt Injection to Data Exfiltration",
+        "url": "https://embracethered.com/blog/posts/2023/google-bard-data-exfiltration/",
+        "desc": "LLM, AI, Prompt injection, Image Markdown Injection, CSP bypass"
+      },
+      {
+        "name": "Rendezvous with a Chatbot: Chaining Contextual Risk Vulnerabilities",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/rendezvous-with-a-chatbot-chaining-contextual-risk-vulnerabilities/",
+        "desc": "Chatbot, Websockets, Cross-Site WebSocket Hijacking (CSWH), Captcha bypass"
+      },
+      {
+        "name": "OpenAI Allowed “Unlimited” Credit on New Accounts",
+        "url": "https://checkmarx.com/blog/openai-allowed-unlimited-credit-on-new-accounts/",
+        "desc": "AI, LLM, Logic flaw, Account verification bypass"
+      },
+      {
+        "name": "Shockwave Identifies Web Cache Deception and Account Takeover Vulnerability affecting OpenAI's ChatGPT",
+        "url": "https://www.shockwave.cloud/blog/shockwave-works-with-openai-to-fix-critical-chatgpt-vulnerability",
+        "desc": "AI, LLM, Web cache deception, Account takeover"
+      },
       {
         "name": "ChatGPT — Bug Bounty Recon Automation",
         "url": "https://thegrayarea.tech/chatgpt-bug-bounty-recon-automation-bd18291953cb",
