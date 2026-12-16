@@ -9681,6 +9681,2461 @@ window.__cyberData = [
     "theme": "cat-rce",
     "links": [
       {
+        "name": "Vulnerabilities in Open Source C2 Frameworks",
+        "url": "https://blog.includesecurity.com/2024/09/vulnerabilities-in-open-source-c2-frameworks/",
+        "desc": "RCE, OS command injection, Authentication bypass, Arbitrary file download, Privilege escalation"
+      },
+      {
+        "name": "[2,500$ Bug Bounty Write-Up] Remote Code Execution (RCE) via unclaimed Node package",
+        "url": "https://medium.com/@p0lyxena/2-500-bug-bounty-write-up-remote-code-execution-rce-via-unclaimed-node-package-6b9108d10643",
+        "desc": "RCE, Dependency confusion"
+      },
+      {
+        "name": "Zero-Click Calendar invite — Critical zero-click vulnerability chain in macOS",
+        "url": "https://mikko-kenttala.medium.com/zero-click-calendar-invite-critical-zero-click-vulnerability-chain-in-macos-a7a434fc887b",
+        "desc": "RCE, Arbitrary file write, Arbitrary file delete, TCC bypass"
+      },
+      {
+        "name": "We Spent $20 To Achieve RCE And Accidentally Became The Admins Of .MOBI",
+        "url": "https://labs.watchtowr.com/we-spent-20-to-achieve-rce-and-accidentally-became-the-admins-of-mobi/",
+        "desc": "RCE, TLD hacking"
+      },
+      {
+        "name": "Getting code execution on Veeam through CVE-2023-27532",
+        "url": "https://blog.scrt.ch/2024/09/10/getting-code-execution-on-veeam-through-cve-2023-27532/",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "CVE-2024-45195: Apache OFBiz Unauthenticated Remote Code Execution (Fixed)",
+        "url": "https://www.rapid7.com/blog/post/2024/09/05/cve-2024-45195-apache-ofbiz-unauthenticated-remote-code-execution-fixed/",
+        "desc": "RCE, Forced browsing, Broken authorization"
+      },
+      {
+        "name": "Spip Preauth RCE 2024: Part 2, A Big Upload",
+        "url": "https://thinkloveshare.com/hacking/spip_preauth_rce_2024_part_2_a_big_upload/",
+        "desc": "RCE, File upload"
+      },
+      {
+        "name": "4 exploits, 1 bug: exploiting cve-2024-20017 4 different ways",
+        "url": "https://blog.coffinsec.com/0day/2024/08/30/exploiting-CVE-2024-20017-four-different-ways.html",
+        "desc": "RCE, Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "Analysis of CVE-2024-43044 — From file read to RCE in Jenkins through agents",
+        "url": "https://blog.convisoappsec.com/en/analysis-of-cve-2024-43044/",
+        "desc": "RCE, Arbitrary file read"
+      },
+      {
+        "name": "$15k RCE Through Monitoring Debug Mode",
+        "url": "https://medium.com/@0xold/15k-rce-through-monitoring-debug-mode-4f474d8549d5",
+        "desc": "RCE, LFI, Debug mode enabled"
+      },
+      {
+        "name": "Back To School - Exploiting A Remote Code Execution Vulnerability In Moodle",
+        "url": "https://blog.redteam-pentesting.de/2024/moodle-rce/",
+        "desc": "RCE"
+      },
+      {
+        "name": "WordPress GiveWP POP to RCE (CVE-2024-5932)",
+        "url": "https://www.rcesecurity.com/2024/08/wordpress-givewp-pop-to-rce-cve-2024-5932/",
+        "desc": "RCE, PHP pop chain, PHP object injection"
+      },
+      {
+        "name": "How I got $24000 Bounty from a Log4j RCE in Apple App Store.",
+        "url": "https://medium.com/@meharhuzaifa777/exploiting-log4j-rce-in-apple-app-store-ca99a549de1f",
+        "desc": "RCE, Components with known vulnerabilities"
+      },
+      {
+        "name": "Hitting the jackpot with RCE!",
+        "url": "https://medium.com/@gokulsspace/hitting-the-jackpot-with-rce-43755cac1415",
+        "desc": "RCE, Unrestricted file upload"
+      },
+      {
+        "name": "Hidden in Plain Sight: Uncovering RCE on a Forgotten Axis2 Instance",
+        "url": "https://medium.com/@domenicoveneziano/hidden-in-plain-sight-uncovering-rce-on-a-forgotten-axis2-instance-86ddc91f1415",
+        "desc": "RCE, Default credentials, Axis2"
+      },
+      {
+        "name": "Traccar 5 Remote Code Execution Vulnerabilities",
+        "url": "https://www.horizon3.ai/attack-research/disclosures/traccar-5-remote-code-execution-vulnerabilities/",
+        "desc": "RCE, Unrestricted file upload, Path traversal"
+      },
+      {
+        "name": "Vulnerabilities in Homepage Dashboard",
+        "url": "https://www.anvilsecure.com/blog/vulnerabilities-in-homepage-dashboard.html",
+        "desc": "RCE, SSRF, CSRF, Information disclosure, Jellyfin"
+      },
+      {
+        "name": "$4,998 Bounty Awarded and 100,000 WordPress Sites Protected Against Unauthenticated Remote Code Execution Vulnerability Patched in GiveWP WordPress Plugin",
+        "url": "https://www.wordfence.com/blog/2024/08/4998-bounty-awarded-and-100000-wordpress-sites-protected-against-unauthenticated-remote-code-execution-vulnerability-patched-in-givewp-wordpress-plugin/",
+        "desc": "RCE, PHP pop chain, PHP object injection"
+      },
+      {
+        "name": "Spip Preauth RCE 2024: Part 1, The Feather",
+        "url": "https://thinkloveshare.com/hacking/spip_preauth_rce_2024_part_1_the_feather/",
+        "desc": "RCE, Code injection"
+      },
+      {
+        "name": "How i hacked NASA? at NASA VDP",
+        "url": "https://medium.com/@momos1337/how-i-hacked-nasa-bug-bounty-6975b833eb45",
+        "desc": "RCE, Code injection"
+      },
+      {
+        "name": "Exploiting authorization by nonce in WordPress plugins",
+        "url": "https://nowotarski.info/wordpress-nonce-authorization/",
+        "desc": "RCE, Arbitrary file upload, SQL injection"
+      },
+      {
+        "name": "KnowBe4 RCE and LPE",
+        "url": "https://www.pentestpartners.com/security-blog/knowbe4-rce-and-lpe/",
+        "desc": "RCE, Local Privilege Escalation, DLL Hijacking"
+      },
+      {
+        "name": "MITMing the Xbox 360 Dashboard for Fun and RCE",
+        "url": "https://landaire.net/mitming-the-xbox-360-dashboard-for-rce-and-fun/",
+        "desc": "MiTM, RCE"
+      },
+      {
+        "name": "Studying 0days: How we hacked Anki, the world's most popular flashcard app",
+        "url": "https://skii.dev/anki-0day/",
+        "desc": "RCE, Components with known vulnerabilities, Arbitrary file read, Arbitrary file write, XSS"
+      },
+      {
+        "name": "We hacked Anki - 0 day exploit from studying someone elses flashcards",
+        "url": "https://skerritt.blog/anki-0day/",
+        "desc": "RCE, Components with known vulnerabilities, Arbitrary file read, Arbitrary file write, XSS"
+      },
+      {
+        "name": "3 ways to get Remote Code Execution in Kafka UI",
+        "url": "https://github.blog/security/vulnerability-research/3-ways-to-get-remote-code-execution-in-kafka-ui/",
+        "desc": "RCE, Insecure deserialization, Groovy scripting, JMX"
+      },
+      {
+        "name": "JNDI Injection Remote Code Execution via Path Manipulation in MemoryUserDatabaseFactory",
+        "url": "https://srcincite.io/blog/2024/07/21/jndi-injection-rce-via-path-manipulation-in-memoryuserdatabasefactory.html",
+        "desc": "RCE, JNDI Injection"
+      },
+      {
+        "name": "SSD Advisory – XenForo RCE Via CSRF",
+        "url": "https://ssd-disclosure.com/ssd-advisory-xenforo-rce-via-csrf/",
+        "desc": "RCE, CSRF"
+      },
+      {
+        "name": "SSD Advisory – SonicWall SMA100 Stored XSS To RCE",
+        "url": "https://ssd-disclosure.com/ssd-advisory-sonicwall-sma100-stored-xss-to-rce/",
+        "desc": "RCE, OS command injection, Stored XSS"
+      },
+      {
+        "name": "Chaining Three Bugs to Access All Your ServiceNow Data",
+        "url": "https://www.assetnote.io/resources/research/chaining-three-bugs-to-access-all-your-servicenow-data",
+        "desc": "RCE, SSTI"
+      },
+      {
+        "name": "Evernote RCE: From PDF.js font-injection to All-platform Electron exposed ipcRenderer with listened BrokerBridge Remote-Code Execution",
+        "url": "https://0reg.dev/blog/evernote-rce",
+        "desc": "RCE, XSS, Electron, Thick client"
+      },
+      {
+        "name": "WhatsUp Gold Pre-Auth RCE WriteDataFile Primitive (CVE-2024-4883)",
+        "url": "https://summoning.team/blog/progress-whatsup-gold-writedatafile-cve-2024-4883-rce/",
+        "desc": "RCE, Path traversal"
+      },
+      {
+        "name": "WhatsUp Gold Pre-Auth RCE GetFileWithoutZip Primitive (CVE-2024-4885)",
+        "url": "https://summoning.team/blog/progress-whatsup-gold-rce-cve-2024-4885/",
+        "desc": "RCE, Path traversal"
+      },
+      {
+        "name": "From Limited file read to full access on Jenkins (CVE-2024-23897)",
+        "url": "https://xphantom.nl/posts/crypto-attack-jenkins/",
+        "desc": "RCE, Arbitrary file read"
+      },
+      {
+        "name": "CVE-2024-29510 – Exploiting Ghostscript using format strings",
+        "url": "https://codeanlabs.com/blog/research/cve-2024-29510-ghostscript-format-string-exploitation/",
+        "desc": "RCE, Format string vulnerability, Memory corruption"
+      },
+      {
+        "name": "Vulnerabilities In CocoaPods Open The Door To Supply Chain Attacks Against Thousands Of iOS And MacOS Applications",
+        "url": "https://www.evasec.io/blog/eva-discovered-supply-chain-vulnerabities-in-cocoapods",
+        "desc": "RCE, Account takeover, Supply chain attack, iOS, MacOS"
+      },
+      {
+        "name": "regreSSHion: Remote Unauthenticated Code Execution Vulnerability in OpenSSH server",
+        "url": "https://blog.qualys.com/vulnerabilities-threat-research/2024/07/01/regresshion-remote-unauthenticated-code-execution-vulnerability-in-openssh-server",
+        "desc": "RCE, Race condition"
+      },
+      {
+        "name": "Getting Unauthenticated Remote Code Execution On The Logsign Unified Secops Platform",
+        "url": "https://www.zerodayinitiative.com/blog/2024/7/1/getting-unauthenticated-remote-code-execution-on-the-logsign-unified-secops-platform",
+        "desc": "RCE, Authentication bypass, OS command injection"
+      },
+      {
+        "name": "CVE-2024-27292: docAssembling exploits for RCE",
+        "url": "https://tantosec.com/blog/docassemble/",
+        "desc": "RCE, SSTI, Path traversal, Privilege escalation"
+      },
+      {
+        "name": "Bytecode Breakdown: Unraveling Factorio's Lua Security Flaws",
+        "url": "https://memorycorruption.net/posts/rce-lua-factorio/",
+        "desc": "RCE, Memory corruption"
+      },
+      {
+        "name": "Inside Xerox WorkCentre: Two Unauthenticated RCEs",
+        "url": "https://swarm.ptsecurity.com/inside-xerox-workcentre-two-unauthenticated-rces/",
+        "desc": "RCE, Local Privilege Escalation, Printer hacking"
+      },
+      {
+        "name": "From a GLPI patch bypass to RCE",
+        "url": "https://sensepost.com/blog/2024/from-a-glpi-patch-bypass-to-rce/",
+        "desc": "RCE, SQL injection, LFI"
+      },
+      {
+        "name": "Re-moo-te Code Execution in Mailcow: Always Sanitize Error Messages",
+        "url": "https://www.sonarsource.com/blog/remote-code-execution-in-mailcow-always-sanitize-error-messages/",
+        "desc": "RCE, Path traversal, Arbitrary file overwrite, XSS"
+      },
+      {
+        "name": "Brand-new prototype pollution gadget in MongoDB leading to RCE",
+        "url": "https://infosecwriteups.com/brand-new-prototype-pollution-gadget-in-mongodb-leading-to-rce-8c5e0087c15e",
+        "desc": "RCE, Prototype pollution"
+      },
+      {
+        "name": "Iconv, Set The Charset To RCE: Exploiting The Glibc To Hack The PHP Engine (Part 2)",
+        "url": "https://www.ambionics.io/blog/iconv-cve-2024-2961-p2",
+        "desc": "RCE, Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "Abusing title reporting and tmux integration in iTerm2 for code execution",
+        "url": "https://vin01.github.io/piptagole/escape-sequences/iterm2/rce/2024/06/16/iterm2-rce-window-title-tmux-integration.html",
+        "desc": "RCE, Escape sequence injection"
+      },
+      {
+        "name": "What’s in a Name? Writing custom DNS tunnelling protocol, exploiting unexpected AWS Lambda misconfiguration – in a web app Pen test (Part 1)",
+        "url": "https://labs.jumpsec.com/whats-in-a-name-writing-custom-dns-tunnelling-protocol-on-the-fly-exploiting-unexpected-aws-lambda-misconfiguration-all-in-a-web-app-pen-test-part-1/",
+        "desc": "RCE, AWS Lambda misconfiguration"
+      },
+      {
+        "name": "Part 2",
+        "url": "https://labs.jumpsec.com/whats-in-a-name-writing-custom-dns-tunnelling-protocol-exploiting-unexpected-aws-lambda-misconfiguration-in-a-web-app-pen-test-part-2/",
+        "desc": "RCE, AWS Lambda misconfiguration"
+      },
+      {
+        "name": "Molding Lies Into Reality || Exploiting CVE-2024-4358",
+        "url": "https://summoning.team/blog/progress-report-server-rce-cve-2024-4358-cve-2024-1800/",
+        "desc": "RCE, Insecure deserialization, Authentication bypass"
+      },
+      {
+        "name": "Iconv, Set The Charset To RCE: Exploiting The Glibc To Hack The PHP Engine (Part 1)",
+        "url": "https://www.ambionics.io/blog/iconv-cve-2024-2961-p1",
+        "desc": "RCE, Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "Wikimedia/svgtranslate 2.0.1 Remote Code Execution",
+        "url": "https://chocapikk.com/posts/2024/svgtranslate/",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "Abusing url handling in iTerm2 and Hyper for code execution",
+        "url": "https://vin01.github.io/piptagole/escape-sequences/iterm2/hyper/url-handlers/code-execution/2024/05/21/arbitrary-url-schemes-terminal-emulators.html",
+        "desc": "RCE, Escape sequence injection"
+      },
+      {
+        "name": "Exploit Archeology - Exploiting an old unknown Server Side Browser",
+        "url": "https://blog.ajxchapman.com/posts/2024/05/08/exploit-archeology.html",
+        "desc": "RCE, Memory corruption"
+      },
+      {
+        "name": "Send()-ing Myself Belated Christmas Gifts - GitHub.com's Environment Variables & GHES Shell",
+        "url": "https://starlabs.sg/blog/2024/04-sending-myself-github-com-environment-variables-and-ghes-shell/",
+        "desc": "RCE, Unsafe reflection"
+      },
+      {
+        "name": "Poppin shells with Okta Verify on Windows",
+        "url": "https://www.securifera.com/blog/2024/05/02/okta-verify-for-windows-remote-code-execution-cve-2024-0980/",
+        "desc": "RCE, DLL Hijacking, Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2024-2887: A Pwn2Own Winning Bug In Google Chrome",
+        "url": "https://www.zerodayinitiative.com/blog/2024/5/2/cve-2024-2887-a-pwn2own-winning-bug-in-google-chrome",
+        "desc": "V8 JavaScript engine, WebAssembly, JS sandbox breakout, Browser hacking, Memory corruption, RCE"
+      },
+      {
+        "name": "Fixing Typos And Breaching Microsoft’s Perimeter",
+        "url": "https://johnstawinski.com/2024/04/15/fixing-typos-and-breaching-microsofts-perimeter/",
+        "desc": "RCE, CI/CD, Supply chain attack"
+      },
+      {
+        "name": "CreateRCE — Yet Another Vulnerability in CreateUri",
+        "url": "https://www.akamai.com/blog/security-research/2024/apr/critical-vulnerability-create-uri-remote-code-execution",
+        "desc": "RCE, Parsing issue"
+      },
+      {
+        "name": "Micro Services, Major Headaches: Detecting Vulnerabilities in Erxes' Microservices",
+        "url": "https://www.sonarsource.com/blog/micro-services-major-headaches-detecting-vulnerabilities-in-erxes-microservices/",
+        "desc": "RCE, Path traversal, Authentication bypass, Arbitrary file overwrite, GraphQL, SSRF"
+      },
+      {
+        "name": "Subdomain Fuzzing worth 35k bounty!",
+        "url": "https://medium.com/@HX007/subdomain-fuzzing-worth-35k-bounty-daebcb56d9bc",
+        "desc": "RCE, Authentication bypass, SQL injection"
+      },
+      {
+        "name": "Two Bytes is Plenty: FortiGate RCE with CVE-2024-21762",
+        "url": "https://www.assetnote.io/resources/research/two-bytes-is-plenty-fortigate-rce-with-cve-2024-21762",
+        "desc": "RCE, Out-of-bounds Write, Memory corruption, Patch diffing"
+      },
+      {
+        "name": "I Love Lucee: Building Lucee Extensions for Remote Code Execution",
+        "url": "https://www.sprocketsecurity.com/resources/building-lucee-extensions-for-remote-code-execution",
+        "desc": "RCE"
+      },
+      {
+        "name": "CVE-2024-21378 — Remote Code Execution in Microsoft Outlook",
+        "url": "https://www.netspi.com/blog/technical/red-team-operations/microsoft-outlook-remote-code-execution-cve-2024-21378/",
+        "desc": "RCE, Code injection"
+      },
+      {
+        "name": "Exploiting embedded mitel phones for unauthenticated remote code execution",
+        "url": "https://baldur.dk/blog/embedded-mitel-exploitation.html",
+        "desc": "RCE, Reverse engineering, Buffer Overflow, Memory corruption, Authentication bypass, OS command injection"
+      },
+      {
+        "name": "Hello Lucee! Let us hack Apple again?",
+        "url": "https://blog.projectdiscovery.io/hello-lucee-let-us-hack-apple-again/",
+        "desc": "RCE, Insecure deserialization, ColdFusion"
+      },
+      {
+        "name": "Exploiting Empire C2 Framework",
+        "url": "https://aceresponder.com/blog/exploiting-empire-c2-framework",
+        "desc": "RCE, Path traversal, Arbitrary file overwrite"
+      },
+      {
+        "name": "How I Hacked the Dutch Government: Exploiting an Innocent Image for Remote Code Execution",
+        "url": "https://medium.com/@mukundbhuva/how-i-hacked-the-dutch-government-exploiting-an-innocent-image-for-remote-code-execution-df1fa936e46a",
+        "desc": "RCE, Code injection"
+      },
+      {
+        "name": "Form Tools Remote Code Execution: We Need To Talk About PHP",
+        "url": "https://labs.watchtowr.com/form-tools-we-need-to-talk-about-php/",
+        "desc": "RCE, LFI"
+      },
+      {
+        "name": "How I got RCE in one of Bugcrowd's Public Programs",
+        "url": "https://medium.com/@yousefmoh15/how-i-got-rce-in-one-of-bugcrowds-public-programs-5725c8dc46ce",
+        "desc": "RCE, OGNL injection, Apache Struts 2"
+      },
+      {
+        "name": "Jumpserver Preauth RCE Exploit Chain",
+        "url": "https://sites.google.com/site/zhiniangpeng/blogs/Jumpserver",
+        "desc": "RCE, Password reset, Authentication bypass, Path traversal, Cryptographic issues"
+      },
+      {
+        "name": "Relution Remote Code Execution via Java Deserialization Vulnerability",
+        "url": "https://www.praetorian.com/blog/relution-remote-code-execution-java-deserialization-vulnerability/",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "Hunting for Unauthenticated n-days in Asus Routers",
+        "url": "https://www.shielder.com/blog/2024/01/hunting-for-~~un~~authenticated-n-days-in-asus-routers/",
+        "desc": "RCE, Format string vulnerability, Reverse engineering, Patch diffing"
+      },
+      {
+        "name": "SSD Advisory – Zyxel VPN Series Pre-auth Remote Command Execution",
+        "url": "https://ssd-disclosure.com/ssd-advisory-zyxel-vpn-series-pre-auth-remote-command-execution/",
+        "desc": "RCE"
+      },
+      {
+        "name": "*nix libX11: Uncovering and exploiting a 35-year-old vulnerability – Part 2 of 2",
+        "url": "https://jfrog.com/blog/xorg-libx11-vulns-cve-2023-43786-cve-2023-43787-part-two/",
+        "desc": "RCE, Memory corruption, Heap buffer overflow"
+      },
+      {
+        "name": "Atlassian Confluence - Remote Code Execution (CVE-2023-22527)",
+        "url": "https://blog.projectdiscovery.io/atlassian-confluence-ssti-remote-code-execution/",
+        "desc": "RCE, OGNL injection"
+      },
+      {
+        "name": "High Signal Detection and Exploitation of Ivanti's Pulse Connect Secure Auth Bypass & RCE (CVE-2023-46805 & CVE-2024-21887)",
+        "url": "https://www.assetnote.io/resources/research/high-signal-detection-and-exploitation-of-ivantis-pulse-connect-secure-auth-bypass-rce",
+        "desc": "RCE, Authentication bypass, Path traversal, OS command injection"
+      },
+      {
+        "name": "Gambio 4.9.2.0 - Insecure Deserialization",
+        "url": "https://herolab.usd.de/security-advisories/usd-2023-0046/",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "Nokia vBMC — BMC Log Scanner Remote Code Execution",
+        "url": "https://mattchew-gregory.medium.com/nokia-vbmc-bmc-log-scanner-remote-code-execution-52421b3f928d",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "I found 2 Zero-Days in popular Linux distros that includes Mint, Kali, Parrot",
+        "url": "https://febinj.medium.com/i-found-2-zero-days-in-popular-linux-distros-that-includes-mint-kali-parrot-04e1cee800bd",
+        "desc": "RCE, Argument injection, Path traversal, Arbitrary file write"
+      },
+      {
+        "name": "“MyFlaw” — Cross Platform 0-Day RCE Vulnerability Discovered in Opera’s Browser",
+        "url": "https://labs.guard.io/myflaw-cross-platform-0-day-rce-vulnerability-discovered-in-operas-browsers-099361a808ab",
+        "desc": "RCE, CSP bypass, Browser extension hacking, Browser hacking"
+      },
+      {
+        "name": "Writeup for CVE-2023-39143: PaperCut WebDAV Vulnerability",
+        "url": "https://www.horizon3.ai/writeup-for-cve-2023-39143-papercut-webdav-vulnerability/",
+        "desc": "WebDAV, Path traversal, RCE"
+      },
+      {
+        "name": "Unauthenticated RCE in Adobe Coldfusion – CVE-2023-26360",
+        "url": "https://blog.securelayer7.net/unauthorized-rce-in-adobe-coldfusion/",
+        "desc": "RCE, Insecure deserialization, Arbitrary file read, Patch diffing"
+      },
+      {
+        "name": "How I made 7K on Epic Games Bug Bounty",
+        "url": "https://infosecwriteups.com/how-i-made-7k-on-epic-games-bug-bounty-8529728b9fcf",
+        "desc": "RCE, Websockets"
+      },
+      {
+        "name": "Finding Insecure TrustManagers and Disabled Hostname Verification with CodeQL",
+        "url": "https://intrigus.org/research/2023/11/27/finding-insecure-trust-managers-and-disabled-hostname-verification-with-codeql/",
+        "desc": "MiTM, RCE"
+      },
+      {
+        "name": "Hacking Cloudflare Pages part 2",
+        "url": "https://ec0.io/post/hacking-cloudflare-pages-part-2/",
+        "desc": "Path traversal, RCE, Arbitrary Code Execution"
+      },
+      {
+        "name": "DoubleTrouble",
+        "url": "https://github.com/TecR0c/DoubleTrouble",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "Mute the Sound: Chaining Vulnerabilities to Achieve RCE on Outlook: Pt 1",
+        "url": "https://www.akamai.com/blog/security-research/2023/dec/chaining-vulnerabilities-to-achieve-rce-part-one",
+        "desc": "RCE"
+      },
+      {
+        "name": "Pt 2",
+        "url": "https://www.akamai.com/blog/security-research/chaining-vulnerabilities-to-achieve-rce-part-two",
+        "desc": "RCE"
+      },
+      {
+        "name": "CVE-2023-22524: RCE Vulnerability in Atlassian Companion for macOS",
+        "url": "https://www.imperva.com/blog/cve-2023-22524-rce-vulnerability-in-atlassian-companion-for-macos/",
+        "desc": "RCE, MacOS, Websockets, Thick client"
+      },
+      {
+        "name": "npm search RCE? - Escape Sequence Injection",
+        "url": "https://blog.solidsnail.com/posts/npm-esc-seq",
+        "desc": "RCE, Escape sequence injection"
+      },
+      {
+        "name": "Remote Code execution at ws1.aholdusa.com — Compromising logins of Ahold Delhaize USA employees for >3.5 years (or even 18 years?)",
+        "url": "https://medium.com/@jonathanbouman/remote-code-execution-at-ws1-aholdusa-com-compromising-logins-of-ahold-delhaize-usa-employees-c7c9aca7e05d",
+        "desc": "RCE, Reflected XSS, SSTI"
+      },
+      {
+        "name": "Technical Advisory – Multiple Vulnerabilities in Nagios XI",
+        "url": "https://research.nccgroup.com/2023/12/13/technical-advisory-multiple-vulnerabilities-in-nagios-xi/",
+        "desc": "RCE, Missing authentication, OS command injection, Local Privilege Escalation, Stored XSS, Plaintext Storage of a Password"
+      },
+      {
+        "name": "Remote code execution and elevation of local privileges in Mitel Unify OpenStage and OpenScape VoIP phones",
+        "url": "https://www.pentagrid.ch/en/blog/rce-and-local-root-in-openstage-and-openscape-phones/",
+        "desc": "VoIP, RCE, Missing authentication, MiTM, Local Privilege Escalation"
+      },
+      {
+        "name": "3 Symfony (RCE): A Peek Behind the Curtain",
+        "url": "https://medium.com/@bxrowski0x/3-symfony-rce-a-peek-behind-the-curtain-83da5433e149",
+        "desc": "RCE"
+      },
+      {
+        "name": "Achieving Remote Code Execution in Steam: a journey into the Remote Play protocol",
+        "url": "https://blog.thalium.re/posts/achieving-remote-code-execution-in-steam-remote-play/",
+        "desc": "RCE, Reverse engineering, Fuzzing, Path traversal, Memory corruption, Heap overflow, Format string vulnerability"
+      },
+      {
+        "name": "It's not a Feature, It's a Vulnerability",
+        "url": "https://blog.solidsnail.com/posts/vscode-shell-integ-rce",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "Owncloud: details about CVE-2023-49103 and CVE-2023-49105",
+        "url": "https://www.ambionics.io/blog/owncloud-cve-2023-49103-cve-2023-49105",
+        "desc": "RCE, Privilege escalation, Authentication bypass, Information disclosure"
+      },
+      {
+        "name": "Visual Studio Code Security: Finding New Vulnerabilities in the NPM Integration (3/3)",
+        "url": "https://www.sonarsource.com/blog/vscode-security-finding-new-vulnerabilities-npm-integration/",
+        "desc": "RCE, Argument injection"
+      },
+      {
+        "name": "Visual Studio Code Security: Markdown Vulnerabilities in Third-Party Extensions (2/3)",
+        "url": "https://www.sonarsource.com/blog/vscode-security-markdown-vulnerabilities-in-extensions/",
+        "desc": "RCE, Arbitrary Code Execution, Markdown injection"
+      },
+      {
+        "name": "Not Your Stdout Bug - RCE in Cosmos SDK",
+        "url": "https://maxwelldulin.com/BlogPost/stdout-cosmos-sdk-rce",
+        "desc": "RCE, DoS"
+      },
+      {
+        "name": "Refresh: Compromising F5 BIG-IP With Request Smuggling | CVE-2023-46747",
+        "url": "https://www.praetorian.com/blog/refresh-compromising-f5-big-ip-with-request-smuggling-cve-2023-46747/",
+        "desc": "HTTP request smuggling, Authentication bypass, RCE, Apache JServ Protocol (AJP)"
+      },
+      {
+        "name": "CVE-2023-33733 RCE via HTMLi in reportlab",
+        "url": "https://github.com/Sudistark/BB-Writeups/blob/main/2023/CVE-2023-33733-rce-via-htmli-in-reportlab.md",
+        "desc": "RCE, HTML injection, Code injection, SSRF, Components with known vulnerabilities"
+      },
+      {
+        "name": "Finding A RCE Gadget Chain In WordPress Core",
+        "url": "https://wpscan.com/blog/finding-a-rce-gadget-chain-in-wordpress-core/",
+        "desc": "RCE, PHP pop chain, Insecure deserialization"
+      },
+      {
+        "name": "Exploiting ASP.NET TemplateParser — Part II: SharePoint (CVE-2023-33160)",
+        "url": "https://code-white.com/blog/exploiting-asp.net-templateparser-part-2/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Getting SYSTEM on Windows in style",
+        "url": "https://sector7.computest.nl/post/2023-09-getting-system-on-windows-in-style/",
+        "desc": "RCE, Local Privilege Escalation, TOCTOU, DLL Hijacking"
+      },
+      {
+        "name": "Unzipping Dangers: OpenRefine Zip Slip Vulnerability",
+        "url": "https://www.sonarsource.com/blog/openrefine-zip-slip/",
+        "desc": "Zip Slip attack, Arbitrary Code Execution, Path traversal"
+      },
+      {
+        "name": "Source Code at Risk: Critical Code Vulnerability in CI/CD Platform TeamCity",
+        "url": "https://www.sonarsource.com/blog/teamcity-vulnerability/",
+        "desc": "RCE, CI/CD"
+      },
+      {
+        "name": "[P2O Vancouver 2023] SharePoint Pre-Auth RCE chain (CVE-2023–29357 & CVE-2023–24955)",
+        "url": "https://starlabs.sg/blog/2023/09-sharepoint-pre-auth-rce-chain/",
+        "desc": "RCE, Authentication bypass, JWT, Code injection"
+      },
+      {
+        "name": "Exploiting ASP.NET TemplateParser — Part I: Sitecore (CVE-2023-35813)",
+        "url": "https://code-white.com/blog/exploiting-asp.net-templateparser-part-1/",
+        "desc": "RCE"
+      },
+      {
+        "name": "DoubleQlik: Bypassing the Fix for CVE-2023-41265 to Achieve Unauthenticated Remote Code Execution",
+        "url": "https://www.praetorian.com/blog/doubleqlik-bypassing-the-original-fix-for-cve-2023-41265/",
+        "desc": "RCE, Path traversal, HTTP request tunneling, HTTP request smuggling"
+      },
+      {
+        "name": "Finding Deserialization Bugs In The Solarwind Platform",
+        "url": "https://www.zerodayinitiative.com/blog/2023/9/21/finding-deserialization-bugs-in-the-solarwind-platform",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "Fileless Remote Code Execution on Juniper Firewalls",
+        "url": "https://vulncheck.com/blog/juniper-cve-2023-36845",
+        "desc": "RCE"
+      },
+      {
+        "name": "CraftCMS RCE",
+        "url": "https://blog.calif.io/p/craftcms-rce",
+        "desc": "RCE, Code injection"
+      },
+      {
+        "name": "CVE-2023-38146: Arbitrary Code Execution via Windows Themes",
+        "url": "https://exploits.forsale/themebleed/",
+        "desc": "RCE, TOCTOU, DLL Hijacking"
+      },
+      {
+        "name": "Can't Be Contained: Finding a Command Injection Vulnerability in Kubernetes",
+        "url": "https://www.akamai.com/blog/security-research/kubernetes-critical-vulnerability-command-injection",
+        "desc": "RCE, Command injection"
+      },
+      {
+        "name": "Blog: OmniSpace, from automated 0day XSS to RCE",
+        "url": "https://preprod.patrowl.io/blog-omnispace-from-automated-xss-to-rce-cve-2023-40228/",
+        "desc": "RCE, XSS, Account takeover, CSRF, Insecure file upload, LFI"
+      },
+      {
+        "name": "MyBB Admin Panel RCE CVE-2023-41362",
+        "url": "https://blog.sorcery.ie/posts/mybb_acp_rce/",
+        "desc": "RCE, ReDoS"
+      },
+      {
+        "name": "Orbeon Forms: The Final Form? On A Journey To RCE",
+        "url": "https://labs.watchtowr.com/orbeon-forms-the-final-form/",
+        "desc": "RCE, XSLT, XXE, XPATH"
+      },
+      {
+        "name": "Unveiling RCE on Dutch Government Website",
+        "url": "https://medium.com/@nayeems3c/unveiling-rce-on-dutch-government-website-f001a1c5b4fb",
+        "desc": "RCE, Unrestricted file upload"
+      },
+      {
+        "name": "Paranoids Vulnerability Research: Ivanti Issues Security Alert",
+        "url": "https://www.yahooinc.com/paranoids/paranoids-vulnerability-research-ivanti-issues-security-alert",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "Apache Superset Part II: RCE, Credential Harvesting and More",
+        "url": "https://www.horizon3.ai/apache-superset-part-ii-rce-credential-harvesting-and-more/",
+        "desc": "RCE, Insecure deserialization, URL validation bypass, Broken authorization, Arbitrary file read, Insufficiently Protected Credentials"
+      },
+      {
+        "name": "RCE on Application’s Tracking Admin Panel",
+        "url": "https://infosecwriteups.com/rce-on-applications-tracking-admin-panel-fdc7e8320366",
+        "desc": "RCE, Unrestricted file upload"
+      },
+      {
+        "name": "ZeroQlik: Achieving Unauthenticated Remote Code Execution via HTTP Request Tunneling and Path Traversal",
+        "url": "https://www.praetorian.com/blog/qlik-sense-technical-exploit/",
+        "desc": "RCE, Path traversal, HTTP request tunneling, HTTP request smuggling"
+      },
+      {
+        "name": "From Terminal Output to Arbitrary Remote Code Execution",
+        "url": "https://blog.solidsnail.com/posts/2023-08-28-iterm2-rce",
+        "desc": "RCE, Escape sequence injection"
+      },
+      {
+        "name": "CVE-2023-36844 And Friends: RCE In Juniper Devices",
+        "url": "https://labs.watchtowr.com/cve-2023-36844-and-friends-rce-in-juniper-firewalls/",
+        "desc": "RCE, Missing authentication, Arbitrary file upload"
+      },
+      {
+        "name": "RCE via Account Takeover",
+        "url": "https://medium.com/vault-infosec/rce-via-account-takeover-a6fea7390385",
+        "desc": "RCE, Account takeover, IDOR"
+      },
+      {
+        "name": "(CVE-2023-32530) Trend Micro Apex Central 2019 (<= Build 6016) Authenticated RCE",
+        "url": "https://starlabs.sg/advisories/23/23-32530/",
+        "desc": "RCE, SQL injection"
+      },
+      {
+        "name": "How I got Two RCE at BBP Program @0xbartita",
+        "url": "https://0xbartita.medium.com/how-i-got-two-rce-at-bbp-program-0xbartita-232727c5b3f0",
+        "desc": "RCE, Default credentials, SAP, Groovy scripting"
+      },
+      {
+        "name": "A Pain in the NAS: Exploiting Cloud Connectivity to PWN your NAS: Synology DS920+ Edition",
+        "url": "https://claroty.com/team82/research/a-pain-in-the-nas-exploiting-cloud-connectivity-to-pwn-your-nas-synology-ds920-edition",
+        "desc": "RCE"
+      },
+      {
+        "name": "Huawei Theme Manager Arbitrary Code Execution",
+        "url": "https://blog.doyensec.com/2023/07/26/huawei-theme-arbitrary-code-exec.html",
+        "desc": "Arbitrary Code Execution, Android"
+      },
+      {
+        "name": "Analysis of CVE-2023-3519 in Citrix ADC and NetScaler Gateway",
+        "url": "https://blog.assetnote.io/2023/07/21/citrix-CVE-2023-3519-analysis/",
+        "desc": "RCE, Code injection, SAML"
+      },
+      {
+        "name": "Part 2",
+        "url": "https://blog.assetnote.io/2023/07/24/citrix-rce-part-2-cve-2023-3519/",
+        "desc": "RCE, Code injection, SAML"
+      },
+      {
+        "name": "Chaining our way to Pre-Auth RCE in Metabase (CVE-2023-38646)",
+        "url": "https://blog.assetnote.io/2023/07/22/pre-auth-rce-metabase/",
+        "desc": "RCE, SQL injection"
+      },
+      {
+        "name": "CVE-2023-38408: Remote Code Execution in OpenSSH’s forwarded ssh-agent",
+        "url": "https://blog.qualys.com/vulnerabilities-threat-research/2023/07/19/cve-2023-38408-remote-code-execution-in-opensshs-forwarded-ssh-agent",
+        "desc": "RCE"
+      },
+      {
+        "name": "Adobe ColdFusion Pre-Auth RCE(s)",
+        "url": "https://blog.projectdiscovery.io/adobe-coldfusion-rce/",
+        "desc": "RCE, ColdFusion, JNDI Injection, Insecure deserialization, Patch diffing"
+      },
+      {
+        "name": "Proof of Concept Developed for Ghostscript CVE-2023-36664 Code Execution Vulnerability",
+        "url": "https://www.kroll.com/en/insights/publications/cyber/ghostscript-cve-2023-36664-remote-code-execution-vulnerability",
+        "desc": "RCE"
+      },
+      {
+        "name": "An interesting RCE on a Synack Red Team target!",
+        "url": "https://d4ly.medium.com/an-interesting-rce-on-a-synack-red-team-target-516edb63fd04",
+        "desc": "RCE, Groovy scripting"
+      },
+      {
+        "name": "Critical Foswiki Vulnerablities: A Logic Error Turned Remote Code Execution",
+        "url": "https://herolab.usd.de/en/critical-foswiki-vulnerablities-a-logic-error-turned-remote-code-execution/",
+        "desc": "RCE, Privilege escalation, Path traversal"
+      },
+      {
+        "name": "How I got Two RCE at EPAM-Bounty Program",
+        "url": "https://web.archive.org/web/20230710001307/https://0xbartita.medium.com/how-i-got-two-rce-at-epam-bounty-program-389eb9fc7938",
+        "desc": "SAP, Default credentials, RCE, Groovy scripting"
+      },
+      {
+        "name": "From Blackbox .NET Remoting to Unauthenticated Remote Code Execution",
+        "url": "https://code-white.com/blog/2023-07-from-blackbox-dotnet-remoting-to-rce/",
+        "desc": "RCE, .NET Remoting, Insecure deserialization"
+      },
+      {
+        "name": "macOS Atlassian Companion Remote Code Execution",
+        "url": "https://www.wojciechregula.blog/post/macos-atlassian-companion-rce/",
+        "desc": "RCE, MacOS, Thick client"
+      },
+      {
+        "name": "[REL] A Journey Into Hacking Google Search Appliance",
+        "url": "https://devco.re/blog/2023/07/07/a-journey-into-hacking-google-search-appliance-en/",
+        "desc": "RCE, Line Feed injection, Path traversal, Arbitrary file read, Information disclosure"
+      },
+      {
+        "name": "RCE In GitLab's CLI Tool",
+        "url": "http://blog.takemyhand.xyz/2023/07/remote-code-execution-in-gitlabs-cli.html",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "Story Of My First RCE :)",
+        "url": "https://medium.com/@0utlawh4ck3r/story-of-my-first-rce-9d74373fbc11",
+        "desc": "RCE, Default credentials"
+      },
+      {
+        "name": "Encrypted Doesn't Mean Authenticated: ShareFile RCE (CVE-2023-24489)",
+        "url": "https://blog.assetnote.io/2023/07/04/citrix-sharefile-rce/",
+        "desc": "RCE, Path traversal, Cryptographic issues"
+      },
+      {
+        "name": "Technical Details of CVE-2023-30990 - Unauthenticated RCE in IBM i DDM Service",
+        "url": "https://blog.silentsignal.eu/2023/07/03/ibm-i-dde-vulnerability-cve-2023-30990/",
+        "desc": "RCE"
+      },
+      {
+        "name": "CVE-2023-20864: Remote Code Execution In VMware Aria Operations For Logs",
+        "url": "https://www.zerodayinitiative.com/blog/2023/6/29/cve-2023-20864-remote-code-execution-in-vmware-aria-operations-for-logs",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "CVE-2023-26258 – Remote Code Execution in ArcServe UDP Backup",
+        "url": "https://www.mdsec.co.uk/2023/06/cve-2023-26258-remote-code-execution-in-arcserve-udp-backup/",
+        "desc": "RCE, Authentication bypass"
+      },
+      {
+        "name": "FortiNAC - Just a few more RCEs",
+        "url": "https://frycos.github.io/vulns4free/2023/06/18/fortinac.html",
+        "desc": "RCE, XXE, Insecure deserialization, OS command injection, Argument injection"
+      },
+      {
+        "name": "Patch Diffing Progress MOVEIt Transfer",
+        "url": "https://blog.assetnote.io/2023/06/07/moveit-transfer-patch-diff-adventure/",
+        "desc": "RCE, SQL injection"
+      },
+      {
+        "name": "MOVEIt Transfer RCE Part Two (CVE-2023-34362)",
+        "url": "https://blog.assetnote.io/2023/06/13/moveit-transfer-part-two/",
+        "desc": "RCE, SQL injection"
+      },
+      {
+        "name": "Jasper Reports Library Code Injection",
+        "url": "https://insinuator.net/2023/06/jasper-reports-library-code-injection/",
+        "desc": "RCE, SSTI, Insecure deserialization"
+      },
+      {
+        "name": "Pre-Authenticated RCE In VMware VRealize Network Insight - CVE-2023-20887",
+        "url": "https://summoning.team/blog/vmware-vrealize-network-insight-rce-cve-2023-20887/",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "XORtigate: Pre-authentication Remote Code Execution on Fortigate VPN (CVE-2023-27997)",
+        "url": "https://blog.lexfo.fr/xortigate-cve-2023-27997.html",
+        "desc": "RCE, Heap overflow, Memory corruption"
+      },
+      {
+        "name": "Dynamic Linq Injection Remote Code Execution Vulnerability (CVE-2023-32571)",
+        "url": "https://research.nccgroup.com/2023/06/13/dynamic-linq-injection-remote-code-execution-vulnerability-cve-2023-32571/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Sony Bravia Remote Code Execution Disclosure",
+        "url": "https://www.whiteoaksecurity.com/blog/sony-bravia-remote-code-execution-disclosure/",
+        "desc": "RCE, Unrestricted file upload, RFI"
+      },
+      {
+        "name": "SSD Advisory –  Roundcube MarkAsJunk RCE",
+        "url": "https://ssd-disclosure.com/ssd-advisory-roundcube-markasjunk-rce/",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "RCE via LDAP truncation on hg.mozilla.org",
+        "url": "https://0day.click/recipe/pash/",
+        "desc": "RCE, LDAP truncation"
+      },
+      {
+        "name": "CVE-2023-24941: Microsoft Network File System Remote Code Execution",
+        "url": "https://www.zerodayinitiative.com/blog/2023/5/31/cve-2023-24941-microsoft-network-file-system-remote-code-execution",
+        "desc": "RCE, NFS"
+      },
+      {
+        "name": "Kramer VIA GO² – Multiple issues",
+        "url": "https://zxsecurity.co.nz/research/advisories/kramer-via-go-2-rce-and-other-vulns/",
+        "desc": "RCE, SQL injection, Arbitrary file upload, Arbitrary file read"
+      },
+      {
+        "name": "VSCode Remote Code Execution advisory",
+        "url": "https://blog.ammaraskar.com/vscode-rce/",
+        "desc": "RCE, Thick client, Local Privilege Escalation"
+      },
+      {
+        "name": "The 30000$ Bounty Affair.",
+        "url": "https://medium.com/@gokulsspace/the-30000-bounty-affair-3f025ee6b834",
+        "desc": "RCE, Missing authentication, Exposed Jenkins instance"
+      },
+      {
+        "name": "Exploring Three Remote Code Execution Vulnerabilities in RPC Runtime",
+        "url": "https://www.akamai.com/blog/security-research/rpc-runtime-exploring-three-vulnerabilities",
+        "desc": "RCE, MS-RPC, Integer overflow, Memory corruption"
+      },
+      {
+        "name": "Hardcore RCE via directory name for $3.000",
+        "url": "https://medium.com/@levshmelevv/hardcore-rce-via-directory-name-for-3-000-225ed58b41a9",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "Unauthenticated Remote Command Execution in Multiple WAGO Products",
+        "url": "https://onekey.com/blog/security-advisory-wago-unauthenticated-remote-command-execution/",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "What is kong & why we’re relying on it",
+        "url": "https://thinkloveshare.com/hacking/kong-konga-exploitation-and-hardening/",
+        "desc": "RCE, Sandbox escape, Authentication bypass, Hardcoded credentials, Broken Access Control, Privilege escalation, JWT"
+      },
+      {
+        "name": "Bypass IIS Authorisation with this One Weird Trick - Three RCEs and Two Auth Bypasses in Sitecore 9.3",
+        "url": "https://blog.assetnote.io/2023/05/10/sitecore-round-two/",
+        "desc": "RCE, Authorization bypass"
+      },
+      {
+        "name": "How a simple Directory Listing leads to PII Data Leakage, Remote Code Execution and many more vulnerabilities on a HR management subdomain",
+        "url": "https://medium.com/@ar_hawk/how-a-simple-directory-listing-leads-to-pii-data-leakage-remote-code-execution-and-many-more-104b09e644f4",
+        "desc": "RCE, Unrestricted file upload, Stored XSS, Information disclosure, Directory listing"
+      },
+      {
+        "name": "CVE-2023-28231: RCE In The Microsoft Windows DHCPv6 Service",
+        "url": "https://www.zerodayinitiative.com/blog/2023/5/1/cve-2023-28231-rce-in-the-microsoft-windows-dhcpv6-service",
+        "desc": "RCE, Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "SSD Advisory –  KerioControl Remote Code Execution",
+        "url": "https://ssd-disclosure.com/ssd-advisory-keriocontrol-remote-code-execution/",
+        "desc": "RCE, TAR path traversal"
+      },
+      {
+        "name": "Apache Solr 8.3.1 RCE from exposed administration interface",
+        "url": "https://blog.scrt.ch/2023/05/01/solr-rce-from-exposed-administration-interface/",
+        "desc": "RCE, Unrestricted file upload, XSLT injection, Path traversal"
+      },
+      {
+        "name": "Exploiting an Order of Operations Bug to Achieve RCE in Oracle Opera",
+        "url": "https://blog.assetnote.io/2023/04/30/rce-oracle-opera/",
+        "desc": "RCE, Unrestricted file upload, Path traversal"
+      },
+      {
+        "name": "Microsoft Exchange Powershell Remoting Deserialization leading to RCE (CVE-2023-21707)",
+        "url": "https://starlabs.sg/blog/2023/04-microsoft-exchange-powershell-remoting-deserialization-leading-to-rce-cve-2023-21707/",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "Alias file to rule them all — One click code execution with alias file in macOS",
+        "url": "https://mikko-kenttala.medium.com/alias-file-to-rule-them-all-one-click-code-execution-with-alias-file-in-macos-1eeb0a730b88",
+        "desc": "Arbitrary Code Execution, TCC bypass"
+      },
+      {
+        "name": "CVE-2023-27524: Insecure Default Configuration in Apache Superset Leads to Remote Code Execution",
+        "url": "https://www.horizon3.ai/cve-2023-27524-insecure-default-configuration-in-apache-superset-leads-to-remote-code-execution/",
+        "desc": "RCE, Default Flask Secret Key, Hardcoded credentials"
+      },
+      {
+        "name": "Vocera Report Server Pwnage",
+        "url": "https://www.securifera.com/blog/2023/04/24/vocera_report_server_pwnage/",
+        "desc": "RCE, Arbitrary file upload, Path traversal, Zip Slip attack"
+      },
+      {
+        "name": "How I got RCE in + 10 websites…",
+        "url": "https://medium.com/@crd0x49/how-i-got-rce-in-10-websites-26dd87441f22",
+        "desc": "RCE, Security misconfiguration"
+      },
+      {
+        "name": "Losing control over Schneider's EcoStruxure Control Expert",
+        "url": "https://www.reversemode.com/2023/04/losing-control-over-schneiders.html",
+        "desc": "RCE, Path traversal"
+      },
+      {
+        "name": "CyberGhostVPN - the story of finding MITM, RCE, LPE in the Linux client",
+        "url": "https://mmmds.pl/cyberghostvpn-mitm-rce-lpe/",
+        "desc": "RCE, MiTM, Local Privilege Escalation"
+      },
+      {
+        "name": "Finding RCE in NodeJS templating engine 'Eta' - CVE-2022-25967",
+        "url": "https://rayhan0x01.github.io/ctf/2023/04/01/finding-rce-in-eta-cve-2022-25967.html",
+        "desc": "RCE, Server-side prototype pollution"
+      },
+      {
+        "name": "Super FabriXss: From XSS to an RCE in Azure Service Fabric Explorer by Abusing an Event Tab Cluster Toggle (CVE-2023-23383)",
+        "url": "https://orca.security/resources/blog/super-fabrixss-azure-vulnerability/",
+        "desc": "RCE, XSS, Cloud"
+      },
+      {
+        "name": "Remote Code Execution Vulnerability in Azure Pipelines Can Lead To Software Supply Chain Attack",
+        "url": "https://www.legitsecurity.com/blog/remote-code-execution-vulnerability-in-azure-pipelines-can-lead-to-software-supply-chain-attack",
+        "desc": "RCE, CI/CD, Supply chain attack"
+      },
+      {
+        "name": "Riding the Azure Service Bus (Relay) into Power Platform",
+        "url": "https://www.netspi.com/blog/technical/vulnerability-research/azure-service-bus-power-platform/",
+        "desc": "RCE, Cross-tenant vulnerability, Cloud, Insecure deserialization"
+      },
+      {
+        "name": "It’s a (SNMP) Trap: Gaining Code Execution on LibreNMS",
+        "url": "https://www.sonarsource.com/blog/it-s-a-snmp-trap-gaining-code-execution-on-librenms/",
+        "desc": "RCE, Stored XSS"
+      },
+      {
+        "name": "Exploiting prototype pollution in Node without the filesystem",
+        "url": "https://portswigger.net/research/exploiting-prototype-pollution-in-node-without-the-filesystem",
+        "desc": "Server-side prototype pollution, RCE"
+      },
+      {
+        "name": "JMX Exploitation Revisited",
+        "url": "https://codewhitesec.blogspot.com/2023/03/jmx-exploitation-revisited.html",
+        "desc": "RCE, JMX"
+      },
+      {
+        "name": "Remote code execution in BIRT Viewer ≤ 4.12.0 (CVE-2023-0100)",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-03/Synacktiv-BIRTViewer-CVE-2023-0100_1.pdf",
+        "desc": "RCE, RFI, URL validation bypass"
+      },
+      {
+        "name": "Emotional Rollercoaster: A Unique Case Study of Bypassing Antivirus and Firewall by Abusing PostgreSQL",
+        "url": "https://medium.com/@yousefamery/emotional-rollercoaster-a-unique-case-study-of-bypassing-antivirus-and-firewall-by-abusing-2b36d8f6553c",
+        "desc": "RCE, Old components with known vulnerabilities"
+      },
+      {
+        "name": "Backend Parameter Injection --> RCE",
+        "url": "http://blog.sysdum.net/parameter-injection-to-rce",
+        "desc": "RCE, HTTP parameter pollution, OS command injection"
+      },
+      {
+        "name": "EJS - Server Side Prototype Pollution gadgets to RCE",
+        "url": "https://mizu.re/post/ejs-server-side-prototype-pollution-gadgets-to-rce",
+        "desc": "Server-side prototype pollution, RCE"
+      },
+      {
+        "name": "CorePlague: Severe Vulnerabilities in Jenkins Server Lead to RCE",
+        "url": "https://blog.aquasec.com/jenkins-server-vulnerabilities",
+        "desc": "RCE, XSS"
+      },
+      {
+        "name": "PwnAgent: A One-Click WAN-side RCE in Netgear RAX Routers with CVE-2023-24749",
+        "url": "https://mahaloz.re/2023/02/25/pwnagent-netgear.html",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "CS-Cart PDF Plugin Unauthenticated Command Injection",
+        "url": "https://starlabs.sg/blog/2023/03-cs-cart-pdf-plugin-unauthenticated-command-injection/",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "A student's dream: hacking (then fixing) Gradescope's autograder",
+        "url": "https://saligrama.io/blog/post/gradescope-autograder-security/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Abusing Maven’s pom.xml",
+        "url": "https://security.humanativaspa.it/abusing-mavens-pom-xml/",
+        "desc": "RCE"
+      },
+      {
+        "name": "VMware Workspace One Access",
+        "url": "https://trenchant.io/vmware-workspace-one-access/",
+        "desc": "RCE, Java Beans"
+      },
+      {
+        "name": "How did I found RCE on SHAREit which rewarded $$$ bounty",
+        "url": "https://infosecwriteups.com/how-did-i-found-rce-on-shareit-which-rewarded-bounty-7d4196bf1b52",
+        "desc": "Log4shell, RCE"
+      },
+      {
+        "name": "ClamAV Critical Patch Review",
+        "url": "https://onekey.com/blog/clamav-critical-patch-review/",
+        "desc": "RCE, Memory corruption, Buffer Overflow, XXE"
+      },
+      {
+        "name": "Facebook bug: A Journey from Code Execution to S3 Data Leak",
+        "url": "https://medium.com/@win3zz/facebook-bug-a-journey-from-code-execution-to-s3-data-leak-698b7d2b02ef",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "Microsoft Windows Contacts (VCF/Contact/LDAP) syslink control href attribute escape vulnerability (CVE-2022-44666) (0day).",
+        "url": "https://github.com/j00sean/CVE-2022-44666",
+        "desc": "RCE"
+      },
+      {
+        "name": "How I got $$$$ Bounty within 5 mins",
+        "url": "https://p4n7h3rx.medium.com/how-i-got-bounty-within-5-mins-f1448f6db9b5",
+        "desc": "RCE, Components with known vulnerabilities"
+      },
+      {
+        "name": "Exploit Development – A Sincere Form of Flattery",
+        "url": "https://www.blackhillsinfosec.com/exploit-development-a-sincere-form-of-flattery/",
+        "desc": "MS-RPC, RCE"
+      },
+      {
+        "name": "Dota 2 Under Attack: How a V8 Bug Was Exploited in the Game",
+        "url": "https://decoded.avast.io/janvojtesek/dota-2-under-attack-how-a-v8-bug-was-exploited-in-the-game/",
+        "desc": "V8 JavaScript engine, Memory corruption, RCE"
+      },
+      {
+        "name": "[CVE-2023-22855] Kardex MLOG - Insecure path join to RCE via SSTI",
+        "url": "https://hesec.de/posts/cve-2023-22855/",
+        "desc": "RCE, SSTI"
+      },
+      {
+        "name": "Apache SCXML Remote Code Execution",
+        "url": "https://pyn3rd.github.io/2023/02/06/Apache-Commons-SCXML-Remote-Code-Execution/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Pre-Auth RCE in Aspera Faspex: Case Guide for Auditing Ruby on Rails",
+        "url": "https://blog.assetnote.io/2023/02/02/pre-auth-rce-aspera-faspex/",
+        "desc": "RCE, Missing authentication, Insecure deserialization"
+      },
+      {
+        "name": "Exploits Explained: Java JMX’s Exploitation Problems and Resolutions",
+        "url": "https://www.synack.com/blog/exploits-explained-java-jmxs-exploitation-problems-and-resolutions/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Remote Command Execution in binwalk",
+        "url": "https://onekey.com/blog/security-advisory-remote-command-execution-in-binwalk/",
+        "desc": "RCE, Path traversal"
+      },
+      {
+        "name": "Froxlor v2.0.6 Remote Command Execution (CVE-2023-0315)",
+        "url": "https://shells.systems/froxlor-v2-0-6-remote-command-execution-cve-2023-0315/",
+        "desc": "RCE, Arbitrary file write, SSTI"
+      },
+      {
+        "name": "Exploit",
+        "url": "https://github.com/mhaskar/CVE-2023-0315",
+        "desc": "RCE, Arbitrary file write, SSTI"
+      },
+      {
+        "name": "MyBB <= 1.8.31: Remote Code Execution Chain",
+        "url": "https://swarm.ptsecurity.com/mybb-1-8-31-remote-code-execution-chain/",
+        "desc": "RCE, SQL injection, Stored XSS"
+      },
+      {
+        "name": "Exploiting Hardcoded Keys to achieve RCE in Yellowfin BI",
+        "url": "https://blog.assetnote.io/2023/01/24/yellowfin-auth-bypass-to-rce/",
+        "desc": "RCE, Authentication bypass, JWT"
+      },
+      {
+        "name": "Using 0days to Protect the United Nations",
+        "url": "https://frycos.github.io/vulns4free/2023/01/24/0days-united-nations.html",
+        "desc": "RCE, Authentication bypass, Path traversal"
+      },
+      {
+        "name": "CVE from 2018 Strikes Again",
+        "url": "https://blog.stratumsecurity.com/2023/01/23/remote-code-execution-through-deserializtion/",
+        "desc": "RCE, Insecure deserialization, Thick client"
+      },
+      {
+        "name": "Vulnerabilities in ManageEngine ADSelfService Plus 6.1 build 6117",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-01/advisory_manageengine_adss_2023.pdf",
+        "desc": "RCE, OS command injection, Broken Access Control"
+      },
+      {
+        "name": "CVE-2022-35690: Unauthenticated RCE In Adobe ColdFusion",
+        "url": "https://www.zerodayinitiative.com/blog/2023/1/18/cve-2022-35690-unauthenticated-rce-in-adobe-coldfusion",
+        "desc": "RCE"
+      },
+      {
+        "name": "EmojiDeploy: Smile! Your Azure web service just got RCE’d ._.",
+        "url": "https://ermetic.com/blog/azure/emojideploy-smile-your-azure-web-service-just-got-rced/",
+        "desc": "RCE, Cloud, CSRF, CORS misconfiguration"
+      },
+      {
+        "name": "CVE-2022-21587 (Oracle E-Business Suite Unauthenticated RCE)",
+        "url": "https://blog.viettelcybersecurity.com/cve-2022-21587-oracle-e-business-suite-unauth-rce/",
+        "desc": "RCE, Unrestricted file upload, Zip Slip attack"
+      },
+      {
+        "name": "How Browser’s Save As Feature might lead to Code Execution (CVE-2022–45415)",
+        "url": "https://infosecwriteups.com/how-browsers-save-as-feature-might-lead-to-code-execution-cve-2022-45415-ebaa8711692",
+        "desc": "RCE, Browser hacking"
+      },
+      {
+        "name": "Lexmark MC3224adwe RCE exploit",
+        "url": "https://github.com/blasty/lexmark/blob/main/writeup/writeup.md",
+        "desc": "RCE, SSRF, Printer hacking, Unrestricted file upload, Local Privilege Escalation"
+      },
+      {
+        "name": "From PostAuth RCE to PreAuth RCE on Liferay Portal",
+        "url": "https://dappsec.substack.com/p/an-advisory-for-cve-2019-16891-from",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "DataBinding2Shell: Novel Pathways to RCE Web Frameworks",
+        "url": "https://www.blackhat.com/eu-22/briefings/schedule/#databindingshell-novel-pathways-to-rce-web-frameworks-28583",
+        "desc": "RCE, Spring4Shell"
+      },
+      {
+        "name": "RCE on Apache Struts 2.5.30",
+        "url": "https://mc0wn.blogspot.com/2022/11/rce-on-apache-struts-2530.html",
+        "desc": "RCE, Double OGNL evaluation"
+      },
+      {
+        "name": "Multiple Vulnerabilities found in Airtel Android Application",
+        "url": "https://offsec.space/posts/airtel-vulnerabilities/",
+        "desc": "Arbitrary Code Execution, URL validation bypass, Symlink attack, XSS, Android, Webview"
+      },
+      {
+        "name": "Contrast discovers zero-day flaw in popular Quarkus Java framework",
+        "url": "https://www.contrastsecurity.com/security-influencers/localhost-attack-against-quarkus-developers-contrast-security",
+        "desc": "Drive-by attack, CSRF, RCE"
+      },
+      {
+        "name": "Remote Command Execution in a Bank Server",
+        "url": "https://medium.com/@win3zz/remote-command-execution-in-a-bank-server-b213f9f42afe",
+        "desc": "RCE, Arbitrary file read, Unrestricted file upload"
+      },
+      {
+        "name": "Control Your Types Or Get Pwned: Remote Code Execution In Exchange Powershell Backend",
+        "url": "https://www.zerodayinitiative.com/blog/2022/11/14/control-your-types-or-get-pwned-remote-code-execution-in-exchange-powershell-backend",
+        "desc": "RCE, Windows"
+      },
+      {
+        "name": "Remote Code Execution in Spotify’s Backstage via vm2 Sandbox Escape (CVSS Score of 9.8)",
+        "url": "https://www.oxeye.io/blog/remote-code-execution-in-spotifys-backstage",
+        "desc": "RCE, VM sandbox escape"
+      },
+      {
+        "name": "Checkmk: Remote Code Execution by Chaining Multiple Bugs (1/3)",
+        "url": "https://blog.sonarsource.com/checkmk-rce-chain-1/",
+        "desc": "RCE, Code injection, SSRF, Line Feed injection, Arbitrary file read, Authentication bypass"
+      },
+      {
+        "name": "Checkmk: Remote Code Execution by Chaining Multiple Bugs (2/3)",
+        "url": "https://blog.sonarsource.com/checkmk-rce-chain-2/",
+        "desc": "RCE, Code injection, SSRF, Line Feed injection, Arbitrary file read, Authentication bypass"
+      },
+      {
+        "name": "Checkmk: Remote Code Execution by Chaining Multiple Bugs (3/3)",
+        "url": "https://blog.sonarsource.com/checkmk-rce-chain-3/",
+        "desc": "RCE, Code injection, SSRF, Line Feed injection, Arbitrary file read, Authentication bypass"
+      },
+      {
+        "name": "Silent Spring: Prototype Pollution Leads to Remote Code Execution in Node.js",
+        "url": "https://www.usenix.org/system/files/sec23summer_432-shcherbakov-prepub.pdf",
+        "desc": "RCE, Prototype pollution, DoS"
+      },
+      {
+        "name": "Unit 42 Finds Three Vulnerabilities in OpenLiteSpeed Web Server",
+        "url": "https://unit42.paloaltonetworks.com/openlitespeed-vulnerabilities/",
+        "desc": "RCE, OS command injection, Path traversal, Local Privilege Escalation"
+      },
+      {
+        "name": "Case of Admin Bypass for RCE, XSS, and Information Disclosure",
+        "url": "https://caffeinevulns.com/rces-and-acpvs/",
+        "desc": "RCE, Unrestricted file upload, Stored XSS, Information disclosure"
+      },
+      {
+        "name": "CVE-2022-22241: Juniper SSLVPN / JunOS RCE and Multiple Vulnerabilities",
+        "url": "https://octagon.net/blog/2022/10/28/juniper-sslvpn-junos-rce-and-multiple-vulnerabilities/",
+        "desc": "RCE, Phar deserialization, Reflected XSS, XPATH injection, Path traversal, LFI"
+      },
+      {
+        "name": "RCE docker api, but …",
+        "url": "https://medium.com/@nanwinata/rce-docker-api-but-11ff70825935",
+        "desc": "RCE, Docker daemon misconfiguration"
+      },
+      {
+        "name": "Eat What You Kill :: Pre-authenticated Remote Code Execution in VMWare NSX Manager",
+        "url": "https://srcincite.io/blog/2022/10/25/eat-what-you-kill-pre-authenticated-rce-in-vmware-nsx-manager.html",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "Finding Multiple Security Issues on Agorapulse",
+        "url": "https://snapsec.co/blog/Hacking-Agorapulse/",
+        "desc": "Log4shell, RCE, Information disclosure, Broken Access Control, Privilege escalation"
+      },
+      {
+        "name": "Sail away, sail away, sail away",
+        "url": "https://sensepost.com/blog/2022/sail-away-sail-away-sail-away/",
+        "desc": "RCE, Privilege escalation"
+      },
+      {
+        "name": "Potential Remote Code Execution Vulnerability Discovered In HSQLDB",
+        "url": "https://www.code-intelligence.com/blog/potential-remote-code-execution-in-hsqldb",
+        "desc": "RCE"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://medium.com/@CI_Fuzz/potential-remote-code-execution-vulnerability-discovered-in-hsqldb-4a2dfa6275ee",
+        "desc": "RCE"
+      },
+      {
+        "name": "A New Attack Surface on MS Exchange Part 4 - ProxyRelay!",
+        "url": "https://devco.re/blog/2022/10/19/a-new-attack-surface-on-MS-exchange-part-4-ProxyRelay/",
+        "desc": "RCE, Privilege escalation"
+      },
+      {
+        "name": "Alternative link",
+        "url": "http://blog.orange.tw/2022/10/proxyrelay-a-new-attack-surface-on-ms-exchange-part-4.html",
+        "desc": "RCE, Privilege escalation"
+      },
+      {
+        "name": "CVE-2022-3236: Sophos Firewall User Portal and Web Admin Code Injection",
+        "url": "https://www.zerodayinitiative.com/blog/2022/10/19/cve-2022-3236-sophos-firewall-user-portal-and-web-admin-code-injection",
+        "desc": "RCE, Code injection"
+      },
+      {
+        "name": "Remote Code Execution in Melis Platform",
+        "url": "https://blog.sonarsource.com/remote-code-execution-in-melis-platform/",
+        "desc": "RCE, Path traversal, Insecure deserialization"
+      },
+      {
+        "name": "Basic recon to RCE III",
+        "url": "https://www.jomar.fr/posts/2022/basic_recon_to_rce_iii/",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "CVE 2022–24082, RCE in the PEGA Platform — Discovery, Remediation & Technical Details (Long Live JMX!!!)",
+        "url": "https://marcin-wolak.medium.com/cve-2022-24082-rce-in-the-pega-platform-discovery-remediation-technical-details-long-live-69efb5437316",
+        "desc": "RCE, JMX"
+      },
+      {
+        "name": "Analysis of a Remote Code Execution (RCE) Vulnerability in Cobalt Strike 4.7.1",
+        "url": "https://securityintelligence.com/posts/analysis-rce-vulnerability-cobalt-strike/",
+        "desc": "RCE, XSS"
+      },
+      {
+        "name": "Pwn2Own Miami 2022: ICONICS GENESIS64 Arbitrary Code Execution",
+        "url": "https://sector7.computest.nl/post/2022-10-iconics-genesis64/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Enter \"Sandbreak\" - Vulnerability In vm2 Sandbox Module Enables Remote Code Execution (CVE-2022-36067)",
+        "url": "https://www.oxeye.io/blog/vm2-sandbreak-vulnerability-cve-2022-36067",
+        "desc": "RCE, Sandbox bypass"
+      },
+      {
+        "name": "SSD Advisory – pfSense Post Auth RCE",
+        "url": "https://ssd-disclosure.com/ssd-advisory-pfsense-post-auth-rce/",
+        "desc": "RCE, Privilege escalation"
+      },
+      {
+        "name": "Two Lines Of JScript For $20,000 – Pwn2Own Miami 2022",
+        "url": "https://trenchant.io/two-lines-of-jscript-for-20000-pwn2own-miami-2022/",
+        "desc": "RCE"
+      },
+      {
+        "name": "How Scanning Your Projects for Security Issues Can Lead to Remote Code Execution",
+        "url": "https://www.imperva.com/blog/how-scanning-your-projects-for-security-issues-can-lead-to-remote-code-execution/",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "Orange Arbitrary Command Execution",
+        "url": "https://omar0x01.medium.com/orange-arbitrary-command-execution-75ba7f283d53",
+        "desc": "RCE, Docker daemon misconfiguration, Missing authentication"
+      },
+      {
+        "name": "Pre-Auth Remote Code Execution - Web Page Test",
+        "url": "https://thinkloveshare.com/hacking/preauth_remote_code_execution_web_page_test/",
+        "desc": "RCE, SSRF"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://medium.com/manomano-tech/pre-auth-remote-code-execution-web-page-test-9937d78d2f41",
+        "desc": "RCE, SSRF"
+      },
+      {
+        "name": "Securing Developer Tools: OneDev Remote Code Execution",
+        "url": "https://blog.sonarsource.com/onedev-remote-code-execution/",
+        "desc": "RCE, SSRF, Broken Access Control, Container escape"
+      },
+      {
+        "name": "How i Found Unauthorized Bypass RCE",
+        "url": "https://medium.com/@yashshirke7806/how-i-found-unauthorized-bypass-rce-3591a86425a9",
+        "desc": "RCE, Old components with known vulnerabilities"
+      },
+      {
+        "name": "Hacking Unity Games with Malicious GameObjects",
+        "url": "https://blog.includesecurity.com/2021/06/hacking-unity-games-malicious-unity-game-objects/",
+        "desc": "Arbitrary code execution, RCE"
+      },
+      {
+        "name": "Hacking Unity Games with Malicious GameObjects, Part 2",
+        "url": "https://blog.includesecurity.com/2022/09/hacking-unity-games-with-malicious-gameobjects-part-2/",
+        "desc": "Arbitrary code execution, RCE"
+      },
+      {
+        "name": "LiveHelperChat - Remote Code Execution via Vulnerable Theme Upload Function",
+        "url": "https://arben.sh/research/LiveHelperChat-RCE/",
+        "desc": "RCE"
+      },
+      {
+        "name": "How I DIDN’T get an RCE in a $200 Billion company — Bug Bounty",
+        "url": "https://medium.com/@nynan/how-i-didnt-get-an-rce-in-a-200-billion-company-bug-bounty-377afb2fb4ec",
+        "desc": "RCE, Components with known vulnerabilities"
+      },
+      {
+        "name": "QUEST KACE Desktop Authority Pre-Auth Remote Code Execution (CVE-2021-44031)",
+        "url": "https://labs.jumpsec.com/quest-kace-desktop-authority-pre-auth-remote-code-execution-cve-2021-44031/",
+        "desc": "RCE, Path traversal"
+      },
+      {
+        "name": "Pwn2Own Miami 2022: AVEVA Edge Arbitrary Code Execution",
+        "url": "https://sector7.computest.nl/post/2022-09-aveva-edge/",
+        "desc": "Arbitrary Code Execution, Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2022-35405 Manage engines RCE (Password Manager Pro, PAM360 and Access Manager Plus)",
+        "url": "https://www.bigous.me/2022/09/06/CVE-2022-35405.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "Groovy Template Engine Exploitation – Notes from a real case scenario",
+        "url": "https://security.humanativaspa.it/groovy-template-engine-exploitation-notes-from-a-real-case-scenario/",
+        "desc": "RCE, Code injection"
+      },
+      {
+        "name": "Exploiting Laravel based applications with leaked APP_KEYs and Queues",
+        "url": "https://mogwailabs.de/en/blog/2022/08/exploiting-laravel-based-applications-with-leaked-app_keys-and-queues/",
+        "desc": "RCE"
+      },
+      {
+        "name": "CVE-2022-34715: More Microsoft Windows NFS V4 Remote Code Execution",
+        "url": "https://www.zerodayinitiative.com/blog/2022/8/31/cve-2022-34715-more-microsoft-windows-nfs-v4-remote-code-execution",
+        "desc": "RCE, Memory corruption"
+      },
+      {
+        "name": "How did we Found Log4shell on Agorapulse",
+        "url": "https://snapsec.co/blog/Log4shell-on-agorapulse/",
+        "desc": "Log4shell, RCE"
+      },
+      {
+        "name": "Bypassing ModSecurity for RCEs",
+        "url": "https://s0md3v.github.io/blog/modsecurity-rce-bypass",
+        "desc": "WAF bypass, Code injection, RCE"
+      },
+      {
+        "name": "Tetsuji: Remote Code Execution on a GameBoy Colour 22 Years Later",
+        "url": "https://xcellerator.github.io/posts/tetsuji/",
+        "desc": "RCE"
+      },
+      {
+        "name": "But You Told Me You Were Safe: Attacking The Mozilla Firefox Renderer (Part 1)",
+        "url": "https://www.zerodayinitiative.com/blog/2022/8/17/but-you-told-me-you-were-safe-attacking-the-mozilla-firefox-renderer-part-1",
+        "desc": "Browser hacking, RCE, Prototype pollution"
+      },
+      {
+        "name": "But You Told Me You Were Safe: Attacking The Mozilla Firefox Sandbox (Part 2)",
+        "url": "https://www.zerodayinitiative.com/blog/2022/8/23/but-you-told-me-you-were-safe-attacking-the-mozilla-firefox-renderer-part-2",
+        "desc": "Browser hacking, RCE, Prototype pollution"
+      },
+      {
+        "name": "Blind command injection",
+        "url": "https://bergee.it/blog/blind-command-injection/",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "Failed Coding Assessment to Remote Code Execution - Part 1",
+        "url": "https://hackingguy.medium.com/failed-coding-assessment-to-remote-code-execution-a-case-study-part-1-1778934b3b34",
+        "desc": "RCE"
+      },
+      {
+        "name": "RCE on Spip and Root-Me, v2!",
+        "url": "https://thinkloveshare.com/hacking/rce_on_spip_and_root_me_v2/",
+        "desc": "RCE, SSTI, DNS rebinding, XSS, Code injection, Unrestricted file upload"
+      },
+      {
+        "name": "Remote Code Execution on Element Desktop Application using Node Integration in Sub Frames Bypass - CVE-2022-23597",
+        "url": "https://blog.electrovolt.io/posts/element-rce/",
+        "desc": "RCE, XSS"
+      },
+      {
+        "name": "Video PoC",
+        "url": "https://twitter.com/S1r1u5_/status/1559561002349633536",
+        "desc": "RCE, XSS"
+      },
+      {
+        "name": "How I earned a $7000 bug bounty from Grab (RCE Unique Bugs)",
+        "url": "https://web.archive.org/web/20220815093448/https://deb0con.medium.com/how-i-earned-a-7000-bug-bounty-from-grab-rce-unique-bugs-5e5037c5a58d",
+        "desc": "RCE, Android"
+      },
+      {
+        "name": "Exploiting CVE-2022-24816: A Code Injection In The Jt-jiffle Extension Of Geoserver",
+        "url": "https://www.synacktiv.com/en/publications/exploiting-cve-2022-24816-a-code-injection-in-the-jt-jiffle-extension-of-geoserver.html",
+        "desc": "RCE, Code injection"
+      },
+      {
+        "name": "Rapid7 Discovered Vulnerabilities in Cisco ASA, ASDM, and FirePOWER Services Software",
+        "url": "https://www.rapid7.com/blog/post/2022/08/11/rapid7-discovered-vulnerabilities-in-cisco-asa-asdm-and-firepower-services-software/",
+        "desc": "RCE, OS command injection, Local Privilege Escalation, MiTM"
+      },
+      {
+        "name": "Mining Node.js Vulnerabilities via Object Dependence Graph and Query",
+        "url": "https://www.usenix.org/conference/usenixsecurity22/presentation/li-song",
+        "desc": "RCE, OS command injection, Prototype pollution, Path traversal"
+      },
+      {
+        "name": "Liferay revisited: A tale of 20k$",
+        "url": "https://vsrc.vng.com.vn/blog/liferay-revisited-a-tale-of-20k/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Discord Desktop - Remote Code Execution",
+        "url": "https://blog.electrovolt.io/posts/discord-rce/",
+        "desc": "RCE, XSS, Sandbox bypass, CSP bypass"
+      },
+      {
+        "name": "Video PoC",
+        "url": "https://twitter.com/S1r1u5_/status/1558689435985752065",
+        "desc": "RCE, XSS, Sandbox bypass, CSP bypass"
+      },
+      {
+        "name": "Exploiting GitHub Actions on open source projects",
+        "url": "https://medium.com/tinder/exploiting-github-actions-on-open-source-projects-5d93936d189f",
+        "desc": "RCE"
+      },
+      {
+        "name": "Advisory | Roxy-WI Unauthenticated Remote Code Executions CVE-2022-31137",
+        "url": "https://pentest.blog/advisory-roxy-wi-unauthenticated-remote-code-executions-cve-2022-31137/",
+        "desc": "RCE, Authentication bypass"
+      },
+      {
+        "name": "CVE-2022–36446 — Webmin 1.996 — Remote Code Execution (RCE — Authenticated) During Install New Packages",
+        "url": "https://medium.com/@emirpolat/cve-2022-36446-webmin-1-997-7a9225af3165",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "Outdated PHP Version leads to RCE",
+        "url": "https://medium.com/@iamdevansharya/outdated-php-version-leads-to-rce-380fb4db32f4",
+        "desc": "RCE, Old components with known vulnerabilities"
+      },
+      {
+        "name": "Pwn2Own Miami 2022: Inductive Automation Remote Code Execution",
+        "url": "https://sector7.computest.nl/post/2022-07-inductive-automation-ignition-rce/",
+        "desc": "RCE, Authentication bypass"
+      },
+      {
+        "name": "Riding The Inforail To Exploit Ivanti Avalanche",
+        "url": "https://www.zerodayinitiative.com/blog/2022/7/19/riding-the-inforail-to-exploit-ivanti-avalanche",
+        "desc": "RCE, Insecure deserialization, Race condition, Authentication bypass"
+      },
+      {
+        "name": "MyBB 0day Authenticated Remote code execution",
+        "url": "https://0x1337.ninja/2022/07/19/mybb-0day-authenticated-remote-code-execution/",
+        "desc": "RCE, Argument injection"
+      },
+      {
+        "name": "CVE-2022-30136: Microsoft Windows Network File System V4 Remote Code Execution Vulnerability",
+        "url": "https://www.zerodayinitiative.com/blog/2022/7/13/cve-2022-30136-microsoft-windows-network-file-system-v4-remote-code-execution-vulnerability",
+        "desc": "RCE, DoS, Memory corruption"
+      },
+      {
+        "name": "How I found my first RCE!",
+        "url": "https://infosecwriteups.com/how-i-found-my-first-rce-c063546114ef",
+        "desc": "RCE, Components with known vulnerabilities, WSO2, SSRF"
+      },
+      {
+        "name": "Hacking on a Private Program (Salseforce crm)",
+        "url": "https://thinkermaruf.medium.com/hacking-on-a-private-program-salseforce-crm-12bfef43fcc7",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "Remote Code Execution via Prototype Pollution in Blitz.js",
+        "url": "https://blog.sonarsource.com/blitzjs-prototype-pollution/",
+        "desc": "Prototype pollution, RCE"
+      },
+      {
+        "name": "Visual Studio Code - Remote Code Execution in Restricted Mode (CVE-2021-43908)",
+        "url": "https://blog.electrovolt.io/posts/vscode-rce/",
+        "desc": "RCE, XSS"
+      },
+      {
+        "name": "Exploiting Bitdefender Antivirus: RCE from any website",
+        "url": "https://palant.info/2020/06/22/exploiting-bitdefender-antivirus-rce-from-any-website/",
+        "desc": "RCE, Command injection"
+      },
+      {
+        "name": "That Pipe is Still Leaking: Revisiting the RDP Named Pipe Vulnerability",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/that-pipe-is-still-leaking-revisiting-the-rdp-named-pipe-vulnerability",
+        "desc": "RCE"
+      },
+      {
+        "name": "Ivanti EPM Remote Code Execution",
+        "url": "https://machevalia.blog/blog/ivanti-epm-remote-code-execution",
+        "desc": "RCE, Components with known vulnerabilities"
+      },
+      {
+        "name": "2nd RCE and XSS in Apache Struts before 2.5.30",
+        "url": "https://mc0wn.blogspot.com/2022/05/2nd-rce-and-xss-in-apache-struts-before-2530.html",
+        "desc": "RCE, Double OGNL evaluation, XSS"
+      },
+      {
+        "name": "[UNPATCHED] Cli: gh run download implementation allows overwriting git repository configuration upon artifacts downloading",
+        "url": "https://github.com/Metnew/write-ups/tree/main/rce-gh-cli-run-download",
+        "desc": "RCE"
+      },
+      {
+        "name": "Meta's SparkAR RCE Via ZIP Path Traversal",
+        "url": "https://blog.fadyothman.com/metas-sparkar/",
+        "desc": "RCE, Path traversal"
+      },
+      {
+        "name": "Your NAS is not your NAS !",
+        "url": "https://devco.re/blog/2022/03/28/your-NAS-is-not-your-NAS-en/",
+        "desc": "RCE, Memory corruption, Buffer Overflow"
+      },
+      {
+        "name": "Pwning Microsoft Azure Defender for IoT | Multiple Flaws Allow Remote Code Execution for All",
+        "url": "https://www.sentinelone.com/labs/pwning-microsoft-azure-defender-for-iot-multiple-flaws-allow-remote-code-execution-for-all/",
+        "desc": "RCE, Memory corruption, SQL injection"
+      },
+      {
+        "name": "Pwn2Own Austin 2021 : Defeating The Netgear R6700V3",
+        "url": "https://www.synacktiv.com/publications/pwn2own-austin-2021-defeating-the-netgear-r6700v3.html",
+        "desc": "RCE, Memory corruption"
+      },
+      {
+        "name": "Remote Code Execution on Western Digital PR4100 NAS (CVE-2022-23121)",
+        "url": "https://research.nccgroup.com/2022/03/24/remote-code-execution-on-western-digital-pr4100-nas-cve-2022-23121/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Basic recon to RCE II",
+        "url": "https://www.jomar.fr/posts/2022/basic_recon_to_rce_ii/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Git honours embedded bare repos, and exploitation via core.fsmonitor in a directory's .git/config affects IDEs, shell prompts and Git pillagers",
+        "url": "https://github.com/justinsteven/advisories/blob/main/2022_git_buried_bare_repos_and_fsmonitor_various_abuses.md",
+        "desc": "RCE"
+      },
+      {
+        "name": "How I bypassed disable_functions in php to get a remote shell",
+        "url": "https://melotover.medium.com/how-i-bypassed-disable-functions-in-php-to-get-a-remote-shell-48b827d54979",
+        "desc": "RCE"
+      },
+      {
+        "name": "Oracle Access Manager Pre-Auth RCE (CVE-2021–35587 Analysis)",
+        "url": "https://testbnull.medium.com/oracle-access-manager-pre-auth-rce-cve-2021-35587-analysis-1302a4542316",
+        "desc": "RCE"
+      },
+      {
+        "name": "CVE-2022-22947: SpEL Casting And Evil Beans",
+        "url": "https://web.archive.org/web/20221128044142/https://wya.pl/2022/02/26/cve-2022-22947-spel-casting-and-evil-beans/",
+        "desc": "RCE, Java Beans"
+      },
+      {
+        "name": "RCE in GitHub Desktop < 2.9.4",
+        "url": "https://github.com/Metnew/write-ups/tree/main/rce-github-desktop-2.9.3",
+        "desc": "RCE"
+      },
+      {
+        "name": "Advisory: Cisco RV340 Dual WAN Gigabit VPN Router (RCE over LAN)",
+        "url": "https://www.iot-inspector.com/blog/advisory-cisco-rv340-dual-wan-gigabit-vpn-router-rce-over-lan/",
+        "desc": "RCE, Unrestricted file upload, OS command injection"
+      },
+      {
+        "name": "Hunting for bugs in VMware: View Planner and vRealize Business for Cloud",
+        "url": "https://swarm.ptsecurity.com/hunting-for-bugs-in-vmware-view-planner-and-vrealize-business-for-cloud/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Advisory: Western Digital My Cloud Pro Series PR4100 RCE",
+        "url": "https://www.iot-inspector.com/blog/advisory-western-digital-my-cloud-pro-series-pr4100-rce/",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "Remote Code Execution in .tgz File Upload",
+        "url": "https://machevalia.blog/blog/remote-code-execution-in-tgz-file-upload",
+        "desc": "RCE, Unrestricted file upload"
+      },
+      {
+        "name": "Command Injection in Google Cloud Shell",
+        "url": "https://docs.google.com/document/d/1-TTCS6fS6kvFUkoJmX4Udr-czQ79lSUVXiWsiAED_bs/edit",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "The Story of a RCE on a Java Web Application",
+        "url": "https://medium.com/@LIL__NIX/the-story-of-a-rce-on-a-java-web-application-2e400cddcd1e",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "CVE-2021-45467: CWP CentOS Web Panel – preauth RCE",
+        "url": "https://octagon.net/blog/2022/01/22/cve-2021-45467-cwp-centos-web-panel-preauth-rce/",
+        "desc": "RCE, LFI, Arbitrary file write"
+      },
+      {
+        "name": "The Tale of a Click leading to RCE",
+        "url": "https://medium.com/manomano-tech/the-tale-of-a-click-leading-to-rce-8f68fe93545d",
+        "desc": "RCE, SSRF"
+      },
+      {
+        "name": "RCE In Adobe Acrobat Reader For Android(CVE-2021-40724)",
+        "url": "https://hulkvision.github.io/blog/post1/",
+        "desc": "RCE, Path traversal, Android"
+      },
+      {
+        "name": "Attacking RDP from Inside: How we abused named pipes for smart-card hijacking, unauthorized file system access to client machines and more",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/attacking-rdp-from-inside",
+        "desc": "RCE"
+      },
+      {
+        "name": "How did I find Log4j vulnerability via Static Code Analysis and receive €€€ bounty?",
+        "url": "https://medium.com/@pranav-gajjar/how-did-i-find-log4j-vulnerability-via-static-code-analysis-and-received-bounty-94f4d86cea88",
+        "desc": "Log4shell, RCE"
+      },
+      {
+        "name": "NPM might be executing malicious code in your CI without your knowledge",
+        "url": "https://medium.com/cider-sec/npm-might-be-executing-malicious-code-in-your-ci-without-your-knowledge-e5e45bab2fed",
+        "desc": "RCE"
+      },
+      {
+        "name": "Remote Code Execution in Google Cloud Dataflow",
+        "url": "https://mbrancato.github.io/2021/12/28/rce-dataflow.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "Bi/ug Bounties and HyperV RCE Research",
+        "url": "https://rezer0dai.github.io/biug-bounties/",
+        "desc": "RCE"
+      },
+      {
+        "name": "SSD Advisory – Rocket.Chat Client-side Remote Code Execution",
+        "url": "https://ssd-disclosure.com/ssd-advisory-rocket-chat-client-side-remote-code-execution/",
+        "desc": "RCE, MacOS"
+      },
+      {
+        "name": "RCE in Visual Studio Code's Remote WSL for Fun and Negative Profit",
+        "url": "https://parsiya.net/blog/2021-12-20-rce-in-visual-studio-codes-remote-wsl-for-fun-and-negative-profit/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Exploitation Of CVE-2021-21220 – From Incorrect JIT Behavior To RCE",
+        "url": "https://www.zerodayinitiative.com/blog/2021/12/15/exploitation-of-cve-2021-21220-from-incorrect-jit-behavior-to-rce",
+        "desc": "Browser hacking, Memory corruption, RCE"
+      },
+      {
+        "name": "Windows 10 RCE: The exploit is in the link",
+        "url": "https://positive.security/blog/ms-officecmd-rce",
+        "desc": "RCE"
+      },
+      {
+        "name": "NodeBB 1.18.4 - Remote Code Execution With One Shot",
+        "url": "https://blog.sonarsource.com/nodebb-remote-code-execution-with-one-shot",
+        "desc": "RCE, XSS, Authentication bypass, Arbitrary file read"
+      },
+      {
+        "name": "A Story of an Epic Blind Remote Code Execution(RCE)",
+        "url": "https://www.p1boom.com/2021/11/a-story-of-epic-blind-remote-code.html",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "Multiple Concrete CMS Vulnerabilities ( Part1 – RCE )",
+        "url": "https://fortbridge.co.uk/research/multiple-vulnerabilities-in-concrete-cms-part1-rce/",
+        "desc": "RCE, Race condition"
+      },
+      {
+        "name": "Sitecore Experience Platform Pre-Auth RCE - CVE-2021-42237",
+        "url": "https://blog.assetnote.io/2021/11/02/sitecore-rce/",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "Discourse SNS webhook RCE",
+        "url": "https://0day.click/recipe/discourse-sns-rce/",
+        "desc": "RCE, Signature validation bypass"
+      },
+      {
+        "name": "All Your (d)Base Are Belong To Us, Part 2: Code Execution in Microsoft Office (CVE-2021-38646)",
+        "url": "https://spaceraccoon.dev/all-your-d-base-are-belong-to-us-part-2-code-execution-in-microsoft-office",
+        "desc": "RCE, Memory corruption"
+      },
+      {
+        "name": "Shells And SOAP: Websphere Deserialization To RCE",
+        "url": "https://web.archive.org/web/20221128060608/https://wya.pl/2021/10/18/shells-and-soap-websphere-deserialization-to-rce/",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "Independently Secure, Together Not So Much – A Story Of 2 WP Plugins",
+        "url": "https://fortbridge.co.uk/research/independently-secure-together-not-so-much-a-story-of-2-wp-plugins/",
+        "desc": "RCE, Race condition, Unrestricted file upload"
+      },
+      {
+        "name": "Remote code execution in Managed Anthos Service Mesh control plane",
+        "url": "https://lf.lc/vrp/203177829/",
+        "desc": "RCE"
+      },
+      {
+        "name": "CVE-2021-26420: Remote Code Execution In Sharepoint Via Workflow Compilation",
+        "url": "https://www.zerodayinitiative.com/blog/2021/10/5/cve-2021-26420-remote-code-execution-in-sharepoint-via-workflow-compilation",
+        "desc": "RCE"
+      },
+      {
+        "name": "CVE-2021-26084",
+        "url": "https://github.com/snowyyowl/writeups/blob/main/CVE-2021-26084/CVE-2021-26084.md",
+        "desc": "RCE"
+      },
+      {
+        "name": "Attack Surface Analysis - Part 3 - Resurrected Code Execution",
+        "url": "https://parsiya.net/blog/2021-09-26-attack-surface-analysis-part-3-resurrected-code-execution/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Remote Command Execution in Visual Studio Code Remote Development Extension",
+        "url": "https://www.shielder.it/advisories/remote-command-execution-in-visual-studio-code-remote-development-extension/",
+        "desc": "RCE"
+      },
+      {
+        "name": "RCE in Citrix ShareFile Storage Zones Controller (CVE-2021-22941) – A Walk-Through",
+        "url": "https://codewhitesec.blogspot.com/2021/09/citrix-sharefile-rce-cve-2021-22941.html",
+        "desc": "RCE, Path traversal"
+      },
+      {
+        "name": "Mama Always Told Me Not to Trust Strangers without Certificates",
+        "url": "https://blog.grimm-co.com/2021/09/mama-always-told-me-not-to-trust.html",
+        "desc": "MiTM, RCE"
+      },
+      {
+        "name": "5 RCEs in npm for $15,000",
+        "url": "https://robertchen.cc/blog/2021/09/20/npm-rce",
+        "desc": "RCE"
+      },
+      {
+        "name": "From phpinfo page to many P1 bugs and RCE. [Symfony]",
+        "url": "https://u-itachi.medium.com/from-phpinfo-page-to-many-p1-bugs-and-rce-symfony-bce432605662",
+        "desc": "File disclosure, Information disclosure, RCE"
+      },
+      {
+        "name": "All Your (d)Base Are Belong To Us, Part 1: Code Execution in Apache OpenOffice (CVE-2021–33035)",
+        "url": "https://medium.com/csg-govtech/all-your-d-base-are-belong-to-us-part-1-code-execution-in-apache-openoffice-cve-2021-33035-767fc7d6daf7",
+        "desc": "RCE, Memory corruption"
+      },
+      {
+        "name": "Anti-crawler Burp Suite RCE",
+        "url": "https://web.archive.org/web/20211025081016/http://noahblog.360.cn/burp-suite-rce/",
+        "desc": "RCE, Browser hacking"
+      },
+      {
+        "name": "RCE By Code Injection | Perl Reverse Shell",
+        "url": "https://4bdoz.medium.com/rce-by-code-injection-perl-reverse-shell-a2e90181b10",
+        "desc": "RCE, Code injection"
+      },
+      {
+        "name": "Dropping root shell in a Crypto Exchange for Fun and Profitn't",
+        "url": "https://www.tnirmal.com.np/2021/08/dropping-root-shell-in-crypto-exchange.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "Pwn2Own Vancouver 2021 :: Microsoft Exchange Server Remote Code Execution",
+        "url": "https://srcincite.io/blog/2021/08/25/pwn2own-vancouver-2021-microsoft-exchange-server-remote-code-execution.html",
+        "desc": "RCE, MiTM"
+      },
+      {
+        "name": "“How Companies Need to Widen There Scopes”",
+        "url": "https://medium.com/@amnotacat/how-companies-need-to-widen-there-scopes-75ba19ac50c7",
+        "desc": "RCE, Components with known vulnerabilities"
+      },
+      {
+        "name": "Zoom RCE from Pwn2Own 2021",
+        "url": "https://sector7.computest.nl/post/2021-08-zoom/",
+        "desc": "RCE, Memory corruption"
+      },
+      {
+        "name": "How I got RCE In The World Largest Russian Company",
+        "url": "https://infosecwriteups.com/how-i-got-rce-in-the-world-largest-russian-company-8e6e8288bc4e",
+        "desc": "RCE"
+      },
+      {
+        "name": "A New Attack Surface on MS Exchange Part 1 - ProxyLogon!",
+        "url": "https://devco.re/blog/2021/08/06/a-new-attack-surface-on-MS-exchange-part-1-ProxyLogon/",
+        "desc": "RCE, Privilege escalation"
+      },
+      {
+        "name": "Part 2 - ProxyOracle!",
+        "url": "https://devco.re/blog/2021/08/06/a-new-attack-surface-on-MS-exchange-part-2-ProxyOracle/",
+        "desc": "RCE, Privilege escalation"
+      },
+      {
+        "name": "Part 3 - ProxyShell!",
+        "url": "https://devco.re/blog/2021/08/22/a-new-attack-surface-on-MS-exchange-part-3-ProxyShell/",
+        "desc": "RCE, Privilege escalation"
+      },
+      {
+        "name": "From Pwn2Own 2021: A New Attack Surface On Microsoft Exchange - Proxyshell!",
+        "url": "https://www.zerodayinitiative.com/blog/2021/8/17/from-pwn2own-2021-a-new-attack-surface-on-microsoft-exchange-proxyshell",
+        "desc": "RCE, Privilege escalation"
+      },
+      {
+        "name": "CVE-2021-25738",
+        "url": "https://j0vsec.com/post/cve-2021-25738/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Pre-auth RCE in ForgeRock OpenAM (CVE-2021-35464)",
+        "url": "https://portswigger.net/research/pre-auth-rce-in-forgerock-openam-cve-2021-35464",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "13 Nagios Vulnerabilities, #7 will SHOCK you!",
+        "url": "https://skylightcyber.com/2021/05/20/13-nagios-vulnerabilities-7-will-shock-you/",
+        "desc": "RCE, Local Privilege Escalation, XSS"
+      },
+      {
+        "name": "Counter-Strike Global Offsets: reliable remote code execution",
+        "url": "https://secret.club/2021/05/13/source-engine-rce-join.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "How I Hacked Google App Engine: Anatomy of a Java Bytecode Exploit",
+        "url": "https://blog.polybdenum.com/2021/05/05/how-i-hacked-google-app-engine-anatomy-of-a-java-bytecode-exploit.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "ExifTool CVE-2021-22204 - Arbitrary Code Execution",
+        "url": "https://devcraft.io/2021/05/04/exiftool-arbitrary-code-execution-cve-2021-22204.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "HackerOne report",
+        "url": "https://hackerone.com/reports/1154542",
+        "desc": "RCE"
+      },
+      {
+        "name": "Exploiting the Source Engine (Part 2) - Full-Chain Client RCE in Source using Frida",
+        "url": "https://ctf.re//source-engine/exploitation/2021/05/01/source-engine-2/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Exploiting the Source Engine (Part 1)",
+        "url": "https://ctf.re/source-engine/exploitation/reverse-engineering/2018/08/02/source-engine-1/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Finding known exploits for bugbounties.",
+        "url": "https://web.archive.org/web/20210620102348/https://ipanda.co.in/blog1.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "How I found my first RCE?",
+        "url": "https://web.archive.org/web/20220922223136/https://ipanda.co.in/blog0.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "CVE-2021-22204 - Recreating a critical bug in ExifTool, no Perl smarts required.",
+        "url": "https://blog.bricked.tech/posts/exiftool/",
+        "desc": "RCE"
+      },
+      {
+        "name": "RCE via Internal Access to Adminer Database Management (Critical)",
+        "url": "https://infosecwriteups.com/rce-via-internal-access-to-adminer-database-management-critical-d3dc2a1d392a",
+        "desc": "RCE"
+      },
+      {
+        "name": "Remote code execution in Homebrew by compromising the official Cask repository",
+        "url": "https://blog.ryotak.me/post/homebrew-security-incident-en/",
+        "desc": "RCE"
+      },
+      {
+        "name": "CVE-2021-30481: Source engine remote code execution via game invites",
+        "url": "https://secret.club/2021/04/20/source-engine-rce-invite.html",
+        "desc": "RCE, Integer underflow"
+      },
+      {
+        "name": "Discoure themes OS Command Injection",
+        "url": "https://0day.click/recipe/2021-04-18-discourse-themes/",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "Allow arbitrary URLs, expect arbitrary code execution",
+        "url": "https://positive.security/blog/url-open-rce",
+        "desc": "RCE"
+      },
+      {
+        "name": "Vulnerability Spotlight: Multiple remote code execution vulnerabilities in Microsoft Azure Sphere",
+        "url": "https://blog.talosintelligence.com/2021/04/vuln-spotlight-azure-sphere-april-2021.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "Exploiting Struts RCE on 2.5.26",
+        "url": "https://mc0wn.blogspot.com/2021/04/exploiting-struts-rce-on-2526.html",
+        "desc": "RCE, Double OGNL evaluation"
+      },
+      {
+        "name": "You Talking To Me?",
+        "url": "https://starlabs.sg/blog/2021/04-you-talking-to-me/",
+        "desc": "RCE, Browser hacking"
+      },
+      {
+        "name": "ELECTRIC CHROME - CVE-2020-6418 on Tesla Model 3",
+        "url": "https://leethax0.rs/2021/04/ElectricChrome/",
+        "desc": "RCE, Browser hacking"
+      },
+      {
+        "name": "Apple TV for Fire OS code execution",
+        "url": "https://0xra.github.io/posts/apple-tv-code-execution/",
+        "desc": "RCE, Insecure storage, Man-in-the-Disk attack"
+      },
+      {
+        "name": "RCE on Starbucks Singapore and more for $5600",
+        "url": "http://www.kamilonurozkaleli.com/posts/rce-on-starbucks-singapore-and-more/",
+        "desc": "RCE, Unrestricted file upload"
+      },
+      {
+        "name": "TikTok for Android 1-Click RCE",
+        "url": "https://medium.com/@dPhoeniixx/tiktok-for-android-1-click-rce-240266e78105",
+        "desc": "RCE, XSS, Insecure intent, Android"
+      },
+      {
+        "name": "Big Bugs: Bitbucket Pipelines Kata Containers Build Container Escape",
+        "url": "https://www.bugcrowd.com/blog/big-bugs-cve-2020-28914/",
+        "desc": "RCE"
+      },
+      {
+        "name": "RCE On A Laravel Private Program",
+        "url": "https://zdresearch.com/rce-on-a-laravel-private-program/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Build Pipeline Security",
+        "url": "https://sprocketfox.io/xssfox/2021/02/18/pipeline/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Remote Code Execution – LimeSurvey (CVE-2018-7556)",
+        "url": "https://yeuchimse.com/remote-code-execution-limesurvey-cve-2018-7556/",
+        "desc": "RCE"
+      },
+      {
+        "name": "The Secret Parameter, LFR, and Potential RCE in NodeJS Apps",
+        "url": "https://blog.shoebpatel.com/2021/01/23/The-Secret-Parameter-LFR-and-Potential-RCE-in-NodeJS-Apps/",
+        "desc": "Local File Read, RCE"
+      },
+      {
+        "name": "KindleDrip — From Your Kindle’s Email Address to Using Your Credit Card",
+        "url": "https://medium.com/realmodelabs/kindledrip-from-your-kindles-email-address-to-using-your-credit-card-bb93dbfb2a08",
+        "desc": "RCE"
+      },
+      {
+        "name": "How we exploited a remote code execution vulnerability in math.js",
+        "url": "https://jwlss.pw/mathjs/",
+        "desc": "RCE, Code injection"
+      },
+      {
+        "name": "Finding 0day to hack Apple",
+        "url": "https://httpvoid.com/Apple-RCE.md",
+        "desc": "RCE, ColdFusion"
+      },
+      {
+        "name": "Attack of the clones 2: Git CLI remote code execution strikes back",
+        "url": "https://blog.blazeinfosec.com/attack-of-the-clones-2-git-command-client-remote-code-execution-strikes-back/",
+        "desc": "RCE"
+      },
+      {
+        "name": "GoCD Multiple Vulnerabilities",
+        "url": "https://pulsesecurity.co.nz/advisories/GOCD-Multiple-Vulnerabilities",
+        "desc": "RCE, Information disclosure, Insecure deserialization"
+      },
+      {
+        "name": "Making Clouds Rain :: Remote Code Execution in Microsoft Office 365",
+        "url": "https://srcincite.io/blog/2021/01/12/making-clouds-rain-rce-in-office-365.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "Weblogic Remote Code Execution (Exploiting CVE-2019-2725)",
+        "url": "https://blog.cybercastle.io/weblogic-remote-code-execution-exploiting-cve-2019-2725/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Achieving Remote Code Execution By Exploiting Variable Check Feature",
+        "url": "https://www.shawarkhan.com/2021/01/achieve-remote-code-execution-by.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "Write Up: Google VRP N/A – Sandboxed Rce As Root On Apigee API Proxies",
+        "url": "https://omespino.com/write-up-google-vrp-n-a-sandboxed-rce-as-root-on-apigee-api-proxies/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Github Secrets exposed due to RCE in Formatter Action from pull_request_target event",
+        "url": "https://lf.lc/vrp/175896812/",
+        "desc": "RCE"
+      },
+      {
+        "name": "D-Link: Multiple Security Vulnerabilities Leading to RCE",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/d-link-multiple-security-vulnerabilities-leading-to-rce/",
+        "desc": "RCE, Authentication bypass, Information disclosure"
+      },
+      {
+        "name": "\"Important, Spoofing\" - zero-click, wormable, cross-platform remote code execution in Microsoft Teams",
+        "url": "https://github.com/oskarsve/ms-teams-rce",
+        "desc": "RCE, Stored XSS, CSP bypass, CSTI"
+      },
+      {
+        "name": "RCE via LFI Log Poisoning - The Death Potion",
+        "url": "https://shahjerry33.medium.com/rce-via-lfi-log-poisoning-the-death-potion-c0831cebc16d",
+        "desc": "RCE, LFI, Log poisoning"
+      },
+      {
+        "name": "SD-PWN Part 4 — VMware VeloCloud — The Last Takeover",
+        "url": "https://medium.com/realmodelabs/sd-pwn-part-4-vmware-velocloud-the-last-takeover-a7016f9a9175",
+        "desc": "RCE, Authentication bypass, Default credentials, SQL injection, Path traversal, LFI"
+      },
+      {
+        "name": "SD-PWN — Part 3 — Cisco vManage — Another Day, Another Network Takeover",
+        "url": "https://medium.com/realmodelabs/sd-pwn-part-3-cisco-vmanage-another-day-another-network-takeover-15731a4d75b7",
+        "desc": "RCE, SSRF, Arbitrary file write, Path traversal, OS command injection, Local Privilege Escalation"
+      },
+      {
+        "name": "Hacking into (RCE) Government Server operated for the US Department of Energy’s National Nuclear Security Administration.",
+        "url": "https://medium.com/@shaheenfazim/hacking-into-rce-government-server-operated-for-the-us-department-of-energys-national-nuclear-8aadc2e7e491",
+        "desc": "RCE, OS command injection"
+      },
+      {
+        "name": "SD-PWN Part 2 — Citrix SD-WAN Center — Another Network Takeover",
+        "url": "https://medium.com/realmodelabs/sd-pwn-part-2-citrix-sd-wan-center-another-network-takeover-a9c950a1a27c",
+        "desc": "RCE, Authentication bypass, Path traversal, OS command injection, Local Privilege Escalation"
+      },
+      {
+        "name": "Silver Peak Unity Orchestrator RCE",
+        "url": "https://medium.com/realmodelabs/silver-peak-unity-orchestrator-rce-2928d65ef749",
+        "desc": "RCE, Authentication bypass, Path traversal, SQL injection"
+      },
+      {
+        "name": "Attack of the clones: Git clients remote code execution",
+        "url": "https://blog.blazeinfosec.com/attack-of-the-clones-github-desktop-remote-code-execution/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Leaked .git folder leads to RCE",
+        "url": "https://james-clee.com/2020/11/01/leaked-git-folder-leads-to-rce/",
+        "desc": ".git folder disclosure, RCE"
+      },
+      {
+        "name": "Wormable remote code execution in Alien Swarm",
+        "url": "https://secret.club/2020/10/30/alien-swarm-rce.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "Weblogic RCE by only one GET request — CVE-2020–14882 Analysis",
+        "url": "https://testbnull.medium.com/weblogic-rce-by-only-one-get-request-cve-2020-14882-analysis-6e4b09981dbf",
+        "desc": "RCE, Authentication bypass"
+      },
+      {
+        "name": "Samsung S20 - RCE via Samsung Galaxy Store App",
+        "url": "https://labs.f-secure.com/blog/samsung-s20-rce-via-samsung-galaxy-store-app/",
+        "desc": "RCE"
+      },
+      {
+        "name": "GitHub Pages - Multiple RCEs via insecure Kramdown configuration - $25,000 Bounty",
+        "url": "https://devcraft.io/2020/10/20/github-pages-multiple-rces-via-kramdown-config.html",
+        "desc": "RCE, Path traversal"
+      },
+      {
+        "name": "GitHub - RCE via git option injection (almost) - $20,000 Bounty",
+        "url": "https://devcraft.io/2020/10/18/github-rce-git-inject.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "Discord Desktop app RCE",
+        "url": "https://mksben.l0.cm/2020/10/discord-desktop-rce.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "MS Enterprise app management service RCE. CVE-2022-35841",
+        "url": "https://www.pentestpartners.com/security-blog/ms-enterprise-app-management-service-rce-cve-2022-35841/",
+        "desc": "RCE, Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "We Hacked Apple for 3 Months: Here’s What We Found",
+        "url": "https://samcurry.net/hacking-apple/",
+        "desc": "RCE, Authentication bypass, Authorization bypass, SSRF, XXE, Blind XSS, IDOR, OS command injection, SQL injection"
+      },
+      {
+        "name": "Arbitrary code execution on Facebook for Android through download feature",
+        "url": "https://medium.com/@dPhoeniixx/arbitrary-code-execution-on-facebook-for-android-through-download-feature-fb6826e33e0f",
+        "desc": "Arbitrary code execution"
+      },
+      {
+        "name": "RCE on Spip and Root-Me",
+        "url": "https://thinkloveshare.com/hacking/rce_on_spip_and_root_me/",
+        "desc": "RCE, SQL injection, XSS, Open redirect, Reflected file download"
+      },
+      {
+        "name": "Remote code execution in import image task via storage bucket squatting",
+        "url": "https://lf.lc/vrp/168987557/",
+        "desc": "RCE"
+      },
+      {
+        "name": "How I Hacked Facebook Again! Unauthenticated RCE on MobileIron MDM",
+        "url": "https://blog.orange.tw/2020/09/how-i-hacked-facebook-again-mobileiron-mdm-rce.html",
+        "desc": "RCE, JNDI Injection"
+      },
+      {
+        "name": "CVE-2020-8150 – Remote Code Execution as SYSTEM/root via Backblaze",
+        "url": "https://github.com/geffner/CVE-2020-8150",
+        "desc": "RCE, Local Privilege Escalation"
+      },
+      {
+        "name": "From Android Static Analysis to RCE on Prod",
+        "url": "https://blog.dixitaditya.com/from-android-app-to-rce/",
+        "desc": "RCE, Directory listing, Missing authentication"
+      },
+      {
+        "name": "How_i_was_able_to_pawned_website_via_escilating_webcache deception to rce",
+        "url": "https://web.archive.org/web/20201125190336/https://tox7cv3nom.github.io/2020-08-05-how_i_was_able_to_pawned_website_via_escilating_webcache-deception-to-rce/",
+        "desc": "Web cache deception, SSRF, RCE"
+      },
+      {
+        "name": "Oversecured automatically discovers persistent code execution in the Google Play Core Library",
+        "url": "https://blog.oversecured.com/Oversecured-automatically-discovers-persistent-code-execution-in-the-Google-Play-Core-Library/",
+        "desc": "Arbitrary Code Execution, Android"
+      },
+      {
+        "name": "CVE-2020-11518: how I bruteforced my way into your Active Directory",
+        "url": "https://honoki.net/2020/08/10/cve-2020-11518-how-i-bruteforced-my-way-into-your-active-directory/",
+        "desc": "RCE, Insecure deserialization, Arbitrary file upload, Bruteforce"
+      },
+      {
+        "name": "How I hacked into a Telecom Network",
+        "url": "https://infosecwriteups.com/how-i-hacked-into-a-telecom-network-part-1-getting-the-rce-167c2bb320e6",
+        "desc": "RCE, Security misconfiguration, JBoss"
+      },
+      {
+        "name": "How I found 10 Remote Code Execution in 10 minutes CVE-2020–5902",
+        "url": "https://medium.com/@b3twise/how-i-found-10-remote-code-execution-in-10-minutes-cve-2020-5902-3def1aa29e9b",
+        "desc": "RCE"
+      },
+      {
+        "name": "ZombieVPN, Breaking That Internet Security",
+        "url": "https://0xsha.io/posts/zombievpn-breaking-that-internet-security",
+        "desc": "RCE, Insecure deserialization"
+      },
+      {
+        "name": "Bypassing file upload filter by source code review in Bolt CMS",
+        "url": "https://blog.stazot.com/boltcms-file-upload-bypass/",
+        "desc": "RCE, Unrestricted file upload, Path traversal"
+      },
+      {
+        "name": "It took me only 5 minutes to find an RCE on Bentley",
+        "url": "https://medium.com/@divyanshsharma2401/it-took-me-only-5-minutes-to-find-an-rce-on-bentley-38265da15788",
+        "desc": "RCE, Weak credentials"
+      },
+      {
+        "name": "Hunting on ASPX Application For P1's [Unauthenticated SOAP,RCE, Info Disclosure]",
+        "url": "https://elmahdi.tistory.com/3",
+        "desc": "RCE, Information disclosure, IDOR"
+      },
+      {
+        "name": "How dangerous is Request Splitting, a vulnerability in Golang or how we found the RCE in Portainer and hacked Uber",
+        "url": "https://andrei-abakumov.medium.com/how-dangerous-is-request-splitting-a-vulnerability-in-golang-or-how-we-found-the-rce-in-portainer-7339ba24c871",
+        "desc": "HTTP request splitting, SSRF, CRLF injection, RCE"
+      },
+      {
+        "name": "1-click RCE on Keybase",
+        "url": "https://www.shielder.it/blog/1-click-rce-on-keybase/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Misconfigured WordPress takeover to Remote Code Execution",
+        "url": "https://smaranchand.com.np/2020/04/misconfigured-wordpress-takeover-to-remote-code-execution/",
+        "desc": "Wordpress takeover, RCE, Security misconfiguration"
+      },
+      {
+        "name": "CSRF to RCE bug chain in Prestashop v1.7.6.4 and below",
+        "url": "https://blog.stazot.com/prestashop-csrf-to-rce-article/",
+        "desc": "RCE, CSRF, Stored XSS, Unrestricted file upload"
+      },
+      {
+        "name": "RCE via Apache Struts2 - Still out there.",
+        "url": "https://medium.com/@abhishake100/rce-via-apache-struts2-still-out-there-b15ce205aa21",
+        "desc": "RCE"
+      },
+      {
+        "name": "How to hack a company by circumventing its WAF through the abuse of a different security appliance and win bug bounties",
+        "url": "https://www.redtimmy.com/web-application-hacking/how-to-hack-a-company-by-circumventing-its-waf-through-the-abuse-of-a-different-security-appliance-and-win-bug-bounties/",
+        "desc": "RCE"
+      },
+      {
+        "name": "CVE-2019-18426 - WhatsApp Vulnerabilities Disclosure - Open Redirect + CSP Bypass + Persistent XSS + FS read permissions + potential for RCE",
+        "url": "https://weizman.github.io/2020/02/14/whatsapp-vuln/",
+        "desc": "RCE, Stored XSS, CSP bypass, Arbitrary file read, Open redirect"
+      },
+      {
+        "name": "Simple Remote Code Execution Vulnerability Examples for Beginners",
+        "url": "https://ozguralp.medium.com/simple-remote-code-execution-vulnerability-examples-for-beginners-985867878311",
+        "desc": "RCE, Unrestricted file upload"
+      },
+      {
+        "name": "The trouble with Microsoft’s Troubleshooters",
+        "url": "https://irsl.medium.com/the-trouble-with-microsofts-troubleshooters-6e32fc80b8bd",
+        "desc": "RCE, MiTM"
+      },
+      {
+        "name": "Pwning Avast Secure Browser for fun and profit",
+        "url": "https://palant.info/2020/01/13/pwning-avast-secure-browser-for-fun-and-profit",
+        "desc": "RCE, Command injection"
+      },
+      {
+        "name": "Exploiting Wi-Fi Stack on Tesla Model S",
+        "url": "https://keenlab.tencent.com/en/2020/01/02/exploiting-wifi-stack-on-tesla-model-s/",
+        "desc": "Wifi hacking, Driver hacking, RCE, Memory corruption"
+      },
+      {
+        "name": "Abusing ImageMagick to obtain RCE",
+        "url": "https://web.archive.org/web/20210116171139/https://strynx.org/imagemagick-rce/",
+        "desc": "ImageTragick, RCE"
+      },
+      {
+        "name": "4 Google Cloud Shell bugs explained",
+        "url": "https://offensi.com/2019/12/16/4-google-cloud-shell-bugs-explained-introduction/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Telegram (v4.9.155353) was rendering file:// links + opening them via NSWorkspace.open -> code execution.",
+        "url": "https://github.com/Metnew/telegram-links-nsworkspace-open",
+        "desc": "RCE"
+      },
+      {
+        "name": "My first RCE: a tale of good ideas and good friends",
+        "url": "https://rez0.blog/hacking/2019/11/29/rce-via-imagetragick.html",
+        "desc": "RCE, ImageTragick"
+      },
+      {
+        "name": "Hunting for bounties antihack.me case study",
+        "url": "https://0xsha.io/posts/hunting-for-bounties-antihackme-case-study",
+        "desc": "RCE, XSS, Logic flaw, Information disclosure"
+      },
+      {
+        "name": "Exposed Jenkins to RCE on 8 Adobe Experience Managers",
+        "url": "https://corben.io/blog/19-9-04-jenkins-to-full-pwnage",
+        "desc": "RCE, Exposed Jenkins instance"
+      },
+      {
+        "name": "RCE using Path Traversal",
+        "url": "https://web.archive.org/web/20201120053519/https://incogbyte.github.io/pathtraversal/",
+        "desc": "RCE, Path traversal"
+      },
+      {
+        "name": "HTML to PDF converter bug leads to RCE in Facebook server",
+        "url": "https://ysamm.com/?p=280",
+        "desc": "RCE"
+      },
+      {
+        "name": "RCE in Ruby using Mustache Templates",
+        "url": "https://web.archive.org/web/20191219015349/https://rhys.io/post/rce-in-ruby-using-mustache-templates",
+        "desc": "RCE"
+      },
+      {
+        "name": "Story of my Biggest Bounty ever : Command Execution on Jenkins",
+        "url": "https://medium.com/@janijay007/story-of-my-biggest-bounty-evecommand-execution-on-jenkin-a73f5242b1e2",
+        "desc": "RCE, Exposed Jenkins instance"
+      },
+      {
+        "name": "Nuget/Squirrel uncontrolled endpoints leads to arbitrary code execution",
+        "url": "https://medium.com/@reegun/nuget-squirrel-uncontrolled-endpoints-leads-to-arbitrary-code-execution-80c9df51cf12",
+        "desc": "RCE"
+      },
+      {
+        "name": "F5 Networks Endpoint Inspector – Browser-to-RCE?",
+        "url": "https://www.pentestpartners.com/security-blog/f5-networks-endpoint-inspector-browser-to-rce/",
+        "desc": "RCE"
+      },
+      {
+        "name": "REMOTE CODE EXECUTION ! 😜 Recon Wins",
+        "url": "https://medium.com/@vishnu0002/remote-code-execution-recon-wins-e9c1db79f3da",
+        "desc": "RCE"
+      },
+      {
+        "name": "Remote code execution On Microsoft edge using URL Protocol",
+        "url": "https://medium.com/@mattharr0ey/remote-code-execution-on-microsoft-edge-url-protocol-a67d0f96b32d",
+        "desc": "RCE"
+      },
+      {
+        "name": "Code execution - Evernote",
+        "url": "https://www.inputzero.io/2019/04/evernote-cve-2019-10038.html",
+        "desc": "RCE, Path traversal"
+      },
+      {
+        "name": "[RCE] Remote code execution at api.PrivateProgram.com (CVE-2017-5638)",
+        "url": "https://web.archive.org/web/20200929013706/https://www.mohamedharon.com/2019/04/apache-strust-rce.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "FileZilla Untrusted Search Path",
+        "url": "https://medium.com/tenable-techblog/filezilla-untrusted-search-path-bc3a7b3ae51e",
+        "desc": "RCE"
+      },
+      {
+        "name": "FileZilla 'fzsftp' Untrusted Search Path",
+        "url": "https://www.tenable.com/security/research/tra-2019-14",
+        "desc": "RCE"
+      },
+      {
+        "name": "Bypassing a restrictive JS sandbox",
+        "url": "https://licenciaparahackear.github.io/en/posts/bypassing-a-restrictive-js-sandbox/",
+        "desc": "JS sandbox breakout, RCE"
+      },
+      {
+        "name": "How i found web shell on AntiHack.me and Awarded Gold Coin And SWAG",
+        "url": "https://rudr4sarkar.blogspot.com/2019/01/how-i-found-web-shell-on-antihackme-and.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "From Hunting for a Laptop to Hunting down Remote Code Execution",
+        "url": "https://medium.com/@aniltom/from-hunting-for-a-laptop-to-hunting-down-remote-code-execution-72cce2761846",
+        "desc": "RCE, WebDAV"
+      },
+      {
+        "name": "Second bite on GitLab, and some interesting Ruby functions/features",
+        "url": "https://blog.nyangawa.me/security/CVE-2018-18649-Gitlab-RCE/",
+        "desc": "RCE"
+      },
+      {
+        "name": "WordPress Design Flaw Leads to WooCommerce RCE",
+        "url": "https://www.sonarsource.com/blog/wordpress-design-flaw-leads-to-woocommerce-rce/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Microsoft Edge Remote Code Execution",
+        "url": "https://leucosite.com/Microsoft-Edge-RCE/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Apache Struts double evaluation RCE lottery",
+        "url": "https://securitylab.github.com/research/apache-struts-double-evaluation/",
+        "desc": "RCE, Double OGNL evaluation"
+      },
+      {
+        "name": "#BugBounty — From finding Jenkins instance to Command Execution.Secure your Jenkins Instance!",
+        "url": "https://medium.com/@logicbomb_1/bugbounty-from-finding-jenkins-instance-to-command-execution-secure-your-jenkins-instance-9bd1e75c2288",
+        "desc": "RCE, Exposed Jenkins instance"
+      },
+      {
+        "name": "How I got $4000 from Visma for RCE",
+        "url": "https://medium.com/@ratnadip1998/how-i-got-4000-from-visma-for-rce-d541e6042086",
+        "desc": "RCE"
+      },
+      {
+        "name": "How I could access your internal servers, steal and modify your image repository",
+        "url": "https://medium.com/@thehackerish/how-i-could-access-your-internal-servers-steal-and-modify-your-image-repository-d477f79b329a",
+        "desc": "RCE"
+      },
+      {
+        "name": "Manage Engine OpManager Multiple Authenticated RCE Vulnerabilities",
+        "url": "https://pulsesecurity.co.nz/advisories/ManageEngine-OpManager-RCE",
+        "desc": "RCE, Path traversal, Unrestricted file upload, Information disclosure, Arbitrary file write"
+      },
+      {
+        "name": "How I Earned $750 Bounty Reward From AT&T bug Bounty -Adesh Kolte",
+        "url": "https://web.archive.org/web/20200814185643/https://medium.com/@adeshkolte/how-i-earned-750-bounty-reward-from-at-t-bug-bounty-adesh-kolte-ae62dea44083",
+        "desc": "RCE, Clickjacking, XSS, Same Origin Method Execution"
+      },
+      {
+        "name": "$36k Google App Engine RCE",
+        "url": "https://web.archive.org/web/20180523180902/https://sites.google.com/site/testsitehacking/-36k-google-app-engine-rce",
+        "desc": "RCE"
+      },
+      {
+        "name": "How i Hacked into a bugcrowd. public program",
+        "url": "https://infosecwriteups.com/how-i-hacked-into-a-bugcrowd-public-program-fcfdd4fb1b69",
+        "desc": "RCE"
+      },
+      {
+        "name": "[RCE] Remote Code Execution in Wordpress iOS Application (version 9.3)",
+        "url": "https://blog.evanricafort.com/2018/02/rce-remote-code-execution-in-wordpress.html",
+        "desc": "RCE, iOS"
+      },
+      {
+        "name": "RCE Vulnerabilite in Yahoo Subdomain! ( Yahoo! RCE via Spring Engine SSTI ) By tghawkins",
+        "url": "https://web.archive.org/web/20200929023045/https://www.mohamedharon.com/2018/01/rce-vulnerabilite-in-yahoo-subdomain.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "Secure Your Jenkins Instance Or Hackers Will Force You To! (Snapchat’s $5,000 Vulnerability)",
+        "url": "https://nahamsec.com/posts/secure-your-jenkins-instance-or-hackers-will-force-you-to-snapchats-5000-vulnerability",
+        "desc": "RCE, LFI, Exposed Jenkins instance"
+      },
+      {
+        "name": "Airbnb – Ruby on Rails String Interpolation led to Remote Code Execution",
+        "url": "https://buer.haus/2017/03/13/airbnb-ruby-on-rails-string-interpolation-led-to-remote-code-execution/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Remote Code Execution in AT&T",
+        "url": "https://corben.io/blog/17-3-10-att-rce",
+        "desc": "RCE, SSTI, Components with known vulnerabilities"
+      },
+      {
+        "name": "Spring Boot RCE",
+        "url": "https://web.archive.org/web/20170206221502/https://deadpool.sh/2017/RCE-Springs/",
+        "desc": "RCE, SpEL injection, Spring Boot"
+      },
+      {
+        "name": "Atom.io Misconfiguration Allowed Code Execution on Untrusted Networks",
+        "url": "https://evilpacket.net/2016/atom-io-misconfiguration-allowed-code-execution-on-untrusted-networks/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Hacking JasperReports – The Hidden Shell Feature",
+        "url": "https://foxglovesecurity.com/2016/10/14/hacking-jasperreports-the-hidden-shell-feature/",
+        "desc": "RCE"
+      },
+      {
+        "name": "RCE In AddThis",
+        "url": "https://web.archive.org/web/20200811013300/https://whitehatnepal.tumblr.com/post/149933960267/rce-in-addthis",
+        "desc": "RCE"
+      },
+      {
+        "name": "[demo.paypal.com] Node.js code injection (RCE)",
+        "url": "http://artsploit.blogspot.com/",
+        "desc": "RCE"
+      },
+      {
+        "name": "Remote Code Execution (RCE) on Microsoft's 'signout.live.com'",
+        "url": "http://www.kernelpicnic.net/2016/07/24/Microsoft-signout.live.com-Remote-Code-Execution-Write-Up.html",
+        "desc": "RCE"
+      },
+      {
+        "name": "How we broke PHP, hacked Pornhub and earned $20,000",
+        "url": "https://web.archive.org/web/20220709205125/https://www.evonide.com/how-we-broke-php-hacked-pornhub-and-earned-20000-dollar/",
+        "desc": "RCE, Memory corruption, Use-After-Free"
+      },
+      {
+        "name": "Instagram's Million Dollar Bug",
+        "url": "http://exfiltrated.com/research-Instagram-RCE.php",
+        "desc": "RCE"
+      },
+      {
+        "name": "How To Hack PayU – And Buy 10x More For The Same Price",
+        "url": "https://web.archive.org/web/20180322133921/http://codel10n.com/how-to-hack-payu-buy-10x-more-same-price/",
+        "desc": "RCE"
+      },
+      {
+        "name": "GitHub RCE Writeup",
+        "url": "https://0day.click/recipe/2014-02-22-github/",
+        "desc": "RCE"
+      },
+      {
+        "name": "SVG files and Java code execution",
+        "url": "https://www.agarri.fr/blog/archives/2012/05/11/svg_files_and_java_code_execution/index.html",
+        "desc": "Arbitrary code execution"
+      },
+      {
         "name": "Microsoft RCE bugbounty",
         "url": "https://blog.securitybreached.org/2020/03/31/microsoft-rce-bugbounty/",
         "desc": "Remote Code Execution (RCE) vulnerability"
