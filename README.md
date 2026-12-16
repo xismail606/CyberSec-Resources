@@ -222,6 +222,8 @@ https://github.com/jivoi/awesome-osint
 
 Thanks to the original author and all contributors.
 
+Contributions, corrections, and new resource suggestions are welcome via issues and pull requests.
+
 <hr>
 
 <!-- ================= AUTHOR ================= -->
