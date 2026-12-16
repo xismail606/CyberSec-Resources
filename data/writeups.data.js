@@ -4519,6 +4519,1851 @@ window.__cyberData = [
     "theme": "cat-auth",
     "links": [
       {
+        "name": "Interesting Story of an Account Takeover Vulnerability",
+        "url": "https://medium.com/@deepanshudev369/interesting-story-of-an-account-takeover-vulnerability-140a45a058a3",
+        "desc": "Account takeover, Host header injection"
+      },
+      {
+        "name": "How I Got $250 For My Second Bug on HackerOne",
+        "url": "https://medium.com/@likithteki76/how-i-got-250-for-my-second-bug-in-hackerone-35c75cbd84bd",
+        "desc": "OAuth, Session expiration issue"
+      },
+      {
+        "name": "[$500] How I was able to give verification badge to any YouTube channel and bypass needed requirements",
+        "url": "https://vojtechcekal.medium.com/how-i-was-able-to-give-verification-badge-to-any-youtube-channel-and-bypass-needed-requirements-b88855afe4b7",
+        "desc": "Parameter tampering"
+      },
+      {
+        "name": "$1600 Bounty on a Main Domain",
+        "url": "https://medium.com/@debu8er/1600-bounty-on-a-main-domain-8c30557c0f64",
+        "desc": "Session fixation, 2FA / MFA bypass, Information disclosure, Authentication bypass, Open redirect"
+      },
+      {
+        "name": "Forced SSO Session Fixation",
+        "url": "https://infosecwriteups.com/forced-sso-session-fixation-5d3b457b79cb",
+        "desc": "SSO, Session fixation, Account takeover"
+      },
+      {
+        "name": "Account takeover on 8 years old public program",
+        "url": "https://medium.com/@pranshux0x/account-takeover-on-8-years-old-public-program-c0c0a30cfdd2",
+        "desc": "Account takeover, Email verification bypass"
+      },
+      {
+        "name": "$500 for Cracking Invitation Code For Unauthorized Access & Account Takeover",
+        "url": "https://infosecwriteups.com/500-for-cracking-invitation-code-for-unauthorized-access-account-takeover-558c663fb947",
+        "desc": "Account takeover, OTP bruteforce"
+      },
+      {
+        "name": "Interesting Business Logic Error leads to Pre-Account Takeover via Verification bypass on GoogleVRP",
+        "url": "https://medium.com/@jerryhackgather/interesting-business-logic-error-leads-to-pre-account-takeover-via-verification-bypass-on-googlevrp-d362f9469e3d",
+        "desc": "Account takeover, Logic flaw"
+      },
+      {
+        "name": "Stealing First Party Access Token of Facebook Users: Meta Bug Bounty",
+        "url": "https://iamsaugat.medium.com/stealing-first-party-access-token-of-facebook-users-meta-bug-bounty-44b3b2e87d07",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "Unlocking the Weak Spot: Exploiting Insecure Password Reset Tokens",
+        "url": "https://sallam.gitbook.io/sec-88/bug-bounty/unlocking-the-weak-spot-exploiting-insecure-password-reset-tokens",
+        "desc": "Bruteforce, Lack of rate limiting, Password reset, Account takeover"
+      },
+      {
+        "name": "$500 for Cracking Invitation Code For Unauthorized Access & Account Takeover",
+        "url": "https://medium.com/@a13h1/500-for-cracking-invitation-code-for-unauthorized-access-account-takeover-558c663fb947",
+        "desc": "OTP bruteforce, Account takeover"
+      },
+      {
+        "name": "Self XSS + Login CSRF + OAuth = Account Takeover",
+        "url": "https://medium.com/@l_s_/self-xss-login-csrf-oauth-account-takeover-6357f3395b49",
+        "desc": "Account takeover, OAuth, Login CSRF, Self-XSS"
+      },
+      {
+        "name": "Teleport Security Whitepaper - Practical Analysis of and Hardening Against Compromised IdP Scenarios",
+        "url": "https://www.doyensec.com/resources/Doyensec_Whitepaper_Teleport_PracticalAnalysisHardeningAgainstCompromisedIdP.pdf",
+        "desc": "SSO"
+      },
+      {
+        "name": "Mobile OAuth Attacks - iOS URL Scheme Hijacking Revamped",
+        "url": "https://evanconnelly.github.io/post/ios-oauth/",
+        "desc": "OAuth, iOS, URL scheme hijacking, Account takeover"
+      },
+      {
+        "name": "How a Single Parameter Led to Two ATO Cases",
+        "url": "https://cametom006.medium.com/how-a-single-parameter-led-to-two-ato-cases-c3cf2f4d00c2",
+        "desc": "OIDC, Account takeover, Password reset"
+      },
+      {
+        "name": "Real World GitLab Account Take Over",
+        "url": "https://medium.com/@red.whisperer/real-world-gitlab-account-take-over-b2e9896a1835",
+        "desc": "Account takeover, Components with known vulnerabilities"
+      },
+      {
+        "name": "Taking over accounts in multiple ways",
+        "url": "https://vict0ni.me/taking-over-accounts-in-multiple-ways/",
+        "desc": "Account takeover, IDOR, XSS, Sandwich Attack, Password reset"
+      },
+      {
+        "name": "Hack ZTE router's admin panel",
+        "url": "https://websec.nl/blog/hack-zte-routers-admin-panel-66190e773cc251453bda7a0c",
+        "desc": "Bruteforce"
+      },
+      {
+        "name": "Hacking Swisscom’s End-to-End Encrypted Cloud Storage for $4,000",
+        "url": "https://www.thomashouhou.com/post/logic-vulnerabilities-swisscom-e2ee-cloud-storage",
+        "desc": "Password reset"
+      },
+      {
+        "name": "Oauth Misconfiguration Leads to 0-Click ATO",
+        "url": "https://medium.com/@mohamed0xmuslim/oauth-misconfiguration-leads-to-0-click-ato-b407fe05fdf4",
+        "desc": "Account takeover, Authentication bypass, OAuth"
+      },
+      {
+        "name": "OpenStack Admin Account Takeover due to Unsafe Environment Handling in MuranoPL",
+        "url": "https://sites.google.com/site/zhiniangpeng/blogs/Openstack",
+        "desc": "Account takeover, Cloud"
+      },
+      {
+        "name": "Angular-ing for AuthZ, Problematic anti-patterns in Single Sign On Systems",
+        "url": "https://www.traceable.ai/blog-post/angular-ing-for-authz-problematic-anti-patterns-in-single-sign-on-systems",
+        "desc": "SSO, Authentication bypass"
+      },
+      {
+        "name": "Cross Window Forgery: A Web Attack Vector",
+        "url": "https://www.paulosyibelo.com/2024/02/cross-window-forgery-web-attack-vector.html",
+        "desc": "Cross Window Forgery, Account takeover"
+      },
+      {
+        "name": "Account Takeover [It Looked Secure at First]",
+        "url": "https://cristivlad.medium.com/account-takeover-it-looked-secure-at-first-f14a31cb7f5c",
+        "desc": "IDOR, Account takeover, Privilege escalation, Password reset"
+      },
+      {
+        "name": "Unveiling a Security Vulnerability in Zoho Meet: Gaining Unauthorized Access to Private Meetings",
+        "url": "https://medium.com/@sumitkumardas8487/unveiling-a-security-vulnerability-in-zoho-meet-gaining-unauthorized-access-to-private-meetings-ad428b1990ad",
+        "desc": "Bruteforce"
+      },
+      {
+        "name": "Misconfiguration lead to company identity theft via bypass email verification.",
+        "url": "https://hamzadzworm.medium.com/misconfiguration-lead-to-company-identity-theft-via-bypass-email-verification-0dd60b61d943",
+        "desc": "Email verification bypass, HTML injection"
+      },
+      {
+        "name": "Multiple Vulnerabilities On GestSup 3.2.44",
+        "url": "https://www.synacktiv.com/advisories/multiple-vulnerabilities-on-gestsup-3244",
+        "desc": "Account takeover, SQL injection, Stored XSS"
+      },
+      {
+        "name": "Secret Input Header leads to Password Reset Poisoning",
+        "url": "https://medium.com/@mares.viktor/secret-input-header-leads-to-password-reset-poisoning-ad3081fd8488",
+        "desc": "Password reset"
+      },
+      {
+        "name": "Understanding GitLab EE/CE Account TakeOver (CVE-2023-7028)",
+        "url": "https://secops.group/understanding-gitlab-ee-ce-account-takeover-cve-2023-7028/",
+        "desc": "Account takeover, Password reset"
+      },
+      {
+        "name": "IDN Homograph Attack - Reborn of the Rare Case",
+        "url": "https://shahjerry33.medium.com/idn-homograph-attack-reborn-of-the-rare-case-99fa1e342352",
+        "desc": "IDN homograph attack, Account takeover, Password reset"
+      },
+      {
+        "name": "Bypass Cognito Account Enumeration Controls",
+        "url": "https://hackingthe.cloud/aws/enumeration/bypass_cognito_user_enumeration_controls/",
+        "desc": "Username enumeration"
+      },
+      {
+        "name": "How I was able to takeover any account (Zero-click ATO)",
+        "url": "https://m4dm0e.github.io/blog/2023/01/06/cognito-misconfig.html",
+        "desc": "Account takeover, Amazon cognito misconfiguration"
+      },
+      {
+        "name": "Account takeover vulnerability that resulted in $2500 bounty!",
+        "url": "https://medium.com/@deadoverflow/account-takeover-vulnerability-that-resulted-in-2500-bounty-e1618363878d",
+        "desc": "Password reset, Information disclosure, Account takeover"
+      },
+      {
+        "name": "Google OAuth is broken (sort of)",
+        "url": "https://trufflesecurity.com/blog/google-oauth-is-broken-sort-of/",
+        "desc": "OAuth"
+      },
+      {
+        "name": "How OAuth Implicit Flow Led To Hundreds Of User Accounts Being Accessed?",
+        "url": "https://payatu.com/blog/how-oauth-implicit-flow-led-to-hundreds-of-user-accounts-being-accessed/",
+        "desc": "OAuth"
+      },
+      {
+        "name": "One Scheme to Rule Them All: OAuth Account Takeover",
+        "url": "https://blog.ostorlab.co/one-scheme-to-rule-them-all.html",
+        "desc": "OAuth, Account takeover, Android, iOS"
+      },
+      {
+        "name": "Account takeover through register functionnality",
+        "url": "https://web.archive.org/web/20240106050326/https://izn0u.github.io/2023/11/23/account-takeover-through-register-functionnality.html",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Hijacking OAuth Code via Reverse Proxy for Account Takeover",
+        "url": "https://blog.voorivex.team/hijacking-oauth-code-via-reverse-proxy-for-account-takeover",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "XSS on the Oauth callback URL with CSP bypass leading to zero-click account takeover",
+        "url": "https://infosecwriteups.com/xss-on-the-oauth-callback-url-with-csp-bypass-leading-to-zero-click-account-takeover-c6c870b234bd",
+        "desc": "OAuth, XSS, CSP bypass, Account takeover"
+      },
+      {
+        "name": "Oh-Auth - Abusing OAuth to take over millions of accounts",
+        "url": "https://salt.security/blog/oh-auth-abusing-oauth-to-take-over-millions-of-accounts",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "OAuth 2.0 Redirect URI Validation Falls Short, Literally",
+        "url": "https://innotommy.com/Wrong_redirect_uri_validation_in_OAuth-4.pdf",
+        "desc": "OAuth, Path confusion, Open redirect, HTTP parameter pollution, Account takeover"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3627106.3627140",
+        "desc": "OAuth, Path confusion, Open redirect, HTTP parameter pollution, Account takeover"
+      },
+      {
+        "name": "CVE-2022-4908: SOP bypass in Chrome using Navigation API",
+        "url": "https://joaxcar.com/blog/2023/10/06/cve-2022-4908-sop-bypass-in-chrome-using-navigation-api/",
+        "desc": "SOP bypass, Browser hacking, OAuth"
+      },
+      {
+        "name": "nOAuth: Account Takeover via Microsoft Oauth",
+        "url": "https://bibek-shah.medium.com/noauth-account-takeover-via-microsoft-oauth-cc653410b886",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "Insecure Authentication Tokens leading to Account Takeover",
+        "url": "https://www.vaadata.com/blog/insecure-authentication-tokens-leading-to-account-takeover/",
+        "desc": "Account takeover, Android, Hardcoded credentials, Weak crypto, Authentication bypass, Client-side enforcement of server-side security"
+      },
+      {
+        "name": "Unauthenticated Massive PII Leak",
+        "url": "https://cristivlad.medium.com/unauthenticated-massive-pii-leak-d182ad3f7553",
+        "desc": "Rate limiting bypass, Bruteforce"
+      },
+      {
+        "name": "Account hijack for anyone using Google sign-in with , due to response-type switch + leaking href to XSS on login.redacted.com",
+        "url": "https://github.com/Sudistark/xss-writeups/blob/main/oauth-dance.md",
+        "desc": "OAuth, XSS, Account takeover"
+      },
+      {
+        "name": "ATO | How I exploited security issue to take over admin account",
+        "url": "https://ar1fshaikh.medium.com/1st-ato-how-i-exploited-security-issue-to-take-over-admin-account-e0ae309dc356",
+        "desc": "Account takeover, Stored XSS, CSP bypass"
+      },
+      {
+        "name": "SAMLjacking a poisoned tenant",
+        "url": "https://pushsecurity.com/blog/samljacking-a-poisoned-tenant/",
+        "desc": "SAMLjacking, SAML, SSO, OAuth, Supply chain attack, Cloud"
+      },
+      {
+        "name": "Customer account takeover in Shopify stores",
+        "url": "https://ophionsecurity.com/blog/shopify-acount-takeover",
+        "desc": "Account takeover, OAuth"
+      },
+      {
+        "name": "0 Click ATO with the Sandwich Attack",
+        "url": "https://www.landh.tech/blog/20230811-sandwich-attack/",
+        "desc": "Account takeover, Sandwich Attack, Password reset, UUID, Bruteforce"
+      },
+      {
+        "name": "Cross-Tenant Information Disclosure: Unraveling Microsoft Connections, Custom Connectors, and OAuth 2.0 in Power Automate",
+        "url": "https://fatnassifiras.medium.com/cross-tenant-information-disclosure-unraveling-microsoft-connections-custom-connectors-and-oauth-6487321d28b3",
+        "desc": "OAuth, Cross-tenant vulnerability"
+      },
+      {
+        "name": "Bypassing email verification of high-profile tech company ($$$)",
+        "url": "https://infosecwriteups.com/bypassing-email-verification-of-high-profile-tech-company-e592cc4a89ce",
+        "desc": "Email verification bypass"
+      },
+      {
+        "name": "Session Token Enumeration in RWS WorldServer",
+        "url": "https://www.redteam-pentesting.de/de/advisories/rt-sa-2023-001/-session-token-enumeration-in-rws-worldserver",
+        "desc": "Session management issue, Bruteforce"
+      },
+      {
+        "name": "A Twist in the Code: OpenMeetings Vulnerabilities through Unexpected Application State",
+        "url": "https://www.sonarsource.com/blog/a-twist-in-the-code-openmeetings-vulnerabilities-through-unexpected-application-state/",
+        "desc": "Account takeover, RCE, Null-Byte injection"
+      },
+      {
+        "name": "Demo: Brute-forcing a macOS user’s real name from a browser using mDNS",
+        "url": "https://fingerprint.com/blog/apple-macos-mdns-brute-force/",
+        "desc": "Privacy issue, Bruteforce, mDNS"
+      },
+      {
+        "name": "How Private Cache Can Lead to Mass Account Takeover – pentest case",
+        "url": "https://research.securitum.com/how-private-cache-can-lead-to-mass-account-takeover-pentest-case/",
+        "desc": "Account takeover, XSS"
+      },
+      {
+        "name": "Account (of the CEO) Takeover via Password Reset",
+        "url": "https://cristivlad.medium.com/account-of-the-ceo-takeover-via-password-reset-7e55c0175425",
+        "desc": "Account takeover, Password reset, IDOR"
+      },
+      {
+        "name": "IDN Homograph Attack and Response Manipulation - The Rarest Case",
+        "url": "https://shahjerry33.medium.com/idn-homograph-attack-and-response-manipulation-the-rarest-case-85f64c272a1c",
+        "desc": "IDN homograph attack, HTTP response manipulation, Account takeover, Password reset"
+      },
+      {
+        "name": "Account Takeover via Custom OTP, No User Interaction Required!",
+        "url": "https://bhavukjain.com/blog/2023/07/08/account-takeover-custom-otp/",
+        "desc": "Account takeover, OTP bypass, Authentication bypass, Rate limiting bypass, Captcha bypass"
+      },
+      {
+        "name": "PenTales: “User enumeration is not a vulnerability” – I beg to differ",
+        "url": "https://www.rapid7.com/blog/post/2023/07/06/user-enumeration-is-not-a-vulnerability-i-beg-to-differ/",
+        "desc": "Username enumeration, Password spraying, Account takeover"
+      },
+      {
+        "name": "How i was able to get Account Takeover via Insecure Data Storage and WebView With Exported Activity",
+        "url": "https://medium.com/@M0X0101/how-i-was-able-to-get-account-takeover-via-insecure-data-storage-and-webview-with-exported-activity-5308a330ab80",
+        "desc": "Account takeover, Android, Webview, Insecure data storage, Firebase"
+      },
+      {
+        "name": "SSO Gadgets II: Unauthenticated Client-Side Template Injection to Account Takeover using SSO Gadget Chain",
+        "url": "https://security.lauritz-holtmann.de/post/csti-xss-sso-gadget-chain/",
+        "desc": "CSTI, Account takeover, SSO, OIDC"
+      },
+      {
+        "name": "How I get 1000$ bounty for Discovering Account Takeover in Android Application",
+        "url": "https://medium.com/@amolbhavar/how-i-get-1000-bounty-for-discovering-account-takeover-in-android-application-3c4f54fbde39",
+        "desc": "Account takeover, Android, Client-side enforcement of server-side security, OTP bypass"
+      },
+      {
+        "name": "How BAC(Broken Access Control) got me a Pre Account Takeover",
+        "url": "https://bharat-singh.medium.com/how-bac-broken-access-control-got-me-a-pre-account-takeover-2481931b7b3a",
+        "desc": "Pre-account takeover, IDOR"
+      },
+      {
+        "name": "A Classical Account Takeover Case via Multiple Bypasses",
+        "url": "http://www.kamilonurozkaleli.com/posts/a-classical-account-takeover-case-via-multiple-bypasses/",
+        "desc": "Account takeover, Password reset, Host header injection, URL validation bypass"
+      },
+      {
+        "name": "Bypassing Okta SSO=> HTTPS/HTTP",
+        "url": "https://rashahacks.com/bypassing-okta-sso-https-http/",
+        "desc": "SSO, Authentication bypass"
+      },
+      {
+        "name": "nOAuth: How Microsoft OAuth Misconfiguration Can Lead to Full Account Takeover",
+        "url": "https://www.descope.com/blog/post/noauth",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "From Bug Bounty Hunter to Risk Analyst: My Cybersecurity Journey at Deloitte",
+        "url": "https://hunter-55.medium.com/from-bug-bounty-hunter-to-risk-analyst-my-cybersecurity-journey-at-deloitte-56e7835619e4",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Brute-forcing ButterflyMX Virtual Keys and Hacking Time Limits",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/brute-forcing-butterflymx-virtual-keys-and-hacking-time-limits/",
+        "desc": "Bruteforce"
+      },
+      {
+        "name": "Pwning Admin Panel To Change Movie Ticket Prices at Disney",
+        "url": "https://rashahacks.com/pwning-admin-panel-to-change-movie-ticket-prices-at-disney/",
+        "desc": "Bruteforce, Weak credentials"
+      },
+      {
+        "name": "OneDrive To Enum Them All",
+        "url": "https://www.trustedsec.com/blog/onedrive-to-enum-them-all/",
+        "desc": "Username enumeration"
+      },
+      {
+        "name": "How I was able to get account takeover via IDOR form JWT",
+        "url": "https://medium.com/@M0X0101/how-i-was-able-to-get-account-takeover-via-idor-form-jwt-caaf7ea58aa",
+        "desc": "JWT, IDOR, Bruteforce, Self-XSS, Account takeover"
+      },
+      {
+        "name": "Compromising Honda’s power equipment / marine / lawn & garden dealer eCommerce platform through a vulnerable password reset API",
+        "url": "https://eaton-works.com/2023/06/06/honda-ecommerce-hack/",
+        "desc": "Password reset, Broken Access Control, Account takeover"
+      },
+      {
+        "name": "Breaking TikTok: Our Journey to Finding an Account Takeover Vulnerability",
+        "url": "https://medium.com/@mrhavit/breaking-tiktok-our-journey-to-finding-an-account-takeover-vulnerability-b0646aba1c4b",
+        "desc": "XSS, Account takeover, OAuth"
+      },
+      {
+        "name": "Rate Limit Bypass Leads to 0 Click ATO",
+        "url": "https://zeroxuf.medium.com/rate-limit-bypass-leads-to-0-click-ato-9f1b29daec42",
+        "desc": "Rate limiting bypass, Bruteforce, Password reset, Account takeover"
+      },
+      {
+        "name": "Hunting For Password Reset Tokens By Spraying And Using HTTP Pipelining",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/hunting-for-password-reset-tokens-by-spraying-and-using-http-pipelining/",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "Salt Labs exposes a new vulnerability in popular OAuth framework, used in hundreds of online services",
+        "url": "https://salt.security/blog/a-new-oauth-vulnerability-that-may-impact-hundreds-of-online-services",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "From GitHub To Account Takeover: Misconfigured Actions Place GCP & AWS Accounts At Risk",
+        "url": "https://www.rezonate.io/blog/github-misconfigurations-put-gcp-aws-in-account-takeover-risk/",
+        "desc": "Account takeover, Cloud, OIDC, CI/CD"
+      },
+      {
+        "name": "Sorting Your Way to Stolen Passwords",
+        "url": "https://blog.prodefense.io/sorting-your-way-to-stolen-passwords-43ff5cfeeabd",
+        "desc": "Bruteforce, Cryptographic issues"
+      },
+      {
+        "name": "User impersonation via stolen UUID code in KeyCloak (CVE-2023-0264)",
+        "url": "https://www.offensity.com/en/blog/user-impersonation-via-stolen-uuid-code-in-keycloak-cve-2023-0264/",
+        "desc": "OAuth, OIDC, Privilege escalation, Broken authentication"
+      },
+      {
+        "name": "Account Take Over (Via an API)",
+        "url": "https://medium.com/@thabisomokoena/account-take-over-via-an-api-2eea4fe49532",
+        "desc": "Account takeover, Information disclosure, Broken Access Control, Cryptographic issues"
+      },
+      {
+        "name": "How I was able to change password of any corporate user",
+        "url": "https://medium.com/@ch3tanbug/how-i-was-able-to-change-password-of-any-corporate-user-c68b9509840",
+        "desc": "Account takeover, Password reset, Authentication bypass"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://evanconnelly.github.io/post/tesla-account-takeover/",
+        "desc": "Account takeover, SSO"
+      },
+      {
+        "name": "Simple Bugs 0x01: Password Changing to Account Takeover!",
+        "url": "https://vitorfalcao.com/posts/simple-bugs/password-changing-to-ato/",
+        "desc": "Account takeover, CSRF"
+      },
+      {
+        "name": "BingBang: The AAD misconfiguration that led to Bing.com results manipulation and account takeover explained",
+        "url": "https://www.wiz.io/blog/azure-active-directory-bing-misconfiguration",
+        "desc": "Account takeover, Azure AD, Cloud, XSS, Privilege escalation"
+      },
+      {
+        "name": "Story of a Beautiful Account Takeover.",
+        "url": "https://medium.com/@ambushneupane4/story-of-a-beautiful-account-takeover-869ef61ac6c8",
+        "desc": "Account takeover, OTP bypass"
+      },
+      {
+        "name": "Easy $$$ via API params manipulation leading to bypassing the email verification block",
+        "url": "https://medium.com/@bag0zathev2/easy-via-api-params-manipulation-leading-to-bypassing-the-email-verification-block-a45dad2db60c",
+        "desc": "Mass assignment, Email verification bypass"
+      },
+      {
+        "name": "Account Takeover with rate limit bypass",
+        "url": "https://medium.com/@shamimahamed666070/account-takeover-with-rate-limit-bypass-f28c5089a1eb",
+        "desc": "Rate limiting bypass, Account takeover"
+      },
+      {
+        "name": "How I chained multiple High-impact vulnerabilities to create a critical one.",
+        "url": "https://princej-76.medium.com/how-i-chained-multiple-high-impact-vulnearbilities-to-create-a-critical-one-476950a3bb9f",
+        "desc": "Account takeover, IDOR, OTP bypass, HTTP response manipulation"
+      },
+      {
+        "name": "Facebook Creator Studio Misconfiguration $$$$",
+        "url": "https://medium.com/@abdulparkar9554/facebook-creator-studio-misconfiguration-348b0ee38c31",
+        "desc": "Session expiration issue"
+      },
+      {
+        "name": "OAuth 2.0 Authentication Misconfiguration",
+        "url": "https://medium.com/@minometidji/oauth-authentication-misconfiguration-cb43c3b3ec24",
+        "desc": "OAuth, Account takeover, Open redirect, Token leak"
+      },
+      {
+        "name": "Account Takeover: An Epic Bug Bounty Story",
+        "url": "https://infosecwriteups.com/account-takeover-an-epic-bug-bounty-story-dd5468d5773d",
+        "desc": "Account takeover, Self-XSS, Pre-account takeover"
+      },
+      {
+        "name": "CVE-2022-36413 Unauthorized Reset Password of Zoho ManageEngine ADSelfService Plus",
+        "url": "https://noahblog.360.cn/cve-2022-36413-unauthorized-reset-password-of-zoho-manageengine-adselfservice-plus/",
+        "desc": "Password reset, OTP bruteforce, Account takeover, Authentication bypass"
+      },
+      {
+        "name": "[Account Takeover] Don’t Send a Message to anyone Before Reading This [External Audit]",
+        "url": "https://infosecwriteups.com/dont-send-a-message-to-anyone-before-reading-this-account-takeover-vulnerability-external-audit-cf584a0c983c",
+        "desc": "HTTP response manipulation, Authentication bypass, Account takeover"
+      },
+      {
+        "name": "Remote Stealth Brute-force of Oracle Database Passwords",
+        "url": "https://blog.bitcrack.net/oracle-databases-remote-stealth-password-bruteforce/",
+        "desc": "Bruteforce, Information disclosure, Authentication bypass, Components with known vulnerabilities"
+      },
+      {
+        "name": "Manipulating Encrypted Traffic for Manual and Automation",
+        "url": "https://medium.com/@Ano_F_/manipulating-encrypted-traffic-using-pycript-b637612528bb",
+        "desc": "Client-side encryption bypass, Bruteforce"
+      },
+      {
+        "name": "Email Verification Bypass Worth $$$",
+        "url": "https://vijetareigns.medium.com/email-verification-bypass-worth-cbb65a68a34f",
+        "desc": "Email verification bypass"
+      },
+      {
+        "name": "How a simple IDOR impacted the data of thousands of customers of an Indian automotive giant",
+        "url": "https://medium.com/@kushjain0107/how-simple-idor-impacted-the-data-of-thousands-of-customers-of-an-indian-automotive-giant-fdbd2ef1c2c6",
+        "desc": "Account takeover, Information disclosure, IDOR"
+      },
+      {
+        "name": "How I Earned $1800 for finding a (Business Logic) Account Takeover Vulnerability?",
+        "url": "https://medium.com/@0xd3vil/how-i-earned-1800-for-finding-a-business-logic-account-takeover-vulnerability-c84c78e6ade0",
+        "desc": "Account takeover, Authentication bypass"
+      },
+      {
+        "name": "My First Un-Expected $$$$ Digit Bounty for an Un-Expected Vulnerability",
+        "url": "https://medium.com/@mehtashobhit98/my-first-un-expected-digit-bounty-for-an-un-expected-vulnerability-b44933d6ebda",
+        "desc": "Lack of rate limiting, Bruteforce"
+      },
+      {
+        "name": "Account Takeover worth of $5",
+        "url": "https://gonzxph.medium.com/account-takeover-worth-of-5-dba784b32383",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "My P1 — Account Takeover",
+        "url": "https://medium.com/@metikalakullai.gtl/my-p1-account-takeover-3293fc59e10",
+        "desc": "Account takeover, IDOR, Password reset"
+      },
+      {
+        "name": "Microsoft Azure Account Takeover via DOM-based XSS in Cosmos DB Explorer",
+        "url": "https://starlabs.sg/blog/2023/02-microsoft-azure-account-takeover-via-dom-based-xss-in-cosmos-db-explorer/",
+        "desc": "Account takeover, DOM XSS"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://www.creastery.com/blog/microsoft-azure-ato-via-xss-in-cosmos-db-explorer/",
+        "desc": "Account takeover, DOM XSS"
+      },
+      {
+        "name": "Bypassing SSO Authentication from the Login Without Password Feature Lead to Account Takeover",
+        "url": "https://aidilarf.medium.com/bypassing-sso-authentication-from-the-login-without-password-feature-lead-to-account-takeover-d2322a33a208",
+        "desc": "Account takeover, SSO, OTP, Authentication bypass"
+      },
+      {
+        "name": "We Hacked GitHub for a Month: Here’s What We Found",
+        "url": "https://blog.cyberxplore.com/we-hacked-github-for-a-month-heres-what-we-found/",
+        "desc": "Pre-account takeover, Broken Access Control, Email verification bypass, Logic flaw"
+      },
+      {
+        "name": "HubSpot Full Account Takeover in Bug Bounty",
+        "url": "https://omar0x01.medium.com/hubspot-full-account-takeover-in-bug-bounty-4e2047914ab5",
+        "desc": "Account takeover, Hyperlink injection, Password reset"
+      },
+      {
+        "name": "Discovering a weakness leading to a partial bypass of the login rate limiting in the AWS Console",
+        "url": "https://securitylabs.datadoghq.com/articles/aws-console-rate-limit-bypass/",
+        "desc": "Rate limiting bypass, Bruteforce"
+      },
+      {
+        "name": "Easy Account Takeover on dell subdomain",
+        "url": "https://medium.com/@2os5/easy-account-takeover-on-dell-subdomain-6297460741fd",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "SSO Gadgets: Escalate (Self-)XSS to ATO",
+        "url": "https://security.lauritz-holtmann.de/post/xss-ato-gadgets/",
+        "desc": "SSO, OAuth, Account takeover, Self-XSS, Login CSRF"
+      },
+      {
+        "name": "How I bypassed the registration validation and logged-in with the company email",
+        "url": "https://khaledyassen.medium.com/how-i-bypassed-the-registration-validation-and-logged-in-with-the-company-email-14eb12c45fb5",
+        "desc": "Email verification bypass"
+      },
+      {
+        "name": "Bypassing account lockout through password reset functionality",
+        "url": "https://akashc99.medium.com/bypassing-account-lockout-through-password-reset-functionality-8ff5c256f380",
+        "desc": "Rate limiting bypass"
+      },
+      {
+        "name": "Ransacking your password reset tokens",
+        "url": "https://positive.security/blog/ransack-data-exfiltration",
+        "desc": "Account takeover, Password reset, Bruteforce"
+      },
+      {
+        "name": "How i Hacked Scopely with “Sign in with Google”",
+        "url": "https://ph-hitachi.medium.com/how-i-hacked-scopely-using-sign-in-with-google-298a9c166ad",
+        "desc": "Account takeover, CORS misconfiguration, Client-side enforcement of server-side security, OAuth"
+      },
+      {
+        "name": "The easiest way I used to bypass an admin panel",
+        "url": "https://medium.com/@siratsami71/the-easiest-way-i-used-to-bypass-an-admin-panel-93d4297ed4a6",
+        "desc": "HTTP request smuggling, Account takeover"
+      },
+      {
+        "name": "Full Account Take Over by very simple trick.",
+        "url": "https://medium.com/@xerox0x1/full-account-take-over-by-very-simple-trick-b4025a53047c",
+        "desc": "Account takeover, Broken Access Control"
+      },
+      {
+        "name": "Bypassing authorization in Google Cloud Workstations [Google VRP]",
+        "url": "https://blog.stazot.com/auth-bypass-in-google-cloud-workstations/",
+        "desc": "Account takeover, OAuth, URL validation bypass"
+      },
+      {
+        "name": "Full Team Takeover",
+        "url": "https://infosecwriteups.com/full-team-takeover-678c79842065",
+        "desc": "Account takeover, Broken Access Control"
+      },
+      {
+        "name": "Cengage LTI Session Management Leakage",
+        "url": "https://www.rapid7.com/blog/post/2022/12/20/cengage-lti-session-management-leakage/",
+        "desc": "SSO, Session management issue"
+      },
+      {
+        "name": "Unprotected API endpoint at HAwebsso.nl leads to data leak of +15k medical doctor usernames & password hashes",
+        "url": "https://medium.com/@jonathanbouman/unprotected-api-endpoint-at-hawebsso-nl-5f1951e212fe",
+        "desc": "SSO, IDOR, Missing authentication"
+      },
+      {
+        "name": "Users of other organizations can be confirmed on the Google Marketing Platform - User enumeration Error based",
+        "url": "https://hopesamples.blogspot.com/2022/12/users-of-other-organizations-can-be.html",
+        "desc": "Username enumeration, Information disclosure"
+      },
+      {
+        "name": "Hacker's Guide to Directory/Endpoint Enumeration",
+        "url": "https://rashahacks.com/directory-enumeration-guide/",
+        "desc": "40x bypass"
+      },
+      {
+        "name": "Dodging OAuth origin restrictions for Firebase spelunking",
+        "url": "https://saligrama.io/blog/post/dodging-oauth-origin-restrictions/",
+        "desc": "OAuth, Security misconfiguration, Broken authentication"
+      },
+      {
+        "name": "Till REcollapse - Fuzzing the web for mysterious bugs",
+        "url": "https://github.com/0xacb/recollapse/blob/main/till_recollapse_fuzzing_the_web_for_mysterious_bugs.pdf",
+        "desc": "Regex, Account takeover, Open redirect, Web cache deception, Buffer Overflow, OAuth, Normalization"
+      },
+      {
+        "name": "My Account Takeover Writeup: $5000",
+        "url": "https://medium.com/@mrd17x/my-account-takeover-writeup-5000-6895492aa549",
+        "desc": "Lack of rate limiting, Bruteforce"
+      },
+      {
+        "name": "From Static domain to Account Takeover",
+        "url": "https://r29k.com/articles/bb/account-takeover",
+        "desc": "Account takeover, Logic flaw"
+      },
+      {
+        "name": "$250 for Email account enumeration using “NameToMail” tool",
+        "url": "https://medium.com/@snoopy101/250-for-email-account-enumeration-using-nametomail-tool-cce02a17ade8",
+        "desc": "Username enumeration"
+      },
+      {
+        "name": "Account Takeover Worth of $2500",
+        "url": "https://gonzxph.medium.com/account-takeover-worth-of-2500-e643661f94e9",
+        "desc": "Account takeover, IDOR"
+      },
+      {
+        "name": "How Sigstore quickly patched an upstream vulnerability",
+        "url": "https://blog.sigstore.dev/how-sigstore-quickly-patched-an-upstream-vulnerability-76ba84ef1122",
+        "desc": "OAuth, Account takeover, Phishing"
+      },
+      {
+        "name": "My First Account Takeover",
+        "url": "https://medium.com/@nireshpandian19/my-first-account-takeover-fd5570f09c0a",
+        "desc": "Account takeover, Logic flaw"
+      },
+      {
+        "name": "Support supports a Hacker",
+        "url": "https://mechboy.medium.com/support-supports-a-hacker-be9931104923",
+        "desc": "Social engineering, Spoofing, Broken authorization, Account takeover"
+      },
+      {
+        "name": "Google SSO misconfiguration leading to Account Takeover",
+        "url": "https://0x4kd.medium.com/google-sso-misconfiguration-leading-to-account-takeover-cf9bcf63e76e",
+        "desc": "Authentication bypass, Account takeover, SSO"
+      },
+      {
+        "name": "The story of a [P5] that lead me to a [P3] find",
+        "url": "https://medium.com/@nireshpandian19/the-story-of-a-p5-that-lead-me-to-a-p3-find-3f8a5ea2c6e1",
+        "desc": "Pre-account takeover"
+      },
+      {
+        "name": "Bugcrowd — Tale of multiple misconfigurations!! ❌",
+        "url": "https://medium.com/@302Found/bugcrowd-tale-of-multiple-misconfigurations-cb5b98f09302",
+        "desc": "Account takeover, OAuth, OTP bypass, Password reset"
+      },
+      {
+        "name": "Discovering The Less-known Vulnerability In Oracle Peoplesoft",
+        "url": "https://blog.rehack.xyz/2022/09/tips-tricks-discovering-less-known.html",
+        "desc": "TockenChpoken, Privilege escalation, Bruteforce, Cookie manipulation"
+      },
+      {
+        "name": "Blind account takeover",
+        "url": "https://bergee.it/blog/blind-account-takeover/",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Mass Assignment Leading to Pre Account Takeover",
+        "url": "https://medium.com/@cyberali/mass-assignment-leading-to-pre-account-takeover-13041280a0d9",
+        "desc": "Mass assignment"
+      },
+      {
+        "name": "Android Application Forgot Password Token Leakage Leading to Account Takeover",
+        "url": "https://medium.com/@cyberali/android-application-forgot-password-token-leakage-leading-to-account-takeover-8a0b28296531",
+        "desc": "Information disclosure, Password reset, Account takeover, Android"
+      },
+      {
+        "name": "HTTP Desync Attack (Request Smuggling) - Mass Account Takeover at a Cryptocurrency based asset and 121 other websites",
+        "url": "https://github.com/AnkitCuriosity/Write-Ups/blob/main/HTTP%20Desync%20Attack%20(Request%20Smuggling).md",
+        "desc": "HTTP request smuggling, Desync attack"
+      },
+      {
+        "name": "How I found 3 rare security bug in a day",
+        "url": "https://medium.com/@zer0d/how-i-found-3-bug-bounties-in-a-day-c82fe023716e",
+        "desc": "Session expiration issue, Payment bypass, Lack of rate limiting"
+      },
+      {
+        "name": "Account takeover worth $1000",
+        "url": "https://medium.com/@faique/account-takeover-worth-1000-611452063cf",
+        "desc": "Account takeover, Authentication bypass, Information disclosure, Password reset"
+      },
+      {
+        "name": "An Unusual Tale of Email Verification Bypass",
+        "url": "https://sagarsajeev.medium.com/an-unusual-tale-of-email-verification-bypass-dcf884d544eb",
+        "desc": "Email verification bypass, Bruteforce, Rate limiting bypass"
+      },
+      {
+        "name": "Amazon Cognito misconfiguration lead to account takeover",
+        "url": "https://medium.com/@iknowhatodo/amazon-cognito-misconfiguration-lead-to-account-takeover-20694243ca40",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Email Confirmation bypass at Instagram",
+        "url": "https://medium.com/@avinash_/email-confirmation-bypass-at-instagram-cc968f9a126",
+        "desc": "Email verification bypass, Logic flaw"
+      },
+      {
+        "name": "How I Gained Access To A Finance Company’s Accounts (Session Hijacking)",
+        "url": "https://medium.com/@talhakarakumru/how-i-gained-access-to-a-finance-companys-accounts-session-hijacking-2c6c5d9d84bd",
+        "desc": "Session fixation, Weak crypto"
+      },
+      {
+        "name": "React debug.keystore key was trusted by Meta(Facebook) which caused to Instagram account takeover by malicious apps.",
+        "url": "https://www.vulnano.com/2022/07/react-debugkeystore-key-was-trusted-by.html",
+        "desc": "Account takeover, Android"
+      },
+      {
+        "name": "Authorization token leak from verify email endpoint",
+        "url": "https://vengeance.medium.com/authorization-token-leak-from-verifying-email-endpoint-f28803476680",
+        "desc": "Account takeover, Information disclosure"
+      },
+      {
+        "name": "Account hijacking using \"dirty dancing\" in sign-in OAuth-flows",
+        "url": "https://labs.detectify.com/2022/07/06/account-hijacking-using-dirty-dancing-in-sign-in-oauth-flows/",
+        "desc": "OAuth, Account takeover, OAuth Dirty Dancing"
+      },
+      {
+        "name": "PoC video",
+        "url": "https://twitter.com/fransrosen/status/1554498536909201408",
+        "desc": "OAuth, Account takeover, OAuth Dirty Dancing"
+      },
+      {
+        "name": "($$$) Origin ip to account takeover",
+        "url": "https://medium.com/@kashyapherry147/origin-ip-to-account-takeover-62d7a54abebf",
+        "desc": "WAF bypass, Password reset, Host header injection, Account takeover"
+      },
+      {
+        "name": "Response Manipulation in the Admin panel lead to PII leakage",
+        "url": "https://7odamo.medium.com/response-manipulation-in-the-admin-panel-lead-to-pii-leakage-2926b89ea2d0",
+        "desc": "Account takeover, HTTP response manipulation"
+      },
+      {
+        "name": "500$ Account Takeover",
+        "url": "https://medium.com/@kashyapherry147/500-account-takeover-b008f1ccb4a2",
+        "desc": "Account takeover, Information disclosure, HTTP response manipulation"
+      },
+      {
+        "name": "Exploiting iOS app for fun and profit",
+        "url": "https://web.archive.org/web/20220529130635/https://pwnsec.ninja/2022/05/29/exploiting-ios-app-for-fun-and-profit/",
+        "desc": "Account takeover, Information disclosure"
+      },
+      {
+        "name": "Weird Email Verification Bypass",
+        "url": "https://medium.com/@vaibhavatkale/weird-email-verification-bypass-96c793c36d7e",
+        "desc": "Email verification bypass"
+      },
+      {
+        "name": "Pre-hijacked accounts: An Empirical Study of Security Failures in User Account Creation on the Web",
+        "url": "https://arxiv.org/pdf/2205.10174.pdf",
+        "desc": "Account takeover, Pre-hijacking attack"
+      },
+      {
+        "name": "Its all about 2fa bypass, or Account Takeover",
+        "url": "https://medium.com/@anjaneyulukanakatla1996/its-all-about-2fa-bypass-or-account-takeover-f9521f0a03b5",
+        "desc": "Password reset, Account takeover, OTP bypass"
+      },
+      {
+        "name": "ATO without any interaction [aws cognito misconfiguration]",
+        "url": "https://shreyaskoli.medium.com/ato-without-any-interaction-aws-cognito-misconfiguration-d690f4b3da11",
+        "desc": "Account takeover, Lack of rate limiting"
+      },
+      {
+        "name": "Bypass Rate Limit — A blank space leads to this random encounter!",
+        "url": "https://infosecwriteups.com/bypass-rate-limit-a-blank-space-leads-to-this-random-encounter-e18e72fbf228",
+        "desc": "Password reset, Rate limiting bypass"
+      },
+      {
+        "name": "[1/3] Brute-Force Protection Bypass @ GitLab",
+        "url": "https://medium.com/@_ip_/1-3-brute-force-protection-bypass-gitlab-15a17909bb",
+        "desc": "Bruteforce, Rate limiting bypass"
+      },
+      {
+        "name": "Watch out the links : Account takeover!",
+        "url": "https://akashhamal0x01.medium.com/watch-out-the-links-account-takeover-32b9315390a7",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Stealing cookies from subdomain leads to takeover user accounts at redacted.com",
+        "url": "https://web.archive.org/web/20220329163747/https://pwnsec.ninja/2022/03/27/stealing-cookies-from-subdomain-leads-to-takeover-user-accounts-at-redacted-com/",
+        "desc": "Account takeover, XSS"
+      },
+      {
+        "name": "How Token Misconfiguration can lead to takeover account",
+        "url": "https://cryptograph3r.blogspot.com/2022/03/how-token-misconfiguration-can-lead-to.html",
+        "desc": "Account takeover, Logic flaw"
+      },
+      {
+        "name": "Bypass confirmation to add payment method.",
+        "url": "https://yajdesu.medium.com/bypass-confirmation-to-add-payment-method-df2772a36561",
+        "desc": "Email verification bypass, Logic flaw"
+      },
+      {
+        "name": "Rate Limit Bypass at Readme.com",
+        "url": "https://medium.com/@girishbo58/rate-limit-bypass-at-readme-com-35c4fb0c7f85",
+        "desc": "Lack of rate limiting, Password reset"
+      },
+      {
+        "name": "AutoWarp: Critical Cross-Account Vulnerability in Microsoft Azure Automation Service",
+        "url": "https://orca.security/resources/blog/autowarp-microsoft-azure-automation-service-vulnerability/",
+        "desc": "Cross-tenant vulnerability, Account takeover"
+      },
+      {
+        "name": "The Bad Twin: a peculiar case of JWT exploitation scenario",
+        "url": "https://medium.com/@sandh0t/the-bad-twin-a-peculiar-case-of-jwt-exploitation-scenario-1efa03e891c0",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "More secure Facebook Canvas Part 2: More Account Takeovers",
+        "url": "https://ysamm.com/?p=742",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Password Reset to Admin Access",
+        "url": "https://medium.com/techiepedia/password-reset-to-admin-access-3b2a649bdc3",
+        "desc": "Account takeover, Authentication bypass, Password reset"
+      },
+      {
+        "name": "OAuth and PostMessage - Chaining misconfigurations for your access token.",
+        "url": "https://ninetyn1ne.github.io/2022-02-21-oauth-postmessage-misconfig/",
+        "desc": "OAuth, postMessage, Token leak"
+      },
+      {
+        "name": "Facebook Oauth bypass",
+        "url": "https://medium.com/@yaala/facebook-oauth-bypass-446a073e687d",
+        "desc": "OAuth"
+      },
+      {
+        "name": "No Rate Limiting on OTP sending",
+        "url": "https://medium.com/@noob_master/no-rate-limiting-on-otp-sending-39a3a9fc93f6",
+        "desc": "Bruteforce, Lack of rate limiting"
+      },
+      {
+        "name": "C.S.T.I Lead To Account Takeover $$$",
+        "url": "https://systemweakness.com/c-s-t-i-lead-to-account-takeover-f21ea07d9141",
+        "desc": "CSTI, Account takeover"
+      },
+      {
+        "name": "P5 to P1: Interesting Account Takeover",
+        "url": "https://medium.com/@tushar.tilak.sharma/p5-to-p1-intresting-account-takeover-6e59b879494b",
+        "desc": "Account takeover, Session expiration issue, Password reset"
+      },
+      {
+        "name": "One Click To Account Takeover",
+        "url": "https://m7-arman.medium.com/one-click-to-account-takeover-1f78c6003eba",
+        "desc": "Mass assignment"
+      },
+      {
+        "name": "Full account takeover vulnerability in Minecraft",
+        "url": "https://amakki.me/full-account-takeover-vulnerability-in-minecraft-f56076c8287d",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Flickr Account Takeover",
+        "url": "https://security.lauritz-holtmann.de/advisories/flickr-account-takeover/",
+        "desc": "Account takeover, Broken authentication"
+      },
+      {
+        "name": "How I found the Authentication Bypass bug and Earn $$$$",
+        "url": "https://medium.com/@thedarkwayg/bypass-authentication-1bfab09332fe",
+        "desc": "Session expiration issue"
+      },
+      {
+        "name": "Zero Click To Account Takeover",
+        "url": "https://m7-arman.medium.com/zero-click-to-account-takeover-d764e12bee4b",
+        "desc": "Account takeover, Password reset"
+      },
+      {
+        "name": "Account Takeover via Stored XSS",
+        "url": "https://www.r29k.com/articles/bb/priv-esc-via-stored-xss",
+        "desc": "Account takeover, Stored XSS"
+      },
+      {
+        "name": "Account Takeover in $Million Company?",
+        "url": "https://web.archive.org/web/20220119155429/https://0xgodson.medium.com/account-takeover-in-million-company-report-rejected-whats-wrong-60041f1815fb",
+        "desc": "Account takeover, Password reset"
+      },
+      {
+        "name": "Exploiting OAuth: Journey to Account Takeover",
+        "url": "https://blog.dixitaditya.com/2021/11/19/account-takeover-chain.html",
+        "desc": "Account takeover, OAuth, XSS, Weak CSP, CSRF"
+      },
+      {
+        "name": "chaining improper authentication to idor and no rate limit for mass account takeover",
+        "url": "https://tox7cv3nom.github.io/2021/11/12/chaining-of-csrf-token-misconfiguration-and-no-rate-limit-leads-to-mass-account-takeover.html",
+        "desc": "Account takeover, Lack of rate limiting, CSRF, IDOR"
+      },
+      {
+        "name": "ChaosDB Explained: Azure's Cosmos DB Vulnerability Walkthrough",
+        "url": "https://www.wiz.io/blog/chaosdb-explained-azures-cosmos-db-vulnerability-walkthrough",
+        "desc": "Cross-tenant vulnerability, Account takeover, Privilege escalation"
+      },
+      {
+        "name": "Insufficient Redirect URI validation: The risk of allowing to dynamically add arbitrary query parameters and fragments to the redirect_uri",
+        "url": "https://security.lauritz-holtmann.de/post/sso-security-redirect-uri-ii/",
+        "desc": "OAuth, Prototype pollution"
+      },
+      {
+        "name": "Account Takeover via improper input validation",
+        "url": "https://gauravnarwani.com/account-takeover-via-improper-input-validation/",
+        "desc": "OAuth, Token leak, Account takeover"
+      },
+      {
+        "name": "How I was able to revoke your Instagram 2FA",
+        "url": "https://dhiyaneshgeek.github.io/web/security/2021/10/23/how-i-was-able-to-revoke-your-instagram-2fa/",
+        "desc": "Bruteforce, Rate limiting bypass"
+      },
+      {
+        "name": "From staging to 0 click account takeover",
+        "url": "https://med-mahmoudi26.medium.com/from-staging-to-0-click-account-takeover-528a5ecaa3eb",
+        "desc": "Account takeover, Logic flaw"
+      },
+      {
+        "name": "Account Takeover — Story of 2 same issues in a single program but different sub-domains.",
+        "url": "https://hunter-55.medium.com/account-takeover-story-of-2-same-issues-in-a-single-program-but-different-sub-domains-in-10-minutes-840b2701db91",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Multiple bugs allowed malicious Android Applications to takeover Facebook/Workplace accounts",
+        "url": "https://ysamm.com/?p=729",
+        "desc": "Account takeover, Android"
+      },
+      {
+        "name": "Telegram bug in terminated sessions",
+        "url": "https://hack5.dev/telegram/bug/2021/09/24/telegram-sessions-bug.html",
+        "desc": "Session expiration issue"
+      },
+      {
+        "name": "Bug-Bounty | FASTMAIL [pobox.com : account takeover]",
+        "url": "https://medium.com/@the.white.soul.0/bug-bounty-fastmail-pobox-com-account-takeover-e1e2fd190a2",
+        "desc": "Account takeover, Password reset"
+      },
+      {
+        "name": "This is why you shouldn’t trust your Federated Identity Provider",
+        "url": "https://medium.com/@soufianehabti/this-is-why-you-shouldnt-trust-your-federated-identity-provider-62160f50d8b2",
+        "desc": "OAuth, Account takeover, Authentication bypass"
+      },
+      {
+        "name": "10 golden minutes for taking over a Chess.com account",
+        "url": "https://infosecwriteups.com/10-golden-minutes-for-taking-over-a-chess-com-account-56e73f7c5f0d",
+        "desc": "Lack of rate limiting, Bruteforce, Session expiration issue"
+      },
+      {
+        "name": "How I can take over any user’s account with their mobile number",
+        "url": "https://medium.com/@katikitala.sushmitha078/how-i-can-take-over-any-users-account-with-their-mobile-number-6d820a364cad",
+        "desc": "Account takeover, OTP bypass, Authentication bypass"
+      },
+      {
+        "name": "More secure Facebook Canvas : Tale of $126k worth of bugs that lead to Facebook Account Takeovers",
+        "url": "https://ysamm.com/?p=708",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Two account takeover bugs worth $4300 🎁",
+        "url": "https://blog.usamav.dev/two-account-takeover-bugs-worth-4300-dollar-bounty",
+        "desc": "Account takeover, Privilege escalation, 403 bypass, IDOR"
+      },
+      {
+        "name": "One Endpoint, Two Account Takeovers",
+        "url": "https://web.archive.org/web/20211207210720/https://securityflow.io/one-endpoint-two-account-takeovers/",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Timing Attack on SQL Queries Through Lobste.rs Password Reset",
+        "url": "https://soatok.blog/2021/08/20/lobste-rs-password-reset-vulnerability/",
+        "desc": "Timing attack, Password reset"
+      },
+      {
+        "name": "Simple HTML Injection to $250",
+        "url": "https://ahmdhalabi.medium.com/taking-over-employee-accounts-by-managers-with-zero-employee-interaction-b60784c3ad84",
+        "desc": "Account takeover, Mass assignment"
+      },
+      {
+        "name": "Account Takeover (User + Admin) Via Password Reset",
+        "url": "https://infosecwriteups.com/account-takeover-user-admin-via-password-reset-322b8020ea6",
+        "desc": "Account takeover, Password reset, Logic flaw"
+      },
+      {
+        "name": "How the use of hidden form fields lead to Email verification bypass",
+        "url": "https://yashswarup12.medium.com/how-the-use-of-hidden-form-fields-lead-to-email-verification-bypass-3c8d7c25bd31",
+        "desc": "Email verification bypass, Client-side enforcement of server-side security"
+      },
+      {
+        "name": "You’ve Got (a Reset) Mail: A Security Analysis of Email-Based Password Reset Procedures",
+        "url": "https://innotommy.com/You’ve%20Got%20%28a%20Reset%29%20Mail.pdf",
+        "desc": "Password reset, Host header injection, CSRF, Account takeover"
+      },
+      {
+        "name": "Slides",
+        "url": "https://innotommy.com/You’ve_Got_(a_Reset)_Mail-Slide.pdf",
+        "desc": "Password reset, Host header injection, CSRF, Account takeover"
+      },
+      {
+        "name": "Bug Chain leads to Mass Account Takeover!",
+        "url": "https://medium.com/@shubhayumajumdar/bug-chain-leads-to-mass-account-takeover-25dc76205f5d",
+        "desc": "Information disclosure, Password reset, Account takeover"
+      },
+      {
+        "name": "Forgot password? Taking over user accounts Kaminsky style",
+        "url": "https://sec-consult.com/blog/detail/forgot-password-taking-over-user-accounts-kaminsky-style/",
+        "desc": "IP fragmentation attack, Kaminsky attack, Password reset, Account takeover, DNS"
+      },
+      {
+        "name": "Critical Bug Bounty Reports: Part 1",
+        "url": "https://infosecwriteups.com/critical-bug-bounty-reports-part-1-6fd9aef4b486",
+        "desc": "Account takeover, Password reset, RCE, Information disclosure"
+      },
+      {
+        "name": "Account Takeovers — Believe the Unbelievable",
+        "url": "https://infosecwriteups.com/account-takeovers-believe-the-unbelievable-bb98a0c251a4",
+        "desc": "Account takeover, Session management issue, Weak credentials, Components with known vulnerabilities, Password reset"
+      },
+      {
+        "name": "Facebook Email/phone disclosure using Binary search",
+        "url": "https://medium.com/pentesternepal/facebook-email-phone-disclosure-using-binary-search-d50430758c54",
+        "desc": "Password reset, Information disclosure, Bruteforce"
+      },
+      {
+        "name": "Testing Cookies worth $500",
+        "url": "https://sankalpa02.medium.com/testing-cookies-worth-500-8fc2310e6d7e",
+        "desc": "Account takeover, IDOR"
+      },
+      {
+        "name": "Taking over Uber accounts through voicemail",
+        "url": "https://web.archive.org/web/20210706150728/https://blog.assetnote.io/2021/06/27/uber-account-takeover-voicemail/",
+        "desc": "Account takeover, Voicemail hacking"
+      },
+      {
+        "name": "How I Found A Vulnerability To Hack iCloud Accounts and How Apple Reacted To It",
+        "url": "https://thezerohack.com/apple-vulnerability-bug-bounty",
+        "desc": "Account takeover, 2FA / MFA bypass, Rate limiting bypass, Race condition"
+      },
+      {
+        "name": "Zero Click account Takeover",
+        "url": "https://medium.com/@zahirtariq/zero-click-account-takeover-32e888d13e73",
+        "desc": "Account takeover, Password reset"
+      },
+      {
+        "name": "Story of Account Takeover : Using Social Login with Mass Assignment Vulnerability to hack accounts !",
+        "url": "https://kaif0x01.medium.com/story-of-account-takeover-using-social-login-with-mass-assignment-vulnerability-to-hack-accounts-21e4d5856f5e",
+        "desc": "Mass assignment, Account takeover"
+      },
+      {
+        "name": "Joomla Password Reset Vulnerability And A Stored XSS For Full Compromise",
+        "url": "https://fortbridge.co.uk/research/joomla-password-reset-vulnerability-and-stored-xss-for-full-compromise/",
+        "desc": "Password reset, Stored XSS, Privilege escalation, RCE"
+      },
+      {
+        "name": "Drupal Insecure Default Leads To Password Reset Poisoning",
+        "url": "https://www.fortbridge.co.uk/research/drupal-insecure-default-leads-to-password-reset-poisoning/",
+        "desc": "Password reset, Host header injection"
+      },
+      {
+        "name": "How I hacked a Target again and again…",
+        "url": "https://cirius.medium.com/how-i-hacked-a-target-again-and-again-6db2e462221f",
+        "desc": "OAuth, Account takeover, XSS, Broken Access Control"
+      },
+      {
+        "name": "Oculus SSO “Account Linking” bug leads to account takeover on third party websites and inside VR Games/Apps",
+        "url": "https://ysamm.com/?p=697",
+        "desc": "SSO, Broken authentication, Account takeover"
+      },
+      {
+        "name": "My Fourth Account takeover through password reset",
+        "url": "https://seaman00o.medium.com/my-fourth-account-takeover-through-password-reset-28a36dfebaf",
+        "desc": "Account takeover, Password reset"
+      },
+      {
+        "name": "Account takeover of Instagram accounts due to unrestricted permissions of third-party application’s generated tokens",
+        "url": "https://ysamm.com/?p=684",
+        "desc": "OAuth, Broken authorization, Account takeover"
+      },
+      {
+        "name": "Password reset code brute-force vulnerability in AWS Cognito",
+        "url": "https://www.pentagrid.ch/de/blog/password-reset-code-brute-force-vulnerability-in-AWS-Cognito/",
+        "desc": "Password reset, Bruteforce, Rate limiting bypass, Account takeover"
+      },
+      {
+        "name": "Facebook account takeover due to unsafe redirects after the OAuth flow",
+        "url": "https://ysamm.com/?p=667",
+        "desc": "OAuth, Open redirect, Account takeover"
+      },
+      {
+        "name": "Got Nice catch by Google",
+        "url": "https://parthdeshani.medium.com/got-nice-catch-by-google-5e6a8211371c",
+        "desc": "OAuth, Open redirect, CSRF"
+      },
+      {
+        "name": "Misconfiguration in Change-password Functionality Leads to Account Takeover",
+        "url": "https://0x2m.medium.com/misconfiguration-in-change-password-functionality-leads-to-account-takeover-1314b5507abf",
+        "desc": "IDOR, Logic flaw, Password reset, Account takeover"
+      },
+      {
+        "name": "Unauthenticated Account Takeover Through Forget Password",
+        "url": "https://infosecwriteups.com/unauthenticated-account-takeover-through-forget-password-c120b4c1141d",
+        "desc": "Password reset, Account takeover, Information disclosure"
+      },
+      {
+        "name": "Facebook account takeover due to a wide platform bug in ajaxpipe responses",
+        "url": "https://ysamm.com/?p=654",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Facebook account takeover due to a bypass of allowed callback URLs in the OAuth flow",
+        "url": "https://ysamm.com/?p=646",
+        "desc": "Account takeover, OAuth, Open redirect"
+      },
+      {
+        "name": "Zero click vulnerability in Apple’s macOS Mail",
+        "url": "https://mikko-kenttala.medium.com/zero-click-vulnerability-in-apples-macos-mail-59e0c14b106c",
+        "desc": "Account takeover, Information disclosure, RCE"
+      },
+      {
+        "name": "Bypass rate limit to enumeration users through Google Drive",
+        "url": "https://3bodymo.medium.com/bypass-rate-limit-to-enumeration-users-through-google-drive-ed64e07c879c",
+        "desc": "Rate limiting bypass"
+      },
+      {
+        "name": "OTP brute-force via rate limit bypass",
+        "url": "https://bilalabdulmuqeet.medium.com/brute-forcing-otp-via-bypassing-rate-limit-c5ee6b25c2a8",
+        "desc": "Bruteforce, Lack of rate limiting, OTP bypass"
+      },
+      {
+        "name": "OAuth Misconfiguration found in small time-window of attack",
+        "url": "https://muhammad-aamir.medium.com/oauth-misconfiguration-found-in-small-time-window-of-attack-b585afcb94c6",
+        "desc": "OAuth"
+      },
+      {
+        "name": "An Interesting Account Takeover!!",
+        "url": "https://mayank-01.medium.com/an-interesting-account-takeover-3a33f42d609d",
+        "desc": "IDOR, Account takeover, Weak encryption, Password reset"
+      },
+      {
+        "name": "Account Takeover Via Reset Password Worth 2000$",
+        "url": "https://ashutoshmishra00x0.medium.com/account-takeover-via-reset-password-worth-2000-de085851d81d",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "How I Might Have Hacked Any Microsoft Account",
+        "url": "https://thezerohack.com/how-i-might-have-hacked-any-microsoft-account",
+        "desc": "Account takeover, Password reset, Bruteforce, 2FA / MFA bypass"
+      },
+      {
+        "name": "Account Takeover - Smoking with ‘null’",
+        "url": "https://shahjerry33.medium.com/account-takeover-smoking-with-null-e43df2c3bb41",
+        "desc": "Account takeover, Broken authentication"
+      },
+      {
+        "name": "Password Reset Token Leak via X-Forwarded-Host",
+        "url": "https://saajan.bhujel.cyou/blog/web/2021-02-26-password-reset-token-leak-via-x-forwarded-host",
+        "desc": "Host header injection, Account takeover, Password reset"
+      },
+      {
+        "name": "Web Cache Poisoning to Account Takeover",
+        "url": "https://jsecu.github.io/2021/02/21/poisoning/",
+        "desc": "Web cache poisoning, Account takeover"
+      },
+      {
+        "name": "Full account takeover worth $1000 Think out of the box",
+        "url": "https://mokhansec.medium.com/full-account-takeover-worth-1000-think-out-of-the-box-808f0bdd8ac7",
+        "desc": "Account takeover, CSRF, IDOR"
+      },
+      {
+        "name": "OAuth Misconfiguration Leads to Full Account takeover",
+        "url": "https://neroli.medium.com/oauth-misconfiguration-leads-to-full-account-takeover-22b032cb6732",
+        "desc": "OAuth, Clickjacking, CSRF, Account takeover"
+      },
+      {
+        "name": "Duplicate Registration - The Twinning Twins",
+        "url": "https://shahjerry33.medium.com/duplicate-registration-the-twinning-twins-883dfee59eaf",
+        "desc": "Account takeover, Broken authentication"
+      },
+      {
+        "name": "How I was able to Turn a XSS into a Account Takeover",
+        "url": "https://pullerjsecu.medium.com/how-i-was-able-to-turn-a-xss-into-a-account-takeover-ae0c478640e7",
+        "desc": "Web cache poisoning, Stored XSS, Account takeover, OAuth, Logic flaw"
+      },
+      {
+        "name": "An unexpected bug",
+        "url": "https://cyberhacks200.medium.com/an-unexpected-bug-9cab5072e009",
+        "desc": "Bruteforce"
+      },
+      {
+        "name": "Weird functionality leads to Account Takeover (Millions of Users affected)",
+        "url": "https://nullr3x.medium.com/weird-functionality-leads-to-account-takeover-millions-of-users-affected-3fdf06be45",
+        "desc": "Account takeover, Broken authentication"
+      },
+      {
+        "name": "$500 For No Rate Limit On Forgot Password Page",
+        "url": "https://bugbountyhunter.medium.com/500-for-no-rate-limit-on-forgot-password-page-d534d1d750db",
+        "desc": "Lack of rate limiting, Password reset"
+      },
+      {
+        "name": "My first and last crit of 2020 on Hackerone",
+        "url": "https://takester.medium.com/my-first-and-last-crit-of-2020-on-hackerone-702a694781b0",
+        "desc": "Lack of rate limiting, Bruteforce, IDOR, Password reset, Account takeover"
+      },
+      {
+        "name": "Github Organization Takeover By Claiming Owner Invitation",
+        "url": "https://abss.me/posts/github-org-takeover/",
+        "desc": "Account takeover, Logic flaw"
+      },
+      {
+        "name": "Bad regex used in Facebook Javascript SDK leads to account takeovers in websites that included it",
+        "url": "https://ysamm.com/?p=510",
+        "desc": "Account takeover, HTTP parameter pollution, postMessage"
+      },
+      {
+        "name": "Chaining vulnerabilities lead to account takeover",
+        "url": "https://medium.com/bugbountywriteup/chaining-vulnerabilities-lead-to-account-takeover-b583f0c10591",
+        "desc": "Account takeover, Password reset, Open redirect, Lack of rate limiting"
+      },
+      {
+        "name": "Pre-Account Takeover using OAuth Misconfiguration",
+        "url": "https://vijetareigns.medium.com/pre-account-takeover-using-oauth-misconfiguration-ebd32b80f3d3",
+        "desc": "OAuth"
+      },
+      {
+        "name": "Account takeover through password reset",
+        "url": "https://medium.com/@seaman00o/account-takeover-through-password-reset-82adc0c19248",
+        "desc": "Account takeover, Password reset"
+      },
+      {
+        "name": "id.atlassian.com Username enumeration",
+        "url": "https://pulsesecurity.co.nz/advisories/Atlassian-ID-Username-Enumeration",
+        "desc": "Username enumeration"
+      },
+      {
+        "name": "Story of a Pre-Account Takeover",
+        "url": "https://dhakal0kushal.medium.com/story-of-a-pre-account-takeover-33e3d5b4c33f",
+        "desc": "Account takeover, OAuth"
+      },
+      {
+        "name": "An often overlooked Oauth misconfiguration.",
+        "url": "https://dragon-sec.medium.com/an-often-overlooked-oauth-misconfiguration-7d2d441eae1f",
+        "desc": "OAuth"
+      },
+      {
+        "name": "Payload",
+        "url": "https://twitter.com/VipItHunter1/status/1322995744475852801",
+        "desc": "OAuth"
+      },
+      {
+        "name": "Unauthorized access to all the user’s account.",
+        "url": "https://web.archive.org/web/20211020083928/https://medium.com/@rahulnaidu_92192/unauthorized-access-to-all-the-users-account-c087511fe42a",
+        "desc": "Account takeover, Authentication bypass, JWT"
+      },
+      {
+        "name": "ATO via Host Header Poisoning",
+        "url": "https://medium.com/@sechunter/ato-via-host-header-poisoning-dc5c29d2fd0d",
+        "desc": "Host header injection, Account takeover, Password reset"
+      },
+      {
+        "name": "Taking down the SSO, Account Takeover in the Websites of Kolesa due to Insecure JSONP Call",
+        "url": "https://medium.com/bugbountywriteup/taking-down-the-sso-account-takeover-in-3-websites-of-kolesa-due-to-insecure-jsonp-call-facd79732e45",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "5 Ways to do Account Takeover in a Single Website",
+        "url": "https://medium.com/@vasuyadav0786/5-ways-to-do-ato-in-a-single-website-cfe7e5da987e",
+        "desc": "Account takeover, Lack of rate limiting, OTP bypass, IDOR, OAuth, JWT"
+      },
+      {
+        "name": "Account Takeover For The Win 🏆",
+        "url": "https://medium.com/@ricardoiramar/account-takeover-for-the-win-e320ce83cdd9",
+        "desc": "Account takeover, Broken authentication, Password reset"
+      },
+      {
+        "name": "Fun with header and forget password, with a twist:",
+        "url": "https://medium.com/bugbountywriteup/fun-with-header-and-forget-password-with-a-twist-af095b426fb2",
+        "desc": "Password reset, Host header injection"
+      },
+      {
+        "name": "Account Takeover Using Re-Register [ Bug Bounty ]",
+        "url": "https://web.archive.org/web/20200819113116/https://medium.com/@godofdarkness.msf/account-takeover-using-re-register-bug-bounty-bda8bb2106e6",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Exploiting JWT - Lack of Signature Verification",
+        "url": "https://blog.dixitaditya.com/exploiting-jwt-lack-of-signature-verification",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "How I was able to do Mass Account Takeover[Bug Bounty]",
+        "url": "https://medium.com/@rikeshbaniyaaa/how-i-was-able-to-do-mass-account-takeover-bug-bounty-b279af1ce62b",
+        "desc": "Account takeover, Password reset"
+      },
+      {
+        "name": "Vulnerability in new TouchID feature put iCloud accounts at risk of being breached",
+        "url": "https://www.computest.nl/en/knowledge-platform/blog/vulnerability-new-touchid-feature-iCloud-accounts-at-risk-breached/",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "Account takeover in cups.mail.ru",
+        "url": "https://medium.com/kminthein/account-takeover-in-cups-mail-ru-bdab1483f92c",
+        "desc": "Logic flaw, Password reset, Account takeover"
+      },
+      {
+        "name": "Multi-factor Auth Bypass with Password Reset Function",
+        "url": "https://vj0shii.github.io/multi-factor-auth-bypass-with-password-reset-function/",
+        "desc": "2FA / MFA bypass, Password reset, Account takeover"
+      },
+      {
+        "name": "Pre-Access to Victim’s Account via Facebook Signup",
+        "url": "https://medium.com/@akshanshjaiswal/pre-access-to-victims-account-via-facebook-signup-60219e9e381d",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "A $5000 Account Takeover",
+        "url": "https://medium.com/@vneelam609/5000-account-takeover-bf7749746981",
+        "desc": "Account takeover, Password reset"
+      },
+      {
+        "name": "The 3 Day Account Takeover",
+        "url": "https://medium.com/@__mr_beast__/the-3-day-account-takeover-269b0075d526",
+        "desc": "Logic flaw, Password reset, Account takeover, Bruteforce, Lack of rate limiting"
+      },
+      {
+        "name": "A tale of critical account take over",
+        "url": "https://medium.com/@sp2417487/a-tale-of-critical-account-take-over-e1b7c180917c",
+        "desc": "Account takeover, Exposed JWT generation endpoint, JWT"
+      },
+      {
+        "name": "How I was able to take over any account via the Password Reset Functionality.",
+        "url": "https://medium.com/@fatnassifiras45/how-i-was-able-to-take-over-any-account-via-the-password-reset-functionality-ef1659f8b481",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "How i hacked worldwide ZOOM users",
+        "url": "https://web.archive.org/web/20200627125016/https://medium.com/@s3c/hacked-worldwide-zoom-users-fceb31868c2d",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "Bypass 2FA like a Boss",
+        "url": "https://medium.com/bugbountywriteup/bypass-2fa-like-a-boss-378787707ba",
+        "desc": "Lack of rate limiting, Bruteforce"
+      },
+      {
+        "name": "How I managed to Escalate privilege as admin",
+        "url": "https://medium.com/@abireena2002/how-i-managed-to-escalate-privilege-as-admin-94b8dc910d14",
+        "desc": "Lack of rate limiting, Bruteforce, Weak credentials"
+      },
+      {
+        "name": "Business logic flaw in the invitation system allows to Takeover any account at a private company",
+        "url": "https://medium.com/bugbountywriteup/business-logic-flaw-in-invitation-system-allows-to-takeover-any-account-at-private-company-daaf898966b0",
+        "desc": "Account takeover, IDOR"
+      },
+      {
+        "name": "Another \"Fappening\" on the Horizon?",
+        "url": "https://www.sociosploit.com/2020/06/another-fappening-on-horizon.html",
+        "desc": "Account takeover, Phishing"
+      },
+      {
+        "name": "Account takeover via postMessage",
+        "url": "https://yxw21.github.io/2020/06/05/Account-Takeover-Via-PostMessage/",
+        "desc": "Account takeover, postMessage"
+      },
+      {
+        "name": "Zero-day in Sign in with Apple",
+        "url": "https://bhavukjain.com/blog/2020/05/30/zeroday-signin-with-apple/",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Multiple flaws leads to Account Takeover within an Application",
+        "url": "https://medium.com/hackcura/multiple-flaws-leads-to-account-takeover-within-an-application-9f64abfb1073",
+        "desc": "Account takeover, Password reset"
+      },
+      {
+        "name": "Tale of Account Takeovers (Part-2)",
+        "url": "https://medium.com/@bathinivijaysimhareddy/tale-of-account-takeovers-part-2-9abf62de4ca3",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Password Reset Poisoning leading to Account Takeover",
+        "url": "https://medium.com/@swapmaurya20/password-reset-poisoning-leading-to-account-takeover-f178f5f1de87",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "Weak Cryptography in Password Reset to Full Account Takeover",
+        "url": "https://medium.com/bugbountywriteup/weak-cryptography-in-password-reset-to-full-account-takeover-fc61c75b36b9",
+        "desc": "Account takeover, Password reset, Cryptographic issues"
+      },
+      {
+        "name": "Beware of the GIF: Account Takeover Vulnerability in Microsoft Teams",
+        "url": "https://www.cyberark.com/threat-research-blog/beware-of-the-gif-account-takeover-vulnerability-in-microsoft-teams/",
+        "desc": "Account takeover, Subdomain takeover"
+      },
+      {
+        "name": "How i Unlocked the blocked accounts?",
+        "url": "https://medium.com/bugbountywriteup/how-i-unlocked-the-blocked-accounts-545e9b7d7be1",
+        "desc": "Password reset, HTTP parameter pollution, IDOR"
+      },
+      {
+        "name": "Playing with JSON Web Tokens for Fun and Profit",
+        "url": "https://blog.securitybreached.org/2020/04/04/playing-with-json-web-tokens-for-fun-and-profit/",
+        "desc": "Password reset, Email verification bypass"
+      },
+      {
+        "name": "Account Take Over without user Interaction",
+        "url": "https://medium.com/@ravillabharath123/account-take-over-without-user-interaction-f4ed2bf977de",
+        "desc": "Password reset, Information disclosure, Account takeover"
+      },
+      {
+        "name": "User's email disclosure via invalid password reset link [$250]",
+        "url": "https://web.archive.org/web/20200511115634/https://medium.com/@godofdarkness.msf/users-email-disclosure-via-invalid-password-reset-link-250-c431ed46680e",
+        "desc": "Password reset, Information disclosure"
+      },
+      {
+        "name": "Ability to bruteforce Instagram account’s password due to lack of rate limitation protection",
+        "url": "https://ysamm.com/?p=396",
+        "desc": "Lack of rate limiting, Bruteforce"
+      },
+      {
+        "name": "How I was able to bypass the current password?",
+        "url": "https://ninadmathpati.com/how-i-was-able-to-bypass-the-current-password/",
+        "desc": "Account takeover, CSRF"
+      },
+      {
+        "name": "Got *Bounty* with Account takeover (ATO ) Unicode-Case Mapping Collision !",
+        "url": "https://medium.com/cyberverse/got-bounty-with-account-takeover-ato-unicode-case-mapping-collision-d23a7785e1be",
+        "desc": "Account takeover"
+      },
+      {
+        "name": "Facebook OAuth Framework Vulnerability",
+        "url": "https://www.amolbaikar.com/facebook-oauth-framework-vulnerability/",
+        "desc": "OAuth"
+      },
+      {
+        "name": "Account Hijack using Authorization bypass $$$$",
+        "url": "https://medium.com/@bhaveshthakur2015/account-hijack-using-authorization-bypass-which-made-me-richer-by-ba9dace72682",
+        "desc": "Account takeover, Broken authorization"
+      },
+      {
+        "name": "Mail.Ru Ext.B Scope Account Takeover [ $1500 ]",
+        "url": "https://web.archive.org/web/20200511064630/https://medium.com/@godofdarkness.msf/mail-ru-ext-b-scope-account-takeover-1500-abdb1560e5f9",
+        "desc": "Account takeover, OAuth"
+      },
+      {
+        "name": "Tale of Account Takeovers (Part-1)",
+        "url": "https://medium.com/@bathinivijaysimhareddy/tale-of-account-takeovers-part-1-b24e1f3c3187",
+        "desc": "Account takeover, HTTP parameter pollution, Password reset, OTP bypass"
+      },
+      {
+        "name": "Tale of a Misconfiguration in Password Reset",
+        "url": "https://medium.com/@naveenroy008/tale-of-a-misconfiguration-in-password-reset-e8fb484a4661",
+        "desc": "Password reset, Information disclosure"
+      },
+      {
+        "name": "Password Reset Token Leak Via Referrer",
+        "url": "https://medium.com/@shahjerry33/password-reset-token-leak-via-referrer-2e622500c2c1",
+        "desc": "Password reset, Information disclosure"
+      },
+      {
+        "name": "User Account Takeover via Signup Feature | Bug Bounty POC",
+        "url": "https://blog.securitybreached.org/2020/01/22/user-account-takeover-via-signup-feature-bug-bounty-poc/",
+        "desc": "Account takeover, Logic flaw, Broken authorization"
+      },
+      {
+        "name": "How I discovered an interesting account takeover flaw?",
+        "url": "https://medium.com/bugbountywriteup/how-i-discovered-an-interesting-account-takeover-flaw-18a7fb1e5359",
+        "desc": "Account takeover, Password reset, Lack of rate limiting"
+      },
+      {
+        "name": "Account takeover via HTTP Request Smuggling",
+        "url": "https://hipotermia.pw/bb/http-desync-account-takeover",
+        "desc": "HTTP request smuggling, Account takeover, Open redirect, Internal header disclosure"
+      },
+      {
+        "name": "Account Takeover Through Password Reset Poisoning",
+        "url": "https://medium.com/@vbharad/account-takeover-through-password-reset-poisoning-72989a8bb8ea",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "Abusing feature to steal your tokens",
+        "url": "https://medium.com/@rootxharsh_90844/abusing-feature-to-steal-your-tokens-f15f78cebf74",
+        "desc": "OAuth"
+      },
+      {
+        "name": "Finding a security bug in Discord and what it taught me",
+        "url": "https://medium.com/@tristanfarkas/finding-a-security-bug-in-discord-and-what-it-taught-me-516cda561295",
+        "desc": "OAuth"
+      },
+      {
+        "name": "The AccountTakeOver Killing Chain",
+        "url": "https://web.archive.org/web/20200511012319/https://medium.com/@xhzeem/the-accounttakeover-killing-chain-6ba23f4c9d4",
+        "desc": "Account takeover, CSRF, Self-XSS"
+      },
+      {
+        "name": "Disable Any Unconfirmed Account in Facebook",
+        "url": "https://medium.com/@lokeshdlk77/disable-any-unconfirmed-account-in-facebook-123aeba19426",
+        "desc": "Bruteforce"
+      },
+      {
+        "name": "How I Hacked Dutch Government in 5 Minutes? Twitter Account Takeover",
+        "url": "https://web.archive.org/web/20200604001225/https://hackking.net/threads/how-i-hacked-dutch-government-in-5-minutes-twitter-account-takeover.20/",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Bypassing GitHub's OAuth flow",
+        "url": "https://blog.teddykatz.com/2019/11/05/github-oauth-bypass.html",
+        "desc": "OAuth, Authorization bypass"
+      },
+      {
+        "name": "Session Expiration Bypass in Facebook Creator App",
+        "url": "https://medium.com/@evilboyajay/session-expiration-bypass-in-facebook-creator-app-b4f65cc64ce4",
+        "desc": "Session expiration issue"
+      },
+      {
+        "name": "[Case Study] OAuth Misconfiguration leads to Account Takeover",
+        "url": "https://medium.com/@0xgaurang/case-study-oauth-misconfiguration-leads-to-account-takeover-d3621fe8308b",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "Bug or Feature? GitHub Adventure #001",
+        "url": "https://medium.com/oad-earth/bug-or-feature-github-adventure-001-eae9bea48ae8",
+        "desc": "OAuth, Open redirect"
+      },
+      {
+        "name": "How I found a simple and weird Account takeover bug",
+        "url": "https://web.archive.org/web/20200820030055/https://pwnsec.ninja/2019/09/14/how-i-found-a-simple-and-weird-account-takeover-bug/",
+        "desc": "Account takeover, Missing authentication"
+      },
+      {
+        "name": "Readme.com Account Takeover",
+        "url": "https://medium.com/@0xankush/readme-com-account-takeover-bugbounty-fulldisclosure-a36ddbe915be",
+        "desc": "Password reset"
+      },
+      {
+        "name": "How I Hacked Instagram Again",
+        "url": "https://thezerohack.com/hack-instagram-again",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "How I was able to earn 1000$ with just 10 minutes of bug bounty?",
+        "url": "https://ninadmathpati.com/how-i-was-able-to-earn-1000-with-just-10-minutes-of-bug-bounty/",
+        "desc": "Password reset"
+      },
+      {
+        "name": "BookMyShow account takeover using social login",
+        "url": "https://medium.com/@madguyyy/bookmyshow-account-takeover-using-social-login-84178f116e42",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "Old GitHub Profile Takeover!",
+        "url": "https://web.archive.org/web/20200928235705/https://www.mohamedharon.com/2019/07/github-takeover.html",
+        "desc": "Github account takeover"
+      },
+      {
+        "name": "Story about Facebook Oauth Account Takeover",
+        "url": "https://medium.com/@androgaming1912/story-about-facebook-oauth-account-takeover-6537ff32281b",
+        "desc": "Account takeover, OAuth"
+      },
+      {
+        "name": "Full Account Takeover via Changing Email And Password of any User through API Parameters",
+        "url": "https://web.archive.org/web/20201008153910/https://medium.com/@adeshkolte/full-account-takeover-changing-email-and-password-of-any-user-through-api-parameters-3d527ab27240",
+        "desc": "IDOR, Password reset, Account takeover"
+      },
+      {
+        "name": "How I found the most critical bug in live bug bounty event?",
+        "url": "https://medium.com/@innocenthacker/how-i-found-the-most-critical-bug-in-live-bug-bounty-event-7a88b3aa97b3",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "XX to XXX in one day",
+        "url": "https://medium.com/@baibhavanandjha/xx-to-xxx-in-one-day-9578858b6286",
+        "desc": "Account takeover, Parameter tampering"
+      },
+      {
+        "name": "Account Takeover Vulnerability :)",
+        "url": "https://medium.com/@sumitcfe/account-takeover-vulnerability-7e6e039a4dd3",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "1-Click Account Takeover in Virgool.io — a Nice Case Study",
+        "url": "https://medium.com/@y.shahinzadeh/1-click-account-takeover-in-virgool-io-a-nice-case-study-6bfc3cb98ef2",
+        "desc": "Account takeover, Open redirect"
+      },
+      {
+        "name": "Password Reset Vulnerability — Full Account takeover (Insecure Direct Object Reference)",
+        "url": "https://web.archive.org/web/20201001064738/https://medium.com/@protector47/password-reset-vulnerability-full-account-takeover-insecure-direct-object-reference-c4a9a3ea8268",
+        "desc": "Password reset, IDOR, Account takeover"
+      },
+      {
+        "name": "Operation Crack: Hacking IDA Pro Installer PRNG from an Unusual Way",
+        "url": "https://devco.re/blog/2019/06/21/operation-crack-hacking-IDA-Pro-installer-PRNG-from-an-unusual-way-en/",
+        "desc": "Bruteforce, Hardcoded credentials, Thick client"
+      },
+      {
+        "name": "Account Takeover Worth $900",
+        "url": "https://medium.com/@saadahmedx/account-takeover-worth-900-cacbe10de58e",
+        "desc": "Account takeover, CSRF"
+      },
+      {
+        "name": "Why You Shouldn't Use a Password Manager For Your Linode Account",
+        "url": "https://utkusen.com/blog/why-you-shouldnt-use-password-manager-for-linode.html",
+        "desc": "Account takeover, Information disclosure"
+      },
+      {
+        "name": "[sidefx][Poc] user enumeration & no rate limeted in send message function",
+        "url": "https://medium.com/@protostar0/sidefx-poc-user-enumeration-no-rate-limeted-in-send-message-function-953f1662d41",
+        "desc": "Username enumeration, Lack of rate limiting"
+      },
+      {
+        "name": "[CONFIRMATION BYPASS ]",
+        "url": "https://medium.com/@navne3t/confirmation-bypass-ab57c29ae413",
+        "desc": "Email verification bypass, Information disclosure"
+      },
+      {
+        "name": "How I got a trip to amsterdam through bug bounty",
+        "url": "https://ninadmathpati.com/how-i-got-a-trip-to-amsterdam-through-bug-bounty/",
+        "desc": "Bruteforce"
+      },
+      {
+        "name": "User Account Takeover [Password Change]— Nice Catch!",
+        "url": "https://medium.com/@rohitcoder/user-account-takeover-password-change-nice-catch-2293f4d272b2",
+        "desc": "Account takeover, Password reset"
+      },
+      {
+        "name": "A short tale of Account verification bypass",
+        "url": "https://medium.com/@satboy.fb/a-short-tale-of-account-verification-bypass-22045b38a8b1",
+        "desc": "Email verification bypass, Broken authorization"
+      },
+      {
+        "name": "Bruteforce Instagram account’s passwords (lack of rate limiting protection).",
+        "url": "https://ysamm.com/?p=38",
+        "desc": "Bruteforce, Lack of rate limiting"
+      },
+      {
+        "name": "Oauth Misconfiguration lead to complete account takeover",
+        "url": "https://medium.com/@Jacksonkv22/oauth-misconfiguration-lead-to-complete-account-takeover-c8e4e89a96a",
+        "desc": "CSRF, OAuth, Account takeover"
+      },
+      {
+        "name": "A Curious Case From Little To Complete Email Verification Bypass",
+        "url": "https://medium.com/@N0_M3ga_Hacks/a-curious-case-from-little-to-complete-email-verification-bypass-2c7570040e7e",
+        "desc": "Email verification bypass, Broken authorization"
+      },
+      {
+        "name": "Tale of a Misconfiguration in Password Reset",
+        "url": "https://footstep.ninja/posts/password-reset/",
+        "desc": "Password reset"
+      },
+      {
+        "name": "How I Takeover Wordpress Admin fiiipay.my",
+        "url": "https://medium.com/@sahruldotid/how-i-takeover-wordpress-admin-fiiipay-my-1bdede83635d",
+        "desc": "Account takeover, CMS default files"
+      },
+      {
+        "name": "Tokopedia Account Takeover Bug Worth 8 Million IDR",
+        "url": "https://medium.com/@ironfisto/tokopedia-account-takeover-bug-worth-8-million-idr-5474cb5b5cc9",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "$3k Bug Bounty - Twitter's OAuth Mistakes",
+        "url": "https://shkspr.mobi/blog/2018/12/twitter-bug-bounty/",
+        "desc": "OAuth"
+      },
+      {
+        "name": "#BugBounty — “User Account Takeover-I just need your email id to login into your shopping portal account”",
+        "url": "https://medium.com/@logicbomb_1/bugbounty-user-account-takeover-i-just-need-your-email-id-to-login-into-your-shopping-portal-7fd4fdd6dd56",
+        "desc": "OAuth, Authentication bypass, Account takeover"
+      },
+      {
+        "name": "Complete User Account Takeover on an Android Application",
+        "url": "https://gauravnarwani.com/android-acc-takeover/",
+        "desc": "Account takeover, OTP bypass, Password reset"
+      },
+      {
+        "name": "A possibility of Account Takeover in Medium",
+        "url": "https://medium.com/@notsoshant/a-possibility-of-account-takeover-in-medium-8d950e547639",
+        "desc": "Account takeover, Logic flaw"
+      },
+      {
+        "name": "GoogleMeetRoulette: Joining random meetings",
+        "url": "https://www.martinvigo.com/googlemeetroulette",
+        "desc": "Bruteforce, Logic flaw"
+      },
+      {
+        "name": "User Account takeover in India’s largest digital business company",
+        "url": "https://medium.com/bugbountywriteup/user-account-takeover-in-indias-largest-digital-business-company-c7b6d61dadb9",
+        "desc": "Account takeover, OTP bypass"
+      },
+      {
+        "name": "Simple Login Brute Force / Current Password Requirement Bypass",
+        "url": "https://medium.com/@ciph3r7r0ll/simple-login-brute-force-current-password-requirement-bypass-e8f58931e257",
+        "desc": "IDOR, Account takeover, Bruteforce"
+      },
+      {
+        "name": "My First Critical Report",
+        "url": "https://medium.com/mcorral74/my-first-critical-report-9ceeb15f20c3",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "From data leak to account takeover",
+        "url": "https://dev.to/antogarand/from-data-leak-to-account-takeover-1kck",
+        "desc": "Account takeover, Information disclosure, Password reset"
+      },
+      {
+        "name": "Hacking thousands of companies through their helpdesk",
+        "url": "https://medium.com/@khaled.hassan/hacking-thousands-of-companies-through-their-helpdesk-8f180a8595ef",
+        "desc": "Account takeover, DoS, Logic flaw"
+      },
+      {
+        "name": "Account Take over via reset password",
+        "url": "https://medium.com/@yassergersy/account-take-over-via-reset-password-f2e9d887bce1",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "[Responsible disclosure] How I could have booked movie tickets through other user accounts",
+        "url": "https://medium.com/bugbountywriteup/responsible-disclosure-how-i-could-have-booked-movie-tickets-through-other-user-accounts-2db26a037b4c",
+        "desc": "Password reset, Account takeover, Bruteforce, OTP bypass"
+      },
+      {
+        "name": "Full account Takeover via reset password function",
+        "url": "https://medium.com/@khaled.hassan/full-account-takeover-via-reset-password-function-8b6ef15f346f",
+        "desc": "IDOR, Account takeover, Password reset"
+      },
+      {
+        "name": "#BugBounty — \"How I was able to hack any user account via password reset?\"",
+        "url": "https://medium.com/@BgxDoc/bugbounty-how-i-was-able-to-hack-any-user-account-via-password-reset-9009d84d94ff",
+        "desc": "IDOR, Account takeover, Password reset"
+      },
+      {
+        "name": "#BugBounty — “Let me reset your password and login into your account “-How I was able to Compromise any User Account via Reset Password Functionality",
+        "url": "https://medium.com/bugbountywriteup/bugbounty-how-i-was-able-to-compromise-any-user-account-via-reset-password-functionality-a11bb5f863b3",
+        "desc": "Logic flaw, Password reset, Account takeover"
+      },
+      {
+        "name": "How I hacked Tinder accounts using Facebook’s Account Kit and earned $6,250 in bounties",
+        "url": "https://medium.freecodecamp.org/hacking-tinder-accounts-using-facebook-accountkit-d5cc813340d1",
+        "desc": "Account takeover, Broken authorization"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://www.pingsafe.com/blog/how-tinder-accounts-could-be-hacked-using-facebook-account-kit",
+        "desc": "Account takeover, Broken authorization"
+      },
+      {
+        "name": "I figured out a way to hack any of Facebook’s 2 billion accounts, and they paid me a $15,000 bounty for it",
+        "url": "https://medium.freecodecamp.org/responsible-disclosure-how-i-could-have-hacked-all-facebook-accounts-f47c0252ae4d",
+        "desc": "Bruteforce, Account takeover"
+      },
+      {
+        "name": "Bug bounty left over (and rant) Part III (Google and Twitter)",
+        "url": "https://blog.intothesymmetry.com/2018/02/bug-bounty-left-over-and-rant-part-iii.html",
+        "desc": "OAuth, Broken authentication, Information disclosure"
+      },
+      {
+        "name": "Internshala Bug in Internshala Student Partner",
+        "url": "https://medium.com/@circleninja/internshala-bug-in-internshala-student-partner-33d7b66c1bd5",
+        "desc": "Bruteforce"
+      },
+      {
+        "name": "Account Takeover Due to Misconfigured Login with Facebook/Google",
+        "url": "https://bhavukjain.com/blog/2017/12/20/facebook-google-login-misconfig/",
+        "desc": "Account takeover, Broken authorization"
+      },
+      {
+        "name": "Don't Trust the Host Header for Sending Password Reset Emails",
+        "url": "https://lightningsecurity.io/blog/host-header-injection/",
+        "desc": "Password reset, Account takeover"
+      },
+      {
+        "name": "Yahoo Bug Bounty: Exploiting OAuth Misconfiguration To Takeover Flickr Accounts",
+        "url": "https://mishresec.wordpress.com/2017/10/12/yahoo-bug-bounty-exploiting-oauth-misconfiguration-to-takeover-flickr-accounts/",
+        "desc": "OAuth, Account takeover"
+      },
+      {
+        "name": "How I could have mass uploaded from every Flickr account!",
+        "url": "https://ret2got.wordpress.com/2017/10/05/how-i-could-have-mass-uploaded-from-every-flickr-account/",
+        "desc": "Bruteforce"
+      },
+      {
+        "name": "Stealing 0Auth Token (MITM)",
+        "url": "https://medium.com/@arbazhussain/stealing-0auth-token-mitm-3eeab46e96cf",
+        "desc": "OAuth"
+      },
+      {
+        "name": "Bypassing Rate Limit Protection by spoofing originating IP",
+        "url": "https://medium.com/@arbazhussain/bypassing-rate-limit-protection-by-spoofing-originating-ip-ff06adf34157",
+        "desc": "Bruteforce"
+      },
+      {
+        "name": "How I was able to remove your Instagram Phone number",
+        "url": "https://medium.com/bugbountywriteup/how-i-was-able-to-remove-your-instagram-phone-number-d346515e79c3",
+        "desc": "Bruteforce"
+      },
+      {
+        "name": "How I could have compromised any account on one of the biggest startup based in California",
+        "url": "https://medium.com/@prateek_0490/how-i-could-have-compromised-any-account-on-one-of-the-biggest-startup-based-in-california-3ebc8c6844b5",
+        "desc": "Account takeover, IDOR, Password reset"
+      },
+      {
+        "name": "Bug Bounty : Account Takeover Vulnerability POC",
+        "url": "http://blog.rakeshmane.com/2016/09/bug-bounty-account-takeover.html",
+        "desc": "OAuth, Account takeover, XSS"
+      },
+      {
+        "name": "Internet Explorer has a URL problem",
+        "url": "https://web.archive.org/web/20220401221504/https://blog.innerht.ml/internet-explorer-has-a-url-problem/",
+        "desc": "OAuth, RPO, XSS"
+      },
+      {
+        "name": "PornHub: Email Confirmation Bypass",
+        "url": "https://web.archive.org/web/20200819161533/https://whitehatnepal.tumblr.com/post/149937173467/pornhub-email-confirmation-bypass",
+        "desc": "Email verification bypass"
+      },
+      {
+        "name": "Uber Hacking: How we found out who you are, where you are and where you went",
+        "url": "https://medium.com/@r0t1v/uber-hacking-how-we-found-out-who-you-are-where-you-are-and-where-you-went-1e0769674535",
+        "desc": "Bruteforce, Information disclosure, Logic flaw, IDOR"
+      },
+      {
+        "name": "InstaBrute: Two Ways to Brute-force Instagram Account Credentials",
+        "url": "https://www.arneswinnen.net/2016/05/instabrute-two-ways-to-brute-force-instagram-account-credentials/",
+        "desc": "Bruteforce, Username enumeration"
+      },
+      {
         "name": "Improper Authentication any user can login as other user with otp/logout & otp/login",
         "url": "https://hackerone.com/reports/921780",
         "desc": "Security research and bug bounty writeup"
