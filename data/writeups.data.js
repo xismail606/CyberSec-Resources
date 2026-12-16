@@ -10342,6 +10342,391 @@ window.__cyberData = [
     "theme": "cat-misconfig",
     "links": [
       {
+        "name": "From Discovery to Disclosure: ReCrystallize Server Vulnerabilities",
+        "url": "https://sensepost.com/blog/2024/from-discovery-to-disclosure-recrystallize-server-vulnerabilities/",
+        "desc": "Default credentials, LFI, Authentication bypass, Privilege escalation, Unrestricted file upload, RCE"
+      },
+      {
+        "name": "ScienceLogic Dumpster Fire",
+        "url": "https://web.archive.org/web/20230816081531/https://www.securifera.com/blog/2023/08/16/sciencelogic-dumpster-fire/",
+        "desc": "Default credentials, Local Privilege Escalation, RCE"
+      },
+      {
+        "name": "PII-nacles of Discovery: Deep Recon, Fourth-Level Subdomains, and Abusing Exposed .git Repositories",
+        "url": "https://medium.com/@armandjasharaj/pii-nacles-of-discovery-deep-recon-fourth-level-subdomains-and-abusing-exposed-git-repositories-7e282442bd02",
+        "desc": ".git folder disclosure"
+      },
+      {
+        "name": "Let’s Go For Whole Company",
+        "url": "https://infosecwriteups.com/lets-go-for-whole-company-d2e24bcfb5ef",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "Laravel debug mode left on at Zouikwatzeggen.nl leaks admin credentials & potentially submitted reports of improper behaviour at Amsterdam University Medical Centers",
+        "url": "https://medium.com/@jonathanbouman/laravel-debug-mode-left-on-at-zouikwatzeggen-nl-948a7365409f",
+        "desc": "Debug mode enabled, Android, Email spoofing, Information disclosure"
+      },
+      {
+        "name": "Multiple vulnerabilities in UCOPIA <= 6.0.7 (CVE-2022-44719 / CVE-2022-44720)",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-06/synacktiv-ucopia-multiple-vulnerabilities-2022.pdf",
+        "desc": "Security misconfiguration, Local Privilege Escalation, Internal pentest"
+      },
+      {
+        "name": "How a misconfigured Lotus Domino Server can lead to Disclosure of PII Data of Employees, Configuration Details about the Active Directory, etc",
+        "url": "https://medium.com/@ar_hawk/how-a-misconfigured-lotus-domino-server-can-lead-to-disclosure-of-pii-data-of-employees-badad691dad",
+        "desc": "Lotus Domino, Security misconfiguration, Information disclosure"
+      },
+      {
+        "name": "Ghost Sites: Stealing Data From Deactivated Salesforce Communities",
+        "url": "https://www.varonis.com/blog/salesforce-ghost-sites",
+        "desc": "Salesforce, Security misconfiguration"
+      },
+      {
+        "name": "IPv6 DNS Takeover via mitm6 (Write Up)",
+        "url": "http://blog.evanricafort.com/2023/05/ipv6-dns-takeover-via-mitm6-write-up.html",
+        "desc": "MiTM, IPv6, DNS takeover, Misconfigured LDAP server, Internal pentest"
+      },
+      {
+        "name": "Accessing Admin Dashboard in 5 seconds: Hall of Fame.",
+        "url": "https://sumedh00.medium.com/accessing-admin-dashboard-in-5-seconds-acee737eacfb",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "Exploits Explained: Permission misconfiguration within Salesforce JavaScript Remoting tokens used for Apex Controllers",
+        "url": "https://www.synack.com/blog/permission-problem-salesforce-javascript-remoting-token/",
+        "desc": "Salesforce, Security misconfiguration, Broken Access Control"
+      },
+      {
+        "name": "From Django Debug Mode to PII Data Leak of more than 500+ Employees due Broken Access Control and IDOR",
+        "url": "https://medium.com/@ar_hawk/from-django-debug-mode-to-pii-data-leak-of-more-than-500-employees-due-broken-access-control-and-a3eb602a4207",
+        "desc": "Debug mode enabled, IDOR, Information disclosure, JWT, Broken Access Control, Exposed registration page"
+      },
+      {
+        "name": "Lenovo database of root user credentials exposed",
+        "url": "https://medium.com/@prakashchand72/lenovo-database-of-root-user-credentials-exposed-22aab5382c",
+        "desc": ".git folder disclosure"
+      },
+      {
+        "name": "How I escalated default credentials to Remote Code Execution",
+        "url": "https://pawanchhabria.medium.com/how-i-escalated-default-credentials-to-remote-code-execution-1c34504be7a5",
+        "desc": "Default credentials, RCE"
+      },
+      {
+        "name": "Exploits Explained: Default Credentials Still a Problem Today",
+        "url": "https://www.synack.com/blog/default-credentials-still-a-problem-today/",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "AWS Cognito pitfalls: Default settings attackers love (and you should know about)",
+        "url": "https://www.secforce.com/blog/aws-cognito-pitfalls-default-settings-attackers-love-and-you-should-know-about/",
+        "desc": "Amazon cognito misconfiguration"
+      },
+      {
+        "name": "API Misconfiguration - No Swag of SwaggerUI",
+        "url": "https://shahjerry33.medium.com/api-misconfiguration-no-swag-of-swaggerui-9b43135346be",
+        "desc": "Security misconfiguration, Privilege escalation"
+      },
+      {
+        "name": "Identity-Aware Proxy Misconfiguration- Google Cloud Vulnerability",
+        "url": "https://medium.com/@LogicalHunter/identity-aware-proxy-misconfiguration-google-cloud-vulnerability-813d2a07a4ed",
+        "desc": "CORS misconfiguration"
+      },
+      {
+        "name": "Access to page with default credentials that require authenticate $$$.",
+        "url": "https://medium.com/@adhaamsayed3/access-to-page-with-default-credentials-that-require-authenticate-e59cebf0bced",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "India’s Aadhar card source code disclosure via exposed .svn/wc.db",
+        "url": "https://0xlittlespidy.medium.com/indias-aadhar-card-source-code-disclosure-via-exposed-svn-wc-db-c05519ea7761",
+        "desc": "Source code disclosure, .svn folder disclosure"
+      },
+      {
+        "name": "Unauthorized Sign-up on Subdomain of Subdomain leading to Organization takeover worth $2000",
+        "url": "https://infosecwriteups.com/unauthorized-sign-up-on-subdomain-of-subdomain-leading-to-organization-takeover-worth-2000-a7199952d80b",
+        "desc": "Exposed registration page"
+      },
+      {
+        "name": "Hunting for Amazon Cognito Security misconfigurations",
+        "url": "https://www.yassineaboukir.com//blog/hunting-for-amazon-cognito-security-misconfigurations/",
+        "desc": "Amazon cognito misconfiguration"
+      },
+      {
+        "name": "Source code leakage due to exposed sourcemap",
+        "url": "https://hopesamples.blogspot.com/2022/12/source-code-leakage-due-to-exposed.html",
+        "desc": "Source code disclosure"
+      },
+      {
+        "name": "Firebase Exploit bug bounty",
+        "url": "https://medium.com/@damaidec/firebase-exploit-bug-bounty-be63f4dc1e4a",
+        "desc": "Security misconfiguration, Firebase"
+      },
+      {
+        "name": "Hacking Dutch Government-Broken Authentication To Full Website Takeover (P1)",
+        "url": "https://v1dr4x.medium.com/hacking-dutch-government-broken-authentication-to-full-website-takeover-p1-9af477604d54",
+        "desc": "Exposed registration page"
+      },
+      {
+        "name": "Security concerns with the e-Tugra certificate authority",
+        "url": "https://ian.sh/etugra",
+        "desc": "Default credentials, Exposed registration page"
+      },
+      {
+        "name": "Information Exposure — My Fourth Finding on Hackerone!",
+        "url": "https://mehedishakeel.medium.com/information-exposure-my-fourth-finding-on-hackerone-4fc4461920c4",
+        "desc": "Directory listing, Information disclosure"
+      },
+      {
+        "name": "Chaining Multiple Vulnerabilities Leads to Remote Code Execution (RCE) on One of the Payment Service Companies.",
+        "url": "https://rohit-soni.medium.com/chaining-multiple-vulnerabilities-leads-to-remote-code-execution-rce-on-paytm-e77f2fd2295e",
+        "desc": "Exposed registration page, Exposed Jenkins instance, Weak credentials, RCE"
+      },
+      {
+        "name": "Found vulnaribility on subdomain of nasa.gov simply using censys",
+        "url": "https://medium.com/@kandar.souvik6/found-vulnaribility-on-subdomain-of-nasa-gov-simply-using-censys-d93f253ff560",
+        "desc": "Exposed registration page"
+      },
+      {
+        "name": "Tesla paid me $10,000 because of Directory Indexing",
+        "url": "https://blog.infiltrateops.io/tesla-paid-me-10-000-because-of-directory-indexing-c1be06c77a3e",
+        "desc": "Directory listing"
+      },
+      {
+        "name": "Complete take-over of Cisco Unified Communications Manager due consecutively misconfigurations",
+        "url": "https://infosecwriteups.com/complete-take-over-of-cisco-unified-communications-manager-due-consecutively-misconfigurations-2a1b5ce8bd9a",
+        "desc": "Security misconfiguration, VoIP hacking"
+      },
+      {
+        "name": "How an Akamai misconfiguration earned us USD 46.000",
+        "url": "https://blog.hacktivesecurity.com/index.php/2022/09/17/http/",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "Mail Server Misconfiguration leads to sending a fax from anyone’s account on HelloFax (Dropbox BBP) for a bounty of $4,913",
+        "url": "https://infosecwriteups.com/mail-server-misconfiguration-leads-to-sending-a-fax-from-anyones-account-on-hellofax-dropbox-bbp-aab3d97ab4e7",
+        "desc": "Email spoofing"
+      },
+      {
+        "name": "FFUF-ing RECON, or how to get to P1–P3 from a slightly different recon",
+        "url": "https://infosecwriteups.com/ffuf-ing-recon-1ee4e79b3256",
+        "desc": "vHost misconfiguration, 403 bypass, Information disclosure"
+      },
+      {
+        "name": "How Attacker could have suffocated the company staff",
+        "url": "https://medium.com/@mahitman1/how-attacker-could-have-suffocated-the-company-staff-37a6b7192f12",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "How I Mass hunt for Admin Panel Access…🤩",
+        "url": "https://medium.com/@ratnadip1998/how-i-mass-hunt-for-admin-panel-access-8c2ad145054",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "DOMAIN ADMIN Compromise in 3 HOURS",
+        "url": "https://infosecwriteups.com/domain-admin-compromise-in-3-hours-5778902604c9",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "Variant Cloud Analysis",
+        "url": "https://jspin.re/variant-cloud-analysis/",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "My New Discovery In Oracle E-Business Login Panel That Allowed To Access For All Employees Information's & In Some cases Passwords At More Than 1000 Companies",
+        "url": "https://orwaatyat.medium.com/my-new-discovery-in-oracle-e-business-login-panel-that-allowed-to-access-for-all-employees-ed0ec4cad7ac",
+        "desc": "Exposed registration page"
+      },
+      {
+        "name": "From android app to access admin dashboard",
+        "url": "https://medium.com/@odayalhalbe1/from-android-app-to-access-admin-dashboard-a8f825e8e806",
+        "desc": "Exposed registration page, Account takeover"
+      },
+      {
+        "name": "Multiple Vulnerabilities in Cisco Expressway",
+        "url": "https://firefart.at/post/multiple_vulnerabilities_cisco_expressway/",
+        "desc": "Memory leak, Exposed administrative interface, STUN, TURN"
+      },
+      {
+        "name": "Access Control Violation - Sensitive Data Exposure",
+        "url": "https://machevalia.blog/blog/access-control-violation-sensitive-data-exposure",
+        "desc": "Directory listing"
+      },
+      {
+        "name": "How I get my first SWAG from SIDN (Sensitive Data Exposer)",
+        "url": "https://remonsec.com/posts/getting-first-swag-SIDN/",
+        "desc": "Directory listing, Information disclosure, 403 bypass"
+      },
+      {
+        "name": "How I got access to 25+ Tesla’s around the world. By accident. And curiosity.",
+        "url": "https://medium.com/@david_colombo/how-i-got-access-to-25-teslas-around-the-world-by-accident-and-curiosity-8b9ef040a028",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "How I was able to find multiple vulnerabilities of a Symfony Web Framework web application",
+        "url": "https://infosecwriteups.com/how-i-was-able-to-find-multiple-vulnerabilities-of-a-symfony-web-framework-web-application-2b82cd5de144",
+        "desc": "Debug mode enabled, Information disclosure"
+      },
+      {
+        "name": "NotLegit: Azure App Service vulnerability exposed hundreds of source code repositories",
+        "url": "https://www.wiz.io/blog/azure-app-service-source-code-leak",
+        "desc": "Security misconfiguration, .git folder disclosure"
+      },
+      {
+        "name": "Full structure takeover to many brands of company",
+        "url": "https://u-itachi.medium.com/full-structure-takeover-to-many-brands-of-company-e0ca434890ee",
+        "desc": "Directory listing, Information disclosure"
+      },
+      {
+        "name": "ATO of WordPress Website “4 digits €€€€ Bounty in 5 Minute!”",
+        "url": "https://riteshgohil-25.medium.com/ato-of-wordpress-website-4-digits-bounty-in-5-minute-cc888c4054c9",
+        "desc": "Exposed registration page, Account takeover"
+      },
+      {
+        "name": "Bug Bounty: “My Remote Code Execution”",
+        "url": "https://0xjin.medium.com/bug-bounty-my-remote-code-execution-da7bbd00925a",
+        "desc": "Default credentials, RCE"
+      },
+      {
+        "name": "Apple Hall Of Fame for a Small Misconfiguration || Unauth Cache Purging",
+        "url": "https://sapt.medium.com/apple-hall-of-fame-for-a-small-misconfiguration-unauth-cache-purging-faf81b19419b",
+        "desc": "Unauthenticated cache purge"
+      },
+      {
+        "name": "Easy Bounty With Exposed Buckets & Blobs",
+        "url": "https://mrd0x.com/easy-bounty-with-exposed-buckets-and-blobs/",
+        "desc": "Cloud storage misconfiguration"
+      },
+      {
+        "name": "Misconfigured $3 Bucket - A Semi Opened Environment",
+        "url": "https://medium.com/techiepedia/misconfigured-3-bucket-a-semi-opened-environment-9cfb9dee782d",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "Story of Google Hall of Fame and Private program bounty worth $$$$",
+        "url": "https://infosecwriteups.com/story-of-google-hall-of-fame-and-private-program-bounty-worth-53559a95c468",
+        "desc": "Exposed registration page"
+      },
+      {
+        "name": "Grafana Admin Panel bypass in Google Acquisition(VirusTotal)",
+        "url": "https://jayateerthag.medium.com/grafana-admin-panel-bypass-in-google-acquisition-virustotal-c5ecc9d7b8ae",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "Exploiting Application-Level Profile Semantics (APLS)",
+        "url": "https://niemand.com.ar/2021/01/08/exploiting-application-level-profile-semantics-apls-from-spring-data-rest/",
+        "desc": "APLS misconfiguration, API misconfiguration"
+      },
+      {
+        "name": "Company’s zendesk subdomain lead to hidden access.",
+        "url": "https://hunter-55.medium.com/introduction-fae7c8b3d16c",
+        "desc": "Exposed registration page"
+      },
+      {
+        "name": "API Endpoint leads to Account Takeover In Android Application",
+        "url": "https://web.archive.org/web/20200629033551/https://blogs.ad3sh.com/2020/06/api-endpoint-leads-to-account-takeover.html",
+        "desc": "Exposed token generation endpoint, Information disclosure"
+      },
+      {
+        "name": "From Recon to P1 (Critical) — An Easy Win",
+        "url": "https://medium.com/@hbothra22/from-recon-to-p1-critical-an-easy-win-6ca93d5b6e6d",
+        "desc": "Exposed registration page"
+      },
+      {
+        "name": "Hundreds of internal servicedesks exposed due to COVID-19",
+        "url": "https://medium.com/@intideceukelaire/hundreds-of-internal-servicedesks-exposed-due-to-covid-19-ecd0baec87bd",
+        "desc": "Security misconfiguration"
+      },
+      {
+        "name": "How, I dumped crypto data by chaining directory listing to open S3 Bucket",
+        "url": "https://medium.com/@ddigvijay29/how-i-dumped-millions-of-crypto-currencies-accounts-28d388053713",
+        "desc": "AWS misconfiguration, Directory listing, Information disclosure"
+      },
+      {
+        "name": "A simple post auth bypass leads to unauthorized web server access",
+        "url": "https://medium.com/@heinthantzin/a-simple-post-auth-bypass-leads-to-unauthorized-web-server-access-483c053c110e",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "How to Takover a ldap server.",
+        "url": "https://medium.com/@D0rkerDevil/how-i-tookover-a-ldap-server-703209161001",
+        "desc": "Misconfigured LDAP server"
+      },
+      {
+        "name": "How I earned $$$$ by finding confidential customer data including plain-text passwords!",
+        "url": "https://medium.com/@saurabh5392/how-i-earned-by-finding-confidential-customer-data-including-plain-text-passwords-f93c4ce2631",
+        "desc": "Directory listing, Information disclosure"
+      },
+      {
+        "name": "Auditing GitHub Repo Wikis for Fun and Profit",
+        "url": "https://www.smeegesec.com/2019/03/auditing-github-repo-wikis-for-fun-and.html",
+        "desc": "Misconfigured Github wiki"
+      },
+      {
+        "name": "Bypassing rate limit abusing misconfiguration rules",
+        "url": "https://medium.com/bugbountywriteup/bypassing-rate-limit-abusing-misconfiguration-rules-dcd38e4e1028",
+        "desc": "Rate limiting bypass"
+      },
+      {
+        "name": "How i was able to dump SqlDB | Simple bug",
+        "url": "https://clever-idi0t.com/2019/02/07/how-i-was-able-to-dump-sqldb-simple-bug/",
+        "desc": "Directory listing, SQL injection, Authentication bypass"
+      },
+      {
+        "name": "#BugBounty How I Hack Billion $ Company",
+        "url": "https://medium.com/@sadiqwest01/bugbounty-how-i-hack-billion-company-5529a3ebe999",
+        "desc": "Directory listing"
+      },
+      {
+        "name": "From Security Misconfiguration to Gaining Access of SMTP server",
+        "url": "https://medium.com/bugbountywriteup/from-security-misconfiguration-to-gaining-access-of-smtp-server-ed833e757e6e",
+        "desc": "File disclosure"
+      },
+      {
+        "name": "How i found a 1500$ worth Deserialization vulnerability",
+        "url": "https://medium.com/@D0rkerDevil/how-i-found-a-1500-worth-deserialization-vulnerability-9ce753416e0a",
+        "desc": "Misconfigured JSF ViewState, Insecure deserialization"
+      },
+      {
+        "name": "From TOMCAT to NT AUTHORITY\\SYSTEM",
+        "url": "https://medium.com/bugbountywriteup/from-tomcat-to-nt-authority-system-a79fa09c4abb",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "Hacking Oracle in 5 Minutes",
+        "url": "https://medium.com/bugbountywriteup/hacking-oracle-in-5-minutes-b52107a6124c",
+        "desc": "Directory listing"
+      },
+      {
+        "name": "Asus Cross Site Scrpting And Directory Listing Vulnerability",
+        "url": "https://web.archive.org/web/20200926101239/https://medium.com/@adeshkolte/asus-web-application-vulnerabilities-by-adesh-n-kolte-4c14a1bb8739",
+        "desc": "Directory listing, XSS"
+      },
+      {
+        "name": "File Disclosure via .DS_Store file (macOS)",
+        "url": "http://omespino.com/write-up-file-disclosure-via-ds_store-file-macos",
+        "desc": "Directory listing"
+      },
+      {
+        "name": "Accessing Localhost via Vhost",
+        "url": "https://blog.securitybreached.org/2017/11/04/access-localhost-via-virtual-host-virtual-host-enumeration/",
+        "desc": "vHost misconfiguration"
+      },
+      {
+        "name": "How I hacked all the [REDACT] Agents accounts",
+        "url": "https://medium.com/@neerajedwards/how-i-hacked-all-the-redact-agents-accounts-ec165b7c514a",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "Getting access to 25k employees details",
+        "url": "https://medium.com/securityescape/getting-access-to-25k-employees-details-c085d18b73f0",
+        "desc": "Exposed registration page"
+      },
+      {
+        "name": "Decoding a $😱,000.00 htpasswd bounty",
+        "url": "https://wss.sh/en/blog/bugbounty-decoding-a-😱-00000-htpasswd-bounty/",
+        "desc": ".htpasswd misconfiguration"
+      },
+      {
         "name": "All about Password Reset vulnerabilities",
         "url": "https://infosecwriteups.com/all-about-password-reset-vulnerabilities-3bba86ffedc7",
         "desc": "Security research and bug bounty writeup"
