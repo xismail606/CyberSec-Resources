@@ -12882,6 +12882,956 @@ window.__cyberData = [
     "theme": "cat-ssrf",
     "links": [
       {
+        "name": "SSRFing the Web with the help of Copilot Studio",
+        "url": "https://www.tenable.com/blog/ssrfing-the-web-with-the-help-of-copilot-studio",
+        "desc": "SSRF"
+      },
+      {
+        "name": "CVE-2024-38428 Wget Vulnerability: All you need to know",
+        "url": "https://jfrog.com/blog/cve-2024-38428-wget-vuln-all-you-need-to-know/",
+        "desc": "SSRF, MiTM, Phishing, Data leak"
+      },
+      {
+        "name": "Listen to the whispers: web timing attacks that actually work",
+        "url": "https://portswigger.net/research/listen-to-the-whispers-web-timing-attacks-that-actually-work",
+        "desc": "Timing attack, SSRF, WAF bypass, Reverse proxy misconfiguration"
+      },
+      {
+        "name": "Unauthenticated SSRF on Havoc C2 teamserver via spoofed demon agent",
+        "url": "https://blog.chebuya.com/posts/server-side-request-forgery-on-havoc-c2/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "A story of a nice SSRF vulnerability.",
+        "url": "https://medium.com/@oXnoOneXo/a-story-of-a-nice-ssrf-vulnerability-51e16ff6a33f",
+        "desc": "SSRF, DNS rebinding"
+      },
+      {
+        "name": "How I get an easy Blind SSRF by just reading writeups",
+        "url": "https://medium.com/@mohamed0xmuslim/how-i-get-an-easy-blind-ssrf-by-just-reading-writeups-a5459bbdf96d",
+        "desc": "Blind SSRF"
+      },
+      {
+        "name": "Digging for SSRF in NextJS apps",
+        "url": "https://www.assetnote.io/resources/research/digging-for-ssrf-in-nextjs-apps",
+        "desc": "SSRF"
+      },
+      {
+        "name": "The story of exposed service, SSRF, CSP bypass and credentials stealing via XSS",
+        "url": "https://bergee.it/blog/the-story-of-exposed-service-ssrf-csp-bypass-and-credentials-stealing-via-xss/",
+        "desc": "SSRF, HTML injection, CSP bypass, XSS"
+      },
+      {
+        "name": "Judge0 Sandbox Escape",
+        "url": "https://tantosec.com/blog/judge0/",
+        "desc": "Sandbox escape, SSRF"
+      },
+      {
+        "name": "Tableau Server - There Ain't No Vulns",
+        "url": "https://frycos.github.io/vulns4free/2024/02/19/tableau-server-no-vulns.html",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SSRF on a Headless Browser Becomes Critical!",
+        "url": "https://medium.com/@Nightbloodz/ssrf-on-a-headless-browser-becomes-critical-c08daaa1017e",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Weird bug to steal users credentials",
+        "url": "https://medium.com/@fuadahmad062/weird-bug-to-steal-users-credentials-5e80c5d4565f",
+        "desc": "SSRF, Phishing"
+      },
+      {
+        "name": "Hunting for SSRF Bugs in PDF Generators",
+        "url": "https://www.blackhillsinfosec.com/hunting-for-ssrf-bugs-in-pdf-generators/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "How I Discovered SSRF on Hackerone Program",
+        "url": "https://medium.com/@kerstan/how-i-discovered-ssrf-on-hackerone-program-7bbe72334f74",
+        "desc": "SSRF"
+      },
+      {
+        "name": "How I Automatically Discovered SSRF in Hackerone Program",
+        "url": "https://medium.com/@kerstan/how-i-automatically-discovered-ssrf-in-hackerone-program-2ae0b7a6ef1b",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Zeal Wallet Browser Extension and Backend Security Audit Report (Q3 2023)",
+        "url": "https://doyensec.com/resources/Doyensec_Zeal_SecurityReport_Q32023_v5_AfterRetest.pdf",
+        "desc": "SSRF, DoS"
+      },
+      {
+        "name": "Escalating Privileges With SSRF",
+        "url": "https://kuldeep.io/posts/escalating-privileges-with-ssrf/",
+        "desc": "SSRF, JWT"
+      },
+      {
+        "name": "Chaining for Critical: Unauthorized to Cloud Administrator",
+        "url": "https://www.klogixsecurity.com/scorpion-labs-blog/chaining-for-critical-unauthorized-to-cloud-administrator",
+        "desc": "SSRF, HTML injection"
+      },
+      {
+        "name": "Exploiting Non-Cloud SSRF for More Fun & Profit",
+        "url": "https://basu-banakar.medium.com/exploiting-non-cloud-ssrf-for-more-fun-profit-3597934518c8",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Exploiting HTTP Parsers Inconsistencies",
+        "url": "https://rafa.hashnode.dev/exploiting-http-parsers-inconsistencies",
+        "desc": "Parsing issue, WAF bypass, SSRF, Desync attack, Cache poisoning attack"
+      },
+      {
+        "name": "When Good APIs Go Bad: Uncovering 3 Azure API Management Vulnerabilities",
+        "url": "https://ermetic.com/blog/azure/when-good-apis-go-bad-uncovering-3-azure-api-management-vulnerabilities/",
+        "desc": "SSRF, Unrestricted file upload, Path traversal, Cloud"
+      },
+      {
+        "name": "My First Case of SSRF Using Dirsearch",
+        "url": "https://goziem.medium.com/my-first-case-of-ssrf-using-dirsearch-b916f0f1e94b",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Holiday Hunting With Aquatone",
+        "url": "https://kuldeep.io/posts/holiday-hunting-with-aquatone/",
+        "desc": "SSRF, Missing authentication, Information disclosure"
+      },
+      {
+        "name": "Found SSRF and LFI in Just 10 minutes of using burp!",
+        "url": "https://xelkomy.medium.com/found-ssrf-and-lfi-in-just-10-minutes-of-using-burp-492fddef3f3e",
+        "desc": "SSRF, LFI"
+      },
+      {
+        "name": "How I got access to Essilor International company customer PII INFO by AWS metadata access through SSRF",
+        "url": "https://notifybugme.medium.com/how-i-got-access-to-essilor-international-company-customer-pii-info-by-aws-metadata-access-through-3da02f4c79f0",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SSRF Cross Protocol Redirect Bypass",
+        "url": "https://blog.doyensec.com/2023/03/16/ssrf-remediation-bypass.html",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Finding Hundreds of SSRF Vulnerabilities on AWS",
+        "url": "https://trickest.com/blog/hundreds-of-ssrfs/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "The story of how I was able to chain SSRF with Command Injection Vulnerability",
+        "url": "https://medium.com/@rajqureshi07/the-story-of-how-i-was-able-to-chain-ssrf-with-command-injection-vulnerability-ef31feb30ea9",
+        "desc": "SSRF, OS command injection, RCE"
+      },
+      {
+        "name": "GitHub Security Lab audited DataHub: Here’s what they found",
+        "url": "https://github.blog/2023-03-03-github-security-lab-audited-datahub-heres-what-they-found/",
+        "desc": "SSRF, Insecure deserialization, Cypher injection, Authentication bypass, Authorization bypass, XSS, Open redirect, JWT, JSON injection"
+      },
+      {
+        "name": "Exfiltrating AWS Credentials via PDF Rendering of Unsanitized Input",
+        "url": "https://cristivlad.medium.com/exfiltrating-aws-credentials-via-pdf-rendering-of-unsanitized-input-63f39d60d963",
+        "desc": "SSRF, HTML injection, XSS"
+      },
+      {
+        "name": "draw.io CVEs",
+        "url": "https://lude.rs/h4ck1ng/draw.io_cves.html",
+        "desc": "SSRF, OAuth, Open redirect, Token leak"
+      },
+      {
+        "name": "Exploits Explained: Using APIs to Execute a Server-Side Request Forgery",
+        "url": "https://www.synack.com/blog/exploits-explained-using-apis-to-execute-a-server-side-request-forgery/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SSRF That Allowed Us to Access Whole Infra Web Services and Many More",
+        "url": "https://basu-banakar.medium.com/ssrf-that-allowed-us-to-access-whole-infra-web-services-and-many-more-3424f8efa0e4",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Host Header Injection to Complete Organization takeover",
+        "url": "https://medium.com/@_yldrm/host-header-injection-to-complete-organization-takeover-67a8a2ddb188",
+        "desc": "SSRF, Host header injection, Privilege escalation"
+      },
+      {
+        "name": "How Orca Found Server-Side Request Forgery (SSRF) Vulnerabilities in Four Different Azure Services",
+        "url": "https://orca.security/resources/blog/ssrf-vulnerabilities-in-four-azure-services/",
+        "desc": "SSRF, Cloud"
+      },
+      {
+        "name": "Client-Side SSRF to Google Cloud Project Takeover [Google VRP]",
+        "url": "https://blog.geekycat.in/client-side-ssrf-to-google-cloud-project-takeover/",
+        "desc": "SSRF, CSRF, Open redirect"
+      },
+      {
+        "name": "The SSRF that Brought down a Server",
+        "url": "https://crypt0g30rgy.github.io/post/SSRFtoDos",
+        "desc": "SSRF, DoS"
+      },
+      {
+        "name": "The OWASSRF + TabShell exploit chain",
+        "url": "https://blog.viettelcybersecurity.com/tabshell-owassrf/",
+        "desc": "SSRF, Path traversal, Sandbox escape"
+      },
+      {
+        "name": "Bypassing SSRF Protections",
+        "url": "https://medium.com/@tobydavenn/bypassing-ssrf-protections-45e5e3ac31e9",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SSRF via DNS Rebinding (CVE-2022–4096)",
+        "url": "https://basu-banakar.medium.com/ssrf-via-dns-rebinding-cve-2022-4096-b7bf75928bb2",
+        "desc": "SSRF, DNS rebinding, TOCTOU"
+      },
+      {
+        "name": "Vulnerabilities In Apache Batik Default Security Controls – SSRF And RCE Through Remote Class Loading",
+        "url": "https://www.zerodayinitiative.com/blog/2022/10/28/vulnerabilities-in-apache-batik-default-security-controls-ssrf-and-rce-through-remote-class-loading",
+        "desc": "SSRF, RCE"
+      },
+      {
+        "name": "Exploiting Static Site Generators: When Static Is Not Actually Static",
+        "url": "https://blog.assetnote.io/2022/10/28/exploiting-static-site-generators/",
+        "desc": "SSRF, XSS"
+      },
+      {
+        "name": "Blind SSRF in Skype (Microsoft)",
+        "url": "https://jayateerthag.medium.com/blind-ssrf-in-skype-microsoft-6639f4961052",
+        "desc": "Blind SSRF"
+      },
+      {
+        "name": "AWS SSRF to Root on production instance — A bug worth 1.75Lacs",
+        "url": "https://logicbomb.medium.com/a-bug-worth-1-75lacs-aws-ssrf-to-rce-8d43d5fda899",
+        "desc": "SSRF, RCE, Password reset"
+      },
+      {
+        "name": "SSRF Bug Leads To AWS Metadata Exposure",
+        "url": "https://medium.com/@raymond-lind/ssrf-bug-leads-to-aws-metadata-exposure-f2ee7d43c6c3",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Microsoft SharePoint Server Post-Authentication Server-Side Request Forgery vulnerability",
+        "url": "https://starlabs.sg/blog/2022/10-sharepoint-post-authenticated-ssrf-vulnerability/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SSRF & LFI In Uploads Feature",
+        "url": "https://medium.com/@raymond-lind/ssrf-lfi-in-uploads-feature-a134aa467abf",
+        "desc": "SSRF, LFI"
+      },
+      {
+        "name": "Atlassian Jira Align, Version 10.107.4 Advisory",
+        "url": "https://bishopfox.com/blog/jira-align-advisory",
+        "desc": "SSRF, Broken Access Control, Privilege escalation"
+      },
+      {
+        "name": "Microsoft Office Online Server Remote Code Execution",
+        "url": "https://www.mdsec.co.uk/2022/10/microsoft-office-online-server-remote-code-execution/",
+        "desc": "SSRF, RCE"
+      },
+      {
+        "name": "A Deep Dive of CVE-2022–33987 (Got allows a redirect to a UNIX socket)",
+        "url": "https://itnext.io/a-deep-dive-of-cve-2022-33987-got-allows-a-redirect-to-a-unix-socket-cdeed53944f7",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Appsmith Patches Full-Read SSRF Vulnerabilities Reported by CloudSEK",
+        "url": "https://cloudsek.com/appsmith-patches-full-read-ssrf-vulnerabilities-reported-by-cloudsek/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "From nothing to AWS credentials",
+        "url": "https://webs3c.com/t/from-nothing-to-aws-credentials/220",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Skype for Business Audit Part 2 - SKYPErimeterleak",
+        "url": "https://frycos.github.io/vulns4free/2022/09/26/skype-audit-part2.html",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SSRF Attack Leading To AWS Metadata",
+        "url": "https://medium.com/@Parag_Bagul/ssrf-attack-leading-to-aws-metadata-e95155fa6c6f",
+        "desc": "SSRF"
+      },
+      {
+        "name": "The Tale Of SSRF To RCE on .GOV Domain",
+        "url": "https://medium.com/@tobydavenn/the-tale-of-ssrf-to-rce-on-gov-domain-191185b32b37",
+        "desc": "SSRF, RCE"
+      },
+      {
+        "name": "SSRF(g/vrp) for 5000$",
+        "url": "https://0x01alka.medium.com/ssrf-g-vrp-for-5000-d08c8f515c95",
+        "desc": "SSRF"
+      },
+      {
+        "name": "WordPress Core - Unauthenticated Blind SSRF",
+        "url": "https://blog.sonarsource.com/wordpress-core-unauthenticated-blind-ssrf/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Bug Bounty { How I found an SSRF ( Reconnaissance ) }",
+        "url": "https://srahulceh.medium.com/bug-bounty-how-i-found-an-ssrf-reconnaissance-7b1821a1b1fd",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SSRF leads to access AWS metadata.",
+        "url": "https://infosecwriteups.com/ssrf-leads-to-access-aws-metadata-21952c220aeb",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SSRF & Google HOF(Hall of Fame)",
+        "url": "https://apth3hack3r.medium.com/ssrf-google-hof-hall-of-fame-2c159dda04e3",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Write Up 1: Hellosign Integration [Full Read SSRF]",
+        "url": "https://medium.com/@soufianehabti/write-up-1-hellosign-integration-full-read-ssrf-df5e1a5bc627",
+        "desc": "SSRF"
+      },
+      {
+        "name": "A Case Study of API Vulnerabilities - Part 2, and Empty Heads",
+        "url": "https://monke.ie/case-study-part-2/",
+        "desc": "SSRF, Path traversal"
+      },
+      {
+        "name": "Abusing functionality to exploit a super SSRF in Jira Server (CVE-2022-26135)",
+        "url": "https://blog.assetnote.io/2022/06/26/exploiting-ssrf-in-jira/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Pwn2Own 2021 Microsoft Exchange Exploit Chain",
+        "url": "https://blog.viettelcybersecurity.com/pwn2own-2021-microsoft-exchange-exploit-chain/",
+        "desc": "SSRF, RCE"
+      },
+      {
+        "name": "Hacking a NFT Platform",
+        "url": "https://medium.com/@mahitman1/hacking-a-nft-platform-56fc59479d3b",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Finding vulnerabilities in curl 7.83.0 without reading a single-line of C code",
+        "url": "https://haxatron.gitbook.io/vulnerability-research/vr2",
+        "desc": "SSRF, Information disclosure, HSTS bypass"
+      },
+      {
+        "name": "From blind SSRF to localhost dirbusting and asset enumeration",
+        "url": "https://medium.com/@joshibeast/from-blind-ssrf-to-localhost-dirbusting-and-asset-enumeration-dc0179310038",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Chaining vulnerabilities to criticality in Progress WhatsUp Gold",
+        "url": "https://blog.assetnote.io/2022/06/09/whatsup-gold-exploit/",
+        "desc": "SSRF, Local File Disclosure, Information disclosure"
+      },
+      {
+        "name": "DNN CMS Server-Side Request Forgery (CVE-2021-40186)",
+        "url": "https://appcheck-ng.com/dnn-cms-server-side-request-forgery-cve-2021-40186",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Exploitation of an SSRF vulnerability against EC2 IMDSv2",
+        "url": "https://www.yassineaboukir.com//blog/exploitation-of-an-SSRF-vulnerability-against-EC2-IMDSv2/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Encrypting our way to SSRF in VMWare Workspace One UEM (CVE-2021-22054)",
+        "url": "https://blog.assetnote.io/2022/04/27/vmware-workspace-one-uem-ssrf/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Security issues with cloudflare/odoh-server-go and the ODoH RFC draft",
+        "url": "https://github.com/cloudflare/odoh-server-go/issues/30",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SVG SSRFs and saga of bypasses",
+        "url": "https://infosecwriteups.com/svg-ssrfs-and-saga-of-bypasses-777e035a17a7",
+        "desc": "SSRF, HTML injection"
+      },
+      {
+        "name": "SSRF and Account Takeover via XSS in ERPNext (0-day)",
+        "url": "https://tech-blog.cymetrics.io/en/posts/huli/erpnext-ssrf-and-xss-to-account-takeover/",
+        "desc": "SSRF, XSS, Account takeover"
+      },
+      {
+        "name": "Cloud SSRF Exploitation",
+        "url": "https://medium.com/stolabs/cloud-ssrf-exploitation-1f256bdc145f",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Exploiting a double-edged SSRF for server and client-side impact",
+        "url": "https://www.yassineaboukir.com/blog/exploiting-a-double-edged-SSRF-for-server-and-client-side-impact/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Critical SSRF on Evernote",
+        "url": "https://blog.neolex.dev/13/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Circumventing Browser Security Mechanisms For SSRF",
+        "url": "https://httpvoid.com/Circumventing-Browser-Security-Mechanisms-For-SSRF.md",
+        "desc": "SSRF, XSS"
+      },
+      {
+        "name": "SSRF & LFI In Uploads Feature",
+        "url": "https://web.archive.org/web/20220315080229/https://medium.com/@raymond-lind/ssrf-lfi-in-uploads-feature-321d83b93ec0",
+        "desc": "SSRF, LFI, HTML injection"
+      },
+      {
+        "name": "Oracle Server Side Request Forgery (SSRF) Metadata",
+        "url": "https://orca.security/resources/blog/oracle-server-side-request-forgery-ssrf-attack-metadata/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Hacking Google Drive Integrations",
+        "url": "https://httpvoid.com/Hacking-Google-Drive-Integrations.md",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Multiple HTTP Redirects to Bypass SSRF Protections",
+        "url": "https://infosecwriteups.com/multiple-http-redirects-to-bypass-ssrf-protections-45c894e5d41c",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Bypassing SSRF Protection to Exfiltrate AWS Metadata from LarkSuite",
+        "url": "https://sirleeroyjenkins.medium.com/bypassing-ssrf-protection-to-exfiltrate-aws-metadata-from-larksuite-bf99a3599462",
+        "desc": "SSRF"
+      },
+      {
+        "name": "120 Days of Frequent Hacking",
+        "url": "https://coffeejunkie.me//120-Days-Of-Frequent-Hacking/",
+        "desc": "SSRF, LFI, Information disclosure, XSS, SQL injection"
+      },
+      {
+        "name": "Stealing administrative JWT's through post auth SSRF (CVE-2021-22056)",
+        "url": "https://blog.assetnote.io/2022/01/17/workspace-one-access-ssrf/",
+        "desc": "SSRF, CSRF"
+      },
+      {
+        "name": "120 Days of High Frequency Hunting",
+        "url": "https://kuldeep.io/posts/120-days-of-high-frequency-hunting/",
+        "desc": "SSRF, LFI, Information disclosure, Broken Access Control, Authentication bypass, XSS, SQL injection"
+      },
+      {
+        "name": "Turning bad SSRF to good SSRF: Websphere Portal",
+        "url": "https://blog.assetnote.io/2021/12/26/chained-ssrf-websphere/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "MS Teams: 1 feature, 4 vulnerabilities",
+        "url": "https://positive.security/blog/ms-teams-1-feature-4-vulns",
+        "desc": "SSRF, Information disclosure, DoS, Spoofing"
+      },
+      {
+        "name": "Bring Your Own SSRF – The Gateway Actuator",
+        "url": "https://web.archive.org/web/20221128052252/https://wya.pl/2021/12/20/bring-your-own-ssrf-the-gateway-actuator/",
+        "desc": "SSRF, DoS"
+      },
+      {
+        "name": "A story about a not-so-direct SSRF",
+        "url": "https://infosecwriteups.com/a-story-about-a-not-so-direct-ssrf-b2b98e128af0",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SSRF vulnerability in AppSheet - Google VRP",
+        "url": "https://nechudav.blogspot.com/2021/12/ssrf-vulnerability-in-appsheet-google.html",
+        "desc": "SSRF"
+      },
+      {
+        "name": "My mindset while hunting on Yandex and my SSRF",
+        "url": "https://infosecwriteups.com/how-i-hacked-yandex-with-ssrf-vulnerability-e19af20ed4d",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Simple SSRF Allows Access To Internal Assets",
+        "url": "https://coffeejunkie.me/Simple-SSRF/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Unrestricted File Upload Leads to SSRF and RCE",
+        "url": "https://itsfading.github.io/posts/Unrestricted-File-Upload-Leads-to-SSRF-and-RCE/",
+        "desc": "ImageTragick, Unrestricted file upload, SSRF, RCE"
+      },
+      {
+        "name": "Easy SSRF from Wayback Machine",
+        "url": "https://web.archive.org/web/20211216032639/https://xelkomy.medium.com/easy-ssrf-from-wayback-machine-edf946486120",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Hacking Netflix Eureka!",
+        "url": "https://medium.com/@mfocuz/hacking-netflix-eureka-8e5957b2f539",
+        "desc": "SSRF, XSS"
+      },
+      {
+        "name": "Pre-Auth SSRF To Full MailBox Access (Microsoft Exchange Server Exploit)",
+        "url": "https://vanshal.medium.com/pre-auth-ssrf-to-full-mailbox-access-microsoft-exchange-server-exploit-a62c8ac04b47",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Chaining bugs for better bounties",
+        "url": "https://manasharsh.medium.com/chaining-bugs-for-better-bounties-f14d6b2129de",
+        "desc": "SSRF, XSS, Information disclosure"
+      },
+      {
+        "name": "SSRF in PDF export with PhantomJs",
+        "url": "https://xhzeem.me/posts/SSRF-in-PDF-export-with-PhantomJs/read",
+        "desc": "SSRF, XSS, LFI"
+      },
+      {
+        "name": "Server Side Request Forgery with huge impact in production application",
+        "url": "https://medium.com/@gguzelkokar.mdbf15/huge-impact-server-side-request-forgery-in-production-app-20bf0cc5731",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Finding multiple SSRF with aws metadata access on A BANK system",
+        "url": "https://notifybugme.medium.com/finding-multiple-ssrf-with-aws-metadata-access-on-a-bank-system-7e73ac28e50a",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Blind SSRF in URL Validator",
+        "url": "https://yasshk.medium.com/blind-ssrf-in-url-validator-93cbe7521c68",
+        "desc": "Blind SSRF"
+      },
+      {
+        "name": "Telegram Report: SSRF leads to DOS attack [Reports that didn't make it]",
+        "url": "https://medium.com/bug-bounty/telegram-report-ssrf-leads-to-dos-attack-908bea5f5802",
+        "desc": "SSRF, DoS"
+      },
+      {
+        "name": "Diving into Dependabot along with a bug in npm",
+        "url": "https://blog.tyage.net/posts/2021-06-27-dependabot-rce/",
+        "desc": "SSRF, RCE"
+      },
+      {
+        "name": "Unauthenticated Gitlab SSRF",
+        "url": "https://vin01.github.io/piptagole/gitlab/ssrf/security/bugbounty/2021/06/15/gitlab-ssrf.html",
+        "desc": "SSRF, CI/CD"
+      },
+      {
+        "name": "An exciting journey to find SSRF , Bypass Cloudflare , and extract AWS metadata !",
+        "url": "https://hosein-vita.medium.com/an-exciting-journey-to-find-ssrf-bypass-cloudflare-and-extract-aws-metadata-fdb8be0b5f79",
+        "desc": "SSRF"
+      },
+      {
+        "name": "How Github recon help me to find NINE FULL SSRF Vulnerability with AWS metadata access",
+        "url": "https://notifybugme.medium.com/how-github-recon-help-me-to-find-nine-full-ssrf-vulnerability-with-aws-metadata-access-531d931413a5",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Server Side Request Forgery - A Forged Document",
+        "url": "https://shahjerry33.medium.com/server-side-request-forgery-a-forged-document-6359ef25058d",
+        "desc": "SSRF, File upload"
+      },
+      {
+        "name": "SSRF in PDF Renderer using SVG",
+        "url": "https://pwn.vg/articles/2021-05/ssrf-in-pdf-renderer-using-svg",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SSRF Through PDF Generation",
+        "url": "https://www.jomar.fr/posts/2021/ssrf_through_pdf_generation/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "How I got $400 for my first SSRF bug?",
+        "url": "https://blog.usamav.dev/how-i-got-400-usd-for-my-first-ssrf-bug",
+        "desc": "SSRF"
+      },
+      {
+        "name": "A tale of Html to Pdf converter ssrf and various bypasses",
+        "url": "https://bughunter25.medium.com/a-tale-of-html-to-pdf-converter-ssrf-and-various-bypasses-4a3e11030c77",
+        "desc": "SSRF"
+      },
+      {
+        "name": "AWS internal metadata accessed through SSRF by Chaining an Open Redirect bug",
+        "url": "https://notifybugme.medium.com/aws-internal-metadata-accessed-through-ssrf-by-chaining-an-open-redirect-bug-c4b0e4838dc",
+        "desc": "SSRF, Open redirect"
+      },
+      {
+        "name": "SSRF in ColdFusion/CFML Tags and Functions",
+        "url": "https://www.hoyahaxa.com/2021/04/ssrf-in-coldfusioncfml-tags-and.html",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Blind SSRF to Port Scanning through response time",
+        "url": "https://pharish4948.medium.com/blind-ssrf-to-port-scanning-through-response-time-d7336667299d",
+        "desc": "SSRF"
+      },
+      {
+        "name": "How I hacked Facebook: Part Two",
+        "url": "https://infosecwriteups.com/how-i-hacked-facebook-part-two-ffab96d57b19",
+        "desc": "SSRF, Account takeover, Cookie manipulation"
+      },
+      {
+        "name": "An unknown Linux secret that turned SSRF to OS Command injection",
+        "url": "https://secureitmania.medium.com/an-unknown-linux-secret-that-turned-ssrf-to-os-command-injection-6fe2f4edc202",
+        "desc": "SSRF, Command injection"
+      },
+      {
+        "name": "Write Up – Google VRP N/A: SSRF Bypass With Quadzero In Google Cloud Monitoring",
+        "url": "https://omespino.com/write-up-google-vrp-n-a-ssrf-bypass-with-quadzero-in-google-cloud-monitoring/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Exploiting a hidden and forgotten Bug",
+        "url": "https://cirius.medium.com/exploiting-a-hidden-and-forgotten-bug-49ce7ad4de39",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SSRF to fetch AWS credentials with full access to multiple services",
+        "url": "https://zonduu.medium.com/ssrf-to-fetch-aws-credentials-with-full-access-to-various-services-18cd08194e91",
+        "desc": "SSRF"
+      },
+      {
+        "name": "CVE-2020–13956",
+        "url": "https://priyankn.github.io/2021-02-26-CVE-2020-13956/",
+        "desc": "Blind SSRF, URL parsing issue"
+      },
+      {
+        "name": "[GITLAB] — Server Side Request Forgery in “Project Import” page.",
+        "url": "https://ltsirkov.medium.com/gitlab-server-side-request-forgery-in-project-import-page-6fdb9ef423e4",
+        "desc": "SSRF"
+      },
+      {
+        "name": "[GITLAB] — Just another SSRF issue.",
+        "url": "https://ltsirkov.medium.com/gitlab-just-another-ssrf-issue-483bc040392b",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Escalating SSRF to RCE",
+        "url": "https://sanderwind.medium.com/escalating-ssrf-to-rce-7c0147371c40",
+        "desc": "SSRF, RCE"
+      },
+      {
+        "name": "Finding SSRF BY Full Automation",
+        "url": "https://notifybugme.medium.com/finding-ssrf-by-full-automation-7d2680091d68",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Story Behind Sweet SSRF.",
+        "url": "https://systemweakness.com/story-behind-sweet-ssrf-40c705f13053",
+        "desc": "SSRF, XSS"
+      },
+      {
+        "name": "SSRF Exploitation in Libreoffice Spreadsheet File Converter",
+        "url": "https://r4id3n.medium.com/ssrf-exploitation-in-spreedsheet-to-pdf-converter-2c7eacdac781",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Story of a really cool SSRF bug.",
+        "url": "https://vedanttekale20.medium.com/story-of-a-really-cool-ssrf-bug-cf88a3800efc",
+        "desc": "SSRF"
+      },
+      {
+        "name": "$10000 Facebook SSRF (Bug Bounty)",
+        "url": "https://amineaboud.medium.com/10000-facebook-ssrf-bug-bounty-402bd21e58e5",
+        "desc": "SSRF"
+      },
+      {
+        "name": "WonderCMS 3.1.3 - Authenticated RCE & Blind SSRF Vulnerability",
+        "url": "https://zetc0de.github.io/post/authenticated-rce-ssrf-wondercms/",
+        "desc": "Blind SSRF, RCE"
+      },
+      {
+        "name": "Exploiting dynamic rendering engines to take control of web apps",
+        "url": "https://r2c.dev/blog/2020/exploiting-dynamic-rendering-engines-to-take-control-of-web-apps/",
+        "desc": "SSRF, Open redirect"
+      },
+      {
+        "name": "Tale of 3 vulnerabilities to account takeover!",
+        "url": "https://medium.com/@logicbomb_1/tale-of-3-vulnerabilities-to-account-takeover-44ba631a0304",
+        "desc": "SSRF, Account takeover"
+      },
+      {
+        "name": "31k$ SSRF in Google Cloud Monitoring led to metadata exposure",
+        "url": "https://nechudav.blogspot.com/2020/11/31k-ssrf-in-google-cloud-monitoring.html",
+        "desc": "SSRF"
+      },
+      {
+        "name": "SSRF (Server Side Request Forgery) worth $4,913 | My Highest Bounty Ever !",
+        "url": "https://medium.com/techfenix/ssrf-server-side-request-forgery-worth-4913-my-highest-bounty-ever-7d733bb368cb",
+        "desc": "SSRF"
+      },
+      {
+        "name": "IBM Datapower Exploit CVE-2020-5014",
+        "url": "https://tomcope.com/exploit/2020/10/21/ibm-datapower-exploit-cve-2020-5014.html",
+        "desc": "SSRF, HTTP request smuggling"
+      },
+      {
+        "name": "Blind SSRF - The Hide & Seek Game",
+        "url": "https://medium.com/@shahjerry33/blind-ssrf-the-hide-seek-game-da9d0ecef2fb",
+        "desc": "Blind SSRF"
+      },
+      {
+        "name": "CVE-2020-13379 Unauthenticated Full-Read SSRF in Grafana",
+        "url": "https://rhynorater.github.io/CVE-2020-13379-Write-Up",
+        "desc": "SSRF, Open redirect"
+      },
+      {
+        "name": "SSRF in import file function",
+        "url": "https://medium.com/@rafaelrodripaz/ssrf-in-import-file-function-d0f1c6397262",
+        "desc": "SSRF"
+      },
+      {
+        "name": "From . in regex to SSRF — part 3",
+        "url": "https://xvnpw.github.io/posts/from-dot-in-regex-to-ssrf-part-3/",
+        "desc": "SSRF, CRLF injection"
+      },
+      {
+        "name": "My First Bug: Blind SSRF Through Profile Picture Upload",
+        "url": "https://medium.com/@swaysthinking/my-first-bug-blind-ssrf-through-profile-picture-upload-72f00fd27bc6",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Bug bounty write-up: From SSRF to $4000",
+        "url": "https://thehackerish.com/bug-bounty-write-up-from-ssrf-to-4000/",
+        "desc": "SSRF, RCE"
+      },
+      {
+        "name": "Video",
+        "url": "https://www.youtube.com/watch?v=apzJiaQ6a3k",
+        "desc": "SSRF, RCE"
+      },
+      {
+        "name": "Story of a 2.5k Bounty — SSRF on Zimbra Led to Dump All Credentials in Clear Text",
+        "url": "https://infosecwriteups.com/story-of-a-2-5k-bounty-ssrf-on-zimbra-led-to-dump-all-credentials-in-clear-text-6fe826005ccc",
+        "desc": "SSRF"
+      },
+      {
+        "name": "A tale of my first ever full SSRF bug",
+        "url": "https://medium.com/@mase289/a-tale-of-my-first-ever-full-ssrf-bug-4fe71a76e9c4",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Leveraging an SSRF to leak a secret API key",
+        "url": "https://jub0bs.com/posts/2020-06-23-ssrf/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Bug bounty bout report 0x01 - WebRTC edition",
+        "url": "https://www.rtcsec.com/post/2020/06/03-bug-bounty-bout-0x01-webrtc-edition/",
+        "desc": "WebRTC, TURN, Outdated component with a known vulnerability, DoS, RCE, Default credentials, SSRF"
+      },
+      {
+        "name": "When it’s not only about a Kubernetes CVE…",
+        "url": "https://medium.com/@BreizhZeroDayHunters/when-its-not-only-about-a-kubernetes-cve-8f6b448eafa8",
+        "desc": "SSRF"
+      },
+      {
+        "name": "How I made $31500 by submitting a bug to Facebook",
+        "url": "https://medium.com/@win3zz/how-i-made-31500-by-submitting-a-bug-to-facebook-d31bb046e204",
+        "desc": "SSRF"
+      },
+      {
+        "name": "My Expense Report resulted in a Server-Side Request Forgery (SSRF) on Lyft",
+        "url": "https://www.nahamsec.com/posts/my-expense-report-resulted-in-a-server-side-request-forgery-ssrf-on-lyft",
+        "desc": "SSRF"
+      },
+      {
+        "name": "RCE in Google Cloud Deployment Manager",
+        "url": "https://www.ezequiel.tech/2020/05/rce-in-cloud-dm.html",
+        "desc": "SSRF, RCE"
+      },
+      {
+        "name": "Blind SSRF on coda.io",
+        "url": "https://web.archive.org/web/20210117211634/https://kurtikleiton.medium.com/blind-ssrf-on-coda-io-c7063f304455",
+        "desc": "SSRF"
+      },
+      {
+        "name": "The Story of Blind SSRF leads to internal Host discovery.",
+        "url": "https://medium.com/@rooterkaustubh/the-story-of-blind-ssrf-leads-to-internal-host-discovery-ee65b9b91e23",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Piercing the Veal: Short Stories to Read with Friends",
+        "url": "https://medium.com/@d0nut/piercing-the-veal-short-stories-to-read-with-friends-4aa86d606fc5",
+        "desc": "SSRF"
+      },
+      {
+        "name": "How we abused Slack's TURN servers to gain access to internal services",
+        "url": "https://www.rtcsec.com/article/slack-webrtc-turn-compromise-and-bug-bounty/",
+        "desc": "SSRF, TURN, WebRTC"
+      },
+      {
+        "name": "Using Vulnerability Analytics Feature Like a Boss",
+        "url": "https://medium.com/@ozguralp/using-vulnerability-analytics-feature-like-a-boss-655fc1f1543b",
+        "desc": "SSRF, Reflected XSS, Authentication bypass"
+      },
+      {
+        "name": "SSRF vulnerability in Uppy, Detected by Shieldfy",
+        "url": "https://eslam.io/posts/uppy-js-ssrf-vulnerability/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "How i found 3 SSRF in one day on different bug bounty targets",
+        "url": "https://medium.com/@Mr.Daman.Singh/how-i-found-3-ssrf-in-one-day-on-different-bug-bounty-targets-62e91b4268f8",
+        "desc": "SSRF"
+      },
+      {
+        "name": "How I discovered an SSRF leading to AWS Metadata Leakage",
+        "url": "https://techkranti.com/ssrf-aws-metadata-leakage",
+        "desc": "SSRF"
+      },
+      {
+        "name": "From . in regex to SSRF — part 2",
+        "url": "https://xvnpw.github.io/posts/from-dot-in-regex-to-ssrf-part-2/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "From . in regex to SSRF — part 1",
+        "url": "https://xvnpw.github.io/posts/from-dot-in-regex-to-ssrf-part-1/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "[Server Side Request Forgery] Blind SSRF due to Sentry Misconfiguration",
+        "url": "https://web.archive.org/web/20200908050502/https://kntx.xyz/Blind-SSRF-due-to-Sentry-Misconfiguration/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "BugBounty | A Simple SSRF",
+        "url": "https://jinone.github.io/bugbounty-a-simple-ssrf/",
+        "desc": "SSRF, DNS rebinding"
+      },
+      {
+        "name": "A Tale of Exploitation in Spreadsheet File Conversions",
+        "url": "https://buer.haus/2019/10/18/a-tale-of-exploitation-in-spreadsheet-file-conversions/",
+        "desc": "Local file disclosure (LFD), SSRF"
+      },
+      {
+        "name": "SSRF Vulnerability in https://app.[REDACTED].com",
+        "url": "https://blog.evanricafort.com/2019/08/ssrf-vulnerability-in.html",
+        "desc": "SSRF"
+      },
+      {
+        "name": "LAN-Based Blind SSRF Attack Primitive for Windows Systems (switcheroo)",
+        "url": "https://initblog.com/2019/switcheroo/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "v1 Instance Metadata Service protections bypass",
+        "url": "https://lf.lc/vrp/135276622/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "The Unusual Case of Status code- 301 Redirection to AWS Security Credentials Compromise",
+        "url": "https://medium.com/@logicbomb_1/the-unusual-case-of-open-redirection-to-aws-security-credentials-compromise-59acc312f02b",
+        "desc": "SSRF, RFI"
+      },
+      {
+        "name": "BLIND SSRF in *.stripe.com due to Sentry Misconfiguration",
+        "url": "https://web.archive.org/web/20190515123715/https://medium.com/@0ktavandi/blind-ssrf-in-stripe-com-due-to-sentry-misconfiguration-60ebb6a40b5",
+        "desc": "Blind SSRF"
+      },
+      {
+        "name": "Old but GOLD Dot Dot Slash to Get the Flag — Uber Microservice",
+        "url": "https://ngailong.wordpress.com/2019/04/07/old-but-gold-dot-dot-slash-to-get-the-flag-uber-microservice/amp/",
+        "desc": "SSRF, Path traversal, Account takeover"
+      },
+      {
+        "name": "DownNotifier SSRF",
+        "url": "http://archive.ingredous.com/notes/downnotifer-ssrf/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "CVE-2018-16794 on fs.thefacebook.com",
+        "url": "https://philippeharewood.com/cve-2018-16794-on-fs-thefacebook-com/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "[SSRF] Server Side Request Forgery in a private Program developers.example.com",
+        "url": "https://web.archive.org/web/20200929022152/https://www.mohamedharon.com/2019/02/ssrf-server-side-request-forgery-in.html",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Server-side Request Forgery in OpenID support",
+        "url": "https://medium.com/@putracraft.theworld/server-side-request-forgery-in-openid-support-defcc64d5e41",
+        "desc": "SSRF"
+      },
+      {
+        "name": "AWS takeover through SSRF in JavaScript",
+        "url": "http://10degres.net/aws-takeover-through-ssrf-in-javascript/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Server Side Request Forgery on Vanilla Forums",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:6421357227923337216",
+        "desc": "SSRF"
+      },
+      {
+        "name": "How I got access to local AWS info via Jira",
+        "url": "https://www.coengoedegebure.com/how-i-got-access-to-local-aws-info-via-jira/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "How I found XSS via SSRF vulnerability -Adesh Kolte",
+        "url": "https://web.archive.org/web/20210117211538/https://medium.com/@adeshkolte/how-i-found-xss-via-ssrf-vulnerability-adesh-kolte-873b30a6b89f",
+        "desc": "SSRF, XSS"
+      },
+      {
+        "name": "How I Hacked Fotor & Got “Nothing”",
+        "url": "https://hk.saowen.com/a/a8d21c0bdf39e733395aefc0e331998e3d618558f90cf06135aa4df411804e59",
+        "desc": "SSRF, RFI"
+      },
+      {
+        "name": "Getting read access on Edmodo Production Server by exploiting SSRF",
+        "url": "https://www.shawarkhan.com/2018/05/getting-read-access-on-edmodo.html",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Piercing the veil: Server Side Request Forgery to NIPRNet access",
+        "url": "https://medium.com/bugbountywriteup/piercing-the-veil-server-side-request-forgery-to-niprnet-access-c358fd5e249a",
+        "desc": "SSRF"
+      },
+      {
+        "name": "“Exploiting a Single Parameter”",
+        "url": "https://medium.com/@hisham.mir/exploiting-a-single-parameter-6f4ba2acf523",
+        "desc": "SSRF, XSS"
+      },
+      {
+        "name": "How I found SSRF on TheFacebook.com",
+        "url": "https://w00troot.blogspot.com/2017/12/how-i-found-ssrf-on-thefacebookcom.html",
+        "desc": "SSRF"
+      },
+      {
+        "name": "P4 to P2 - The story of one blind SSRF",
+        "url": "https://mike-n1.github.io/SSRF_P4toP2",
+        "desc": "Blind SSRF"
+      },
+      {
+        "name": "Hacking the Hackers: Leveraging an SSRF in HackerTarget",
+        "url": "https://corben.io/blog/17-12-17-hackertarget",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Bug Bounty: Fastmail",
+        "url": "https://medium.com/bugbountywriteup/bug-bounty-fastmail-feeda67905f5",
+        "desc": "Blind SSRF, Blind XXE"
+      },
+      {
+        "name": "How I Chained 4 vulnerabilities on GitHub Enterprise, From SSRF Execution Chain to RCE!",
+        "url": "https://blog.orange.tw/2017/07/how-i-chained-4-vulnerabilities-on.html",
+        "desc": "SSRF, RCE, CRLF injection, Insecure deserialization"
+      },
+      {
+        "name": "Yahoo Small Business (Luminate) and the Not-So-Secret Keys",
+        "url": "https://dos.sh/blog/2017/6/21/yahoo-small-business-luminate-and-the-not-so-secret-keys",
+        "desc": "Blind SSRF"
+      },
+      {
+        "name": "Ok Google, Give Me All Your Internal DNS Information!",
+        "url": "https://www.rcesecurity.com/2017/03/ok-google-give-me-all-your-internal-dns-information/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "ESEA Server-Side Request Forgery and Querying AWS Meta Data",
+        "url": "https://buer.haus/2016/04/18/esea-server-side-request-forgery-and-querying-aws-meta-data/",
+        "desc": "SSRF"
+      },
+      {
+        "name": "Trying to hack Redis via HTTP requests",
+        "url": "https://www.agarri.fr/blog/archives/2014/09/11/trying_to_hack_redis_via_http_requests/index.html",
+        "desc": "SSRF, CRLF injection, RCE"
+      },
+      {
         "name": "Story of a Google Cloud SSRF",
         "url": "https://bugs.xdavidhu.me/google/2021/12/31/fixing-the-unfixable-story-of-a-google-cloud-ssrf/",
         "desc": "Server-Side Request Forgery (SSRF)"
