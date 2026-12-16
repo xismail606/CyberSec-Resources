@@ -10779,6 +10779,693 @@ window.__cyberData = [
     ]
   },
   {
+    "name": "Cloud Security",
+    "icon": "☁️",
+    "theme": "cat-misconfig",
+    "links": [
+      {
+        "name": "The Hunt for ALBeast: A Technical Walkthrough",
+        "url": "https://www.miggo.io/resources/uncovering-auth-vulnerability-in-aws-alb-albeast",
+        "desc": "AWS ALB, Authentication bypass, Authorization bypass"
+      },
+      {
+        "name": "Addressed AWS defaults risks: OIDC, Terraform and Anonymous to AdministratorAccess",
+        "url": "https://hacktodef.com/addressed-aws-defaults-risks-oidc-terraform-and-anonymous-to-administratoraccess",
+        "desc": "Cloud, OIDC, Terraform, Privilege escalation"
+      },
+      {
+        "name": "Double Agent: Exploiting Pass-through Authentication Credential Validation in Azure AD",
+        "url": "https://cymulate.com/blog/exploiting-pta-credential-validation-in-azure-ad/",
+        "desc": "Cloud, Privilege escalation, Lateral movement"
+      },
+      {
+        "name": "Bucket Monopoly: Breaching AWS Accounts Through Shadow Resources",
+        "url": "https://www.aquasec.com/blog/bucket-monopoly-breaching-aws-accounts-through-shadow-resources/",
+        "desc": "Cloud, RCE, DoS, Account takeover, Information disclosure"
+      },
+      {
+        "name": "UnOAuthorized: Privilege Elevation Through Microsoft Applications",
+        "url": "https://www.semperis.com/blog/unoauthorized-privilege-elevation-through-microsoft-applications/",
+        "desc": "Cloud, Privilege escalation"
+      },
+      {
+        "name": "Exploiting Lambda Functions for Fun and Profit",
+        "url": "https://www.praetorian.com/blog/exploiting-lambda-functions-for-fun-and-profit/",
+        "desc": "Serverless, AWS Lambda misconfiguration"
+      },
+      {
+        "name": "Escalating Privileges in Google Cloud via Open Groups",
+        "url": "https://www.netspi.com/blog/technical-blog/cloud-pentesting/escalating-privileges-in-google-cloud-via-open-groups/",
+        "desc": "Cloud, Privilege escalation"
+      },
+      {
+        "name": "CVE-2023-42929: Why do we need the App Container Protection",
+        "url": "https://jhftss.github.io/CVE-2023-42929-Why-Do-We-Need-The-App-Container-Protection/",
+        "desc": "TCC bypass"
+      },
+      {
+        "name": "ConfusedFunction: A Privilege Escalation Vulnerability Impacting GCP Cloud Functions",
+        "url": "https://www.tenable.com/blog/confusedfunction-a-privilege-escalation-vulnerability-impacting-gcp-cloud-functions",
+        "desc": "Cloud, Privilege escalation"
+      },
+      {
+        "name": "Exploiting Broken Authentication Control In GraphQL",
+        "url": "https://www.praetorian.com/blog/exploiting-broken-authentication-control-graphql/",
+        "desc": "Cloud, GraphQL, Privilege escalation"
+      },
+      {
+        "name": "Capturing Exposed AWS Keys During Dynamic Web Application Tests",
+        "url": "https://www.praetorian.com/blog/capturing-exposed-aws-keys-during-dynamic-web-application-tests/",
+        "desc": "Cloud, Broken authorization"
+      },
+      {
+        "name": "Unveiling TE.0 HTTP Request Smuggling: Discovering a Critical Vulnerability in Thousands of Google Cloud Websites",
+        "url": "https://www.bugcrowd.com/blog/unveiling-te-0-http-request-smuggling-discovering-a-critical-vulnerability-in-thousands-of-google-cloud-websites/",
+        "desc": "HTTP request smuggling, Cloud"
+      },
+      {
+        "name": "These Services Shall Not Pass: Abusing Service Tags to Bypass Azure Firewall Rules (Customer Action Required)",
+        "url": "https://www.tenable.com/blog/these-services-shall-not-pass-abusing-service-tags-to-bypass-azure-firewall-rules-customer",
+        "desc": "Cloud, WAF bypass, SSRF"
+      },
+      {
+        "name": "Non-Production Endpoints as an Attack Surface in AWS",
+        "url": "https://securitylabs.datadoghq.com/articles/non-production-endpoints-as-an-attack-surface-in-aws/",
+        "desc": "Cloud, CloudTrail bypass, Information disclosure"
+      },
+      {
+        "name": "Linguistic Lumberjack: Attacking Cloud Services via Logging Endpoints (Fluent Bit - CVE-2024-4323)",
+        "url": "https://www.tenable.com/blog/linguistic-lumberjack-attacking-cloud-services-via-logging-endpoints-fluent-bit-cve-2024-4323",
+        "desc": "Cloud, Memory corruption, Buffer Overflow"
+      },
+      {
+        "name": "How A Blackbox Target Turned To Whitebox With Recon",
+        "url": "https://medium.com/@red.whisperer/how-a-blackbox-target-turned-to-whitebox-with-recon-e46536672702",
+        "desc": "Docker Registry"
+      },
+      {
+        "name": "Arbitrary 1-click Azure tenant takeover via MS application",
+        "url": "https://falconforce.nl/arbitrary-1-click-azure-tenant-takeover-via-ms-application/",
+        "desc": "Cloud, Privilege escalation, Cross-tenant vulnerability, Phishing"
+      },
+      {
+        "name": "So I Became A Node: Exploiting Bootstrap Tokens In Azure Kubernetes Service",
+        "url": "https://www.synacktiv.com/publications/so-i-became-a-node-exploiting-bootstrap-tokens-in-azure-kubernetes-service.html",
+        "desc": "Kubernetes, Cloud, Privilege escalation"
+      },
+      {
+        "name": "Amplified exposure: How AWS flaws made Amplify IAM roles vulnerable to takeover (CVE-2024-28056)",
+        "url": "https://securitylabs.datadoghq.com/articles/amplified-exposure-how-aws-flaws-made-amplify-iam-roles-vulnerable-to-takeover/",
+        "desc": "Cloud, Privilege escalation"
+      },
+      {
+        "name": "FlowFixation: AWS Apache Airflow Service Takeover Vulnerability and Why Neglecting Guardrails Puts Major CSPs at Risk",
+        "url": "https://www.tenable.com/blog/flowfixation-aws-apache-airflow-service-takeover-vulnerability-and-why-neglecting-guardrails",
+        "desc": "Cloud, Account takeover, RCE, Cookie tossing, Session fixation"
+      },
+      {
+        "name": "Exploiting Kubernetes through Operator Injection",
+        "url": "https://www.praetorian.com/blog/exploiting-kubernetes-through-operator-injection/",
+        "desc": "Kubernetes, GraphQL"
+      },
+      {
+        "name": "Conditional Love for AWS Metadata Enumeration",
+        "url": "https://blog.plerion.com/conditional-love-for-aws-metadata-enumeration/",
+        "desc": "AWS misconfiguration, Cloud"
+      },
+      {
+        "name": "Leaky Vessels: Docker and runc container breakout vulnerabilities",
+        "url": "https://snyk.io/blog/leaky-vessels-docker-runc-container-breakout-vulnerabilities/",
+        "desc": "Container escape"
+      },
+      {
+        "name": "Sys:All: How A Simple Loophole in Google Kubernetes Engine Puts Clusters at Risk of Compromise",
+        "url": "https://orca.security/resources/research-pod/sys-all-google-kubernetes-engine-risk/",
+        "desc": "Kubernetes, Cloud, Privilege escalation"
+      },
+      {
+        "name": "How the Sys:All Loophole Allowed Us To Penetrate GKE Clusters in Production",
+        "url": "https://orca.security/resources/research-pod/sys-all-google-kubernetes-engine-risk-example/",
+        "desc": "Kubernetes, Cloud, Privilege escalation"
+      },
+      {
+        "name": "Fuzzing and Bypassing the AWS WAF",
+        "url": "https://sysdig.com/blog/fuzzing-and-bypassing-the-aws-waf/",
+        "desc": "WAF bypass"
+      },
+      {
+        "name": "Unauthenticated Access to GCP Dataproc Can Lead to Data Leak",
+        "url": "https://orca.security/resources/blog/unauthenticated-access-to-google-cloud-dataproc/",
+        "desc": "Cloud, Data leak, Post-exploitation"
+      },
+      {
+        "name": "The Deputy Is Confused About AWS Security Hub",
+        "url": "https://blog.plerion.com/the-deputy-is-confused-about-aws-security-hub/",
+        "desc": "Confused deputy, Information disclosure, Cloud"
+      },
+      {
+        "name": "Using Cloudflare To Bypass Cloudflare",
+        "url": "https://certitude.consulting/blog/en/using-cloudflare-to-bypass-cloudflare/",
+        "desc": "WAF bypass"
+      },
+      {
+        "name": "38TB of data accidentally exposed by Microsoft AI researchers",
+        "url": "https://www.wiz.io/blog/38-terabytes-of-private-data-accidentally-exposed-by-microsoft-ai-researchers",
+        "desc": "Cloud, Broken authorization"
+      },
+      {
+        "name": "Istio outboundTrafficPolicy Egress Control Bypass",
+        "url": "https://pulsesecurity.co.nz/advisories/istio-egress-bypass",
+        "desc": "Kubernetes"
+      },
+      {
+        "name": "Podman API service listening on TCP can be used from websites",
+        "url": "https://proofnet.de/publikationen/podman_tcp_api.html",
+        "desc": "Container security"
+      },
+      {
+        "name": "What the Function: Decrypting Azure Function App Keys",
+        "url": "https://www.netspi.com/blog/technical/cloud-penetration-testing/what-the-function-decrypting-azure-function-app-keys/",
+        "desc": "Cloud"
+      },
+      {
+        "name": "Knocking on the Front Door (client side desync attack on Azure CDN)",
+        "url": "https://blog.jeti.pw/posts/knocking-on-the-front-door/",
+        "desc": "Client-Side Desync attack"
+      },
+      {
+        "name": "No keys attached: Exploring GitHub-to-AWS keyless authentication flaws",
+        "url": "https://securitylabs.datadoghq.com/articles/exploring-github-to-aws-keyless-authentication-flaws/",
+        "desc": "OIDC, CI/CD, Cloud, Account takeover"
+      },
+      {
+        "name": "AWS WAF Bypass: invalid JSON object and unicode escape sequences",
+        "url": "https://blog.sicuranext.com/aws-waf-bypass/",
+        "desc": "WAF bypass"
+      },
+      {
+        "name": "Hijacking Cloud CI/CD Systems for Fun and Profit",
+        "url": "https://divyanshu-mehta.gitbook.io/researchs/hijacking-cloud-ci-cd-systems-for-fun-and-profit#azure",
+        "desc": "Cloud, CI/CD, Repojacking"
+      },
+      {
+        "name": "Bad.Build: A Critical Privilege Escalation Design Flaw in Google Cloud Build Enables a Supply Chain Attack",
+        "url": "https://orca.security/resources/blog/bad-build-google-cloud-build-potential-supply-chain-attack-vulnerability/",
+        "desc": "Cloud, Privilege escalation"
+      },
+      {
+        "name": "Absuing Amazon VPC CNI Plugin For Kubernetes",
+        "url": "https://www.elttam.com/blog/amazon-vpc-cni/",
+        "desc": "Kubernetes, Privilege escalation, Cloud"
+      },
+      {
+        "name": "Executing Arbitrary Code & Executables in Read-Only FileSystems",
+        "url": "https://labs.withsecure.com/publications/executing-arbitrary-code-executables-in-read-only-filesystems",
+        "desc": "Kubernetes, Container security, Local Privilege Escalation"
+      },
+      {
+        "name": "AWS CodeBuild + S3 == Privilege Escalation",
+        "url": "https://www.shielder.com/blog/2023/07/aws-codebuild--s3-privilege-escalation/",
+        "desc": "Cloud, Privilege escalation"
+      },
+      {
+        "name": "Sometimes What Sounds Benign Can Bite You: An Unexpected Implication of Lambda Privileges",
+        "url": "https://ermetic.com/blog/aws/sometimes-what-sounds-benign-can-bite-you-an-unexpected-implication-of-lambda-privileges/",
+        "desc": "Cloud, Privilege escalation"
+      },
+      {
+        "name": "How Abusing AWS CloudFormation Led to a Total Takeover of an AWS Environment",
+        "url": "https://blog.prodefense.io/how-abusing-aws-cloudformation-led-to-a-total-takeover-of-an-aws-environment-7f94cabd671d",
+        "desc": "Cloud, Information disclosure, Privilege escalation, Account takeover"
+      },
+      {
+        "name": "Gaps in Azure Service Fabric’s Security Call for User Vigilance",
+        "url": "https://www.trendmicro.com/en_ae/research/23/f/gaps-in-azure-service-fabric-s-security-call-for-user-vigilance.html",
+        "desc": "Cloud, Security misconfiguration"
+      },
+      {
+        "name": "UNCONTAINED: Uncovering Container Confusion in the Linux Kernel",
+        "url": "https://www.vusec.net/projects/uncontained/",
+        "desc": "Kernel hacking, Type confusion"
+      },
+      {
+        "name": "Obtaining Domain Admin from Azure AD by abusing Cloud Kerberos Trust",
+        "url": "https://dirkjanm.io/obtaining-domain-admin-from-azure-ad-via-cloud-kerberos-trust/",
+        "desc": "Azure AD, Kerberos, Privilege escalation"
+      },
+      {
+        "name": "Kubernetes pentest — Bypassing load balancer",
+        "url": "https://infosecwriteups.com/kubernetes-pentest-bypassing-load-balancer-9bcfae2ce84a",
+        "desc": "Load balancer bypass"
+      },
+      {
+        "name": "Confused Deputy Vulnerability in Cloudflare CASB",
+        "url": "https://albertpedersen.com/blog/cloudflare-casb-confused-deputy/",
+        "desc": "Confused deputy"
+      },
+      {
+        "name": "Spotted: How we discovered Privilege Escalation, missing CloudTrail data and a race condition in AWS Directory Service",
+        "url": "https://cloudar.be/awsblog/spotted-privilege-escalation-in-aws-directory-service/",
+        "desc": "Cloud, Privilege escalation, Race condition"
+      },
+      {
+        "name": "AWS Chain Attack- Thousands of Vulnerable EKS Clusters",
+        "url": "https://medium.com/@chenshiri/aws-chain-attack-thousands-of-vulnerable-eks-clusters-701cbd963907",
+        "desc": "AWS Kubernetes, EKS, Container escape, Security misconfiguration"
+      },
+      {
+        "name": "Unintended Path to Exam Domination - AWS EC2 Meta-Data",
+        "url": "https://www.rootcat.de/blog/ec2-meta_may23/",
+        "desc": "Cloud, Privilege escalation"
+      },
+      {
+        "name": "GCP CloudSQL Vulnerability Leads to Internal Container Access and Data Exposure",
+        "url": "https://www.dig.security/post/gcp-cloudsql-vulnerability-leads-to-internal-container-access-and-data-exposure",
+        "desc": "Cloud, Privilege escalation"
+      },
+      {
+        "name": "Tampering with Conditional Access Policies Using Azure AD Graph API",
+        "url": "https://www.secureworks.com/research/tampering-with-conditional-access-policies-using-azure-ad-graph-api",
+        "desc": "Cloud, Privilege escalation"
+      },
+      {
+        "name": "Red team: Journey from RCE to have total control of cloud infrastructure",
+        "url": "https://mr-r3bot.github.io/red/team/2023/05/22/From-RCE-to-owning-entire-cloud-infrastructure.html",
+        "desc": "RCE, SSTI, Container escape, Kubernetes, Components with known vulnerabilities, CI/CD"
+      },
+      {
+        "name": "Azure DNS Takeover @ Swisscom",
+        "url": "https://medium.com/@husein.ayoub/azure-dns-takeover-swisscom-7c6aacb38e8",
+        "desc": "DNS takeover"
+      },
+      {
+        "name": "Container security: Infecting images to establish backdoors",
+        "url": "https://www.mnemonic.io/resources/blog/container-security-infecting-images-to-establish-backdoors/",
+        "desc": "Container security, Kubernetes"
+      },
+      {
+        "name": "Exploiting misconfigured Google Cloud Service Accounts from GitHub Actions",
+        "url": "https://www.revblock.dev/exploiting-misconfigured-google-cloud-service-accounts-from-github-actions/",
+        "desc": "OIDC, Cloud, CI/CD"
+      },
+      {
+        "name": "GhostToken – Exploiting GCP application infrastructure to create invisible, unremovable trojan app on Google accounts",
+        "url": "https://astrix.security/ghosttoken-exploiting-gcp-application-infrastructure-to-create-invisible-unremovable-trojan-app-on-google-accounts/",
+        "desc": "Cloud, OAuth, Authorization bypass"
+      },
+      {
+        "name": "How I hacked hackers in Voorivex Hunt Event",
+        "url": "https://medium.com/@snoopy101/how-i-hacked-hackers-in-voorivex-hunt-event-9c572ce0005f",
+        "desc": "Cloudflare bypass, WAF bypass, Account takeover"
+      },
+      {
+        "name": "#BrokenSesame: Accidental ‘write’ permissions to private registry allowed potential RCE to Alibaba Cloud Database Services",
+        "url": "https://www.wiz.io/blog/brokensesame-accidental-write-permissions-to-private-registry-allowed-potential-r",
+        "desc": "Cloud, RCE, Container escape, Kubernetes, Privilege escalation, Lateral movement, Supply chain attack, Cross-tenant vulnerability"
+      },
+      {
+        "name": "From listKeys to Glory: How We Achieved a Subscription Privilege Escalation and RCE by Abusing Azure Storage Account Keys",
+        "url": "https://orca.security/resources/blog/azure-shared-key-authorization-exploitation/",
+        "desc": "Cloud, Privilege escalation"
+      },
+      {
+        "name": "Two Minor Cross-Tenant Vulnerabilities in AWS App Runner",
+        "url": "https://frichetten.com/blog/minor-cross-tenant-vulns-app-runner/",
+        "desc": "Cross-tenant vulnerability, Cloud"
+      },
+      {
+        "name": "Exposed Docker Registries Server as Critical Reminder on Container Security",
+        "url": "https://emad0x90.medium.com/exposed-docker-registries-server-as-critical-reminder-on-container-security-a9bba13b403d",
+        "desc": "Docker Registry"
+      },
+      {
+        "name": "I’d TAP That Pass",
+        "url": "https://posts.specterops.io/id-tap-that-pass-8f79fff839ac",
+        "desc": "Azure AD, Cloud, OAuth"
+      },
+      {
+        "name": "Escalating Privileges with Azure Function Apps",
+        "url": "https://www.netspi.com/blog/technical/cloud-penetration-testing/azure-function-apps/",
+        "desc": "Privilege escalation, Cloud, Container escape, RCE"
+      },
+      {
+        "name": "Hacking the Docker Registry with Burp Suite",
+        "url": "https://medium.com/@H1Xploit/hacking-the-docker-registry-with-burp-suite-18112cbfb6dd",
+        "desc": "Docker Registry"
+      },
+      {
+        "name": "Microsoft Defender for Cloud Management Port Exposure Confusion",
+        "url": "https://www.rapid7.com/blog/post/2023/03/14/microsoft-defender-for-cloud-management-port-exposure-confusion/",
+        "desc": "Cloud, Security misconfiguration"
+      },
+      {
+        "name": "500$ Bounty in just 5 minutes through Recon!!!!",
+        "url": "https://hunter-55.medium.com/500-bounty-in-just-5-minutes-through-recon-5eeb6c299c3c",
+        "desc": "AWS misconfiguration, Cloud storage misconfiguration"
+      },
+      {
+        "name": "Taking over “Google Cloud Shell” by utilizing capabilities and Kubelet",
+        "url": "https://medium.com/@chenshiri/taking-over-google-cloud-shell-by-utilizing-capabilities-and-kubelet-fd5e2417f286",
+        "desc": "Container escape, RCE, Kubernetes"
+      },
+      {
+        "name": "Abusing Azure App Service Managed Identity Assignments",
+        "url": "https://posts.specterops.io/abusing-azure-app-service-managed-identity-assignments-c3adefccff95",
+        "desc": "Cloud"
+      },
+      {
+        "name": "Azure security — Internal recon leveraging lack of access control",
+        "url": "https://molx32.github.io/blog/2023/Azure-access-panel-lack-of-access-control/",
+        "desc": "Azure AD, Cloud, Security misconfiguration, Privilege escalation"
+      },
+      {
+        "name": "Azure Active Directory Flaw Allowed SAML Persistence",
+        "url": "https://www.secureworks.com/research/azure-active-directory-flaw-allowed-saml-persistence",
+        "desc": "Azure AD, SAML, SSO"
+      },
+      {
+        "name": "Bug hunting: Open access to S3 bucket",
+        "url": "https://engrinside.medium.com/bug-hunting-open-access-to-s3-bucket-79f262a86a78",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "ACSESSED: Cross-tenant network bypass in Azure Cognitive Search",
+        "url": "https://www.mnemonic.io/resources/blog/acsessed-cross-tenant-network-bypass-in-azure-cognitive-search/",
+        "desc": "Cloud, Cross-tenant vulnerability, Privilege escalation"
+      },
+      {
+        "name": "Passwordless Persistence and Privilege Escalation in Azure",
+        "url": "https://posts.specterops.io/passwordless-persistence-and-privilege-escalation-in-azure-98a01310be3f",
+        "desc": "Privilege escalation, Cloud, Azure AD"
+      },
+      {
+        "name": "AWS ECR Public Vulnerability",
+        "url": "https://blog.lightspin.io/aws-ecr-public-vulnerability",
+        "desc": "Cloud, Privilege escalation, Broken Access Control"
+      },
+      {
+        "name": "SyncJacking: Hard Matching Vulnerability Enables Azure AD Account Takeover",
+        "url": "https://www.semperis.com/blog/syncjacking-azure-ad-account-takeover/",
+        "desc": "Account takeover, Azure AD, Cloud"
+      },
+      {
+        "name": "Misconfigured AWS S3 Bucket (Information Disclosure & Subdomain Takeover)",
+        "url": "https://medium.com/@gguzelkokar.mdbf15/hatal%C4%B1-yap%C4%B1land%C4%B1r%C4%B1lm%C4%B1%C5%9F-aws-s3-bucket-%C3%BCzerinde-bulunan-g%C3%BCvenlik-a%C3%A7%C4%B1%C4%9F%C4%B1n%C4%B1n-yaratt%C4%B1%C4%9F%C4%B1-etkiler-cb073179360d",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "The Danger of Falling to System Role in AWS SDK Client",
+        "url": "https://blog.doyensec.com/2022/10/18/cloudsectidbit-dataimport.html",
+        "desc": "Cloud, Privilege escalation, Security misconfiguration"
+      },
+      {
+        "name": "Security vs Compliance-Cloudflare Password Policy Restriction Bypass",
+        "url": "https://infosecwriteups.com/security-vs-compliance-cloudflare-password-policy-restriction-bypass-da07ca7df4f2",
+        "desc": "Client-side enforcement of server-side security"
+      },
+      {
+        "name": "Zimbra Open Bucket Data Leak – Responsible Disclosure",
+        "url": "https://members.backbox.org/zimbra-open-bucket-data-leak-responsible-disclosure/",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "Symlinks as mount portals: Abusing container mount points on MikroTik's RouterOS to gain code execution",
+        "url": "https://nns.ee/blog/2022/08/05/routeros-container-rce.html",
+        "desc": "Container escape, Local Privilege Escalation"
+      },
+      {
+        "name": "Abusing the Replicator: Silently Exfiltrating Data with the AWS S3 Replication Service",
+        "url": "https://www.vectra.ai/blogpost/abusing-the-replicator-silently-exfiltrating-data-with-the-aws-s3-replication-service",
+        "desc": "Security Logging and Monitoring Failure"
+      },
+      {
+        "name": "FabricScape: Escaping Service Fabric and Taking Over the Cluster",
+        "url": "https://unit42.paloaltonetworks.com/fabricscape-cve-2022-30137/",
+        "desc": "Container escape, Local Privilege Escalation, Cross-tenant vulnerability"
+      },
+      {
+        "name": "SynLapse – Technical Details for Critical Azure Synapse Vulnerability",
+        "url": "https://orca.security/resources/blog/synlapse-critical-azure-synapse-analytics-service-vulnerability/",
+        "desc": "Cross-tenant vulnerability, RCE, Cloud"
+      },
+      {
+        "name": "TL;DR",
+        "url": "https://twitter.com/TzahPahima/status/1536704823722184704",
+        "desc": "Cross-tenant vulnerability, RCE, Cloud"
+      },
+      {
+        "name": "How I Found a company’s internal S3 Bucket with 41k Files",
+        "url": "https://infosecwriteups.com/how-i-found-a-companys-internal-s3-bucket-with-41k-files-94b453e588b5",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "Wiz Research discovers \"ExtraReplica\"— a cross-account database vulnerability in Azure PostgreSQL",
+        "url": "https://www.wiz.io/blog/wiz-research-discovers-extrareplica-cross-account-database-vulnerability-in-azure-postgresql/",
+        "desc": "Cross-tenant vulnerability, Privilege escalation, Authentication bypass, Cloud"
+      },
+      {
+        "name": "Azure Active Directory Exposes Internal Information",
+        "url": "https://www.secureworks.com/research/azure-active-directory-exposes-internal-information",
+        "desc": "Cloud, Information disclosure, Azure AD"
+      },
+      {
+        "name": "Container Escape to Shadow Admin: GKE Autopilot Vulnerabilities",
+        "url": "https://unit42.paloaltonetworks.com/gke-autopilot-vulnerabilities/",
+        "desc": "Privilege escalation, Container escape, Kubernetes"
+      },
+      {
+        "name": "Piercing the Cloud Armor - The 8KB bypass in Google Cloud Platform WAF",
+        "url": "https://kloudle.com/blog/piercing-the-cloud-armor-the-8kb-bypass-in-google-cloud-platform-waf",
+        "desc": "WAF bypass"
+      },
+      {
+        "name": "Hacking AWS Cognito Misconfiguration to Zero Click Account Takeover",
+        "url": "https://infosecwriteups.com/hacking-aws-cognito-misconfiguration-to-zero-click-account-takeover-36a209a0bd8a",
+        "desc": "AWS misconfiguration, Account takeover"
+      },
+      {
+        "name": "Bypassing the AWS WAF protection with an 8KB bullet",
+        "url": "https://kloudle.com/blog/the-infamous-8kb-aws-waf-request-body-inspection-limitation",
+        "desc": "WAF bypass"
+      },
+      {
+        "name": "CVE-2022-0185 - Winning a $31337 Bounty after Pwning Ubuntu and Escaping Google's KCTF Containers",
+        "url": "https://www.willsroot.io/2022/01/cve-2022-0185.html",
+        "desc": "Container escape, Kubernetes"
+      },
+      {
+        "name": "A Tale Of 5250$: How I Accessed Millions Of User’s Data Including Their National ID’s",
+        "url": "https://infosecwriteups.com/a-tale-of-5250-how-i-accessed-millions-of-users-data-including-their-national-id-s-fd48ca7ca0bf",
+        "desc": "AWS misconfiguration, Information disclosure"
+      },
+      {
+        "name": "From Finding AWS S3 Bucket to Sensitive Data Exposure",
+        "url": "https://www.r29k.com/articles/bb/s3-sensitive-data-exposure",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "How I was able to access a properly Configured S3 Bucket",
+        "url": "https://pawanchhabria.medium.com/how-i-was-able-to-access-a-properly-configured-s3-bucket-a0e949446341",
+        "desc": "Leaked AWS keys, Information disclosure"
+      },
+      {
+        "name": "Finding Azurescape – Cross-Account Container Takeover in Azure Container Instances",
+        "url": "https://unit42.paloaltonetworks.com/azure-container-instances/",
+        "desc": "Container takeover, Container escape, Privilege escalation, Cloud"
+      },
+      {
+        "name": "How @Mailru traeted my report on their program",
+        "url": "https://aob-89072.medium.com/how-mailru-handled-with-my-report-on-their-program-5e1f587ecaa",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "Google Cloud Build — under the hood",
+        "url": "https://irsl.medium.com/google-cloud-build-under-the-hood-bc00c68ad9de",
+        "desc": "gRPC"
+      },
+      {
+        "name": "Playing With s3 Leaks",
+        "url": "https://aswinthambi.blogspot.com/2021/08/recon-for-bug-bounty.html",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "How I earned $$$$ by Amazon S3 Bucket misconfigurations?",
+        "url": "https://3bodymo.medium.com/how-i-earned-by-amazon-s3-bucket-misconfigurations-29d51ee510de",
+        "desc": "AWS misconfiguration, Subdomain takeover"
+      },
+      {
+        "name": "How I was able Find mass leaked AWS s3 bucket from js File",
+        "url": "https://notifybugme.medium.com/how-i-was-able-find-mass-leaked-aws-s3-bucket-from-js-file-6064a5c247f8",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "gcp-dhcp-takeover-code-exec",
+        "url": "https://github.com/irsl/gcp-dhcp-takeover-code-exec",
+        "desc": "DHCP flood, VM takeover"
+      },
+      {
+        "name": "runc mount destinations can be swapped via symlink-exchange to cause mounts outside the rootfs (CVE-2021-30465)",
+        "url": "https://github.com/champtar/blog/tree/main/runc-symlink-CVE-2021-30465",
+        "desc": "Kubernetes, Container escape"
+      },
+      {
+        "name": "Metadata service MITM allows root privilege escalation (EKS / GKE)",
+        "url": "https://github.com/champtar/blog/tree/main/Metadata_MITM_root_EKS_GKE",
+        "desc": "Kubernetes, Privilege escalation, MiTM"
+      },
+      {
+        "name": "Lets Learn English - Hacking 10M+ Users",
+        "url": "https://aseemshrey.in/lets-learn-english-hacking-10M-Users/",
+        "desc": "AWS misconfiguration, Insecure Firebase database, OTP bypass, Account takeover, Logic flaw"
+      },
+      {
+        "name": "Cloud Based Storage Misconfigurations -> Critical Bounties",
+        "url": "https://mikey96.medium.com/cloud-based-storage-misconfigurations-critical-bounties-361647f78a29",
+        "desc": "Cloud storage misconfiguration"
+      },
+      {
+        "name": "GKE Autopilot Node Compromise via Race Condition",
+        "url": "https://lf.lc/vrp/181521559d/",
+        "desc": "Container escape"
+      },
+      {
+        "name": "GKE Autopilot Node Compromise via SSH Metadata",
+        "url": "https://lf.lc/vrp/181521559c/",
+        "desc": "Container escape"
+      },
+      {
+        "name": "GKE Autopilot Node Compromise via startup-script",
+        "url": "https://lf.lc/vrp/181521559b/",
+        "desc": "Container escape"
+      },
+      {
+        "name": "GKE Autopilot Node Compromise via local-storage PersistentVolume",
+        "url": "https://lf.lc/vrp/181521559a/",
+        "desc": "Container escape"
+      },
+      {
+        "name": "Kubernetes man in the middle using LoadBalancer or ExternalIPs (CVE-2020-8554)",
+        "url": "https://github.com/champtar/blog/tree/main/K8S_MITM_LoadBalancer_ExternalIPs",
+        "desc": "MiTM"
+      },
+      {
+        "name": "Host MITM attack via IPv6 rogue router advertisements (K8S CVE-2020-10749 / Docker CVE-2020-13401 / LXD / WSL2 / ...)",
+        "url": "https://github.com/champtar/blog/tree/main/IPv6_RA_MITM",
+        "desc": "MiTM"
+      },
+      {
+        "name": "From AWS S3 Misconfiguration to Sensitive Data Exposure",
+        "url": "https://infosecwriteups.com/from-aws-s3-misconfiguration-to-sensitive-data-exposure-784f37a30bf9",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "Misconfigured s3 bucket leads to Sensitive Data exposure(No super controls )",
+        "url": "https://virdoexhunter.medium.com/misconfigured-s3-bucket-leads-to-sensitive-data-exposure-no-super-controls-f47e26b586c6",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "How I dumped PII information of customers in an ecommerce site?",
+        "url": "https://rikeshbaniyaaa.medium.com/how-i-dumped-pii-information-of-customers-in-an-ecommerce-site-237761f813cf",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "Public Bucket Allowed Access to Images on Upcoming Google Cloud Blog Posts",
+        "url": "https://websecblog.com/vulns/public-google-cloud-blog-bucket/",
+        "desc": "GCP bucket misconfiguration, Information disclosure, Cloud"
+      },
+      {
+        "name": "Cross-tenant Cloud Function compromise via storage bucket squatting",
+        "url": "https://lf.lc/vrp/168991979/",
+        "desc": "Cross-tenant vulnerability"
+      },
+      {
+        "name": "Obtained a bunch of sensitive data in just few steps — Hacking",
+        "url": "https://medium.com/@airlanggamurthi/obtained-a-bunch-of-sensitive-data-in-just-few-steps-hacking-1a474200a8c2",
+        "desc": "AWS misconfiguration, Information disclosure"
+      },
+      {
+        "name": "Misconfigured S3 Bucket Access Controls to Critical Vulnerability",
+        "url": "https://medium.com/bugbountywriteup/s3-bucket-misconfigured-access-controls-to-critical-vulnerability-6b535e3df9a5",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "How to Secure AWS ServerLess Lambda from ReDoS(Regular Expression Denial-of-Service) & Resultant Financial Impact",
+        "url": "https://medium.com/@ddigvijay29/how-to-secure-aws-serverless-lambda-from-redos-regular-expression-denial-of-service-resultant-12f0401118cd",
+        "desc": "ReDoS"
+      },
+      {
+        "name": "Write-up: AWS Document Signing Security Control Bypass",
+        "url": "https://medium.com/@ozguralp/write-up-aws-document-signing-security-control-bypass-2b13a9c22a4d",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "How I earn $500 from Razer open S3 bucket",
+        "url": "https://medium.com/sourav-sahana/how-i-earn-500-from-razer-open-s3-bucket-fe314e4bbab8",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "From broken link to subfolder takeover on Bukalapak",
+        "url": "https://medium.com/bugbountywriteup/from-broken-link-to-sub-folder-takeover-on-bukalapak-3aa985e622c4",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "1-800-Flowers Credentials and message log leak via facebook.com/facebook",
+        "url": "https://philippeharewood.com/1-800-flowers-credentials-and-message-log-leak-via-facebook-com-facebook/",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "Broken Link Hijacking - s3 buckets",
+        "url": "https://tutorgeeks.blogspot.com/2019/09/broken-link-hijacking-s3-buckets.html",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Information Disclosure via Misconfigured AWS to AWS Bucket Takeover",
+        "url": "https://medium.com/@pratyush1337/information-disclosure-via-misconfigured-aws-to-aws-bucket-takeover-6a6a66470d0e",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "How I earned $1,500 in just 15 mins due to Amazon S3 bucket misconfiguration?",
+        "url": "https://web.archive.org/web/20201107231430/https://medium.com/@protector47/how-i-earned-1-500-in-just-15-mins-due-to-amazon-s3-bucket-misconfiguration-953b28242f95",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "How i was able to pwned application by Bypassing Cloudflare WAF",
+        "url": "https://medium.com/bugbountywriteup/bypass-cloudflare-waf-to-pwned-application-2c9e4f862319",
+        "desc": "WAF bypass"
+      },
+      {
+        "name": "S3 Bucket Misconfiguration in Amazon",
+        "url": "https://medium.com/@justmorpheus/s3-bucket-misconfiguration-in-amazon-a7da6a6e02ea",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "#BugBounty — AWS S3 added to my “Bucket” list!",
+        "url": "https://medium.com/bugbountywriteup/bugbounty-aws-s3-added-to-my-bucket-list-f68dd7d0d1ce",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "AWS S3 bucket misconfiguration - Paytm",
+        "url": "https://web.archive.org/web/20190506160222/https://tutorgeeks.blogspot.com/2017/04/aws-s3-bucket-misconfiguration.html",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "Why I walked away from $30,000 of DJI bounty money",
+        "url": "http://www.digitalmunition.com/WhyIWalkedFrom3k.pdf",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "How to delete all company progress by one \"rm\" command in AWS s3 Buckets",
+        "url": "https://medium.com/@valeriyshevchenko/how-to-delete-all-company-progress-by-one-rm-command-in-aws-s3-bucket-df9c44727d7b",
+        "desc": "AWS misconfiguration"
+      },
+      {
+        "name": "The Orphaned Internet – Taking Over 120K Domains via a DNS Vulnerability in AWS, Google Cloud, Rackspace and Digital Ocean",
+        "url": "https://thehackerblog.com/the-orphaned-internet-taking-over-120k-domains-via-a-dns-vulnerability-in-aws-google-cloud-rackspace-and-digital-ocean/index.html",
+        "desc": "Domain takeover"
+      }
+    ]
+  },
+  {
     "name": "Vulnerable and Outdated Components",
     "icon": "📦",
     "theme": "cat-components",
