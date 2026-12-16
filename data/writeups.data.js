@@ -31277,6 +31277,141 @@ window.__cyberData = [
     "theme": "cat-cors",
     "links": [
       {
+        "name": "My First Bug Bounty: CORS Misconfiguration",
+        "url": "https://r0b0ts.medium.com/my-first-bug-bounty-cors-misconfiguration-3e6f38835c4e",
+        "desc": "CORS misconfiguration"
+      },
+      {
+        "name": "How I Got $5,000 for Out-of-Scope XSS",
+        "url": "https://7odamoo.medium.com/how-i-got-5-000-for-out-of-scope-xss-f96938a8c561",
+        "desc": "CORS misconfiguration, Self-XSS, Samesite cookie bypass"
+      },
+      {
+        "name": "Bypassing browser tracking protection for CORS misconfiguration abuse",
+        "url": "https://swarm.ptsecurity.com/bypassing-browser-tracking-protection-for-cors-misconfiguration-abuse/",
+        "desc": "CORS misconfiguration, Browser hacking"
+      },
+      {
+        "name": "CORS Misconfiguration -> PII Leak",
+        "url": "https://medium.com/@boogsta/cors-misconfiguration-pii-leak-2765ff5b7115",
+        "desc": "CORS misconfiguration"
+      },
+      {
+        "name": "Bypassing CORS configurations to produce an Account Takeover for Fun and Profit",
+        "url": "https://pullerjsecu.medium.com/bypassing-cors-configurations-to-produce-an-account-takeover-for-fun-and-profit-3e50c3f2a124",
+        "desc": "CORS misconfiguration, Account takeover"
+      },
+      {
+        "name": "Bypass firewalls with of-CORs and typo-squatting",
+        "url": "https://trufflesecurity.com/blog/of-cors/index.html",
+        "desc": "CORS misconfiguration"
+      },
+      {
+        "name": "Simple CORS misconfig leads to disclose the sensitive token worth of $$$",
+        "url": "https://0xraminfosec.medium.com/simple-cors-misconfig-leads-to-disclose-the-sensitive-token-worth-of-91433763f4d6",
+        "desc": "CORS misconfiguration, Token leak"
+      },
+      {
+        "name": "CORS Misconfig on Out of scope domain Bug Bounty Writeup (300 USD Reward )",
+        "url": "https://jowin922.medium.com/cors-misconfig-on-out-of-scope-domain-bug-bounty-writeup-300-usd-reward-8a9e420d21e0",
+        "desc": "CORS misconfiguration"
+      },
+      {
+        "name": "Exploiting CORS Misconfigurations",
+        "url": "https://attackshipsonfi.re/p/exploiting-cors-misconfigurations",
+        "desc": "CORS misconfiguration, CSRF, XST"
+      },
+      {
+        "name": "Fun With CORS",
+        "url": "https://www.whiteoaksecurity.com/blog/fun-with-cors/",
+        "desc": "CORS misconfiguration, Token leak"
+      },
+      {
+        "name": "Cross-Origin Resource Sharing (CORS) Misconfiguration leads to User’s PII leaks.",
+        "url": "https://sa1tama0.medium.com/cross-origin-resource-sharing-cors-misconfiguration-leads-to-users-pii-leaks-b31fd3246e64",
+        "desc": "CORS misconfiguration"
+      },
+      {
+        "name": "Missing CORS leads to Complete Account Takeover",
+        "url": "https://nirajmodi51.medium.com/missing-cors-leads-to-complete-account-takeover-1ed4b53bf9f2",
+        "desc": "Missing CORS, CSRF, Account takeover"
+      },
+      {
+        "name": "Exploiting CORS to perform an IDOR Attack leading to PII Information Disclosure",
+        "url": "https://notmarshmllow.medium.com/exploiting-cors-to-perform-an-idor-attack-leading-to-pii-information-disclosure-95ef21ecf8ee",
+        "desc": "CORS misconfiguration, Information disclosure"
+      },
+      {
+        "name": "Chaining CORS by Reflected xss to Account takeover #My first Blog",
+        "url": "https://notifybugme.medium.com/chaining-cors-by-reflected-xss-to-account-takeover-my-first-blog-5b4f12b43c70",
+        "desc": "CORS misconfiguration, Reflected XSS, Account takeover"
+      },
+      {
+        "name": "EN | Account Takeover and Sensitive Data Leakage via CORS Misconfiguration",
+        "url": "https://lutfumertceylan.com.tr/posts/ato-and-data-leakage-via-cors-misc/",
+        "desc": "CORS misconfiguration, CSRF, Account takeover"
+      },
+      {
+        "name": "Cors Blimey: The power of chaining CORS",
+        "url": "https://web.archive.org/web/20200616051351/https://hazana.xyz/posts/cors-blimey/",
+        "desc": "CORS misconfiguration, Stored XSS, CSRF"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://hazanasec.github.io/2021-01-28-CORS-Blimey/",
+        "desc": "CORS misconfiguration, Stored XSS, CSRF"
+      },
+      {
+        "name": "Fun With CORS Misconfiguration — II",
+        "url": "https://medium.com/@amangupta566/fun-with-cors-misconfiguration-ii-927caccfe932",
+        "desc": "CORS misconfiguration, XSS"
+      },
+      {
+        "name": "Broke limited scope with a chain of bugs (tips for every rider CORS)",
+        "url": "https://medium.com/bugbountywriteup/broke-limited-scope-with-a-chain-of-bugs-ef734ac430f5",
+        "desc": "CORS misconfiguration, RCE"
+      },
+      {
+        "name": "Authenticated CORS with Access-Control-Allow-Origin: *",
+        "url": "https://web.archive.org/web/20220826045457/https://blog.bi.tk/chrome-cors/",
+        "desc": "Caching issue, Browser hacking"
+      },
+      {
+        "name": "Edmodo Account Deactivation Vulnerability",
+        "url": "https://medium.com/@trapp3rhat/edmodo-account-deactivation-vulnerability-1116613bed2b",
+        "desc": "CORS misconfiguration"
+      },
+      {
+        "name": "Same-Origin Policy: From birth until today",
+        "url": "https://research.aurainfosec.io/same-origin-policy/",
+        "desc": "SOP bypass, Browser hacking, CSRF, CORS"
+      },
+      {
+        "name": "#SecurityBreach — \"How I was able to book hotel room for 1.50₹!\"",
+        "url": "https://medium.com/bugbountywriteup/securitybreach-how-i-was-able-to-book-hotel-room-for-1-50-9b35f18e49e8",
+        "desc": "CORS misconfiguration"
+      },
+      {
+        "name": "Chaining Bugs to Steal Yahoo Contacts!",
+        "url": "https://corben.io/blog/18-1-11-chaining-yahoo-bugs",
+        "desc": "CORS misconfiguration, XSS"
+      },
+      {
+        "name": "Stealing $10,000 Yahoo Cookies!",
+        "url": "https://blog.witcoat.com/2018/05/30/stealing-10000-yahoo-cookies/",
+        "desc": "CORS misconfiguration"
+      },
+      {
+        "name": "Tricky CORS Bypass in Yahoo! View",
+        "url": "https://corben.io/blog/17-11-27-tricky-CORS",
+        "desc": "CORS misconfiguration"
+      },
+      {
+        "name": "Exploiting CORS misconfigurations for Bitcoins and bounties",
+        "url": "https://portswigger.net/research/exploiting-cors-misconfigurations-for-bitcoins-and-bounties",
+        "desc": "CORS misconfiguration"
+      },
+      {
         "name": "CORS bug on google's 404 page (rewarded)",
         "url": "https://medium.com/@jayateerthag/cors-bug-on-googles-404-page-rewarded-2163d58d3c8b",
         "desc": "CORS Misconfiguration"
@@ -31490,6 +31625,181 @@ window.__cyberData = [
     "icon": "🏎️",
     "theme": "cat-race",
     "links": [
+      {
+        "name": "ArtiPACKED: Hacking Giants Through a Race Condition in GitHub Actions Artifacts",
+        "url": "https://unit42.paloaltonetworks.com/github-repo-artifacts-leak-tokens/",
+        "desc": "Race condition, CI/CD"
+      },
+      {
+        "name": "Beyond the Limit: Expanding single-packet race condition with a first sequence sync for breaking the 65,535 byte limit",
+        "url": "https://flatt.tech/research/posts/beyond-the-limit-expanding-single-packet-race-condition-with-first-sequence-sync/",
+        "desc": "Race condition"
+      },
+      {
+        "name": "A Race to the Bottom - Database Transactions Undermining Your AppSec",
+        "url": "https://blog.doyensec.com/2024/07/11/database-race-conditions.html",
+        "desc": "Race condition"
+      },
+      {
+        "name": "You Can’t Always Win Racing the (Key)cloak",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/you-cant-always-win-racing-the-keycloak",
+        "desc": "Race condition, LDAP, Application-level DoS"
+      },
+      {
+        "name": "How i Almost got 2K$ through a Race condition",
+        "url": "https://medium.com/@0x3adly/how-i-almost-got-2k-through-a-race-condition-3b09232b3a25",
+        "desc": "Race condition"
+      },
+      {
+        "name": "The Fast and the Curious: Finding a Race Condition in Worldcoin",
+        "url": "https://medium.com/@gonzo-hacks/the-fast-and-the-curious-finding-a-race-condition-in-worldcoin-621c89bfbd61",
+        "desc": "Race condition, Web3 hacking"
+      },
+      {
+        "name": "Race Condition Authentication Bypass leads to Full Account Takeover",
+        "url": "https://medium.com/@keizobugbounty/race-condition-authentication-bypass-leads-to-full-account-takeover-6b5c9bc0a54d",
+        "desc": "Race condition, Authentication bypass, Account takeover"
+      },
+      {
+        "name": "500$: MFA bypass By Race Condition",
+        "url": "https://medium.com/@a13h1/500-mfa-bypass-by-race-condition-176421462902",
+        "desc": "Race condition, 2FA / MFA bypass"
+      },
+      {
+        "name": "Race Conditions with pipelining",
+        "url": "https://infosecwriteups.com/race-conditions-with-pipelining-9034358a2781",
+        "desc": "Race condition"
+      },
+      {
+        "name": "DOM-based race condition: racing in the browser for fun",
+        "url": "https://blog.ryotak.net/post/dom-based-race-condition/",
+        "desc": "Race condition, XSS, XSLeaks"
+      },
+      {
+        "name": "How to build custom scanners for web security research automation",
+        "url": "https://portswigger.net/research/how-to-build-custom-scanners-for-web-security-research-automation",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Persistent Threat: New Exploit Puts Thousands of GitHub Repositories and Millions of Users at Risk",
+        "url": "https://checkmarx.com/blog/persistent-threat-new-exploit-puts-thousands-of-github-repositories-and-millions-of-users-at-risk/",
+        "desc": "Repojacking, Race condition, Supply chain attack"
+      },
+      {
+        "name": "Advisory | NetModule Router Software Race Condition Leads to Remote Code Execution",
+        "url": "https://pentest.blog/advisory-netmodule-router-software-race-condition-leads-to-remote-code-execution/",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Smashing the state machine: the true potential of web race conditions",
+        "url": "https://portswigger.net/research/smashing-the-state-machine",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Security Feature Bypass In ASP.NET and Visual Studio – Race Condition",
+        "url": "https://zxsecurity.co.nz/research/advisories/race-condition-asp-net-core-signinmanager/",
+        "desc": "Race condition, Bruteforce"
+      },
+      {
+        "name": "Easy 2000$ Race Condition",
+        "url": "https://medium.com/@_deshine_/easy-2000-race-condition-b4d093c9bc3c",
+        "desc": "Race condition"
+      },
+      {
+        "name": "How Race Condition helped me break Business Logic of the application",
+        "url": "https://web.archive.org/web/20221224215757/https://rashahacks.com/how-race-condition-helped-me-break-business-logic/",
+        "desc": "Race condition"
+      },
+      {
+        "name": "My First Bug In Bugcrowd Platform",
+        "url": "https://medium.com/@EX_097/my-first-bug-in-bugcrowd-76decc1f9901",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Race Condition vulnerability in Azure Video Indexer allowed trial account users use Advance / Premium feature",
+        "url": "https://blog.agilehunt.com/blogs/security/race-condition-vulnerability-in-azure-video-indexer-allowed-trial-account-users-use-advance-premium-feature",
+        "desc": "Race condition"
+      },
+      {
+        "name": "How i get $100 in just 10 minutes !",
+        "url": "https://medium.com/@jodyritonga/how-i-get-100-in-just-10-minutes-b018b28645ce",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Breaking Business Logic - Part: 2^7 = 1",
+        "url": "https://thehemdeep.medium.com/breaking-business-logic-part-2-7-1-f19924b18783",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Azure Synapse: Local Privilege Escalation Vulnerability in Spark",
+        "url": "https://orca.security/resources/blog/synapse-local-privilege-escalation-vulnerability-spark/",
+        "desc": "Race condition, Local Privilege Escalation, Cloud"
+      },
+      {
+        "name": "How i was able to get 29 free products. | Bug Bounty",
+        "url": "https://infosecwriteups.com/how-i-was-able-to-get-29-free-products-bug-bounty-845667ab4ad4",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Race condition in Tendermint’s StarPort",
+        "url": "https://blog.credshields.com/race-condition-in-tendermints-starport-7cebe176d935",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Exploring Container Security: A Storage Vulnerability Deep Dive",
+        "url": "https://security.googleblog.com/2021/12/exploring-container-security-storage.html",
+        "desc": "Race condition, Kubernetes"
+      },
+      {
+        "name": "Generate online votes using Race Condition Vulnerability in Woobox Web Application (Write Up)",
+        "url": "https://blog.evanricafort.com/2021/06/generate-online-votes-using-race.html",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Second Order Race Condition",
+        "url": "https://0xdekster.medium.com/second-order-race-condition-be8aaf774783",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Finding and exploiting race condition vulnerability on facebook server",
+        "url": "https://dewcode.in/2021/03/24/Finding-and-exploiting-race-condition-vulnerability-on-facebook-server.html",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Is Math.random() Safe? from missing rate limit to bypass 2fa and possible sqli",
+        "url": "https://neroli.medium.com/is-math-random-safe-from-missing-rate-limit-to-bypass-2fa-and-possible-sqli-2a4ea66f82c5",
+        "desc": "Race condition, Lack of rate limiting, OTP bypass, SQL injection"
+      },
+      {
+        "name": "Banning users Race condition",
+        "url": "https://web.archive.org/web/20200920134643/http://wisdomfreak.com/2020/08/banning-users-race-condition/",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Creative Android pin bypass with Race conditon",
+        "url": "https://medium.com/@balook/creative-android-pin-bypass-with-race-conditon-63a8bc3f0e31",
+        "desc": "Race condition, Authentication bypass"
+      },
+      {
+        "name": "Race Conditions - Exploring the Possibilities",
+        "url": "https://pandaonair.com/2020/06/11/race-conditions-exploring-the-possibilities.html",
+        "desc": "Race condition"
+      },
+      {
+        "name": "Breaking the Competition (Bug Bounty Write-up)",
+        "url": "https://medium.com/ctf-writeups/breaking-the-competition-bug-bounty-write-up-ca7cb7bc53f5",
+        "desc": "Race condition, DoS, Logic flaw, Session management issue"
+      },
+      {
+        "name": "Cracking reCAPTCHA, Turbo Intruder style",
+        "url": "https://portswigger.net/research/cracking-recaptcha-turbo-intruder-style",
+        "desc": "Captcha bypass, Race condition"
+      },
+      {
+        "name": "How I Could Have Hacked Any Instagram Account",
+        "url": "https://thezerohack.com/hack-any-instagram",
+        "desc": "Race condition, Rate limiting bypass"
+      },
       {
         "name": "Exploiting a Race condition vulnerabililty",
         "url": "https://medium.com/@vincenz/exploiting-a-race-condition-vulnerability-3f2cb387a72",
