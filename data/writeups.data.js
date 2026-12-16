@@ -13460,6 +13460,571 @@ window.__cyberData = [
     "theme": "cat-integrity",
     "links": [
       {
+        "name": "Attacking PowerShell CLIXML Deserialization",
+        "url": "https://www.truesec.com/hub/blog/attacking-powershell-clixml-deserialization",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Revival Hijack – PyPI hijack technique exploited in the wild, puts 22K packages at risk",
+        "url": "https://jfrog.com/blog/revival-hijack-pypi-hijack-technique-exploited-22k-packages-at-risk/",
+        "desc": "CI/CD, Supply chain attack"
+      },
+      {
+        "name": "Github Actions Exploitation: Dependabot",
+        "url": "https://www.synacktiv.com/publications/github-actions-exploitation-dependabot",
+        "desc": "CI/CD, Arbitrary code push"
+      },
+      {
+        "name": "GitHub Actions Exploitation: Self Hosted Runners",
+        "url": "https://www.synacktiv.com/publications/github-actions-exploitation-self-hosted-runners.html",
+        "desc": "CI/CD, Self-Hosted Runner Takeover"
+      },
+      {
+        "name": "Dynamics 365 Business Central - A Journey With Ups and Downs",
+        "url": "https://frycos.github.io/vulns4free/2024/07/10/dynamics-ups-and-downs.html",
+        "desc": "Insecure deserialization, Missing authentication"
+      },
+      {
+        "name": "GitHub Actions Exploitation: Repo Jacking And Environment Manipulation",
+        "url": "https://www.synacktiv.com/en/publications/github-actions-exploitation-repo-jacking-and-environment-manipulation.html",
+        "desc": "Repojacking, Supply chain attack"
+      },
+      {
+        "name": "RoguePuppet – A Critical Puppet Forge Supply Chain Vulnerability",
+        "url": "https://adnanthekhan.com/2024/07/02/roguepuppet-a-critical-puppet-forge-supply-chain-vulnerability/",
+        "desc": "CI/CD, Supply chain attack"
+      },
+      {
+        "name": "Github Actions Exploitation: Untrusted Input",
+        "url": "https://www.synacktiv.com/publications/github-actions-exploitation-untrusted-input.html",
+        "desc": "CI/CD, Supply chain attack"
+      },
+      {
+        "name": "Why nested deserialization is harmful: Magento XXE (CVE-2024-34102)",
+        "url": "https://www.assetnote.io/resources/research/why-nested-deserialization-is-harmful-magento-xxe-cve-2024-34102",
+        "desc": "Insecure deserialization, XXE, Patch diffing"
+      },
+      {
+        "name": "Supply Chain Attacks: A New Era",
+        "url": "https://osec.io/blog/2024-06-10-supply-chain-attacks-a-new-era",
+        "desc": "Supply chain attack, Web3 hacking"
+      },
+      {
+        "name": "How a Single Vulnerability Can Bring Down the JavaScript Ecosystem",
+        "url": "https://www.landh.tech/blog/20240603-npm-cache-poisoning/",
+        "desc": "Web cache poisoning, CPDoS, Supply chain attack"
+      },
+      {
+        "name": "Compromising ByteDance’s Rspack using GitHub Actions Vulnerabilities",
+        "url": "https://www.praetorian.com/blog/compromising-bytedances-rspack-github-actions-vulnerabilities/",
+        "desc": "CI/CD, Pwn Request"
+      },
+      {
+        "name": "Hijacking GitHub Runners To Compromise The Organization",
+        "url": "https://www.synacktiv.com/publications/hijacking-github-runners-to-compromise-the-organization.html",
+        "desc": "CI/CD, Privilege escalation"
+      },
+      {
+        "name": "The Monsters in Your Build Cache – GitHub Actions Cache Poisoning",
+        "url": "https://adnanthekhan.com/2024/05/06/the-monsters-in-your-build-cache-github-actions-cache-poisoning/",
+        "desc": "CI/CD, Supply chain attack"
+      },
+      {
+        "name": "R-bitrary Code Execution: Vulnerability In R’s Deserialization (CVE-2024-27322)",
+        "url": "https://hiddenlayer.com/research/r-bitrary-code-execution/",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "Dependency Confusion Vulnerability Found in an Archived Apache Project",
+        "url": "https://www.legitsecurity.com/blog/dependency-confusion-vulnerability-found-in-an-archived-apache-project",
+        "desc": "Dependency confusion"
+      },
+      {
+        "name": "An Obscure Actions Workflow Vulnerability in Google’s Flank",
+        "url": "https://adnanthekhan.com/2024/04/15/an-obscure-actions-workflow-vulnerability-in-googles-flank/",
+        "desc": "CI/CD, Supply chain attack"
+      },
+      {
+        "name": "Apache Dubbo Consumer Risks: The Road Not Taken",
+        "url": "https://www.sonarsource.com/blog/apache-dubbo-consumer-risks/",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "Java Deserialization Tricks",
+        "url": "https://www.synacktiv.com/en/publications/java-deserialization-tricks.html",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Discovering Deserialization Gadget Chains in Rubyland",
+        "url": "https://blog.includesecurity.com/2024/03/discovering-deserialization-gadget-chains-in-rubyland/",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "How I hacked into Google’s internal corporate assets",
+        "url": "https://observationsinsecurity.com/2024/04/25/how-i-hacked-into-googles-internal-corporate-assets/",
+        "desc": "Dependency confusion, RCE, Supply chain attack"
+      },
+      {
+        "name": "Nom for Security: A Proactive Security Review of Nomulus",
+        "url": "https://bughunters.google.com/blog/5294234841776128/nom-for-security-a-proactive-security-review-of-nomulus",
+        "desc": "Insecure deserialization, Verbose logging, Information disclosure, Cryptographic issues, Authentication bypass"
+      },
+      {
+        "name": "Snap Trap: The Hidden Dangers Within Ubuntu’s Package Suggestion System",
+        "url": "https://www.aquasec.com/blog/snap-trap-the-hidden-dangers-within-ubuntus-package-suggestion-system/",
+        "desc": "Supply chain attack"
+      },
+      {
+        "name": "PHP deserialization attacks and a new gadget chain in Laravel",
+        "url": "https://blog.quarkslab.com/php-deserialization-attacks-and-a-new-gadget-chain-in-laravel.html",
+        "desc": "Insecure deserialization, PHP pop chain"
+      },
+      {
+        "name": "Java applet + serialization in 2024! What could go wrong?",
+        "url": "https://security.humanativaspa.it/java-applet-serialization-in-2024-what-could-go-wrong/",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "Azure Devops Zero-Click CI/CD Vulnerability",
+        "url": "https://www.legitsecurity.com/blog/azure-devops-zero-click-ci/cd-vulnerability",
+        "desc": "CI/CD, Supply chain attack, Privilege escalation, Information disclosure"
+      },
+      {
+        "name": "Multiple vulnerabilities in Cisco Unified Communications Manager version 11.5.1",
+        "url": "https://www.synacktiv.com/sites/default/files/2024-01/cisco_ucm_multiple_vulnerabilities.pdf",
+        "desc": "Insecure deserialization, RCE, Local Privilege Escalation"
+      },
+      {
+        "name": "Web3’s Achilles’ Heel: A Supply Chain Attack on Astar Network",
+        "url": "https://adnanthekhan.com/2024/01/19/web3s-achilles-heel-a-supply-chain-attack-on-astar-network/",
+        "desc": "Supply chain attack, Self-Hosted Runner Takeover, CI/CD"
+      },
+      {
+        "name": "TensorFlow Supply Chain Compromise via Self-Hosted Runner Attack",
+        "url": "https://www.praetorian.com/blog/tensorflow-supply-chain-compromise-via-self-hosted-runner-attack/",
+        "desc": "CI/CD, Supply chain attack"
+      },
+      {
+        "name": "Playing With Fire – How We Executed A Critical Supply Chain Attack On Pytorch",
+        "url": "https://johnstawinski.com/2024/01/11/playing-with-fire-how-we-executed-a-critical-supply-chain-attack-on-pytorch/",
+        "desc": "CI/CD, Supply chain attack"
+      },
+      {
+        "name": "CVE-2023–50220 — Inductive Automation Ignition XML Deserialization to RCE",
+        "url": "https://petrusviet.medium.com/cve-2023-50220-inductive-automation-ignition-xml-deserialization-to-rce-7b395412c6cf",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Panic!! At the YAML",
+        "url": "https://www.labs.greynoise.io/grimoire/2024-01-03-snakeyaml-deserialization/",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "One Supply Chain Attack to Rule Them All",
+        "url": "https://adnanthekhan.com/2023/12/20/one-supply-chain-attack-to-rule-them-all/",
+        "desc": "CI/CD, Supply chain attack"
+      },
+      {
+        "name": "Securing our home labs: Frigate code review",
+        "url": "https://github.blog/2023-12-13-securing-our-home-labs-frigate-code-review/",
+        "desc": "OAuth, Broken authorization, Broken authentication, SSRF, CI/CD, Supply chain attack"
+      },
+      {
+        "name": "Securing our home labs: Home Assistant code review",
+        "url": "https://github.blog/2023-11-30-securing-our-home-labs-home-assistant-code-review/",
+        "desc": "Insecure deserialization, CSRF, RCE, Code injection, Android, iOS"
+      },
+      {
+        "name": "Gadgets chain in Laravel",
+        "url": "https://fenrisk.com/publications/blogpost/2023/11/30/gadgets-chain-in-laravel/",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Gadgets chain in WordPress",
+        "url": "https://fenrisk.com/publications/blogpost/2023/11/22/gadgets-chain-in-wordpress/",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "All the Small Things: Azure CLI Leakage and Problematic Usage Patterns",
+        "url": "https://www.paloaltonetworks.com/blog/prisma-cloud/secrets-leakage-user-error-azure-cli/",
+        "desc": "CI/CD, Information disclosure"
+      },
+      {
+        "name": "OMGCICD - Attacking GitLab CI/CD Via Shared Runners",
+        "url": "https://pulsesecurity.co.nz/articles/OMGCICD-gitlab",
+        "desc": "CI/CD"
+      },
+      {
+        "name": "Finding A Pop Chain On A Common Symfony Bundle: Part 2",
+        "url": "https://www.synacktiv.com/publications/finding-a-pop-chain-on-a-common-symfony-bundle-part-2",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "RCE in Progress WS_FTP Ad Hoc via IIS HTTP Modules (CVE-2023-40044)",
+        "url": "https://www.assetnote.io/resources/research/rce-in-progress-ws-ftp-ad-hoc-via-iis-http-modules-cve-2023-40044",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Long Live the Pwn Request: Hacking Microsoft GitHub Repositories and More",
+        "url": "https://www.praetorian.com/blog/pwn-request-hacking-microsoft-github-repositories-and-more/",
+        "desc": "CI/CD, Pwn Request"
+      },
+      {
+        "name": "Phar Deserialization (CVE-2023-28115 Patch Bypass)",
+        "url": "https://www.synacktiv.com/advisories/phar-deserialization-cve-2023-28115-patch-bypass",
+        "desc": "Phar deserialization"
+      },
+      {
+        "name": "CVE-2023-34040 Spring Kafka Deserialization Remote Code Execution",
+        "url": "https://pyn3rd.github.io/2023/09/15/CVE-2023-34040-Spring-Kafka-Deserialization-Remote-Code-Execution/",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "PoC",
+        "url": "https://github.com/Contrast-Security-OSS/Spring-Kafka-POC-CVE-2023-34040",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "The GitHub Actions Worm: Compromising GitHub Repositories Through the Actions Dependency Tree",
+        "url": "https://www.paloaltonetworks.com/blog/prisma-cloud/github-actions-worm-dependencies/",
+        "desc": "CI/CD"
+      },
+      {
+        "name": "Finding A Pop Chain On A Common Symfony Bundle: Part 1",
+        "url": "https://www.synacktiv.com/en/publications/finding-a-pop-chain-on-a-common-symfony-bundle-part-1.html",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "Dependency Confusion Attack: A Route to RCE",
+        "url": "https://sklnhunt.github.io/posts/dependencyconfusion/",
+        "desc": "Dependency confusion, RCE"
+      },
+      {
+        "name": "Identifying and Exploiting Unsafe Deserialization in Ruby",
+        "url": "https://medium.com/@plenumlab/identifying-and-exploiting-unsafe-deserialization-in-ruby-97c7cbd6c05d",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "Exploiting JMeter via RMI",
+        "url": "https://medium.com/workday-engineering/exploiting-jmeter-via-rmi-e8e12392bba8",
+        "desc": "Insecure deserialization, Java RMI, RCE"
+      },
+      {
+        "name": "How We Found Another GitHub Action Environment Injection Vulnerability in a Google Project",
+        "url": "https://www.legitsecurity.com/blog/-how-we-found-another-github-action-environment-injection-vulnerability-in-a-google-project",
+        "desc": "CI/CD, RCE"
+      },
+      {
+        "name": "The massive bug at the heart of the npm ecosystem",
+        "url": "https://blog.vlt.sh/blog/the-massive-hole-in-the-npm-ecosystem",
+        "desc": "Supply chain attack, Manifest confusion"
+      },
+      {
+        "name": "Multiple vulnerabilities in Delmia Apriso 2017 to 2022",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-06/Synacktiv-3DS-Delmia_Apriso_2017_to_2022-Multiple-Vulnerabilities.pdf",
+        "desc": "Insecure deserialization, RCE, SSRF, Reflected XSS"
+      },
+      {
+        "name": "New macOS vulnerability, Migraine, could bypass System Integrity Protection",
+        "url": "https://www.microsoft.com/en-us/security/blog/2023/05/30/new-macos-vulnerability-migraine-could-bypass-system-integrity-protection/",
+        "desc": "SIP bypass"
+      },
+      {
+        "name": "RCE due to Dependency Confusion — $5000 bounty!",
+        "url": "https://chevonphillip.medium.com/rce-due-to-dependency-confusion-5000-bounty-fd1b294d645f",
+        "desc": "Dependency confusion, RCE"
+      },
+      {
+        "name": "Azure Devops CICD Pipelines - Command Injection With Parameters, Variables And A Discussion On Runner Hijacking",
+        "url": "https://pulsesecurity.co.nz/advisories/Azure-Devops-Command-Injection",
+        "desc": "CI/CD, OS command injection, RCE"
+      },
+      {
+        "name": "Stealing GitHub staff's access token via GitHub Actions",
+        "url": "https://blog.ryotak.net/post/github-actions-staff-access-token-en/",
+        "desc": "CI/CD, Token leak, Privilege escalation, Supply chain attack"
+      },
+      {
+        "name": "Weblogic CVE-2023-21931 vulnerability exploration technique: post-deserialization exploitation",
+        "url": "https://github.com/gobysec/Weblogic/blob/main/Research%20on%20WebLogic%20After-Deserialization.md",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "Identifying vulnerabilities in GitHub Actions & AWS OIDC Configurations",
+        "url": "https://medium.com/tinder/identifying-vulnerabilities-in-github-actions-aws-oidc-configurations-8067c400d5b8",
+        "desc": "CI/CD, OIDC"
+      },
+      {
+        "name": "Remote Code Execution Vulnerability in Google They Are Not Willing To Fix",
+        "url": "https://giraffesecurity.dev/posts/google-remote-code-execution/",
+        "desc": "Dependency confusion, RCE"
+      },
+      {
+        "name": "Java Exploitation Restrictions in Modern JDK Times",
+        "url": "https://codewhitesec.blogspot.com/2023/04/java-exploitation-restrictions-in.html",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "WordPress BuddyForms Plugin — Unauthenticated Insecure Deserialization (CVE-2023–26326)",
+        "url": "https://medium.com/tenable-techblog/wordpress-buddyforms-plugin-unauthenticated-insecure-deserialization-cve-2023-26326-3becb5575ed8",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Feeding Tasty Objects to Visual Studio's App Center SDK for Apple",
+        "url": "https://secfault-security.com/blog/ms-app-center.html",
+        "desc": "Insecure deserialization, MacOS"
+      },
+      {
+        "name": "Introducing Aladdin",
+        "url": "https://labs.nettitude.com/blog/introducing-aladdin/",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "CVE-2022-38108: RCE In Solarwinds Network Performance Monitor",
+        "url": "https://www.zerodayinitiative.com/blog/2023/2/27/cve-2022-38108-rce-in-solarwinds-network-performance-monitor",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Unauthenticated RCE in Goanywhere",
+        "url": "https://www.vicarius.io/vsociety/blog/unauthenticated-rce-in-goanywhere",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Pwn2Owning Two Hosts At The Same Time: Abusing Inductive Automation Ignition’s Custom Deserialization",
+        "url": "https://www.zerodayinitiative.com/blog/2023/2/6/pwn2owning-two-hosts-at-the-same-time-abusing-inductive-automation-ignitions-custom-deserialization",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "GoAnywhere MFT - A Forgotten Bug",
+        "url": "https://frycos.github.io/vulns4free/2023/02/06/goanywhere-forgotten.html",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "Leaking Secrets From GitHub Actions: Reading Files And Environment Variables, Intercepting Network/Process Communication, Dumping Memory",
+        "url": "https://karimrahal.com/2023/01/05/github-actions-leaking-secrets/",
+        "desc": "CI/CD, OS command injection, RCE"
+      },
+      {
+        "name": "Multiple vulnerabilities in H2O ≤ 3.32.1.3",
+        "url": "https://www.synacktiv.com/sites/default/files/2022-11/h2o_multiple_vulnerabilities.pdf",
+        "desc": "Insecure deserialization, RCE, Arbitrary file read"
+      },
+      {
+        "name": "From Self-Hosted GitHub Runner to Self-Hosted Backdoor",
+        "url": "https://www.praetorian.com/blog/self-hosted-github-runners-are-backdoors/",
+        "desc": "CI/CD, Lateral movement, Post-exploitation"
+      },
+      {
+        "name": "Attacking The Software Supply Chain With A Simple Rename",
+        "url": "https://checkmarx.com/blog/attacking-the-software-supply-chain-with-a-simple-rename/",
+        "desc": "Repojacking, Supply chain attack"
+      },
+      {
+        "name": "PHP Filters Chain: What Is It And How To Use It",
+        "url": "https://www.synacktiv.com/en/publications/php-filters-chain-what-is-it-and-how-to-use-it.html",
+        "desc": "Insecure deserialization, PHP filter chain"
+      },
+      {
+        "name": "Threat Alert: Private npm Packages Disclosed via Timing Attacks",
+        "url": "https://blog.aquasec.com/private-packages-disclosed-via-timing-attack-on-npm",
+        "desc": "Timing attack, Supply chain attack"
+      },
+      {
+        "name": "How we Abused Repository Webhooks to Access Internal CI Systems at Scale",
+        "url": "https://www.cidersecurity.io/blog/research/how-we-abused-repository-webhooks-to-access-internal-ci-systems-at-scale/",
+        "desc": "CI/CD"
+      },
+      {
+        "name": "How to hack Github Actions",
+        "url": "https://github.com/StackOverflowExcept1on/how-to-hack-github-actions",
+        "desc": "CI/CD"
+      },
+      {
+        "name": "Zuckerpunch - Abusing Self Hosted Github Runners at Facebook",
+        "url": "https://marcyoung.us/post/zuckerpunch/",
+        "desc": "CI/CD"
+      },
+      {
+        "name": "Fishbowl Disclosure: CVE-2022-29805",
+        "url": "https://www.whiteoaksecurity.com/blog/fishbowl-disclosure-cve-2022-29805/",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "SSD Advisory – Microsoft SharePoint Server WizardConnectToDataStep4 Deserialization Of Untrusted Data RCE",
+        "url": "https://ssd-disclosure.com/ssd-advisory-microsoft-sharepoint-server-wizardconnecttodatastep4-deserialization-of-untrusted-data-rce/",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Netwrix Auditor Advisory",
+        "url": "https://bishopfox.com/blog/netwrix-auditor-advisory",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "Bypassing .NET Serialization Binders",
+        "url": "https://codewhitesec.blogspot.com/2022/06/bypassing-dotnet-serialization-binders.html",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Finding vulnerabilities in Swiss Post's future e-voting system - Part 2",
+        "url": "https://www.reversemode.com/2022/05/finding-vulnerabilities-in-swiss-posts.html",
+        "desc": "Insecure deserialization, Cryptographic issues"
+      },
+      {
+        "name": "CVE-2022-21404: Another Story Of Developers Fixing Vulnerabilities Unknowingly Because Of CodeQL",
+        "url": "https://www.websec.ca/publication/Blog/CVE-2022-21404-Another-story-of-developers-fixing-vulnerabilities-unknowingly-because-of-CodeQL",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "New Wine in Old Bottle - Microsoft Sharepoint Post-Auth Deserialization RCE (CVE-2022-29108)",
+        "url": "https://www.starlabs.sg/blog/2022/05-new-wine-in-old-bottle-microsoft-sharepoint-post-auth-deserialization-rce-cve-2022-29108/",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "RCE via Dependency Confusion",
+        "url": "https://systemweakness.com/rce-via-dependency-confusion-e0ed2a127013",
+        "desc": "Dependency confusion"
+      },
+      {
+        "name": "CVE-2022-26133 - Bitbucket Data Center - Java Deserialization Vulnerability",
+        "url": "https://github.com/snowyyowl/writeups/tree/main/CVE-2022-26133",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "Unauthenticated Remote Code Execution in Cisco Nexus Dashboard Fabric Controller (formerly DCNM)",
+        "url": "https://github.com/pedrib/PoC/blob/master/advisories/Cisco/DCNMPwn.md",
+        "desc": "Insecure deserialization, Local Privilege Escalation, RCE"
+      },
+      {
+        "name": "Ruby Deserialization - Gadget on Rails",
+        "url": "https://httpvoid.com/Ruby-Deserialization-Gadget-On-Rails.md",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "\"Zero-Days\" Without Incident - Compromising Angular via Expired npm Publisher Email Domains",
+        "url": "https://thehackerblog.com/zero-days-without-incident-compromising-angular-via-expired-npm-publisher-email-domains-7kZplW4x/",
+        "desc": "Supply chain attack"
+      },
+      {
+        "name": "Insecure Bootstrap Process in Oracle Cloud CLI",
+        "url": "https://wwws.nightwatchcybersecurity.com/2022/02/06/insecure-bootstrap-process-in-oracle-cloud-cli/",
+        "desc": "Supply chain attack"
+      },
+      {
+        "name": "HigherLogic Community RCE Vulnerability",
+        "url": "https://blog.sorcery.ie/posts/higherlogic_rce/",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Malicious Kubernetes Helm Charts can be used to steal sensitive information from Argo CD deployments",
+        "url": "https://apiiro.com/blog/malicious-kubernetes-helm-charts-can-be-used-to-steal-sensitive-information-from-argo-cd-deployments/",
+        "desc": "Supply chain attack, CI/CD"
+      },
+      {
+        "name": "How I approached Dependency Confusion!",
+        "url": "https://hetroublemakr.medium.com/how-i-approached-dependency-confusion-272b46f66907",
+        "desc": "Dependency confusion"
+      },
+      {
+        "name": "Finding vulnerabilities in Swiss Post’s future e-voting system - Part 1",
+        "url": "https://www.reversemode.com/2022/01/finding-vulnerabilities-in-swiss-posts.html",
+        "desc": "Insecure deserialization, Cryptographic issues"
+      },
+      {
+        "name": "Searching for Deserialization Protection Bypasses in Microsoft Exchange (CVE-2022–21969)",
+        "url": "https://medium.com/@frycos/searching-for-deserialization-protection-bypasses-in-microsoft-exchange-cve-2022-21969-bfa38f63a62d",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "How I Saved Christmas for Google 🎄",
+        "url": "https://web.archive.org/web/20220325063636/https://bugs.0xdroopy.live/bugs/how-i-saved-the-christmas-for-google/",
+        "desc": "Dependency confusion"
+      },
+      {
+        "name": "WordPress Plugin Confusion: How an update can get you pwned",
+        "url": "https://vavkamil.cz/2021/11/25/wordpress-plugin-confusion-update-can-get-you-pwned/",
+        "desc": "Supply chain attack, WordPress plugin confusion, WordPress theme confusion"
+      },
+      {
+        "name": "Wordpress Plugin Update Confusion - The full guide how to scan and mitigate the next big Supply Chain Attack",
+        "url": "https://web.archive.org/web/20221001151628/https://galnagli.com/Wordpress_Plugin_Update_Confusion/",
+        "desc": "Supply chain attack, WordPress plugin confusion, WordPress theme confusion"
+      },
+      {
+        "name": "Finding Zero-Day Vulnerabilities in the Supply Chain",
+        "url": "https://medium.com/manomano-tech/finding-zero-day-vulnerabilities-in-the-supply-chain-28afa43b0f6e",
+        "desc": "CSTI, Signature bypass"
+      },
+      {
+        "name": "The Nomulus rift",
+        "url": "https://irsl.medium.com/the-nomulus-rift-935a3c4d9300",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "Detecting Jackson deserialization vulnerabilities with CodeQL",
+        "url": "https://blog.gypsyengineer.com/en/security/detecting-jackson-deserialization-vulnerabilities-with-codeql.html",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "MSRC is confused! 😕",
+        "url": "https://web.archive.org/web/20210910154714/https://ricardoiramar.medium.com/msrc-is-confused-5d86b23c2e88",
+        "desc": "Dependency confusion"
+      },
+      {
+        "name": "Basic recon to RCE",
+        "url": "https://www.jomar.fr/posts/2021/basic_recon_to_rce/",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Remote code execution through unsafe unserialize in PHP",
+        "url": "https://www.sjoerdlangkemper.nl/2021/04/04/remote-code-execution-through-unsafe-unserialize/",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "CVE-2021-27076: A Replay-style Deserialization Attack Against Sharepoint",
+        "url": "https://www.thezdi.com/blog/2021/3/17/cve-2021-27076-a-replay-style-deserialization-attack-against-sharepoint",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies",
+        "url": "https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610",
+        "desc": "Dependency confusion"
+      },
+      {
+        "name": "Applying Offensive Reverse Engineering to Facebook Gameroom",
+        "url": "https://spaceraccoon.dev/applying-offensive-reverse-engineering-to-facebook-gameroom",
+        "desc": "Insecure deserialization"
+      },
+      {
+        "name": "Universal Deserialisation Gadget for Ruby 2.x-3.x",
+        "url": "https://devcraft.io/2021/01/07/universal-deserialisation-gadget-for-ruby-2-x-3-x.html",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Supply Chain Pollution: Hunting a 16 Million Download/Week npm Package Vulnerability for a CTF Challenge",
+        "url": "https://spaceraccoon.dev/supply-chain-pollution-hunting-a-16-million-download-week-npm-package",
+        "desc": "Prototype pollution"
+      },
+      {
+        "name": "Universal RCE with Ruby YAML.load",
+        "url": "https://staaldraad.github.io/post/2019-03-02-universal-rce-ruby-yaml-load/",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Ruby 2.x Universal RCE Deserialization Gadget Chain",
+        "url": "https://www.elttam.com/blog/ruby-deserialization/",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
+        "name": "Adobe ColdFusion Deserialization RCE (CVE-2017-11283, CVE-2017-11284)",
+        "url": "https://nickbloor.co.uk/2017/10/13/adobe-coldfusion-deserialization-rce-cve-2017-11283-cve-2017-11238/",
+        "desc": "Insecure deserialization, RCE, Java RMI"
+      },
+      {
+        "name": "Deserialization in Perl v5.8",
+        "url": "https://www.agarri.fr/blog/archives/2016/02/06/deserialization_in_perl_v5_8/index.html",
+        "desc": "Insecure deserialization, RCE"
+      },
+      {
         "name": "Pwning a Server using Markdown",
         "url": "https://blog.dixitaditya.com/pwning-a-server-using-markdown",
         "desc": "Security research and bug bounty writeup"
