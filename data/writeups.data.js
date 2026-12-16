@@ -13238,6 +13238,1756 @@ window.__cyberData = [
     "theme": "cat-idor",
     "links": [
       {
+        "name": "Zomatoooo! IDOR in Saved Payments",
+        "url": "https://prateeksrivastavaa.medium.com/zomatoooo-idor-in-saved-payments-f8c014879741",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I got my first $13500 bounty through Parameter Polluting (HPP)",
+        "url": "https://infosecwriteups.com/how-i-got-my-first-13500-bounty-through-parameter-polluting-hpp-179666b8e8bb",
+        "desc": "IDOR, XSS"
+      },
+      {
+        "name": "A Creative Way To Get Someones YouTube Videos Deleted + A Copyright Strike Against Their YouTube Channel",
+        "url": "https://secreltyhiddenwriteups.blogspot.com/2024/07/a-creative-way-to-get-someones-youtube.html",
+        "desc": "IDOR, Broken Access Control"
+      },
+      {
+        "name": "Bypassing ACLs – IDOR exploitation via HPP",
+        "url": "https://fortbridge.co.uk/research/idor-exploitation-via-hpp-api-hacking-case-study/",
+        "desc": "IDOR, HTTP parameter pollution"
+      },
+      {
+        "name": "IDOR on HackerOne Embedded Submission Form",
+        "url": "https://medium.com/pinoywhitehat/idor-on-hackerone-embedded-submission-form-9e59c6f044b3",
+        "desc": "IDOR, GraphQL"
+      },
+      {
+        "name": "How I was able to discover ATO Via IDOR vulnerability",
+        "url": "https://medium.com/@0x_xnum/idor-leads-to-account-takeover-of-all-users-ato-27af312c8481",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "Using E-Notation to bypass Access Control restrictions to access arbitrary user PII-discussions",
+        "url": "https://medium.com/@keizobugbounty/using-e-notation-to-bypass-access-control-restrictions-to-access-arbitrary-user-pii-discussions-1fa014b544d4",
+        "desc": "IDOR, Broken Access Control"
+      },
+      {
+        "name": "Bypassing an IDOR A couple of times — $$$$",
+        "url": "https://medium.com/@bxrowski0x/bypassing-an-idor-a-couple-of-times-4d67555a1545",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Bypass Admin approval, Mute Member and Posting Permissions for Only admins in Facebook groups",
+        "url": "https://blog.flawminers.com/index.php/2024/01/30/bypass-admin-approval-mute-member-and-posting-permissions-for-only-admins-in-facebook-groups/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Disclose private mockups for other users in facebook Creative Hub",
+        "url": "https://blog.flawminers.com/index.php/2024/01/30/disclose-private-mockups-for-other-users-in-facebook-creative-hub/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Persistent Distorted Posts Issue and Unremovable Content in Facebook Group",
+        "url": "https://blog.flawminers.com/index.php/2024/01/30/persistent-distorted-posts-issue-and-unremovable-content-in-facebook-group/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Add comment on a private Oculus Developer support",
+        "url": "https://blog.flawminers.com/index.php/2024/01/30/add-comment-on-a-private-oculus-developer-support/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Disclose latest stream video asset earnings for any gaming streamer page",
+        "url": "https://blog.flawminers.com/index.php/2024/01/30/disclose-latest-stream-video-asset-earnings-for-any-gaming-streamer-page/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Send messages through notification to facebook & workplace users without getting blocked",
+        "url": "https://blog.flawminers.com/index.php/2024/01/30/send-messages-through-notification-to-facebook-workplace-users-without-getting-blocked/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Break saved option for other users in facebook – From N/A to valid bug",
+        "url": "https://blog.flawminers.com/index.php/2024/01/30/break-saved-option-for-other-users-in-facebook-from-n-a-to-valid-bug/",
+        "desc": "IDOR, DoS"
+      },
+      {
+        "name": "Sign up for Brand Collabs Manager on behalf of other page admins – Privilege Escalation",
+        "url": "https://blog.flawminers.com/index.php/2024/01/30/sign-up-for-brand-collabs-manager-on-behalf-of-other-page-admins-privilege-escalation/",
+        "desc": "IDOR, Privilege escalation"
+      },
+      {
+        "name": "Chaining IDOR and Host Header can takeover 18 Billion of users account",
+        "url": "https://nullr3x.medium.com/chaining-idor-and-host-header-can-takeover-18-billion-of-users-account-3f0c3fdbc29b",
+        "desc": "IDOR, Host header injection, Password reset, Account takeover"
+      },
+      {
+        "name": "How I was able to delete any image in Facebook community question forum",
+        "url": "https://blog.flawminers.com/index.php/2024/01/17/how-i-was-able-to-delete-any-image-in-facebook-community-question-forum-1500/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Unauthorized Disclosure of Video Thumbnails in Facebook Workplace",
+        "url": "https://blog.flawminers.com/index.php/2024/01/17/unauthorized-disclosure-of-video-thumbnails-in-facebook-workplace-3000/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How to Discover IDOR from a Blank Page — Bug Bounty Tuesday",
+        "url": "https://medium.com/@kerstan/how-to-discovered-idor-from-a-blank-page-bug-bounty-tuesday-5af784533d1a",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Adding Descriptions to Instagram Posts on Behalf of Other Users",
+        "url": "https://blog.flawminers.com/index.php/2024/01/16/adding-descriptions-to-instagram-posts-on-behalf-of-other-users-6500/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Disclose private attachments in Facebook Messenger Infrastructure",
+        "url": "https://blog.flawminers.com/index.php/2024/01/15/disclose-private-attachments-in-facebook-messenger-infrastructure-15000/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I Prevented a Mass Data Breach - $15,000 bounty - @bxmbn",
+        "url": "https://bxmbn.medium.com/how-i-prevented-a-mass-data-breach-15-000-bounty-bxmbn-1096e6400e3d",
+        "desc": "IDOR"
+      },
+      {
+        "name": "I received a Bank offer in my mailbox and discovered an IDOR vulnerability - $5,000 bounty - @bxmbn",
+        "url": "https://bxmbn.medium.com/i-received-a-bank-offer-in-my-mailbox-and-discovered-an-idor-vulnerability-5-000-bounty-bxmbn-5209cab1fba8",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I could view any Facebook Groups Notes media, and they paid me a $10,000",
+        "url": "https://medium.com/@rajasudhakar/how-i-could-view-any-facebook-groups-notes-media-and-they-paid-me-a-10-000-fe22f8949d7c",
+        "desc": "IDOR"
+      },
+      {
+        "name": "An IDOR lead joins any group makes me $2,500",
+        "url": "https://infosecwriteups.com/an-idor-leads-join-any-group-makes-me-2-500-406eb9e463a3",
+        "desc": "IDOR"
+      },
+      {
+        "name": "(IDOR) How do I find the first vulnerability with a $2500 bounty on hackerone.",
+        "url": "https://medium.com/@muhammadiman2468/idor-how-do-i-find-the-first-vulnerability-with-a-2500-bounty-on-hackerone-7afb3d8b5739",
+        "desc": "IDOR"
+      },
+      {
+        "name": "[IDOR] $400 — Deleting Other Project in Shopee",
+        "url": "https://aryasec.medium.com/idor-400-deleting-other-project-in-shopee-657239913416",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Using Browser Tools For Bug Hunting: An Interesting 0$ Write IDOR On Instagram",
+        "url": "https://faizanwrites.medium.com/using-browser-tools-for-bug-hunting-an-interesting-0-write-idor-on-instagram-7d5318299c1a",
+        "desc": "IDOR, iOS"
+      },
+      {
+        "name": "How I found two api vulnerabilities by analyzing JS source code",
+        "url": "https://medium.com/@mohammed0x04/how-i-found-two-api-vulnerabilities-using-website-source-code-6c4b0dc54d6f",
+        "desc": "IDOR, Broken Access Control"
+      },
+      {
+        "name": "Major Security Flaws in Popular QuickBlox Chat And Video Framework Expose Sensitive Data Of Millions",
+        "url": "https://claroty.com/team82/research/major-security-flaws-in-popular-quickblox-chat-and-video-framework-expose-sensitive-data-of-millions",
+        "desc": "IDOR, Information disclosure, Authentication bypass"
+      },
+      {
+        "name": "Account Takeover: Unraveling IDOR + Stored XSS Flaws in an NFT Marketplace",
+        "url": "https://medium.com/@pratiky054/account-takeover-unraveling-idor-stored-xss-flaws-in-an-nft-marketplace-158679660fa7",
+        "desc": "IDOR, Stored XSS, Account takeover"
+      },
+      {
+        "name": "Advisory: IDOR in Microsoft Teams Allows for External Tenants to Introduce Malware",
+        "url": "https://labs.jumpsec.com/advisory-idor-in-microsoft-teams-allows-for-external-tenants-to-introduce-malware/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "The Unexpected “0” Master ID for Account Data Manipulation",
+        "url": "http://www.firstsight.me/2023/06/the-unexpected-0-master-id-for-account-data-manipulation/",
+        "desc": "IDOR, Broken Access Control"
+      },
+      {
+        "name": "IDOR, unpin posts for fun.",
+        "url": "https://medium.com/@omarahmed_13016/idor-unpin-posts-for-fun-18f628eaef24",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Critical vulnerability on TP-Link service or how I got 0$",
+        "url": "https://infosecwriteups.com/critical-finding-on-tp-link-service-or-how-i-got-0-fc86a0e52eaf",
+        "desc": "Account verification bypass, IDOR, Information disclosure, Account takeover"
+      },
+      {
+        "name": "One Bug at a Time: I failed my quiz on purpose to get $1,000!",
+        "url": "https://medium.com/@atomiczsec/one-bug-at-a-time-my-first-paid-bug-1-000-idor-4b89b63b2b4b",
+        "desc": "IDOR"
+      },
+      {
+        "name": "[Responsible Disclosure] How we could have deleted any Linkedin post",
+        "url": "https://www.pingsafe.com/blog/linkedin-vulnerability-delete-any-post",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Let me Unmask my next 👻",
+        "url": "https://crypt0g30rgy.github.io/post/TinderBug",
+        "desc": "IDOR, Payment bypass"
+      },
+      {
+        "name": "Credit card statement disclosure vulnerability in Viseca's eXpense portal",
+        "url": "https://www.pentagrid.ch/de/blog/viseca-expense-credit-card-statement-disclosure/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "CVE-2023–24625 / IDOR in Faveo Service Desk",
+        "url": "https://cupc4k3.lol/cve-2023-24625-idor-in-faveo-service-desk-37a63f53d896",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Accessing to Data Sources of any Facebook Business account via IDOR in GraphQL",
+        "url": "https://medium.com/@mukundbhuva/accessing-the-data-sources-of-any-facebook-business-account-via-idor-in-graphql-1fc963ad3ecd",
+        "desc": "IDOR, GraphQL"
+      },
+      {
+        "name": "IDOR on bitdefender.com",
+        "url": "https://hopesamples.blogspot.com/2023/03/idor-on-bitdefendercom.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR Leads to MASS Account Takeover",
+        "url": "https://yaseenzubair.medium.com/idor-leads-to-mass-account-takeover-7548a03f5672",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "IDOR - Inside the Session Storage",
+        "url": "https://shahjerry33.medium.com/idor-inside-the-session-storage-88af485fc899",
+        "desc": "IDOR"
+      },
+      {
+        "name": "An IDOR vulnerability often hides many others",
+        "url": "https://infosecwriteups.com/an-idor-vulnerability-often-hides-many-others-2893ddd0a0d7",
+        "desc": "IDOR, GraphQL"
+      },
+      {
+        "name": "How I Found an Insecure Direct Object Reference in TikTok",
+        "url": "https://medium.com/@mrhavit/how-i-found-an-insecure-direct-object-reference-in-tiktok-c7303addf223",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Discovered a Critical IDOR and Earned $900 for My First P1 Vulnerability!",
+        "url": "https://medium.com/@abhisekr/discovered-a-critical-idor-and-earned-900-for-my-first-p1-vulnerability-57c1e72f42c1",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Bypassing E2E encryption leads to multiple high vulnerabilities.",
+        "url": "https://melotover.medium.com/bypassing-e2e-encryption-leads-to-multiple-high-vulnerabilities-65b708e5ad84",
+        "desc": "IDOR, SSRF"
+      },
+      {
+        "name": "Meta Quest: Attacker could make any Oculus user to follow (subscribe) him without any approval",
+        "url": "https://www.vulnano.com/2023/01/meta-quest-attacker-could-make-any.html",
+        "desc": "IDOR, Broken authorization"
+      },
+      {
+        "name": "Delete any Video or Reel on Facebook (11,250$)",
+        "url": "https://bugreader.com/social/write-ups-general-delete-any-video-or-reel-on-facebook-11-250--100965",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Zero Click To Account Takeover (IDOR + XSS)",
+        "url": "https://m7arm4n.medium.com/zero-click-to-account-takeover-idor-xss-98dd6cce63c4",
+        "desc": "IDOR, XSS, Account takeover"
+      },
+      {
+        "name": "[GraphQL IDOR]Leaking credit card information of 1000s of users",
+        "url": "https://infosecwriteups.com/graphql-idor-leaking-credit-card-information-of-1000s-of-users-d07eec732979",
+        "desc": "IDOR, GraphQL"
+      },
+      {
+        "name": "How I became a millionaire in 3h | Fintech Bug Bounty — Part 1",
+        "url": "https://0x4kd.medium.com/how-i-became-a-millionaire-in-3h-fintech-bug-bounty-part-1-90193c5bd86f",
+        "desc": "IDOR, Lack of rate limiting, Logic flaw"
+      },
+      {
+        "name": "Part 2",
+        "url": "https://0x4kd.medium.com/graphql-exploitation-techniques-fintech-bug-bounty-part-2-b05b9cb7d64b",
+        "desc": "IDOR, Lack of rate limiting, Logic flaw"
+      },
+      {
+        "name": "IDOR allows to assign deleted tasks to other members in Google Chat Space",
+        "url": "https://hopesamples.blogspot.com/2022/12/idor-allows-to-assign-deleted-tasks-to.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Scoring $$$ for a very simple bug : You don’t always need proxy tools",
+        "url": "https://medium.com/@mrd17x/scoring-for-a-very-simple-bug-you-dont-always-need-proxy-tools-872a832f83ea",
+        "desc": "IDOR"
+      },
+      {
+        "name": "[BAC/IDOR] How my father credit card help me to find this access control issue",
+        "url": "https://xcoder074.medium.com/bac-idor-how-my-father-credit-card-help-me-to-find-this-access-control-issue-7ff7c1ae463e",
+        "desc": "IDOR, Lack of rate limiting"
+      },
+      {
+        "name": "3 Step IDOR in HackerResume",
+        "url": "https://medium.com/@swapmaurya20/3-step-idor-in-hackerresume-a365f2632996",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Hacking on a plane: Leaking data of millions and taking over any account",
+        "url": "http://rez0.blog/hacking/2022/12/02/hacking-on-a-plane.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "The space creators can still see the members of the space, even after they have been removed from the space.",
+        "url": "https://hopesamples.blogspot.com/2022/11/the-space-creators-can-still-see.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Automating Unsolicited Richard Pics; Pwning 60,000 Digital Picture Frames",
+        "url": "https://www.scrawledsecurityblog.com/2022/11/automating-unsolicited-richard-pics.html",
+        "desc": "IDOR, Broken Access Control, Android, IoT"
+      },
+      {
+        "name": "How I hacked into a government e-learning website",
+        "url": "https://iamgk808.medium.com/how-i-hacked-into-a-government-e-learning-website-ce8da8fb4ccc",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "The Story Of A Strange / Stored IDOR.",
+        "url": "https://medium.com/@hf6452/a-story-of-a-strange-stored-idor-b6f2769bb6cb",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Google VRP (Acquisitions) — [Insecure Direct Object Reference] 2nd",
+        "url": "https://caesarevan23.medium.com/google-vrp-acquisitions-insecure-direct-object-reference-2nd-2ece9b185ade",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Some Tips to Finding IDORs more easily and Fixing them",
+        "url": "https://medium.com/@nxenon/some-tips-to-finding-idors-more-easily-and-fixing-them-2c9d0c58bb4a",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR on Unsubscribe emails to $200 bounty.",
+        "url": "https://medium.com/@shellyshubh/idor-on-unsubscribe-emails-to-200-bounty-ae16fb783b01",
+        "desc": "IDOR"
+      },
+      {
+        "name": "$1,000+ P1: PII Disclosure W/ IDOR",
+        "url": "https://medium.com/the-gray-area/1-000-p1-pii-disclosure-w-idor-cb344c55d52e",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Google VRP — [Insecure Direct Object Reference] $3133.70",
+        "url": "https://caesarevan23.medium.com/google-vrp-insecure-direct-object-reference-3133-70-a0e37023a4c7",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Fall account takeover via Amazon Cognito misconfiguration",
+        "url": "https://medium.com/@iknowhatodo/fall-account-takeover-via-amazon-cognito-misconfiguration-ba5975b06c24",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "Critical IDOR Vulnerability on Medium?",
+        "url": "https://infosecwriteups.com/critical-idor-vulnerability-on-medium-f78346edbcb1",
+        "desc": "IDOR"
+      },
+      {
+        "name": "In GUID We Trust",
+        "url": "https://www.intruder.io/research/in-guid-we-trust",
+        "desc": "IDOR, Password reset, Race condition, Account takeover"
+      },
+      {
+        "name": "Insecure Comments",
+        "url": "https://mearegtu.medium.com/insecure-comments-73399193f804",
+        "desc": "IDOR, Broken authorization"
+      },
+      {
+        "name": "How I found an IDOR Worth $1500",
+        "url": "https://adilnbabras.medium.com/how-i-found-an-idor-worth-1500-d5f78bc22a7e",
+        "desc": "IDOR"
+      },
+      {
+        "name": "7,500$ – IDOR on Apple [consultants.apple.com]",
+        "url": "https://apapedulimu.click/idor-on-apple/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Tag Myself in Your Favorite TikTok Artist Video [IDOR]",
+        "url": "https://apapedulimu.click/tag-myself-in-your-favorite-tiktok-artist-video-idor/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR leads to removing members from any Google Chat Space.",
+        "url": "https://hopesamples.blogspot.com/2022/09/idor-leads-to-removing-members-from-any.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Group expert's pending expertise request leaking on Facebook",
+        "url": "https://hopesamples.blogspot.com/2022/09/group-experts-pending-expertise-request.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Details about future collaboration profiles and pages have been revealed",
+        "url": "https://hopesamples.blogspot.com/2022/09/details-about-future-collaboration.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR “Insecure direct object references”, my first P1 in Bugbounty",
+        "url": "https://medium.com/@jedus0r/idor-insecure-direct-object-references-my-first-p1-in-bugbounty-fb01f50e25df",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I found my first SSRF to RCE!",
+        "url": "https://medium.com/@0x0Asif/how-i-found-my-first-rce-8f8033883dc4",
+        "desc": "IDOR, SSRF, RCE"
+      },
+      {
+        "name": "Viewing Instagram live streams anonymously without notifying the host",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0015",
+        "desc": "IDOR, Logic flaw, Privacy issue"
+      },
+      {
+        "name": "IDOR at Login function leads to leak user’s PII data",
+        "url": "https://eslam3kl.medium.com/idor-at-login-function-leads-to-leak-users-pii-data-d77e6613e9e0",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "The Million Dollar IDOR",
+        "url": "https://monish-basaniwal.medium.com/the-million-dollar-hack-8163892bfe2f",
+        "desc": "IDOR, Race condition, GraphQL"
+      },
+      {
+        "name": "Break the Logic: 5 Different Perspectives in Single Page (€1500)",
+        "url": "https://infosecwriteups.com/break-the-logic-5-different-perspectives-in-single-page-1500-5aa09da0fe7a",
+        "desc": "Client-side enforcement of server-side security, IDOR, Broken authorization"
+      },
+      {
+        "name": "Oracle SBC: Multiple Security Vulnerabilities Leading to Unauthorized Access and Denial of Service",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/oracle-sbc-multiple-security-vulnerabilities-leading-to-unauthorized-access-and-denial-of-service/",
+        "desc": "IDOR, Path traversal, DoS"
+      },
+      {
+        "name": "Business Logic Vulnerability via IDOR",
+        "url": "https://sagarsajeev.medium.com/business-logic-vulnerability-via-idor-6d510f1caea9",
+        "desc": "IDOR, Payment tampering"
+      },
+      {
+        "name": "Bypassing unexpected IDOR",
+        "url": "https://medium.com/@bharatsingh070601/bypassing-unexpected-idor-e6a9da2e0498",
+        "desc": "IDOR, 40x bypass"
+      },
+      {
+        "name": "Publicly Accessible Android Crash Reports Containing Sensitive Information",
+        "url": "https://medium.com/@xpertwhitehat/publicly-accessible-android-crash-reports-containing-sensitive-information-ec1220079f31",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "Digging JS files to find BUGs",
+        "url": "https://adnanmalik.info/blog/digging-js-files-to-find-bugs/",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "A Developer’s Nightmare: Story of a simple IDOR and some poor fixes worth $1125",
+        "url": "https://medium.com/@720922/a-developers-nightmare-story-of-a-simple-idor-and-some-poor-fixes-worth-1125-5ead70b0a1de",
+        "desc": "IDOR"
+      },
+      {
+        "name": "I mean, IDOR is NOT only about others ID",
+        "url": "https://infosecwriteups.com/i-mean-idor-is-not-only-about-others-id-2d26115072ba",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Hey Google Lets submit bug from Victim Account !",
+        "url": "https://virtuvil.medium.com/hey-google-lets-submit-bug-from-victim-account-af6a25d390e1",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Exploiting Arbitrary Object Instantiations in PHP without Custom Classes",
+        "url": "https://medium.com/@evilmango/this-is-what-i-call-mass-idor-20e6ec146c0e",
+        "desc": "Lack of rate limiting, Privilege escalation, IDOR, Account takeover"
+      },
+      {
+        "name": "How a Simple IDOR Led Me to Delete Any Account",
+        "url": "https://payatu.com/blog/rajesh.r/idor-to-account-deletion",
+        "desc": "IDOR, CSRF"
+      },
+      {
+        "name": "An interesting idor that allowed me to See all projects ($$$$ Bounty)",
+        "url": "https://hamzadzworm.medium.com/an-interesting-idor-that-allowed-me-to-see-all-projects-bounty-8cd74b5edf72",
+        "desc": "IDOR"
+      },
+      {
+        "name": "PII Disclosure of Apple Users ($10k)",
+        "url": "https://ahmdhalabi.medium.com/pii-disclosure-of-apple-users-10k-d1e3d29bae36",
+        "desc": "IDOR, Lack of rate limiting, Bruteforce, Information disclosure"
+      },
+      {
+        "name": "Exposing Millions of Voter ID card users’ details.",
+        "url": "https://infosecwriteups.com/exposing-millions-of-voter-id-card-users-details-8a993c9a5d35",
+        "desc": "IDOR, OTP bypass, Account takeover, Logic flaw"
+      },
+      {
+        "name": "My First Apple Bug And My First Writeup",
+        "url": "https://medium.com/@aravindb26/my-first-apple-bug-and-my-first-writeup-8a833e8e953c",
+        "desc": "IDOR, Email verification bypass"
+      },
+      {
+        "name": "Access control worth $2000 (everyone missed this IDOR+Access control between two admins.)",
+        "url": "https://medium.com/pentesternepal/access-control-worth-2000-everyone-missed-this-idor-access-control-between-two-admins-9745eaf15d21",
+        "desc": "IDOR, Broken Access Control"
+      },
+      {
+        "name": "Exploiting vulnerabilities in iOS Application",
+        "url": "https://lonewolf-raj.medium.com/exploiting-vulnerabilities-in-ios-application-cf5718910c47",
+        "desc": "IDOR, Bruteforce, Lack of rate limiting, Account takeover, iOS"
+      },
+      {
+        "name": "How I found a Critical Bug in Instagram and Got 49500$ Bounty From Facebook",
+        "url": "https://infosecwriteups.com/how-i-found-a-critical-bug-in-instagram-and-got-49500-bounty-from-facebook-626ff2c6a853",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Account Takeover by Chaining Two IDORs",
+        "url": "https://www.r29k.com/articles/bb/account-takeover-via-idors",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "How I Get Bounty From Takeover Account",
+        "url": "https://medium.com/@ryuukhagetsu/how-i-get-bounty-from-takeover-account-ed17cd838b2a",
+        "desc": "IDOR, Information disclosure, Password reset, Account takeover"
+      },
+      {
+        "name": "PayPal IDOR via billing Agreement Token (closed Informative, payment fraud)",
+        "url": "https://medium.com/@h4x0r_dz/paypal-idor-via-billing-agreement-token-closed-informative-payment-fraud-3245202fab38",
+        "desc": "IDOR"
+      },
+      {
+        "name": "A Tale of Confusing IDOR",
+        "url": "https://quip.com/Uks4AzL33oAu",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Takeover seller accounts worth billions & millions",
+        "url": "https://web.archive.org/web/20220513145411/https://pwnsec.ninja/2022/05/12/takeover-seller-accounts-worth-billions-millions/",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "IDOR (Insecure Direct Object Reference) leads to listing all valid Users and edit their Profiles",
+        "url": "https://medium.com/@Bishoo97x/idor-insecure-direct-object-reference-leads-to-listing-all-valid-users-and-edit-their-profiles-2d7bcba78890",
+        "desc": "IDOR"
+      },
+      {
+        "name": "The #100DaysOfHacking Challenge : A Game Changer for Me",
+        "url": "https://njmulsqb.engineer/2022/04/10/the-100daysofhacking-challenge.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Multiple vulnerability leading to account takeover in TikTok SMB subdomain.",
+        "url": "https://ahmadaabdulla.medium.com/vulnerabilitymultiple-vulnerability-leading-to-account-takeover-in-tiktok-smb-subdomain-c99e4a50b377",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I hacked one of the biggest airlines group of the world",
+        "url": "https://tarekbouali.com/posts/how-i-hacked-one-of-the-biggest-airlines-group-of-the-world/",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://webs3c.com/t/how-i-hacked-one-of-the-biggest-airlines-group-in-the-world/32",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "CloudKit Share Records leak the title of private iCloud files",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0014",
+        "desc": "IDOR, Broken Access Control"
+      },
+      {
+        "name": "Deleting account via support ticket",
+        "url": "https://web.archive.org/web/20220405093345/https://pwnsec.ninja/2022/03/26/deleting-account-via-support-ticket/",
+        "desc": "IDOR, Broken Access Control"
+      },
+      {
+        "name": "Broken Access Control - IDOR",
+        "url": "https://machevalia.blog/blog/broken-access-control-idor",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I Was Able To TakeOver Any Account On One Of Europe's Largest Media Companies",
+        "url": "https://medium.com/@tobydavenn/how-i-was-able-to-takeover-any-account-on-one-of-europes-largest-media-companies-e8d25e59c08",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "Story about more than 3.5 million PII leakage in Yahoo!!!",
+        "url": "https://dhakalbibek.medium.com/story-about-more-than-3-5-million-pii-leakage-in-yahoo-3a530210dcc6",
+        "desc": "IDOR, Information disclosure, iOS"
+      },
+      {
+        "name": "($$$) Broken Authentication and IDOR at [REDACTED]",
+        "url": "https://wahaz.medium.com/broken-authentication-and-idor-at-redacted-646de8d508e6",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Adobe bug bounty using IDOR, Confidential data leaks",
+        "url": "https://debprasadbanerjee502.medium.com/adobe-bug-bounty-using-idor-confidential-data-leaks-f6c55e5143d0",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Insecure Direct Object Reference Exposes all users of Microsoft Azure Independent Software Vendors",
+        "url": "https://mearegtu.medium.com/insecure-direct-object-reference-exposes-all-users-of-microsoft-azure-independent-software-vendors-bed3b45e509",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I was able to read any users confidential reports on a public level domain",
+        "url": "https://medium.com/@tobydavenn/how-i-was-able-to-read-any-users-confidential-reports-on-a-public-level-domain-1e563857b0b9",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR in support.mozilla.org through Code Review",
+        "url": "https://noob3xploiter.medium.com/idor-in-support-mozilla-org-through-code-review-ff2aa8ea1201",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Trim private live videos and access them (Meta bug bounty)",
+        "url": "https://medium.com/@yaala/trim-private-live-videos-and-access-them-a331447cc82a",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Story of critical security flaws I found in Glints",
+        "url": "https://tech-blog.cymetrics.io/en/posts/huli/how-i-hacked-glints-and-your-resume-en/",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "IDOR vulnerability on invoice and weak password reset leads to account take over",
+        "url": "https://medium.com/@damaidec/idor-vulnerability-on-invoice-and-weak-password-reset-leads-to-account-take-over-603b42143a8c",
+        "desc": "IDOR, Password reset, Account takeover, Payment tampering, Logic flaw"
+      },
+      {
+        "name": "How I was able to spoof any Instagram username on Instagram shop",
+        "url": "https://medium.com/@nvmeeet/how-i-was-able-to-spoof-any-instagram-username-on-instagram-shop-b4d6abdb474a",
+        "desc": "IDOR"
+      },
+      {
+        "name": "thisclosed_#1 - Full Account Takeover of ANY user via Insecure Direct Object Reference (IDOR) on reset password functionality",
+        "url": "https://blog.hckrt.com/blog/thisclosed_1/",
+        "desc": "IDOR, Password reset, Account takeover"
+      },
+      {
+        "name": "[IDOR] add or remove the linked publications from Author Publisher settings — Facebook Bug Bounty",
+        "url": "https://servicenger.com/mobile/idor-add-or-remove-the-linked-publications-from-author-publisher-settings-facebook-bug-bounty/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Broken Access Control",
+        "url": "https://mearegtu.medium.com/broken-access-control-cc6cfd793b15",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Gumtree – leaking your data and not really listening",
+        "url": "https://www.pentestpartners.com/security-blog/gumtree-leaking-your-data-and-not-really-listening/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I was able to change Reddit acquired Dubsmash’s music library sound tracks.",
+        "url": "https://web.archive.org/web/20240304202752/https://appsecure.security/how-i-was-able-to-change-reddit-acquired-dubsmashs-music-library-sound-tracks/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Accidental IDOR in eLearnSecurity to Knowing Your Address and Cert You Bought.",
+        "url": "https://www.p1boom.com/2021/12/accidental-idor-in-elearnsecurity-to.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "This is how i was able to See and Delete your Private Facebook Portal photos",
+        "url": "https://pathleax.medium.com/this-is-how-i-was-able-to-see-and-delete-your-private-facebook-portal-photos-a93ed22f875b",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Becoming A Super Admin In Someone Elses Gsuite Organization And Taking It Over",
+        "url": "https://secreltyhiddenwriteups.blogspot.com/2021/11/becoming-super-admin-in-someone-elses.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "HacktoberFest2k21 vulnerability: How users metadata can be changed via Auth JWT tokens leaking from waybackurls",
+        "url": "https://medium.com/@varmaanu001/hacktoberfest2k21-vulnerability-how-users-metadata-can-be-changed-via-auth-jwt-tokens-leaking-from-3028f8ad6991",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Never Give Up — Story of Hacking Dutch Government and Earning that Dutch Swag.",
+        "url": "https://medium.com/@bababounty99/never-give-up-story-of-hacking-dutch-government-and-earning-that-swag-b518cca81c78",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Unauthorized access to any user’s account.",
+        "url": "https://medium.com/@vikramroot/unauthorized-access-to-any-users-account-600e8efe7de0",
+        "desc": "IDOR, Authentication bypass, Account takeover"
+      },
+      {
+        "name": "Unauthorized access to any Facebook user’s draft profile picture frames",
+        "url": "https://web.archive.org/web/20231004134528/https://appsecure.security/unauthorized-access-to-any-face-book-users-draft-profile-picture-frames/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "A fever Worth 750$- [Accessing Private Projects ]",
+        "url": "https://medium.com/@shakti.gtp/a-fever-worth-750-accessing-private-projects-d113c561311f",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "A Small Tale of Account Takeover …",
+        "url": "https://medium.com/@sarveshblogs/a-small-tale-of-account-takeover-2eba07a6ef5f",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "How I hacked worldwide Tiktok users",
+        "url": "https://s3c.medium.com/how-i-hacked-world-wide-tiktok-users-24e794d310d2",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://web.archive.org/web/20210914214020/https://s3c.medium.com/how-i-hacked-world-wide-tiktok-users-24e794d310d2",
+        "desc": "IDOR"
+      },
+      {
+        "name": "$3133.70 Google Dialogflow IDOR Vulnerability",
+        "url": "https://asterfiester.medium.com/3133-70-google-dialogflow-idor-vulnerability-7a72771678dd",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Exposing Millions of IRCTC Passengers' ticket details.",
+        "url": "https://infosecwriteups.com/exposing-millions-of-irctc-passengers-ticket-details-53338280fb9e",
+        "desc": "IDOR"
+      },
+      {
+        "name": "$5000 Google IDOR Vulnerability Writeup",
+        "url": "https://asterfiester.medium.com/5000-google-idor-vulnerability-writeup-c7b45926abe9",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR Vulnerability In GraphQL Api On Website",
+        "url": "https://aidilarf.medium.com/idor-vulnerability-in-graphql-api-on-website-bc45e050d1d3",
+        "desc": "IDOR, GraphQL"
+      },
+      {
+        "name": "Breaking Application’s Logic to DOS Attack",
+        "url": "https://medium.com/nerd-for-tech/breaking-applications-logic-to-dos-attack-88326cd0dd82",
+        "desc": "IDOR, DoS"
+      },
+      {
+        "name": "Hacking Dutch Government For a lousy T-shirt",
+        "url": "https://medium.com/pentesternepal/hacking-dutch-government-for-a-lousy-t-shirt-8e1fd1b56deb",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "How I Scored 2K Bounty via an IDOR",
+        "url": "https://infosecwriteups.com/how-i-scored-2k-bounty-via-an-idor-32eb2fa8aa1e",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Oauth client secret leak and possible IDOR leading to PII Disclosure",
+        "url": "https://web.archive.org/web/20210920030213/https://pmoc.netsoc.cloud/oauth-idor-pii/",
+        "desc": "IDOR, OAuth, Information disclosure"
+      },
+      {
+        "name": "Retrieve Archived Stories Of Any Public Instagram Account.",
+        "url": "https://web.archive.org/web/20210826141443/https://medium.com/@navnz/retrieve-archived-stories-of-any-public-instagram-account-b3f5a26851f5",
+        "desc": "IDOR, GraphQL"
+      },
+      {
+        "name": "How i was able to steal private files of any user on Larksuite",
+        "url": "https://web.archive.org/web/20210825045217/https://medium.com/@imunissar786/how-i-was-able-to-steal-private-files-of-any-user-on-larksuite-c0e2757429e2",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Story Of Unexpected Bugs",
+        "url": "https://medium.com/@nehpatel/story-of-unexpected-bugs-75734d51ac57",
+        "desc": "IDOR, XSS"
+      },
+      {
+        "name": "Account Takeover via Access Token Leakage",
+        "url": "https://tuhin1729.medium.com/account-takeover-via-access-token-leakage-687276953408",
+        "desc": "IDOR, Information disclosure, Account takeover"
+      },
+      {
+        "name": "How I found read/write access to the personal data of 3 million users of an E-commerce website?",
+        "url": "https://medium.com/@psr595bro/how-i-found-read-write-access-to-the-personal-data-of-3-million-users-of-an-e-commerce-website-b9026b0d4bd3",
+        "desc": "IDOR"
+      },
+      {
+        "name": "~/BugBounty/IDOR/”How I was able to exfiltrate any user’s credit coupons”",
+        "url": "https://ja1sharma.medium.com/bugbounty-idor-how-i-was-able-to-exfiltrate-any-users-credit-coupons-49631d9f3bc8",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Privilege Escalation | stealing user’s point | Bugcrowd",
+        "url": "https://medium.com/@abhinda1996/privilege-escalation-private-program-bugcrowd-831a7eb58b6c",
+        "desc": "IDOR, Privilege escalation"
+      },
+      {
+        "name": "Facebook Vulnerability: Expose Group Member — $3000",
+        "url": "https://medium.com/@muhammadsholikhin/facebook-vulnerability-expose-group-member-3000-cca809a53f6b",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Abusing JSON Web Token to steal accounts — 3000$",
+        "url": "https://filipaze.medium.com/abusing-json-web-token-to-steal-accounts-3000-b9f7daeaef81",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR on clientauthconfig.googleapis.com",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0009",
+        "desc": "IDOR"
+      },
+      {
+        "name": "View Other User Private Livestream Data",
+        "url": "https://gevakun.medium.com/view-other-user-private-livestream-data-e30a0acb5972",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Some ways to find more IDOR",
+        "url": "https://16521092.medium.com/some-ways-to-find-more-idor-da16c93954e5",
+        "desc": "IDOR"
+      },
+      {
+        "name": "This is how I was able to see Private, Archived Posts/Stories of users on Instagram without following them",
+        "url": "https://fartademayur.medium.com/this-is-how-i-was-able-to-see-private-archived-posts-stories-of-users-on-instagram-without-de70ca39165c",
+        "desc": "IDOR, GraphQL"
+      },
+      {
+        "name": "Unexpected IDOR Vulnerability in [REDACTED] - [redacted].net (Write Up)",
+        "url": "https://blog.evanricafort.com/2021/06/2usd-idor-bug-in-redacted.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Finding and Exploiting Unintended Functionality in Main Web App APIs",
+        "url": "https://bendtheory.medium.com/finding-and-exploiting-unintended-functionality-in-main-web-app-apis-6eca3ef000af",
+        "desc": "IDOR, Information disclosure, Privilege escalation"
+      },
+      {
+        "name": "IDOR Leads To Leak Any Uber Eats Restaurant Analytics",
+        "url": "https://0xprial.com/idor-leads-to-leak-any-uber-eats-restaurant-analytics/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR leads to leaked the likes count even though is hidden by victim | YouTube ($XXXX)",
+        "url": "https://bloggerrando.blogspot.com/2021/04/idor-leads-to-how-many-likes-that-was.html",
+        "desc": "IDOR, Logic flaw"
+      },
+      {
+        "name": "(POC) Update business fyi message as Facebook page analyst",
+        "url": "https://edmundaa222.medium.com/poc-update-business-fyi-message-as-facebook-page-analyst-d36170fdede2",
+        "desc": "IDOR, GraphQL"
+      },
+      {
+        "name": "How I made it to Google HOF?",
+        "url": "https://sudhanshur705.medium.com/how-i-made-it-to-google-hof-f1cec85fdb1b",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR Vulenebility with empty response still exposing sensitive details of customers!",
+        "url": "https://rahulvarale.medium.com/idor-vulenebility-with-empty-response-still-exposing-sensitive-details-of-customers-bdce0a6a1b07",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR which allowed me to view Personal Email Addresses of More than 50K Users!",
+        "url": "https://web.archive.org/web/20210226210519/https://savirsuda.github.io/IDOR-to-view-personal-email-addresses-of-more-than-50k-users/",
+        "desc": "IDOR, Password reset"
+      },
+      {
+        "name": "IDOR via Websockets allow me to takeover any users account",
+        "url": "https://mokhansec.medium.com/idor-via-websockets-allow-me-to-takeover-any-users-account-23460dacdeab",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I Hacked Everyone’s Resume/CV’s and Got €€€",
+        "url": "https://vbharad.medium.com/how-i-hacked-everyones-resume-cv-s-and-got-851aaa4d75d9",
+        "desc": "IDOR, Broken authorization, Information disclosure"
+      },
+      {
+        "name": "Changing other users Episode title & description - IDOR Vulnerability in [REDACTED] (Write Up)",
+        "url": "https://blog.evanricafort.com/2021/02/idor-in-redacted.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Sending ephemeral message to any Facebook user",
+        "url": "https://servicenger.com/blog/mobile/sending-ephemeral-message-to-any-facebook-user/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Access developer tasks list of any Facebook Application (GraphQL IDOR)",
+        "url": "https://amineaboud.medium.com/access-developer-tasks-list-of-any-of-facebook-application-graphql-idor-62307c5e5b34",
+        "desc": "IDOR"
+      },
+      {
+        "name": "An Interesting Account Takeover Vulnerability",
+        "url": "https://avanishpathak46.medium.com/an-interesting-account-takeover-vulnerability-a1fbec0e01a",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "Bragging Rights(Part 1): Short story of a bug wave",
+        "url": "https://medium.com/bugbountywriteup/bragging-rights-part-1-short-story-of-a-bug-wave-dbb88f48b604",
+        "desc": "IDOR, Stored XSS, SSRF, Subdomain takeover, Hardcoded credentials"
+      },
+      {
+        "name": "IDOR Revealing Images CDN Links",
+        "url": "https://susanwagle123.medium.com/idor-revealing-images-cdn-links-6589e19bdbaf",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Stealing Your Private YouTube Videos, One Frame at a Time",
+        "url": "https://bugs.xdavidhu.me/google/2021/01/11/stealing-your-private-videos-one-frame-at-a-time/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Create post on any Facebook page",
+        "url": "https://www.darabi.me/2020/12/create-invisible-post-on-any-facebook.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Expose the email address of Workplace users",
+        "url": "https://ysamm.com/?p=588",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "API based IDOR to leaking Private IP address of 6000 businesses",
+        "url": "https://rafi-ahamed.medium.com/api-based-idor-to-leaking-private-ip-address-of-6000-businesses-6bc085ac6a6f",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Sensitive data leak using IDOR in integration service",
+        "url": "https://ronak-9889.medium.com/sensitive-data-leak-using-idor-in-integration-service-d9301be9c91e",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Worth $1,500 IDOR (Access Unauthorize Data)",
+        "url": "https://web.archive.org/web/20210123173946/https://protector47.medium.com/worth-1-500-idor-access-unauthorize-data-52604aec99",
+        "desc": "IDOR"
+      },
+      {
+        "name": "GraphQL IDOR in Facebook streamer dashboard.",
+        "url": "https://kailashbohara.com.np/blog/2020/11/18/GraphQL-IDOR-in-Facebook-streamer-dashboard/",
+        "desc": "IDOR, GraphQL"
+      },
+      {
+        "name": "Theoretically Possible To Practical Account Takeover",
+        "url": "https://ironfisto.medium.com/theoretically-possible-to-practical-account-takeover-c9383ab03f76",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "How i could take over any Account on a USA Department of Defense Website due to a simple IDOR",
+        "url": "https://web.archive.org/web/20221110072323/https://galnagli.com/DoD_IDOR/",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "The YouTube bug that allowed unlisted uploads to any channel",
+        "url": "https://medium.com/bugbountywriteup/the-youtube-bug-that-allowed-uploads-to-any-channel-3b41c7b7902a",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "My first bug on Google",
+        "url": "https://medium.com/bugbountywriteup/my-first-bug-on-google-observation-wins-1a13d0ea54b0",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Accidental Observation to Critical IDOR",
+        "url": "https://medium.com/bugbountywriteup/accidental-observation-to-critical-idor-d4d910a855bf",
+        "desc": "IDOR"
+      },
+      {
+        "name": "6k$ Worth Account Takeover via IDOR in Starbucks Singapore",
+        "url": "http://www.kamilonurozkaleli.com/posts/starbucks-singapore-account-takeover/",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "The Art of IDOR: 7 IDORs in Edm0d0",
+        "url": "https://medium.com/@pratyush1337/the-art-of-idor-7-idors-in-edm0d0-b86d683c8de9",
+        "desc": "IDOR"
+      },
+      {
+        "name": "PII Leakage via IDOR + Weak PasswordReset = Full Account Takeover",
+        "url": "https://medium.com/bugbountywriteup/pii-leakage-via-idor-weak-passwordreset-full-account-takeover-58d159f88d73",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "#Bugbounty- “How I was able to see other users Payments in a travel application” — IDOR #800$",
+        "url": "https://medium.com/@haxor8595/bugbounty-how-i-was-able-to-see-other-users-payments-in-a-travel-application-idor-800-2060db62cbbe",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "Privilege Escalation via Account Takeover on NodeBB Forum Software — Bug Bounty (512$) — CVE-2020–15149",
+        "url": "https://medium.com/bugbountywriteup/privilege-escalation-via-account-takeover-on-nodebb-forum-software-512-a593a7b1b4a4",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "Account Takeover via IDOR",
+        "url": "https://blog.deteact.com/account-takeover-via-idor/",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "Cloud firewall management API SNAFU put 500k SonicWall customers at risk",
+        "url": "https://www.pentestpartners.com/security-blog/cloud-firewall-management-api-snafu-put-500k-sonicwall-customers-at-risk/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Delete IDOR on a Fashion eCommerce Website",
+        "url": "https://techkranti.com/delete-idor-on-a-fashion-ecommerce-website/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Upload to the future",
+        "url": "https://medium.com/bugbountywriteup/upload-to-the-future-1fd38fd502bd",
+        "desc": "IDOR"
+      },
+      {
+        "name": "A Simple IDOR which should not be missed on dating site ;)",
+        "url": "https://medium.com/@vneelam609/a-simple-idor-which-should-not-be-missed-on-dating-site-c500cba8e6c3",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "Hack Till Your Last Breath",
+        "url": "https://medium.com/@totmukesh/hack-till-your-last-breath-3e58f4fb1738",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Idor in google product",
+        "url": "https://medium.com/@balook/idor-in-google-datastudio-google-com-f2fa51b763de",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Journey from low to critical bug $$$",
+        "url": "https://medium.com/@dheerajkmadhukar/journey-from-low-to-critical-bug-2ab98db2eec1",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Make Featured Product in any video",
+        "url": "https://medium.com/@yaala/make-featured-product-in-any-video-ec2bd4816ae4",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Taking Over Files in a chat —IDOR in Microsoft Teams",
+        "url": "https://medium.com/@alyanwar/taking-over-files-in-a-chat-idor-in-microsoft-teams-e5289c2efd0",
+        "desc": "IDOR"
+      },
+      {
+        "name": "[Writeup][Bug Bounty][Tokopedia] Manipulate Other User’s Cart and Wishlist on Tokopedia [EN]",
+        "url": "https://fadhilthomas.github.io/post/bug-bounty-tokopedia-03/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "All About Getting First Bounty with IDOR",
+        "url": "https://medium.com/bugbountywriteup/all-about-getting-first-bounty-with-idor-849db2828c8",
+        "desc": "IDOR"
+      },
+      {
+        "name": "[IDOR] Delete saved credit cards from any Business Manager Account — Facebook Bug Bounty",
+        "url": "https://medium.com/@rohitcoder/idor-delete-saved-credit-cards-from-any-business-manager-account-f28c773982eb",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Another image removal vulnerability on Facebook",
+        "url": "https://blog.darabi.me/2020/06/image-removal-vulnerability-on-facebook.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR in session cookie leading to Mass Account Takeover",
+        "url": "https://zonduu.medium.com/idor-in-session-cookie-leading-to-mass-account-takeover-d815ff3732d5",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "Chaining an IDOR with a business-logic error to achieve critical impact",
+        "url": "https://jub0bs.com/posts/2020-05-26-idor/",
+        "desc": "IDOR, Logic flaw"
+      },
+      {
+        "name": "How Source code reading helped me find an IDOR",
+        "url": "http://hack4bounty.com/how-source-code-reading-helped-me-find-an-idor/",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "My first 10k bdt bounty from an e-commerce site",
+        "url": "https://medium.com/@0xh7ml.py/my-first-10k-bdt-bounty-from-an-e-commerce-site-cec9d58e1f55",
+        "desc": "IDOR"
+      },
+      {
+        "name": "One Param => $10k",
+        "url": "https://medium.com/@bilalmerokhel/one-param-10k-9d80a33f5eb5",
+        "desc": "IDOR, XSS, Account takeover"
+      },
+      {
+        "name": "Chained Bugs [ Account TakeOver ]",
+        "url": "https://medium.com/@bilalmerokhel/chained-bugs-account-takeover-ceff67d1d55a",
+        "desc": "IDOR, XSS, Account takeover"
+      },
+      {
+        "name": "Hacking Razer Pay Ewallet App",
+        "url": "https://blog.sambal0x.com/2020/04/30/Hacking-razer-pay-ewallet-app.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How was i able to find privilege escalation.",
+        "url": "https://medium.com/@np20121996/how-was-i-able-to-find-privilege-escalation-b13366b97706",
+        "desc": "IDOR, Broken authorization"
+      },
+      {
+        "name": "Listing all registered email addresses on Google’s Crisis Map thanks to IDOR and incremental IDs",
+        "url": "https://websecblog.com/vulns/listing-email-addresses-on-google-crisis-map/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Stealing Videos From VLC",
+        "url": "https://www.inputzero.io/2020/03/idor-in-vlc-ios.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Blind IDOR in LinkedIn iOS application",
+        "url": "https://hailstorm1422.com/linkedin-blind-idor/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "A Simple IDOR to Account Takeover",
+        "url": "https://medium.com/@swapmaurya20/a-simple-idor-to-account-takeover-88b8a1d2ec24",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "Determine users with detailed role model on behalf of any Facebook Application",
+        "url": "https://www.amolbaikar.com/determine-users-with-detailed-role-model-on-behalf-of-any-facebook-application/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR leads to Data leakage and Profile Update",
+        "url": "https://web.archive.org/web/20200223073527/https://victoni.github.io/changing-userID-leads-to-data-leak/",
+        "desc": "IDOR, Bruteforce"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://0x00sec.org/t/idor-leads-to-data-leakage-and-profile-update/19025",
+        "desc": "IDOR, Bruteforce"
+      },
+      {
+        "name": "Easily leaking passenger information on an Airline",
+        "url": "https://medium.com/@zseano/easily-leaking-passenger-information-on-an-airline-18f99b22cf95",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://blog.bugbountyhunter.com/leaking-airline-passenger-info/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Disclose Full Admin List of any Facebook Applications",
+        "url": "https://www.amolbaikar.com/disclose-full-admin-list-of-any-facebook-applications/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Adding anyone including non-friend and blocked people as co-host in personal event!",
+        "url": "https://publish.whoisbinit.me/adding-anyone-including-non-friend-and-blocked-people-as-co-host-in-personal-event",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Accidental IDOR that Deleted Admin Account.",
+        "url": "https://medium.com/bugbountywriteup/accidental-idor-that-deleted-admin-account-d51264292b66",
+        "desc": "IDOR"
+      },
+      {
+        "name": "A Less Known Attack Vector, Second Order IDOR Attacks",
+        "url": "https://medium.com/@ozguralp/a-less-known-attack-vector-second-order-idor-attacks-14468009781a",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Story of an IDOR via HTTP",
+        "url": "https://footstep.ninja/posts/idor-via-http/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Airbnb : Steal Earning of Airbnb hosts by Adding Bank Account/Payment Method (IDOR)",
+        "url": "https://www.indoappsec.in/2019/12/airbnb-steal-earning-of-airbnb-hosts-by.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "GraphQL IDOR leads to information disclosure",
+        "url": "https://medium.com/bugbountywriteup/graphql-idor-leads-to-information-disclosure-175eb560170d",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Inf0rM@tion Disclosure via IDOR",
+        "url": "https://medium.com/@pratyush1337/inf0rm-tion-disclosure-via-idor-cff5541a9232",
+        "desc": "IDOR"
+      },
+      {
+        "name": "HTTP Request Smuggling + IDOR",
+        "url": "https://hipotermia.pw/bb/http-desync-idor",
+        "desc": "HTTP request smuggling, IDOR"
+      },
+      {
+        "name": "IDOR via Websockets",
+        "url": "https://footstep.ninja/posts/idor-via-websockets/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Stories Of IDOR-Part 2",
+        "url": "https://medium.com/bugbountywriteup/stories-of-idor-part-2-29d313a39e55",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I could delete Facebook Ask for Recommendations post’s place objects in comments",
+        "url": "https://medium.com/@rajasudhakar/how-i-could-delete-facebook-ask-for-recommendations-posts-place-objects-in-comments-b7c9bcdf1c92",
+        "desc": "IDOR"
+      },
+      {
+        "name": "[Writeup][Bug Bounty][Tokopedia] Manipulation of Likes in Product Reviews [EN]",
+        "url": "https://fadhilthomas.github.io/post/bug-bounty-tokopedia-01-en/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Chains on Chains!! Chaining several IDOR’s into Account Takeover(PART ONE)",
+        "url": "https://medium.com/@masonhck357/chains-on-chains-chaining-several-idors-into-account-takeover-part-one-373627f2910f",
+        "desc": "IDOR"
+      },
+      {
+        "name": "From Multiple IDORs leading to Code Execution on a different Host Container",
+        "url": "https://rahulr.in/idor-to-rce/",
+        "desc": "IDOR, RCE"
+      },
+      {
+        "name": "One Way to Find Hidden IDOR Vulnerability",
+        "url": "https://web.archive.org/web/20200807155301/https://gh0st.cn/archives/2019-10-01/1",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Stories Of IDOR",
+        "url": "https://medium.com/@hackrider/stories-of-idor-4966369e6d82",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Removing profile pictures for any Facebook user",
+        "url": "https://philippeharewood.com/removing-profile-pictures-for-any-facebook-user/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Read other user support tickets in https://support..com (Write Up)",
+        "url": "https://blog.evanricafort.com/2019/08/read-other-user-support-tickets-in.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Download predictions details of ads plans of any business.",
+        "url": "https://ysamm.com/?p=291",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Access portal of Facebook mobile retailers and see earnings and referrals reports.",
+        "url": "https://ysamm.com/?p=314",
+        "desc": "IDOR, Broken authorization"
+      },
+      {
+        "name": "Paypal bug $10K - All Secondary users account takeover leads to unauthorized money transfer from paypal business accounts",
+        "url": "https://web.archive.org/web/20210124152317/https://whitehathaji.blogspot.com/2019/07/paypal-bug-10k-all-secondary-users.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "1st Bounty Story | Rewarded 300$ (IDOR)",
+        "url": "https://medium.com/@mdhridoy_4607/1st-bounty-story-rewarded-300-idor-bc4e1708e8e0",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Story of an IDOR via Email",
+        "url": "https://footstep.ninja/posts/idor-via-email/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "The Bugs Are Out There, Hiding in Plain Sight",
+        "url": "https://medium.com/a-bugz-life/the-bugs-are-out-there-hiding-in-plain-sight-12d056613ea3",
+        "desc": "IDOR, SSRF, Information disclosure, CORS misconfiguration"
+      },
+      {
+        "name": "Account takeover on Airbnb acquisition | An Unusual Bug Part-2 🐛",
+        "url": "https://medium.com/@princechaddha/account-takeover-on-airbnb-acquisition-an-unusual-bug-part-2-45fab11dc407",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "Tale of account takeover — Sensitive info Disclosure + Broken Access Control",
+        "url": "https://medium.com/@sakyb7/tale-of-account-takeover-sensitive-info-disclosure-broken-access-control-cea0a5e3a1fd",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "Accidental IDOR",
+        "url": "https://medium.com/@saadahmedx/accidental-idor-8987a2728d4",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Download .arexport files for any public AR Studio Effect",
+        "url": "https://philippeharewood.com/download-arexport-files-for-any-public-ar-studio-effect/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR: Payment Fraud",
+        "url": "https://medium.com/@Vibhurushi_Chotaliya/idor-payment-fraud-99d330879c0d",
+        "desc": "IDOR, Payment tampering"
+      },
+      {
+        "name": "IDOR — Account Takeover",
+        "url": "https://medium.com/@saadahmedx/idor-account-takeover-1ff5a2d03b8b",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How spending our Saturday hacking earned us 20k",
+        "url": "https://web.archive.org/web/20201028215444/http://incidentsecurity.com/how-spending-our-saturday-hacking-earned-us-20k/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Account takeover using IDOR and the misleading case of error 403.",
+        "url": "https://medium.com/bugbountywriteup/account-takeover-using-idor-and-the-misleading-case-of-error-403-cb42c96ea310",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR Leads To Project Takeover",
+        "url": "https://medium.com/@hariharan21/idor-leads-to-project-takeover-548a1bfd4d66",
+        "desc": "IDOR"
+      },
+      {
+        "name": "A $5000 IDOR…",
+        "url": "https://medium.com/@mr_hacker/a-5000-idor-f4268fffcd2e",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I gained access to revenue and traffic data of thousands of Shopify stores",
+        "url": "https://blog.usejournal.com/how-i-gained-access-to-revenue-and-traffic-data-of-thousands-of-shopify-stores-b6fe360cc369",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Edmodo — IDOR to view private files of any class",
+        "url": "https://medium.com/@rohan_x3/edmodo-idor-to-view-private-files-of-any-class-2280676c84b8",
+        "desc": "IDOR"
+      },
+      {
+        "name": "EdM0d0 IDOR Vulnerabilities",
+        "url": "https://medium.com/@pratyush1337/edm0d0-idor-vulnerabilities-95ca8600ee1c",
+        "desc": "IDOR"
+      },
+      {
+        "name": "My very first bug: a dreaded dupe and then an IDOR jackpot!",
+        "url": "https://medium.com/h4x00r/my-very-first-bug-a-dreaded-dupe-and-then-an-idor-jackpot-d01b69f6fbae",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Disclosure of Pending Roles for any Facebook Page",
+        "url": "https://medium.com/@avinash_/disclosure-of-pending-roles-for-any-facebook-page-ab6e4e219f8e",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I was able to pwned 30000+ user’s webhook",
+        "url": "https://medium.com/@vis_hacker/how-i-was-able-to-pwned-30000-users-webhook-d26dc3420703",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Inserting malware into anyone’s Google Earth Projects Archive",
+        "url": "https://websecblog.com/vulns/google-earth-studio-vulnerability/",
+        "desc": "IDOR, XSS, Broken authorization"
+      },
+      {
+        "name": "Bug Writeup: FBCTF IDOR",
+        "url": "https://georgeosterweil.com/2019-02-20-fbctf-idor/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Disclose private attachments in Facebook Messenger Infrastructure - 15,000$",
+        "url": "https://medium.com/bugbountywriteup/disclose-private-attachments-in-facebook-messenger-infrastructure-15-000-ae13602aa486",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Hacking YouTube for #fun and #profit",
+        "url": "https://www.linkedin.com/pulse/hacking-youtube-fun-profit-alexandru-coltuneac/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Leak of private/in-development app ids, names and translation requests",
+        "url": "https://ysamm.com/?p=171",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I was able to Extract Information of Other Users- Exploiting IDOR",
+        "url": "https://medium.com/@rupika.luhach/how-i-was-able-to-extract-information-of-other-users-exploiting-idor-9f03aa72dd06",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Publish tweets by any other user",
+        "url": "https://medium.com/@kedrisec/publish-tweets-by-any-other-user-6c9d892708e3",
+        "desc": "IDOR"
+      },
+      {
+        "name": "AntiHack IDOR on Create Submission",
+        "url": "https://medium.com/@sahruldotid/antihack-idor-on-create-submission-ddb3cf40c26b",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Privilege Escalation to Highest Admin Privileges",
+        "url": "https://gauravnarwani.com/priv-esc-highest-admin/",
+        "desc": "IDOR, Privilege escalation"
+      },
+      {
+        "name": "Disclose page’s admins and its Monetization payout details",
+        "url": "https://ysamm.com/?p=60",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "Disclose page violations and its eligibility to use Ad-breaks",
+        "url": "https://ysamm.com/?p=64",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "Disclose Instagram business account linked to a Facebook page",
+        "url": "https://ysamm.com/?p=56",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "Expose business email and payment account balance of any Facebook commerce page.",
+        "url": "https://ysamm.com/?p=45",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "Reveal if a Facebook merchant page has pending or completed orders.",
+        "url": "https://ysamm.com/?p=42",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "Generate Access Tokens for any Facebook user",
+        "url": "https://ysamm.com/?p=35",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Workplace Logo ID to workplace owner name Disclosure Facebook Bug Bounty",
+        "url": "https://medium.com/@evilboyajay/workplace-logo-id-to-workplace-owner-name-disclosurefacebook-bug-bounty-e745db59d0bd",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Yes I can see your OTP",
+        "url": "https://web.archive.org/web/20191217045127/https://medium.com/vulnerables/yes-i-can-see-your-otp-9334cd27f021",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I was able to Harvest other Vine users IP address",
+        "url": "https://bugbountypoc.com/how-i-was-able-to-harvest-other-vine-users-ip-address",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I was able to delete Google Gallery Data [IDOR]",
+        "url": "https://medium.com/@yogeshtantak7788/how-i-was-able-to-delete-google-gallery-data-idor-53d2f303efff",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I Was Able To Takeover All User Account And Admin Panel",
+        "url": "https://addictivehackers.blogspot.com/2018/12/how-i-was-able-to-takeover-all-user.html",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "How I could have stolen your photos from Google",
+        "url": "https://avatao.com/blog-how-i-could-have-stolen-your-photos-from-google-my-first-3-bug-bounty-writeups/",
+        "desc": "Parameter tampering, Broken authorization, IDOR"
+      },
+      {
+        "name": "How I was able to generate Access Tokens for any Facebook user.",
+        "url": "https://medium.com/bugbountywriteup/how-i-was-able-to-generate-access-tokens-for-any-facebook-user-6b84392d0342",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "Change Anyone’s profile picture-Exploiting IDOR",
+        "url": "https://medium.com/@rupika.luhach/change-anyones-profile-picture-exploiting-idor-41369f5acf75",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Vine User’s Private information disclosure",
+        "url": "https://medium.com/@prial261/vine-users-private-information-disclosure-f1c55a3abbb6",
+        "desc": "IDOR, Information disclosure"
+      },
+      {
+        "name": "Duplicate but still cool",
+        "url": "https://medium.com/bugbountywriteup/duplicate-but-still-cool-236835685075",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "IDOR in JWT and the shortest token you will ever see {}.{“uid”: “1234567890”}",
+        "url": "https://medium.com/@plenumlab/idor-in-jwt-and-the-shortest-token-you-will-ever-see-uid-1234567890-4e02377ea03a",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Privilege Escalation like a Boss",
+        "url": "https://blog.securitybreached.org/2018/10/27/privilege-escalation-like-a-boss/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How Misconfigured API leaked user private information?",
+        "url": "https://medium.com/@Skylinearafat/how-misconfigured-api-leaked-user-private-information-e3e8c13e52e4",
+        "desc": "IDOR, Broken authorization"
+      },
+      {
+        "name": "Add comment on a private Oculus Developer bug report",
+        "url": "https://medium.com/bugbountywriteup/add-comment-on-a-private-oculus-developer-bug-report-93f35bc80b2c",
+        "desc": "IDOR, Broken authorization"
+      },
+      {
+        "name": "Add description to Instagram Posts on behalf of other users - 6500$",
+        "url": "https://medium.com/bugbountywriteup/add-description-to-instagram-posts-on-behalf-of-other-users-6500-7d55b4a24c5a",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Get as image function pulls any Insights/NRQL data from any New Relic account (IDOR)",
+        "url": "https://jonbottarini.com/2018/10/09/get-as-image-function-pulls-any-insights-nrql-data-from-any-new-relic-account-idor/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR, Content Spoofing and Url Redirection via unsubscribe email in Confluent",
+        "url": "https://medium.com/@justmorpheus/idor-content-spoofing-and-url-redirection-via-unsubscribe-email-in-confluent-1fa7398cfe7a",
+        "desc": "IDOR, Content spoofing, Open redirect"
+      },
+      {
+        "name": "IDOR User Account Takeover By Connecting My Facebook Account with victims Account",
+        "url": "https://blog.securitybreached.org/2018/09/16/idor-account-takeover-using-facebook/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "#BugBounty — How Naaptol (India’s popular home shopping company) Kept their Millions of User Data at Risk!",
+        "url": "https://medium.com/@logicbomb_1/bugbounty-how-naaptol-indias-popular-home-shopping-company-kept-their-millions-of-user-data-e414cd4151c",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR FACEBOOK: malicious person add people to the “Top Fans”",
+        "url": "https://medium.com/@UpdateLap/idor-facebook-malicious-person-add-people-to-the-top-fans-4f1887aad85a",
+        "desc": "IDOR"
+      },
+      {
+        "name": "YAHOO IDOR -elimination of any comment",
+        "url": "https://medium.com/@black_b/yahoo-idor-elimination-of-any-comment-e898f4f955f1",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR leads to account takeover",
+        "url": "https://web.archive.org/web/20220309092244/https://s0cket7.com/idor-account-takeover/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR leads to getting Access tokens of users linked to Google Drive on Edmodo",
+        "url": "https://medium.com/bugbountywriteup/idor-leads-to-getting-access-tokens-of-users-linked-to-google-drive-on-edmodo-3978017134bd",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I hacked a Crypto Exchange (Bug Bounty Writeup)",
+        "url": "https://steemit.com/cryptocurrency/@mabdullah22/how-i-hacked-a-crypto-exchange-bug-bounty-writeup",
+        "desc": "IDOR"
+      },
+      {
+        "name": "#BugBounty — @Paytm Customer Information is at risk — India’s largest digital wallet company",
+        "url": "https://medium.com/@logicbomb_1/bugbounty-paytm-customer-information-is-at-risk-indias-largest-digital-wallet-company-6f7116d4b2d5",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR FACEBOOK: malicious person add people to the \"Top Fans\"",
+        "url": "https://www.updatelap.com/2018/07/the-malicious-person-add-people-to-top.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Gsuite Hangouts Chat 5k IDOR",
+        "url": "https://secreltyhiddenwriteups.blogspot.com/2018/07/gsuite-hangouts-chat-5k-idor.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Chaining Multiple Vulnerabilities to Gain Admin Access",
+        "url": "https://www.nahamsec.com/posts/chaining-multiple-vulnerabilities-to-gain-admin-access",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "How I was able to see any private album passwrod in Picturepush — IDOR",
+        "url": "https://medium.com/@r99tiq/idor-how-i-was-able-to-see-any-private-album-passwrod-in-picturepush-264913f45e10",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How i HACKED admin account via password reset IDOR function of one private currency exchanger site",
+        "url": "https://medium.com/@aayushpokhrel/how-i-hacked-admin-account-via-password-reset-idor-of-one-private-currency-exchanger-site-51723c7c8704",
+        "desc": "IDOR, Account takeover, Password reset"
+      },
+      {
+        "name": "Disclose Private Video Thumbnail from Facebook WorkPlace",
+        "url": "https://medium.com/bugbountywriteup/disclose-private-video-thumbnail-from-facebook-workplace-52b6ec4d73b7",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I Get the Name of the Hotel (and other Data) that you ever Stay - Personal Data Leaks: Private Bug Bounty Program",
+        "url": "https://medium.com/@YoKoKho/idor-at-private-bug-bounty-program-that-could-leads-to-personal-data-leaks-d2536d026bf5",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR (at Private Bug Bounty Program) that could Leads to Personal Data Leaks",
+        "url": "http://firstsight.me/2018/04/idor-at-private-bug-bounty-program-that-could-leads-to-personal-data-leaks/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Spoof an user to create a description of a group in Flickr",
+        "url": "https://medium.com/@saamux/spoof-a-user-to-create-a-description-of-a-group-in-flickr-72b6b8432404",
+        "desc": "IDOR"
+      },
+      {
+        "name": "#BugBounty — ” Your details are saved into my account”-User info disclosure Vulnerability in Practo (India’s biggest healthcare app)",
+        "url": "https://medium.com/@logicbomb_1/bugbounty-your-details-are-saved-into-my-account-user-info-disclosure-vulnerability-in-practo-fe36930a1246",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I was able to delete any image in Facebook community question forum",
+        "url": "https://medium.com/@JubaBaghdad/how-i-was-able-to-delete-any-image-in-facebook-community-question-forum-a03ea516e327",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Modifying any Ad Space and Placement",
+        "url": "https://medium.com/@joshuaregio/modifying-any-ad-space-and-placement-e22c7cec050f",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I found IDOR on Twitter’s Acquisition – Mopub.com",
+        "url": "https://blog.securitybreached.org/2018/02/05/how-i-found-idor-on-twitters-acquisition-mopub-com/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Hunting Insecure Direct Object Reference Vulnerabilities for Fun and Profit (PART-1)",
+        "url": "https://codeburst.io/hunting-insecure-direct-object-reference-vulnerabilities-for-fun-and-profit-part-1-f338c6a52782",
+        "desc": "IDOR"
+      },
+      {
+        "name": "PART 2",
+        "url": "https://codeburst.io/hunting-insecure-direct-object-reference-vulnerabilities-for-fun-and-profit-part-2-af832d1c0bb6",
+        "desc": "IDOR"
+      },
+      {
+        "name": "View the bug subscriptions for any Oculus User",
+        "url": "https://philippeharewood.com/view-the-bug-subscriptions-for-any-oculus-user/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "#BugBounty — How I was able to read chat of users in an Online travel portal",
+        "url": "https://medium.com/bugbountywriteup/bugbounty-how-i-was-able-to-read-chat-of-users-in-an-online-travel-portal-c55a1787f999",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Hunting Insecure Direct Object Reference Vulnerabilities for Fun and Profit (PART-1)",
+        "url": "https://blog.securitybreached.org/2018/02/04/hunting-insecure-direct-object-reference-vulnerabilities-for-fun-and-profit-part-1/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Abusing internal API to achieve IDOR in New Relic",
+        "url": "https://www.jonbottarini.com/2018/01/02/abusing-internal-api-to-achieve-idor-in-new-relic/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Image removal vulnerability in Facebook polling feature",
+        "url": "https://blog.darabi.me/2017/11/image-removal-vulnerability-in-facebook.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Abusing new Claps feature in Medium",
+        "url": "https://medium.com/bugbountywriteup/abusing-new-claps-feature-in-medium-6bd8757a64a4",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Taking over every Ad on OLX (automated), an IDOR story",
+        "url": "https://kciredor.com/taking-over-every-ad-on-olx-automated-an-idor-story.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I Was Able To View Private Tweets Of Any Private Twitter Account",
+        "url": "https://medium.com/secjuice/how-i-was-able-to-view-private-tweets-of-any-private-twitter-account-86a9d2640ded",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR – Execute JavaScript into anyone account",
+        "url": "https://guptashubham.com/idor-execute-javascript-into-anyone-account/",
+        "desc": "IDOR, Stored XSS"
+      },
+      {
+        "name": "All About Hackerone Private Program Terapeak",
+        "url": "https://guptashubham.com/all-about-hackerone-private-program-terapeak/",
+        "desc": "IDOR, Reflected XSS"
+      },
+      {
+        "name": "IDOR on HackerOne Hacker Review “What Program Say”",
+        "url": "https://medium.com/japzdivino/idor-on-hackerone-hacker-review-what-program-say-885ce3989a6f",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Developer Luminate IDOR",
+        "url": "https://medium.com/@rojanrijal/developer-luminate-idor-42bd0d98e0c",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Improper Storage of Private Project’s Files",
+        "url": "https://medium.com/@arbazhussain/improper-storage-of-protected-projects-files-9ece8e9a4743",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Insecure Direct Object Reference In Facebook Events",
+        "url": "https://medium.com/@armaanpathan/idor-was-leading-to-privilege-escalation-and-violating-the-facebook-policy-355c67c654e6",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR While Connecting Social Account in Hackster.io",
+        "url": "https://medium.com/@arbazhussain/idor-while-connecting-social-account-in-hackster-io-2296b316b7a7",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Hey UserID x, what’s your secret token? Broken API enables me to leak/modify any users personal information",
+        "url": "https://zseano.medium.com/fun-with-mobile-apps-broken-api-leads-to-leak-of-millions-of-personal-information-e7eb0b9dcce7",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://blog.bugbountyhunter.com/user-id-leak/",
+        "desc": "IDOR, Account takeover"
+      },
+      {
+        "name": "How a simple IDOR become a $4K User Impersonation vulnerability",
+        "url": "https://shahmeeramir.com/how-a-simple-idor-become-a-4k-user-impersonation-vulnerability-705291b55c0d",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I hacked 23.900.000 tumblr domains at once :)",
+        "url": "https://web.archive.org/web/20170620023433/https://medium.com/@know.0nix/how-i-hack-23-900-000-tumblr-domains-at-once-341edad6e7cc",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Airbnb – Web to App Phone Notification IDOR to view Everyone’s Airbnb Messages",
+        "url": "https://buer.haus/2017/03/31/airbnb-web-to-app-phone-notification-idor-to-view-everyones-airbnb-messages/",
+        "desc": "IDOR"
+      },
+      {
+        "name": "IDOR in Facebook's Acquisition (Parse)",
+        "url": "http://www.pranav-venkat.com/2016/12/idor-in-facebooks-acquisition-parse.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "How I Could Compromise 4% (Locked) Instagram Accounts",
+        "url": "https://www.arneswinnen.net/2016/03/how-i-could-compromise-4-locked-instagram-accounts",
+        "desc": "IDOR, DoS, Broken authorization"
+      },
+      {
+        "name": "Leaking API keys in Bing Maps Portal",
+        "url": "https://medium.com/bugbountywriteup/how-i-got-listed-in-microsoft-hall-of-fame-8f96ca4535c2",
+        "desc": "IDOR"
+      },
+      {
+        "name": "The easiest bug bounties I have ever won",
+        "url": "https://josipfranjkovic.blogspot.com/2015/07/the-easiest-bug-bounties-i-have-ever-won.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "[Responsible disclosure] How I could have hacked 62.5 million Zomato Users",
+        "url": "https://web.archive.org/web/20200313201545/http://www.anandpraka.sh/2015/06/how-i-hacked-zomatocom-to-see-data-of.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "vimeo IDOR ( buying pro membership & ondemand videos for 0.1$ )",
+        "url": "http://nbsriharsha.blogspot.com/2015/01/vimeo-buying-pro-membership-ondemand.html",
+        "desc": "IDOR"
+      },
+      {
+        "name": "Delete any Photo from Facebook by Exploiting Support Dashboard - $12,500 Bug",
+        "url": "https://arulkumar.in/delete-any-photo-from-facebook-by-exploiting-support-dashboard",
+        "desc": "IDOR"
+      },
+      {
         "name": "Disclose Private Dashboard Chart's name and data in Facebook Analytics",
         "url": "https://bugreader.com/jubabaghdad@disclose-private-dashboard-charts-name-and-data-in-facebook-analytics-184",
         "desc": "Security research and bug bounty writeup"
