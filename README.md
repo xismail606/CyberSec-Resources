@@ -53,17 +53,17 @@ Live Demo
 
 ## Pages
 
-| Page | Description |
-| --- | --- |
-| **Home** | Landing page and overview of the project and its features |
-| **CyberSec Resources** (`resources.html`) | 972 tools across 22 categories (pentesting, OSINT, cloud, malware analysis, YouTube channels, etc.) |
-| **Top 100 Tools** (`top-100-tools.html`) | A focused collection of 100 essential cybersecurity tools across 10 domains |
-| **Free Labs** (`free-labs.html`) | 660 free TryHackMe rooms across 26 categories (Intro to Insane difficulty) |
-| **HTB & AD Labs** (`htb-labs.html`) | 220 Hack The Box / Active Directory machines, 0xdf walkthroughs, IppSec videos, Vulnlab chains, and ProLabs across 6 categories |
-| **Bug Bounty Writeups** (`bug-bounty-writeups.html`) | 7,069 real-world writeups across 49 categories (XSS, SSRF, IDOR, RCE, CSRF, etc.) |
-| **Bounty Platforms** (`bounty-platforms.html`) | 203 bug bounty programs, government VDPs, audit pools, QA platforms, and freelance networks across 12 categories |
-| **OSINT Arsenal** (`osint.html`) | 1,392 OSINT tools across 73 categories (breaches, dorks, domain lookup, threat intel, CTF challenges, etc.) |
-| **AI Tools** (`ai-tools.html`) | 77 AI models, coding agents, agent skills, and security frameworks across 7 categories |
+| Page                                                 | Description                                                                                                                     |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Home**                                             | Landing page and overview of the project and its features                                                                       |
+| **CyberSec Resources** (`resources.html`)            | 972 tools across 22 categories (pentesting, OSINT, cloud, malware analysis, YouTube channels, etc.)                             |
+| **Top 100 Tools** (`top-100-tools.html`)             | A focused collection of 100 essential cybersecurity tools across 10 domains                                                     |
+| **Free Labs** (`free-labs.html`)                     | 660 free TryHackMe rooms across 26 categories (Intro to Insane difficulty)                                                      |
+| **HTB & AD Labs** (`htb-labs.html`)                  | 220 Hack The Box / Active Directory machines, 0xdf walkthroughs, IppSec videos, Vulnlab chains, and ProLabs across 6 categories |
+| **Bug Bounty Writeups** (`bug-bounty-writeups.html`) | 7,069 real-world writeups across 49 categories (XSS, SSRF, IDOR, RCE, CSRF, etc.)                                               |
+| **Bounty Platforms** (`bounty-platforms.html`)       | 203 bug bounty programs, government VDPs, audit pools, QA platforms, and freelance networks across 12 categories                |
+| **OSINT Arsenal** (`osint.html`)                     | 1,392 OSINT tools across 73 categories (breaches, dorks, domain lookup, threat intel, CTF challenges, etc.)                     |
+| **AI Tools** (`ai-tools.html`)                       | 77 AI models, coding agents, agent skills, and security frameworks across 7 categories                                          |
 
 <hr>
 
@@ -71,30 +71,30 @@ Live Demo
 
 ## Resource Categories (22 Categories — 972 Tools)
 
-| # | Category | Example Tools |
-| --- | --- | --- |
-| 1 | **CTF & Learning Platforms** | TryHackMe, Hack The Box Academy, PortSwigger Web Security Academy |
-| 2 | **Security Resources & Wordlists** | SecLists, PayloadsAllTheThings, OAuth2 Threat Model |
-| 3 | **Email Intelligence** | Hunter.io, Snov.io, Prospeo |
-| 4 | **Network, DNS & Infrastructure** | Nmap, Wireshark, Shodan, Snort |
-| 5 | **Vulnerability Databases** | Exploit-DB, CVE, NVD, VulDB |
-| 6 | **Penetration Testing & Exploitation** | Burp Suite, Metasploit, Sqlmap, Nuclei, ffuf |
-| 7 | **Data Breach & Password Security** | DeHashed, Have I Been Pwned, Password Generator |
-| 8 | **Encoding, Decoding & Crypto** | CyberChef, Base64, JWT.io, Dogbolt |
-| 9 | **Hash Analysis & Cracking** | CrackStation, Hashcat, John the Ripper |
-| 10 | **Malware Analysis** | VirusTotal, ANY.RUN, MobSF |
-| 11 | **Steganography & Image Analysis** | Aperi'Solve, StegSeek, Steghide |
-| 12 | **System & Process Analysis** | Sysinternals, Autoruns, Process Explorer |
-| 13 | **Browser Extensions** | FoxyProxy, Wappalyzer, uBlock Origin, DotGit |
-| 14 | **Reporting & Note Taking** | Obsidian, Notion, XMind |
-| 15 | **Basic Security Tools** | ProjectDiscovery, favirecon, ppfuzz, bbr |
-| 16 | **Threat Intelligence & SIEM** | AlienVault OTX, AbuseIPDB, URLhaus, ThreatFox, MISP |
-| 17 | **Endpoint, Mobile & Forensics** | Autopsy, FTK Imager, Volatility, Jadx, Frida |
-| 18 | **Web Security & WAF** | OWASP ZAP, Wafw00f, Nikto, Arjun, ParamSpider |
-| 19 | **DevOps & Cloud Security** | ScoutSuite, Prowler, Trivy, Checkov, CloudBrute |
-| 20 | **Awesome Lists & E-Books** | Red Team Notes, Pentest Book, HackTricks, Awesome-Hacking |
-| 21 | **Certification Prep** | Open Exam Prep, INE eJPT notes, EWPTX notes |
-| 22 | **YouTube Channels** | NahamSec, Jhaddix, InsiderPhD, Bug Bounty Reports Explained |
+| #   | Category                               | Example Tools                                                     |
+| --- | -------------------------------------- | ----------------------------------------------------------------- |
+| 1   | **CTF & Learning Platforms**           | TryHackMe, Hack The Box Academy, PortSwigger Web Security Academy |
+| 2   | **Security Resources & Wordlists**     | SecLists, PayloadsAllTheThings, OAuth2 Threat Model               |
+| 3   | **Email Intelligence**                 | Hunter.io, Snov.io, Prospeo                                       |
+| 4   | **Network, DNS & Infrastructure**      | Nmap, Wireshark, Shodan, Snort                                    |
+| 5   | **Vulnerability Databases**            | Exploit-DB, CVE, NVD, VulDB                                       |
+| 6   | **Penetration Testing & Exploitation** | Burp Suite, Metasploit, Sqlmap, Nuclei, ffuf                      |
+| 7   | **Data Breach & Password Security**    | DeHashed, Have I Been Pwned, Password Generator                   |
+| 8   | **Encoding, Decoding & Crypto**        | CyberChef, Base64, JWT.io, Dogbolt                                |
+| 9   | **Hash Analysis & Cracking**           | CrackStation, Hashcat, John the Ripper                            |
+| 10  | **Malware Analysis**                   | VirusTotal, ANY.RUN, MobSF                                        |
+| 11  | **Steganography & Image Analysis**     | Aperi'Solve, StegSeek, Steghide                                   |
+| 12  | **System & Process Analysis**          | Sysinternals, Autoruns, Process Explorer                          |
+| 13  | **Browser Extensions**                 | FoxyProxy, Wappalyzer, uBlock Origin, DotGit                      |
+| 14  | **Reporting & Note Taking**            | Obsidian, Notion, XMind                                           |
+| 15  | **Basic Security Tools**               | ProjectDiscovery, favirecon, ppfuzz, bbr                          |
+| 16  | **Threat Intelligence & SIEM**         | AlienVault OTX, AbuseIPDB, URLhaus, ThreatFox, MISP               |
+| 17  | **Endpoint, Mobile & Forensics**       | Autopsy, FTK Imager, Volatility, Jadx, Frida                      |
+| 18  | **Web Security & WAF**                 | OWASP ZAP, Wafw00f, Nikto, Arjun, ParamSpider                     |
+| 19  | **DevOps & Cloud Security**            | ScoutSuite, Prowler, Trivy, Checkov, CloudBrute                   |
+| 20  | **Awesome Lists & E-Books**            | Red Team Notes, Pentest Book, HackTricks, Awesome-Hacking         |
+| 21  | **Certification Prep**                 | Open Exam Prep, INE eJPT notes, EWPTX notes                       |
+| 22  | **YouTube Channels**                   | NahamSec, Jhaddix, InsiderPhD, Bug Bounty Reports Explained       |
 
 ## Free Labs Categories (26 Categories — 660 Rooms)
 
@@ -205,13 +205,13 @@ CyberSec-Resources/
 
 ## Tech Stack
 
-| Layer | Technology |
-| --- | --- |
-| **Structure** | HTML5 (semantic) |
-| **Styling** | Vanilla CSS, CSS Variables, Glassmorphism |
-| **Logic** | Vanilla JavaScript (no frameworks) |
-| **Hosting** | GitHub Pages |
-| **Icons** | Google Favicons API + Emoji |
+| Layer         | Technology                                |
+| ------------- | ----------------------------------------- |
+| **Structure** | HTML5 (semantic)                          |
+| **Styling**   | Vanilla CSS, CSS Variables, Glassmorphism |
+| **Logic**     | Vanilla JavaScript (no frameworks)        |
+| **Hosting**   | GitHub Pages                              |
+| **Icons**     | Google Favicons API + Emoji               |
 
 <hr>
 
@@ -221,6 +221,8 @@ The OSINT resources included in this project are based in part on the awesome-os
 https://github.com/jivoi/awesome-osint
 
 Thanks to the original author and all contributors.
+
+Contributions, corrections, and new resource suggestions are welcome via issues and pull requests.
 
 <hr>
 
