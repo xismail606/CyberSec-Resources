@@ -43,6 +43,1336 @@ window.__cyberData = [
     "theme": "cat-general",
     "links": [
       {
+        "name": "Gotta cache 'em all: bending the rules of web cache exploitation",
+        "url": "https://portswigger.net/research/gotta-cache-em-all",
+        "desc": "Web cache poisoning, Web cache deception"
+      },
+      {
+        "name": "Teaching the Old .NET Remoting New Exploitation Tricks",
+        "url": "https://code-white.com/blog/teaching-the-old-net-remoting-new-exploitation-tricks/",
+        "desc": ".NET Remoting"
+      },
+      {
+        "name": "Repo Jacking: The Great Source-code Swindle",
+        "url": "https://snyk.io/blog/repo-jacking-the-great-source-code-swindle/",
+        "desc": "Repojacking"
+      },
+      {
+        "name": "Recursive Amplification Attacks: Botnet-as-a-Service",
+        "url": "https://www.praetorian.com/blog/recursive-amplification-attacks-botnet-as-a-service/",
+        "desc": "DDoS"
+      },
+      {
+        "name": "Anyone can Access Deleted and Private Repository Data on GitHub",
+        "url": "https://trufflesecurity.com/blog/anyone-can-access-deleted-and-private-repo-data-github",
+        "desc": "Cross Fork Object Reference (CFOR)"
+      },
+      {
+        "name": "Multi-sandwich attack with MongoDB Object ID or the scenario for real-time monitoring of web application invitations: a new use case for the sandwich attack",
+        "url": "https://www.aeth.cc/public/Article-Reset-Tolkien/multi-sandwich-article-en.html",
+        "desc": "Sandwich Attack"
+      },
+      {
+        "name": "How to Bypass Golang SSL Verification",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/how-to-bypass-golang-ssl-verification",
+        "desc": "SSL verification bypass"
+      },
+      {
+        "name": "Bidding Like a Billionaire - Stealing NFTs With 4-Char CSTIs",
+        "url": "https://matanber.com/blog/4-char-csti",
+        "desc": "CSTI"
+      },
+      {
+        "name": "Plormbing Your Prisma ORM With Time-based Attacks",
+        "url": "https://www.elttam.com/blog/plorming-your-primsa-orm/",
+        "desc": "ORM Leak, ReDoS, Timing attack"
+      },
+      {
+        "name": "The Dangers of Transition Mode",
+        "url": "https://trustedsec.com/blog/the-dangers-of-transition-mode",
+        "desc": "Wifi hacking"
+      },
+      {
+        "name": "3 Easy cash via cache",
+        "url": "https://medium.com/@mohamed0xmuslim/3-easy-cash-via-cache-99d600565ac5",
+        "desc": "Web cache deception"
+      },
+      {
+        "name": "Exploiting Cache Poisoning via Unkeyed Parameters and Headers in a Drupal Application",
+        "url": "https://medium.com/@abhijithknamboothiri96/exploiting-cache-poisoning-via-unkeyed-parameters-and-headers-in-a-drupal-application-db7a49a67ed4",
+        "desc": "Web cache poisoning"
+      },
+      {
+        "name": "Next.js and cache poisoning: a quest for the black hole",
+        "url": "https://zhero-web-sec.github.io/research-and-things/nextjs-and-cache-poisoning-a-quest-for-the-black-hole",
+        "desc": "Web cache poisoning"
+      },
+      {
+        "name": "Plormbing Your Django ORM",
+        "url": "https://www.elttam.com/blog/plormbing-your-django-orm/",
+        "desc": "ORM Leak, ReDoS"
+      },
+      {
+        "name": "Deno: Digging Tunnels out of a JS Sandbox",
+        "url": "https://secfault-security.com/blog/deno.html",
+        "desc": "V8 JavaScript engine, JS sandbox breakout"
+      },
+      {
+        "name": "HTTP/2 CONTINUATION Flood: Technical Details",
+        "url": "https://nowotarski.info/http2-continuation-flood-technical-details/",
+        "desc": "HTTP/2 CONTINUATION Flood, DDoS"
+      },
+      {
+        "name": "Unsecure time-based secret and Sandwich Attack - Analysis of my research and release of the “Reset Tolkien” tool",
+        "url": "https://www.aeth.cc/public/Article-Reset-Tolkien/secret-time-based-article-en.html",
+        "desc": "Sandwich Attack"
+      },
+      {
+        "name": "Making desync attacks easy with TRACE",
+        "url": "https://portswigger.net/research/trace-desync-attack",
+        "desc": "Desync attack, HTTP request smuggling, Web cache poisoning"
+      },
+      {
+        "name": "Securing the Computer Security Course: Discovering a Session Hijacking Vulnerability in EPFL's COM-301 Website",
+        "url": "https://www.thomashouhou.com/post/vulnerability-in-epfl-computer-security-course",
+        "desc": "Session management issue"
+      },
+      {
+        "name": "Source Code Disclosure in ASP.NET apps",
+        "url": "https://swarm.ptsecurity.com/source-code-disclosure-in-asp-net-apps/",
+        "desc": "Source code disclosure, ASP.NET"
+      },
+      {
+        "name": "Security Implications of net/textproto.Reader Misuse",
+        "url": "https://nowotarski.info/golang-textproto-reader/",
+        "desc": "Out Of Memory crash, Memory leak"
+      },
+      {
+        "name": "SCCM Hierarchy Takeover with High Availability",
+        "url": "https://posts.specterops.io/sccm-hierarchy-takeover-with-high-availability-7dcbd3696b43",
+        "desc": "SCCM site takeover"
+      },
+      {
+        "name": "CSP bypass on PortSwigger.net using Google script resources",
+        "url": "https://joaxcar.com/blog/2024/02/19/csp-bypass-on-portswigger-net-using-google-script-resources/",
+        "desc": "CSP bypass"
+      },
+      {
+        "name": "Cache Deception Without Path Confusion",
+        "url": "https://kuldeep.io/posts/web-cache-deception-without-path-confusion/",
+        "desc": "Web cache deception"
+      },
+      {
+        "name": "ModSecurity: Path Confusion and really easy bypass on v2 and v3",
+        "url": "https://blog.sicuranext.com/modsecurity-path-confusion-bugs-bypass/",
+        "desc": "WAF bypass, Path confusion"
+      },
+      {
+        "name": "Reversing and Tooling a Signed Request Hash in Obfuscated JavaScript",
+        "url": "https://buer.haus/2024/01/16/reversing-and-tooling-a-signed-request-hash-in-obfuscated-javascript/",
+        "desc": "JavaScript reversing, Signature bypass"
+      },
+      {
+        "name": "tRPC Security Research: Hunting for Vulnerabilities in Modern APIs",
+        "url": "https://medium.com/@LogicalHunter/trpc-security-research-hunting-for-vulnerabilities-in-modern-apis-b0d38e06fa71",
+        "desc": "tRPC"
+      },
+      {
+        "name": "(Response) Splitting Up Reverse Proxies To Reach Internal Only Paths",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/response-splitting-up-reverse-proxies-to-reach-internal-only-paths/",
+        "desc": "HTTP response splitting"
+      },
+      {
+        "name": "Exploiting QUIC's Path Validation",
+        "url": "https://seemann.io/posts/2023-12-18-exploiting-quics-path-validation/",
+        "desc": "QUIC"
+      },
+      {
+        "name": "SMTP Smuggling - Spoofing E-Mails Worldwide",
+        "url": "https://sec-consult.com/blog/detail/smtp-smuggling-spoofing-e-mails-worldwide/",
+        "desc": "SMTP smuggling"
+      },
+      {
+        "name": "When not to rely on Automated Tools",
+        "url": "https://medium.com/@rodriguezjorgex/when-not-to-rely-on-automated-tools-429b331e0613",
+        "desc": "Prototype pollution"
+      },
+      {
+        "name": "Tricks for Reliable Split-Second DNS Rebinding in Chrome and Safari",
+        "url": "https://www.intruder.io/research/split-second-dns-rebinding-in-chrome-and-safari",
+        "desc": "DNS rebinding"
+      },
+      {
+        "name": "Analyzing the SonicWall Custom Grub LUKS Encryption Modifications",
+        "url": "https://www.praetorian.com/blog/sonicwall-custom-grub-luks-encryption/",
+        "desc": "Reverse engineering"
+      },
+      {
+        "name": "We Hacked Ourselves With DNS Rebinding",
+        "url": "https://www.intruder.io/research/we-hacked-ourselves-with-dns-rebinding",
+        "desc": "DNS rebinding"
+      },
+      {
+        "name": "HTTP is dead... Long live HTTP?!",
+        "url": "https://blog.malicious.group/http-is-dead-long-live-http/",
+        "desc": "HTTP request smuggling, Web cache poisoning"
+      },
+      {
+        "name": "Forging signed commits on GitHub",
+        "url": "https://iter.ca/post/gh-sig-pwn/",
+        "desc": "Parsing issue, Regex, Signature bypass"
+      },
+      {
+        "name": "SCCM Hierarchy Takeover",
+        "url": "https://posts.specterops.io/sccm-hierarchy-takeover-41929c61e087",
+        "desc": "SCCM site takeover"
+      },
+      {
+        "name": "Van1338: Design Flaw in Riot Vanguard: $6,000",
+        "url": "https://github.com/kkent030315/Van1338",
+        "desc": "Game hacking"
+      },
+      {
+        "name": "Uncovering Web Cache Deception: A Missed Vulnerability in the Most Unexpected Places",
+        "url": "https://blog.agilehunt.com/blogs/security/web-cache-deception-attack-on-404-page-exposing-pii-data-to-unauthenticated-users",
+        "desc": "Web cache deception"
+      },
+      {
+        "name": "Bypass WAF by a simple trick gained $1000 bounty",
+        "url": "https://0xbartita.medium.com/bypass-waf-by-a-simple-trick-gained-1000-bounty-cfa0fa63779e",
+        "desc": "WAF bypass"
+      },
+      {
+        "name": "How Cross-Site Frame Counting Exposes Private Repositories On Github",
+        "url": "https://mr-medi.github.io/research/2023/07/31/exploring-cross-site-frame-counting-attacks.html",
+        "desc": "Cross-Site Frame Counting"
+      },
+      {
+        "name": "DNS Analyzer - Finding DNS vulnerabilities with Burp Suite",
+        "url": "https://sec-consult.com/blog/detail/dns-analyzer-finding-dns-vulnerabilities-with-burp-suite/",
+        "desc": "DNS"
+      },
+      {
+        "name": "Leaking secrets through caching with Bunny CDN",
+        "url": "https://httptoolkit.com/blog/bunny-cdn-caching-vulnerability/",
+        "desc": "Web cache poisoning"
+      },
+      {
+        "name": "One Electron to Rule Them All",
+        "url": "https://medium.com/@MalFuzzer/one-electron-to-rule-them-all-dc2e9b263daf",
+        "desc": "Electron"
+      },
+      {
+        "name": "googlesource.com access_token leak (Awarded $7500)",
+        "url": "https://ndevtk.github.io/writeups/2023/06/11/googlesource/",
+        "desc": "URL validation bypass, Regex, Token leak"
+      },
+      {
+        "name": "How I Hacked 100K+ Godaddy Users And Help To Secure For Free",
+        "url": "https://medium.com/pentesternepal/how-i-hacked-100k-godaddy-users-and-help-to-secure-for-free-65f172bd726a",
+        "desc": ".git folder disclosure"
+      },
+      {
+        "name": "Prototype Pollution Akamai",
+        "url": "https://github.com/Sudistark/BB-Writeups/blob/main/2023/prototype-pollution-akamai.md",
+        "desc": "Client-side prototype pollution, WAF bypass"
+      },
+      {
+        "name": "Reverse Engineering Coin Hunt World’s Binary Protocol",
+        "url": "https://research.nccgroup.com/2023/05/31/reverse-engineering-coin-hunt-worlds-binary-protocol/",
+        "desc": "Reverse engineering, Spoofing"
+      },
+      {
+        "name": "Discovering a Hidden Security Loophole: Rent luxury Cars for a Single Dollar",
+        "url": "https://medium.com/@yashsancheti24/discovering-a-hidden-security-loophole-rent-luxury-cars-for-a-single-dollar-706b4a7bf101",
+        "desc": "Payment tampering"
+      },
+      {
+        "name": "Ambushed by AngularJS: a hidden CSP bypass in Piwik PRO",
+        "url": "https://portswigger.net/research/ambushed-by-angularjs-a-hidden-csp-bypass-in-piwik-pro",
+        "desc": "CSP bypass"
+      },
+      {
+        "name": "State of DNS Rebinding in 2023",
+        "url": "https://research.nccgroup.com/2023/04/27/state-of-dns-rebinding-in-2023/",
+        "desc": "DNS rebinding"
+      },
+      {
+        "name": "Never Connect to RDP Servers Over Untrusted Networks",
+        "url": "https://www.gosecure.net/blog/2023/04/26/never-connect-to-rdp-servers-over-untrusted-networks/",
+        "desc": "RDP"
+      },
+      {
+        "name": "Bypassing Link Sharing Protection in Messenger Kids Parent’s Control Feature | Meta Bug Bounty",
+        "url": "https://zerocode-ph.medium.com/bypassing-link-sharing-protection-in-messenger-kids-parents-control-feature-meta-bug-bounty-e53f2d148bd9",
+        "desc": "URL validation bypass"
+      },
+      {
+        "name": "Impersonating Other Players with UDP Spoofing in Mirror",
+        "url": "https://blog.includesecurity.com/2023/04/impersonating-local-unity-players-with-udp-spoofing-in-mirror/",
+        "desc": "Game hacking, UDP spoofing, Reverse engineering"
+      },
+      {
+        "name": "How to narrow recon giving me $$$$ Bounty",
+        "url": "https://mmdz.ninja/2023/04/17/how-narrow-recon-giving-me-bounty/",
+        "desc": "Web cache deception"
+      },
+      {
+        "name": "Prototype Pollution in xml2js",
+        "url": "https://github.com/Sudistark/advisories/blob/main/2023/npm-package/xml2js.md",
+        "desc": "Prototype pollution"
+      },
+      {
+        "name": "Rooting A Common-criteria Certified Printer To Improve Opsec",
+        "url": "https://blog.redteam-pentesting.de/2023/rooting-printer/",
+        "desc": "Printer hacking"
+      },
+      {
+        "name": "Simple Bugs 0x02: Overwritting Uploaded Files",
+        "url": "https://vitorfalcao.com/posts/simple-bugs/overwritting-files/",
+        "desc": "Normalization"
+      },
+      {
+        "name": "Bypassing PPL in Userland (again)",
+        "url": "https://blog.scrt.ch/2023/03/17/bypassing-ppl-in-userland-again/",
+        "desc": "Kernel hacking, PPL bypass"
+      },
+      {
+        "name": "Wait Time Bypass for fun and Profit",
+        "url": "https://vijetareigns.medium.com/wait-time-bypass-for-fun-and-profit-c3837e6bb8ed",
+        "desc": "Rate limiting bypass"
+      },
+      {
+        "name": "Deanonymizing OpenSea NFT Owners via Cross-Site Search Vulnerability",
+        "url": "https://www.imperva.com/blog/deanonymizing-opensea-nft-owners-via-xs-leaks-vulnerability/",
+        "desc": "XS-Search"
+      },
+      {
+        "name": "Web Cache Poisoning - Capability to disable/deface the app.██████████.com (A tale of poisoning through the layers of caching)",
+        "url": "https://github.com/AnkitCuriosity/Write-Ups/blob/main/Web%20Cache%20Poisoning%20-%20Capability%20to%20disable%E2%88%95deface%20the%20app.vulnerable.com%20(A%20tale%20of%20poisoning%20through%20the%20layers%20of%20caching).md",
+        "desc": "Web cache poisoning"
+      },
+      {
+        "name": "Web Cache Deception Attack on a private bug bounty program",
+        "url": "https://medium.com/@snoopy101/web-cache-deception-attack-on-a-private-bug-bounty-program-52872cbdeedc",
+        "desc": "Web cache deception"
+      },
+      {
+        "name": "Grand Theft Auto - A peek of BLE relay attack",
+        "url": "https://rollingpwn.github.io/BLE-Relay-Aattck/",
+        "desc": "Bluetooth, BLE, Car hacking"
+      },
+      {
+        "name": "The Linux Kernel and the Cursed Driver",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/the-linux-kernel-and-the-cursed-driver",
+        "desc": "Kernel hacking, NULL pointer dereference"
+      },
+      {
+        "name": "How i hacked all Zendesk sites 265,000 site by one line",
+        "url": "https://mazoka777.medium.com/how-i-hacked-all-zendesk-sites-265-000-site-by-one-line-c6b6485a7a6",
+        "desc": "Web cache poisoning"
+      },
+      {
+        "name": "LDAP anonymous login story of my 3 simple P3 findings",
+        "url": "https://tamimhasan404.medium.com/ldap-anonymous-login-story-of-my-3-simple-p3-findings-d5b4a991b345",
+        "desc": "LDAP anonymous login"
+      },
+      {
+        "name": "How I got a 4 digits(₹) bounty from an Indian company",
+        "url": "https://rv09.medium.com/in-this-article-ill-tell-you-how-i-got-a-4-digits-bounty-from-an-indian-company-38e39a29f99e",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "URL Validation Bypass Using Browser URI Normalization",
+        "url": "https://marxchryz.medium.com/url-validation-bypass-using-browser-uri-normalization-cf545d33d13f",
+        "desc": "URL validation bypass"
+      },
+      {
+        "name": "VoIP Spoofing (Intigriti) 1,250€",
+        "url": "https://0xjin.medium.com/voip-spoofing-intigriti-1-250-57b99bf8bd2b",
+        "desc": "VoIP, Spoofing"
+      },
+      {
+        "name": "Unique Rate limit bypass worth 1800$",
+        "url": "https://infosecwriteups.com/unique-rate-limit-bypass-worth-1800-6e2947c7d972",
+        "desc": "Rate limiting bypass, Captcha bypass"
+      },
+      {
+        "name": "Email Graffiti: hacking old email",
+        "url": "https://trufflesecurity.com/blog/email-graffiti/index.html",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Chromium: Same Origin Policy bypass within a single site a.k.a. \"Google Roulette\"",
+        "url": "https://www.bentkowski.info/2022/11/google-roulette/",
+        "desc": "SOP bypass, Browser hacking"
+      },
+      {
+        "name": "Jit-Picking: Differential Fuzzing of JavaScript Engines",
+        "url": "https://mu00d8.me/paper/bernhard22jitpicking.pdf",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Comodo: From .Git to Takeover",
+        "url": "https://maordayanofficial.medium.com/comodo-from-git-to-takeover-803ffb8b57e3",
+        "desc": ".git folder disclosure"
+      },
+      {
+        "name": "Stormshield SNS cleartext password leak",
+        "url": "https://medium.com/@mehdi.alouache/stormshield-sns-cleartext-password-leak-b436ef312fe9",
+        "desc": "Use of GET request Method With sensitive query strings"
+      },
+      {
+        "name": "How 403 Forbidden Bypass got me NOKIA Hall Of Fame (HOF)",
+        "url": "https://infosecwriteups.com/how-403-forbidden-bypass-got-me-nokia-hall-of-fame-hof-8acbd2c1c2c8",
+        "desc": "403 bypass"
+      },
+      {
+        "name": "Client Side Desync Attack (CL.0 Request Smuggling) — Bounty of $150",
+        "url": "https://bpandasec.medium.com/client-side-desync-attack-cl-0-request-smuggling-bounty-of-150-327d3aeaeea6",
+        "desc": "HTTP request smuggling, Client-Side Desync attack"
+      },
+      {
+        "name": "Broken Link Hijacking — My Second Finding on Hackerone!",
+        "url": "https://mehedishakeel.medium.com/broken-link-hijacking-my-second-finding-on-hackerone-d715b0713fca",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "HTTP/3 connection contamination: an upcoming threat?",
+        "url": "https://portswigger.net/research/http-3-connection-contamination",
+        "desc": "HTTP connection contamination"
+      },
+      {
+        "name": "My First Critical Bug In HackerOne Platform",
+        "url": "https://web.archive.org/web/20221017025828/https://medium.com/@EX_097/my-first-critical-bug-in-hackerone-platform-2ce9adcb39a6",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "Some Vulnerabilities Don’t Have A Name",
+        "url": "https://checkmarx.com/blog/some-vulnerabilities-dont-have-a-name/",
+        "desc": "ReDoS, Memory leak"
+      },
+      {
+        "name": "Web application firewall bypass",
+        "url": "https://blog.yeswehack.com/yeswerhackers/web-application-firewall-bypass/",
+        "desc": "WAF bypass"
+      },
+      {
+        "name": "Technical Advisory – OpenJDK – Weak Parsing Logic in java.net.InetAddress and Related Classes",
+        "url": "https://research.nccgroup.com/2022/10/06/technical-advisory-openjdk-weak-parsing-logic-in-java-net-inetaddress-and-related-classes/",
+        "desc": "IP address validation bypass, Hostname validation bypass, URL parsing issue"
+      },
+      {
+        "name": "Melting the DNS Iceberg: Taking over your infrastructure Kaminsky style",
+        "url": "https://sec-consult.com/blog/detail/melting-the-dns-iceberg-taking-over-your-infrastructure-kaminsky-style/",
+        "desc": "DNS cache poisoning, Kaminsky attack, DNS"
+      },
+      {
+        "name": "Exploit Disclosure: Turning Thunderbird into a Decryption Oracle",
+        "url": "https://pseudorandom.resistant.tech/disclosing-security-and-privacy-issues-in-thunderbird.html",
+        "desc": "Privacy issue"
+      },
+      {
+        "name": "Abusing Broken Link In Fitbit (Google Acquisition)To Collect BugBounty Reports On Behalf Of Google !",
+        "url": "https://infosecwriteups.com/abusing-broken-link-in-fitbit-google-acquisition-to-collect-bugbounty-reports-on-behalf-of-google-5885a556eb7c",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Privacy Violation In Chat System",
+        "url": "https://rashahacks.com/privacy-violation-in-chat-system/",
+        "desc": "Privacy issue"
+      },
+      {
+        "name": "How to turn security research into profit: a CL.0 case study",
+        "url": "https://portswigger.net/research/how-to-turn-security-research-into-profit",
+        "desc": "HTTP request smuggling, Desync attack"
+      },
+      {
+        "name": "Using Hackability to uncover a Chrome infoleak",
+        "url": "https://portswigger.net/research/using-hackability-to-uncover-a-chrome-infoleak",
+        "desc": "SOP bypass"
+      },
+      {
+        "name": "Saving more than 100,000 website from a Watering Hole attack",
+        "url": "https://med-mahmoudi26.medium.com/saving-more-than-100-000-website-from-a-watering-hole-attack-a22f63a37f94",
+        "desc": "Web cache poisoning, Watering hole attack"
+      },
+      {
+        "name": "Web Cache Deception Escalates!",
+        "url": "https://www.usenix.org/conference/usenixsecurity22/presentation/mirheidari",
+        "desc": "Web cache deception"
+      },
+      {
+        "name": "Browser-Powered Desync Attacks: A New Frontier in HTTP Request Smuggling",
+        "url": "https://portswigger.net/research/browser-powered-desync-attacks",
+        "desc": "HTTP request smuggling, Desync attack"
+      },
+      {
+        "name": "Instagram photo was present in data backup nearly after two years being deleted.",
+        "url": "https://medium.com/@the_null_kid/instagram-photo-was-present-in-data-backup-nearly-after-two-years-being-deleted-f0e4d6e108",
+        "desc": "Privacy issue"
+      },
+      {
+        "name": "“ParseThru” – Exploiting HTTP Parameter Smuggling in Golang",
+        "url": "https://www.oxeye.io/blog/golang-parameter-smuggling-attack",
+        "desc": "HTTP Parameter Smuggling"
+      },
+      {
+        "name": "Vulnerability in Dahua’s ONVIF Implementation Threatens IP Camera Security",
+        "url": "https://www.nozominetworks.com/blog/vulnerability-in-dahua-s-onvif-implementation-threatens-ip-camera-security/",
+        "desc": "MiTM"
+      },
+      {
+        "name": "Disclosing information with a side-channel in Django",
+        "url": "https://www.sonarsource.com/blog/disclosing-information-with-a-side-channel-in-django/",
+        "desc": "Side channel attack"
+      },
+      {
+        "name": "How I Test For Web Cache Vulnerabilities + Tips And Tricks",
+        "url": "https://bxmbn.medium.com/how-i-test-for-web-cache-vulnerabilities-tips-and-tricks-9b138da08ff9",
+        "desc": "Web cache poisoning, Web cache deception"
+      },
+      {
+        "name": "Two faces of a same PDF document",
+        "url": "https://blog.fraktal.fi/two-faces-of-the-same-pdf-document-17e7a15522a0",
+        "desc": "PDF parser differential attack"
+      },
+      {
+        "name": "Widespread prototype pollution gadgets",
+        "url": "https://portswigger.net/research/widespread-prototype-pollution-gadgets",
+        "desc": "Prototype pollution"
+      },
+      {
+        "name": "Bypass CSP Using WordPress By Abusing Same Origin Method Execution",
+        "url": "https://octagon.net/blog/2022/05/29/bypass-csp-using-wordpress-by-abusing-same-origin-method-execution/",
+        "desc": "CSP bypass, Same Origin Method Execution"
+      },
+      {
+        "name": "Social Media Take Over = Easy Money",
+        "url": "https://hogarth45.medium.com/social-media-take-over-easy-money-aa6274b4b70d",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Spoofing SaaS Vanity URLs for Social Engineering Attacks",
+        "url": "https://www.varonis.com/blog/url-spoofing",
+        "desc": "URL spoofing"
+      },
+      {
+        "name": "Page Admin Disclosure when Posting a Reel",
+        "url": "https://zerocode-ph.medium.com/page-admin-disclosure-when-posting-a-reel-1bfac9bd7f71",
+        "desc": "Spoofing"
+      },
+      {
+        "name": "Prototype Pollution in fast-xml-parser",
+        "url": "https://github.com/Sudistark/advisories/blob/main/2023/npm-package/fast-xml-parser.md",
+        "desc": "Prototype pollution"
+      },
+      {
+        "name": "Privacy Disclosure on Facebook Lite after Creating a Post",
+        "url": "https://medium.com/@RheyJuls/privacy-disclosure-on-facebook-lite-after-creating-a-post-b12a1cad8d8a",
+        "desc": "Privacy issue"
+      },
+      {
+        "name": "Spoof as another Facebook user to report an impostor account",
+        "url": "https://zerocode-ph.medium.com/spoof-as-another-facebook-user-to-report-an-impostor-account-f2dd6683744d",
+        "desc": "Spoofing"
+      },
+      {
+        "name": "Hacked Instagram Handle Of Samsung….",
+        "url": "https://amit-lt.medium.com/hacked-instagram-handle-of-samsung-cb1a35990a90",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "How I bypassed 403 forbidden domain using a simple trick",
+        "url": "https://janmuhammadzaidi.medium.com/how-i-bypassed-403-forbidden-domain-using-a-simple-trick-c2d538de04b8",
+        "desc": "403 bypass"
+      },
+      {
+        "name": "My Experience of Hacking Dutch Government",
+        "url": "https://remonsec.com/posts/hacking-dutch-gov/",
+        "desc": "-"
+      },
+      {
+        "name": "Broken Link Hijacking - Mr. User-Agent",
+        "url": "https://shahjerry33.medium.com/broken-link-hijacking-mr-user-agent-cd124297f6e6",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Flask Security",
+        "url": "https://btlfry.gitlab.io/notes/posts/flask-security/",
+        "desc": "OIDC, Session management issue"
+      },
+      {
+        "name": "How I hacked my way to the top of DARPA’s hardware bug bounty",
+        "url": "https://readme.security/how-i-hacked-my-way-to-the-top-of-darpas-hardware-bug-bounty-b66ec53b1973",
+        "desc": "Hardware hacking"
+      },
+      {
+        "name": "Paytm-Broken Link Hijacking",
+        "url": "https://lohigowda.medium.com/paytm-broken-link-hijacking-11624e4e9eef",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Exploiting URL Parsers: The Good, Bad, And Inconsistent",
+        "url": "https://web-assets.claroty.com/exploiting-url-parsing-confusion.pdf",
+        "desc": "URL parsing issue, Parsing differentials"
+      },
+      {
+        "name": "How I found (and fixed) a vulnerability in Python",
+        "url": "https://www.tldr.engineering/how-i-found-and-fixed-a-vulnerability-in-python/",
+        "desc": "Web cache poisoning"
+      },
+      {
+        "name": "How I was able to bypass WAF and find the origin IP and a few sensitive files",
+        "url": "https://janmuhammadzaidi.medium.com/how-i-was-able-to-bypass-waf-and-find-the-origin-ip-and-a-few-sensitive-files-fc445180adb7",
+        "desc": "WAF bypass"
+      },
+      {
+        "name": "ProtoBuffer ReUtilization “New Way to Security Test GoogleCaptcha”",
+        "url": "https://medium.com/@Cho0k/protobuffer-reutilization-new-way-to-security-test-googlecaptcha-b3e0fc6cf7c4",
+        "desc": "Captcha bypass"
+      },
+      {
+        "name": "How I accessed the Sensitive document which I had already deleted",
+        "url": "https://pawanchhabria.medium.com/how-i-accessed-the-sensitive-document-which-i-had-already-deleted-adbc1e6fbb25",
+        "desc": "Privacy issue"
+      },
+      {
+        "name": "Exploiting Vulnerabilities in a TLD Registrar to Takeover Tether, Google, and Amazon",
+        "url": "https://palisade.consulting/blog/tld-hacking",
+        "desc": "TLD hacking"
+      },
+      {
+        "name": "Play The Opera Please",
+        "url": "https://www.inputzero.io/2021/04/play-the-opera-please.html",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "T-Reqs: HTTP Request Smuggling with Differential Fuzzing",
+        "url": "https://bahruz.me/publications/11847",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "Broken Link Hijacking — 404 Google Play Store— xxx$ Bounty",
+        "url": "https://proviesec.medium.com/broken-link-hijacking-404-google-play-store-xxx-bounty-96e79a8dfd71",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Unauthenticated Cache Purge",
+        "url": "https://medium.com/@priyanshbansal25/unauthenticated-cache-purge-c56fac8569e8",
+        "desc": "Unauthenticated cache purge"
+      },
+      {
+        "name": "A story of another awesome old school hacking that lead to a cool P1 bug",
+        "url": "https://infosecwriteups.com/a-story-of-another-awesome-old-school-hacking-that-lead-to-a-cool-p1-bug-f88da04b1ecf",
+        "desc": "403 bypass"
+      },
+      {
+        "name": "Abusing Slack’s file-sharing functionality to de-anonymise fellow workspace members",
+        "url": "https://jub0bs.com/posts/2021-10-12-xsleak-stack/",
+        "desc": "XSLeaks"
+      },
+      {
+        "name": "Bypassing 403 Protection To Get Pagespeed Admin Access",
+        "url": "https://sapt.medium.com/bypassing-403-protection-to-get-pagespeed-admin-access-822fab64c0b3",
+        "desc": "403 bypass"
+      },
+      {
+        "name": "Telegram users' privacy has been violated again. Messenger representatives demand not to disclose details",
+        "url": "https://habr.com/en/post/580582/",
+        "desc": "Privacy issue"
+      },
+      {
+        "name": "Pwn2Own 2021: Parallels Desktop Guest To Host Escape",
+        "url": "https://trenchant.io/pwn2own-2021-parallels-desktop-guest-to-host-escape/",
+        "desc": "VM escape"
+      },
+      {
+        "name": "Autodiscovering the Great Leak",
+        "url": "https://www.akamai.com/blog/security/autodiscovering-the-great-leak",
+        "desc": "Domain name collision"
+      },
+      {
+        "name": "Unlimited report user in Instagram (Facebook) leads to abuse risk.",
+        "url": "https://infosecwriteups.com/unlimited-report-user-in-instagram-facebook-leads-to-abuse-risk-efcca325aada",
+        "desc": "Lack of rate limiting"
+      },
+      {
+        "name": "How I Was Able To Send SMS From Google To Anyone | $$$ Google Vulnerability:",
+        "url": "https://asterfiester.medium.com/how-i-was-able-to-send-sms-from-google-to-anyone-google-vulnerability-3277ea0cc9d1",
+        "desc": "Content spoofing"
+      },
+      {
+        "name": "How I found my first AEM related bug.",
+        "url": "https://vedanttekale20.medium.com/how-i-found-my-first-aem-related-bug-5ea901aad3f4",
+        "desc": "LFR"
+      },
+      {
+        "name": "Spook.js: Attacking Google Chrome's Strict Site Isolation via Speculative Execution and Type Confusion",
+        "url": "https://www.spookjs.com",
+        "desc": "Browser hacking, Side-channel attack, Site Isolation bypass"
+      },
+      {
+        "name": "I owe your Request | HTTP Request Smuggling leads to Full Accounts takeover",
+        "url": "https://itsfading.github.io/posts/I-owe-your-Request-HTTP-Request-Smuggling-leads-to-Full-Accounts-takeover/",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "Confirming any new Email Address bug in Facebook (Part-4)",
+        "url": "https://lokeshdlk77.medium.com/confirming-any-new-email-address-bug-in-facebook-part-4-70cfe1b4dca5",
+        "desc": "Rate limiting bypass"
+      },
+      {
+        "name": "Bug Bounty Stories #1: Tale of CSP bypass in an electron app!",
+        "url": "https://web.archive.org/web/20220303093431/https://securitygoat.medium.com/bug-bounty-stories-1-tale-of-csp-bypass-in-an-electron-app-f669f6ecefc9",
+        "desc": "CSP bypass"
+      },
+      {
+        "name": "FragAttacks",
+        "url": "https://github.com/vanhoefm/fragattacks#fragattacks-fragmentation--aggregation-attacks",
+        "desc": "Wifi"
+      },
+      {
+        "name": "HackerOne report",
+        "url": "https://hackerone.com/reports/1238470",
+        "desc": "Wifi"
+      },
+      {
+        "name": "Guest Blog Post - Attacking the DevTools",
+        "url": "https://microsoftedge.github.io/edgevr/posts/attacking-the-devtools/",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Logical Flaw Resulting Path Hijacking",
+        "url": "https://infosecwriteups.com/logical-flaw-resulting-path-hijacking-dd4d1e1e832f",
+        "desc": "Namespace attack"
+      },
+      {
+        "name": "RFD Vulnerability And Content-Disposition Header Bypass Story!",
+        "url": "https://kabilan1290.medium.com/rfd-vulnerability-and-content-disposition-header-bypass-story-f8f962f54c7d",
+        "desc": "Reflected File Download"
+      },
+      {
+        "name": "Unencrypted HTTP Links to Google Scholar in Search",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0010",
+        "desc": "MiTM"
+      },
+      {
+        "name": "Whose app are you downloading? Link hijacking Binance’s shortlinks through AppsFlyer",
+        "url": "https://web.archive.org/web/20210711090831/https://palisade.consulting/blog/link-hijacking-binances-shortlinks-through-appsflyer",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Importance of burp history analysis to bypass 403",
+        "url": "https://infosecwriteups.com/importance-of-burp-history-analysis-to-bypass-403-afc7af6c08b",
+        "desc": "403 bypass"
+      },
+      {
+        "name": "Blast Radius: Apache Airflow Vulnerabilities",
+        "url": "https://securitytrails.com/blog/blast-radius-airflow",
+        "desc": "Session management issue"
+      },
+      {
+        "name": "AppCache's forgotten tales",
+        "url": "https://blog.lbherrera.me/posts/appcache-forgotten-tales/",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Bypassing restricted port protection in WebKit",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0007",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Content Spoofing Vulnerability in Shibboleth Service Provider",
+        "url": "https://medium.com/fraktal/content-spoofing-vulnerability-in-shibboleth-service-provider-a6619404eaf1",
+        "desc": "Content spoofing"
+      },
+      {
+        "name": "Finding my First Critical Web Cache Poisoning",
+        "url": "https://n3t-hunt3r.medium.com/finding-my-first-critical-web-cache-poisoning-6f956799371c",
+        "desc": "Web cache poisoning"
+      },
+      {
+        "name": "Cross Site Port Attack - A Stranger’s Call",
+        "url": "https://shahjerry33.medium.com/cross-site-port-attack-a-strangers-call-c2467f93792f",
+        "desc": "XSPA"
+      },
+      {
+        "name": "H2C Smuggling in the Wild",
+        "url": "https://blog.assetnote.io/2021/03/18/h2c-smuggling/",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "Bypassing Chrome's URL restrictions",
+        "url": "https://www.bencteux.fr/posts/chrome_bypass_url_restrictions/",
+        "desc": "Browser hacking, URL validation bypass"
+      },
+      {
+        "name": "HackerOne report",
+        "url": "https://hackerone.com/reports/764986",
+        "desc": "MiTM"
+      },
+      {
+        "name": "HackerOne report",
+        "url": "https://hackerone.com/reports/819717",
+        "desc": "MiTM"
+      },
+      {
+        "name": "HackerOne report",
+        "url": "https://hackerone.com/reports/1074930",
+        "desc": "Unencrypted storage"
+      },
+      {
+        "name": "The \"P\" in Telegram stands for Privacy",
+        "url": "https://www.inputzero.io/2020/12/telegram-privacy-fails-again.html",
+        "desc": "Privacy issue"
+      },
+      {
+        "name": "Abusing URI Parsers for fun and profit",
+        "url": "https://huntingreads.com/abusing-uri-parsers-for-fun-and-profit/",
+        "desc": "URL validation bypass"
+      },
+      {
+        "name": "Spoofing and Attacking With Skype",
+        "url": "https://mrd0x.com/spoofing-and-attacking-with-skype/",
+        "desc": "Spoofing"
+      },
+      {
+        "name": "Leaking issues from linked Jira – Atlassian Confluence Server",
+        "url": "https://yeuchimse.com/leaking-issues-from-linked-jira-atlassian-confluence-server/",
+        "desc": "XS-Search"
+      },
+      {
+        "name": "Get paid by smuggling, the legal way",
+        "url": "https://medium.com/bugbountywriteup/get-paid-by-smuggling-the-legal-way-c31805de3c59",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "Bypassing WAF with incorrect proxy settings for Hunting Bugs.",
+        "url": "https://shaurya-sharma.medium.com/bypassing-waf-with-incorrect-proxy-settings-for-hunting-bugs-3449b7716f59",
+        "desc": "URL validation bypass"
+      },
+      {
+        "name": "Weaponizing Apify for mass bug bounty $$$",
+        "url": "https://warandcode.com/post/apify-mass-bug-bounty/",
+        "desc": "Akamai ARL attack"
+      },
+      {
+        "name": "Hacking naked Akamai ARL at scale",
+        "url": "https://warandcode.com/post/akamai-arl-hack/",
+        "desc": "Akamai ARL attack"
+      },
+      {
+        "name": "How I hijacked the top-level domain of a sovereign state",
+        "url": "https://labs.detectify.com/2021/01/15/how-i-hijacked-the-top-level-domain-of-a-sovereign-state/",
+        "desc": "Domain takeover"
+      },
+      {
+        "name": "Guest Blog Post: Leaking silhouettes of cross-origin images",
+        "url": "https://blog.mozilla.org/attack-and-defense/2021/01/11/leaking-silhouettes-of-cross-origin-images/",
+        "desc": "Side-channel information leakage, Browser hacking"
+      },
+      {
+        "name": "Nick's infrequently updated blog",
+        "url": "https://njbooher.github.io/blog/cloudflare-workers-ip-spoofing",
+        "desc": "WAF bypass, IP spoofing"
+      },
+      {
+        "name": "Cross Domain Referrer Leakage",
+        "url": "https://mohsinalibukc.medium.com/cross-domain-referrer-leakage-7873ada102ad",
+        "desc": "Cross-Domain Referrer Leakage"
+      },
+      {
+        "name": "Download Filename Manipulation due to improper rendering of RTLO characters",
+        "url": "https://jayateerthag.medium.com/download-filename-manipulation-due-to-improper-rendering-of-rtlo-characters-69e2751a8f28",
+        "desc": "RTLO"
+      },
+      {
+        "name": "AliExpress Captcha Reuse",
+        "url": "https://therealunicornsecurity.github.io/Aliexpress/",
+        "desc": "Captcha bypass"
+      },
+      {
+        "name": "Manual broken link monitoring",
+        "url": "https://grumpinout.medium.com/manual-broken-link-monitoring-bcc064f5f5f2",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Multiple Address Bar Spoofing Vulnerabilities In Mobile Browsers",
+        "url": "https://www.rafaybaloch.com/2020/10/multiple-address-bar-spoofing-vulnerabilities.html",
+        "desc": "Address Bar Spoofing"
+      },
+      {
+        "name": "Exploiting Payment Gateways",
+        "url": "https://medium.com/@vasuyadav0786/exploiting-payment-gateways-97ce7af5a9cf",
+        "desc": "Payment tampering"
+      },
+      {
+        "name": "The Powerful HTTP Request Smuggling 💪",
+        "url": "https://medium.com/@ricardoiramar/the-powerful-http-request-smuggling-af208fafa142",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "Parameter Tampering ₹→$",
+        "url": "https://medium.com/@suneets1ngh/parameter-tampering-ddd9b3de0da8",
+        "desc": "Parameter tampering"
+      },
+      {
+        "name": "You can’t stop me. MS Teams session hijacking and bypass",
+        "url": "https://www.pentestpartners.com/security-blog/you-cant-stop-me-ms-teams-session-hijacking-and-bypass/",
+        "desc": "Insecure storage of sensitive information"
+      },
+      {
+        "name": "Res-block: Extension Resources Block Attack on Chrome’s Incognito Mode",
+        "url": "https://medium.com/@0x48piraj/res-block-extension-resources-block-attack-on-chromes-incognito-mode-3a5ae8131142",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "My Hacking Adventures With Safari Reader Mode",
+        "url": "https://payatu.com/blog/nikhil-mittal/my-hacking-adventures-with-safari-reader-mode",
+        "desc": "CSP bypass, SOP bypass"
+      },
+      {
+        "name": "The Confused Mailman: Sending SPF and DMARC passing mail as any Gmail or G Suite customer",
+        "url": "https://ezh.es/blog/2020/08/the-confused-mailman-sending-spf-and-dmarc-passing-mail-as-any-gmail-or-g-suite-customer/",
+        "desc": "Email spoofing"
+      },
+      {
+        "name": "Cache poisoning of wget",
+        "url": "https://medium.com/bugbountywriteup/cache-poisoning-of-wget-94a4d70104b1",
+        "desc": "Web cache poisoning"
+      },
+      {
+        "name": "CSP Bypass Vulnerability in Google Chrome Discovered - Almost Every Website In The World Was At Risk",
+        "url": "https://www.perimeterx.com/tech-blog/2020/csp-bypass-vuln-disclosure/",
+        "desc": "CSP bypass"
+      },
+      {
+        "name": "The Case of the Missing Cache Keys",
+        "url": "https://enumerated.wordpress.com/2020/08/05/the-case-of-the-missing-cache-keys/",
+        "desc": "Web cache poisoning"
+      },
+      {
+        "name": "DNS Rebinding, The treacherous attack it can be",
+        "url": "https://medium.com/bugbountywriteup/dns-rebinding-the-treacherous-attack-it-can-be-b367c61b4372",
+        "desc": "DNS rebinding"
+      },
+      {
+        "name": "How I landed on my first bounty : No SPF / DMARC Record Found leading to Social Engineering Attack",
+        "url": "https://medium.com/@fardeenahmed410/how-i-landed-on-my-first-bounty-no-spf-dmarc-record-found-2fdfea64cf52",
+        "desc": "No valid SPF records, No DMARC records"
+      },
+      {
+        "name": "Unique Case for Price Manipulation | BugBounty | VAPT",
+        "url": "https://medium.com/bugbountywriteup/unique-case-for-price-manipulation-bugbounty-vapt-df57637769cd",
+        "desc": "Payment tampering"
+      },
+      {
+        "name": "How I was able to change victim’s password using IDN Homograph Attack",
+        "url": "https://medium.com/bugbountywriteup/how-i-was-able-to-change-victims-password-using-idn-homograph-attack-587111843aff",
+        "desc": "IDN homograph attack"
+      },
+      {
+        "name": "Using Inspect Element to Bypass Security restrictions | Bug Bounty POC",
+        "url": "https://blog.securitybreached.org/2020/06/30/using-inspect-element-to-bypass-security-restrictions-bug-bounty-poc/",
+        "desc": "Client-side enforcement of server-side security"
+      },
+      {
+        "name": "How I was able to buy t-shirt for €1 — Payment Price Manipulation",
+        "url": "https://medium.com/@muztahidultanim/how-i-was-able-to-buy-t-shirt-for-1-payment-price-manipulation-36b4d6a30034",
+        "desc": "Payment tampering"
+      },
+      {
+        "name": "Cool paste jacking attack earned me $$$",
+        "url": "https://gyanihackers.com/blog/cool-paste-jacking-attack/",
+        "desc": "Paste jacking"
+      },
+      {
+        "name": "Web Cache Poisoning in Postmates [$1500]",
+        "url": "https://web.archive.org/web/20200426140225/https://medium.com/@aungpyaehackeronetester/web-cache-poisoning-in-postmates-1500-a67eee4fc118",
+        "desc": "Web cache poisoning"
+      },
+      {
+        "name": "[Writeup][Bug Bounty][Instagram] Instagram Still Send New DMs and Video Calls to Device After Logout [ID][EN]",
+        "url": "https://fadhilthomas.github.io/post/facebook-white-hat-01/",
+        "desc": "Session management issue"
+      },
+      {
+        "name": "SOP Bypass",
+        "url": "https://web.archive.org/web/20200304074843/https://medium.com/@kenanistaken/sop-bypass-ecae7f4a5c00",
+        "desc": "SOP bypass"
+      },
+      {
+        "name": "How Inspect Element Got me a Bounty",
+        "url": "https://medium.com/@hetroublemakr/how-inspect-element-got-me-a-bounty-58d3a9946225",
+        "desc": "Client-side enforcement of server-side security"
+      },
+      {
+        "name": "How I was able to takeover the company’s LinkedIn Page",
+        "url": "https://medium.com/@bathinivijaysimhareddy/how-i-takeover-the-companys-linkedin-page-790c9ed2b04d",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Improper Input Validation | Add Custom Text and URLs In SMS send by Snapchat | Bug Bounty POC",
+        "url": "https://blog.securitybreached.org/2020/01/26/improper-input-validation-add-custom-text-and-urls-in-sms-send-by-snapchat-bug-bounty-poc/",
+        "desc": "Parameter tampering"
+      },
+      {
+        "name": "No Rate Limit - 2K Bounty",
+        "url": "https://medium.com/@shahjerry33/no-rate-limit-2k-bounty-642720ffba99",
+        "desc": "Lack of rate limiting"
+      },
+      {
+        "name": "Update: Want to take over the Java ecosystem? All you need is a MITM!",
+        "url": "https://medium.com/@jonathan.leitschuh/update-want-to-take-over-the-java-ecosystem-all-you-need-is-a-mitm-d069d253fe23",
+        "desc": "MiTM, Insecure communications"
+      },
+      {
+        "name": "SOP Bypass via browser-cache",
+        "url": "https://enumerated.wordpress.com/2019/12/24/sop-bypass-via-browser-cache",
+        "desc": "SOP bypass"
+      },
+      {
+        "name": "reCAPTCHA Exploits",
+        "url": "https://www.hackerfactor.com/blog/index.php?/archives/862-reCAPTCHA-Exploits.html",
+        "desc": "Captcha bypass"
+      },
+      {
+        "name": "Bypassing Captcha !",
+        "url": "https://medium.com/@abhishake100/bypassing-captcha-17c59d37f459",
+        "desc": "Captcha bypass"
+      },
+      {
+        "name": "Javascript Anti Debugging - Abusing SourceMappingURL",
+        "url": "https://weizman.github.io/2019/12/18/js-anti-debug-1/",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "$500 getClass",
+        "url": "https://www.ezequiel.tech/p/500-getclass.html",
+        "desc": "Sandbox bypass"
+      },
+      {
+        "name": "A $25 Easy Bug.",
+        "url": "https://medium.com/@navne3t/a-25-easy-bug-bdfcde4d1370",
+        "desc": "Session management issue"
+      },
+      {
+        "name": "Reusing Cookies",
+        "url": "https://medium.com/swlh/reusing-cookies-23ed4691122b",
+        "desc": "Session management issue"
+      },
+      {
+        "name": "Site Isolation bypass via Chrome extension",
+        "url": "https://lf.lc/vrp/145304705/",
+        "desc": "Site Isolation bypass, Browser hacking"
+      },
+      {
+        "name": "How Did Tons of People Like Me on Tinder?",
+        "url": "https://pastebin.com/E6LMFm2w",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "My First Bug ($500)",
+        "url": "https://medium.com/@abhishake100/my-first-bug-500-9222998e6249",
+        "desc": "No valid SPF records"
+      },
+      {
+        "name": "Taking over Facebook Page Tabs",
+        "url": "https://blog.sagarvd.me/2019/11/taking-over-facebook-page-tabs.html",
+        "desc": "Broken link hijacking"
+      },
+      {
+        "name": "Mass XS-Search using Cache Attack",
+        "url": "https://terjanq.github.io/Bug-Bounty/Google/cache-attack-06jd2d2mz2r0/index.html",
+        "desc": "XS-Search"
+      },
+      {
+        "name": "How i Bought VPS, Hosting, Domain only $0.01",
+        "url": "https://medium.com/@androgaming1912/got-vps-hosting-domain-only-0-01-bug-bounty-edeea1a7d5e6",
+        "desc": "Payment tampering"
+      },
+      {
+        "name": "Illegal Rendered at Download Feature in Several Apps (including Opera Mini) that Lead to Extension Manipulation (with RTLO)",
+        "url": "http://firstsight.me/2019/10/illegal-rendered-at-download-feature-in-several-apps-including-opera-mini-that-lead-to-extension-manipulation-with-rtlo/",
+        "desc": "RTLO"
+      },
+      {
+        "name": "HTTP Request Smuggling CL.TE",
+        "url": "https://memn0ps.github.io/http-request-smuggling-cl-te/",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "Write up of two HTTP Requests Smuggling",
+        "url": "https://medium.com/@cc1h2e1/write-up-of-two-http-requests-smuggling-ff211656fe7d",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "No Rate limiting eligible for bounty ?",
+        "url": "https://smaranchand.com.np/2019/08/no-rate-limiting-eligible-for-bounty",
+        "desc": "Lack of rate limiting"
+      },
+      {
+        "name": "Price Parameter Tampering On Bukalapak",
+        "url": "https://apapedulimu.click/price-parameter-tampering-on-bukalapak/",
+        "desc": "Parameter tampering, Payment tampering"
+      },
+      {
+        "name": "Shopping Products For Free- Parameter Tampering Vulnerability",
+        "url": "https://blog.usejournal.com/shopping-products-for-free-parameter-tampering-vulnerability-8e09e1471596",
+        "desc": "Parameter tampering, Payment tampering"
+      },
+      {
+        "name": "Facebook Informative Bug From Triaged",
+        "url": "https://medium.com/@circleninja/facebook-informative-bug-from-triaged-76738e4d5938",
+        "desc": "Lack of rate limiting"
+      },
+      {
+        "name": "500$ bounty: Man in the Middle on Slack",
+        "url": "https://sysrant.com/500-bounty-man-in-the-middle-on-slack/",
+        "desc": "MiTM"
+      },
+      {
+        "name": "Cleartext password in LocalStorage (Writeup)",
+        "url": "https://medium.com/@ruvlol/cleartext-password-in-localstorage-writeup-245294762829",
+        "desc": "Violation of secure design principles"
+      },
+      {
+        "name": "Another Download Protection Bypass in Google Chrome – BIN files in Mac OS",
+        "url": "https://wwws.nightwatchcybersecurity.com/2019/07/02/another-download-protection-bypass-in-google-chrome-bin-files-in-mac-os/",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "One more Parameter manipulation bug (🤑)",
+        "url": "https://medium.com/@kanchansinghyadav/one-more-parameter-manipulation-bug-7fa0551a6021",
+        "desc": "Parameter tampering"
+      },
+      {
+        "name": "Using Burp Suite match and replace settings to escalate your user privileges and find hidden features",
+        "url": "https://www.jonbottarini.com/2019/06/17/using-burp-suite-match-and-replace-settings-to-escalate-your-user-privileges-and-find-hidden-features/",
+        "desc": "Client-side enforcement of server-side security"
+      },
+      {
+        "name": "Stealing Cookies to Login in any Account",
+        "url": "https://medium.com/@osamaavvan/stealing-cookies-to-login-in-any-account-52ca33df0318",
+        "desc": "Cookie theft"
+      },
+      {
+        "name": "From NA to $3000 : Facebook’s URL spoofing vulnerability",
+        "url": "https://medium.com/@kankrale.rahul/from-na-to-3000-facebooks-url-spoofing-vulnerability-b4be1a3c63b1",
+        "desc": "URL spoofing"
+      },
+      {
+        "name": "Scary Tickets😨",
+        "url": "https://sites.google.com/securifyinc.com/secblogs/scary-tickets",
+        "desc": "Ticket Trick"
+      },
+      {
+        "name": "How I hacked Vending Machine",
+        "url": "https://medium.com/@valeriyshevchenko/how-i-hacked-vending-machine-5b5a80bd5ffe",
+        "desc": "Violation of secure design principles"
+      },
+      {
+        "name": "Email content spoofing at IKEA.com",
+        "url": "https://medium.com/@jonathanbouman/email-content-spoofing-at-ikea-com-ea76c17605ee",
+        "desc": "Email content spoofing"
+      },
+      {
+        "name": "Scary Bug in Burp Suite Upstream Proxy Allows Hackers to Hack Hackers",
+        "url": "https://medium.com/@armaanpathan/scary-bug-in-burp-suite-upstream-proxy-allows-hackers-to-hack-hackers-e6fc9a8d60a",
+        "desc": "MiTM"
+      },
+      {
+        "name": "Recon in 2 minutes and got $250 easy",
+        "url": "https://cryptograph3r.blogspot.com/2021/02/recon-in-2-minutes-and-got-250-easy.html",
+        "desc": "Missing secure flag"
+      },
+      {
+        "name": "Google Books X-Hacking",
+        "url": "https://medium.com/@terjanq/google-books-x-hacking-29c249862f19",
+        "desc": "XS-Search"
+      },
+      {
+        "name": "Mapping Communication Between Facebook Accounts Using a Browser-Based Side Channel Attack",
+        "url": "https://www.imperva.com/blog/mapping-communication-between-facebook-accounts-using-a-browser-based-side-channel-attack/",
+        "desc": "Side-channel attack, Cross-Site Frame Leakage (CSFL)"
+      },
+      {
+        "name": "Using URI to pop shells via the Discord Client",
+        "url": "https://0x00sec.org/t/using-uri-to-pop-shells-via-the-discord-client/11673",
+        "desc": "URI abuse, Social engineering"
+      },
+      {
+        "name": "Cache Deception: How I discovered a vulnerability in Medium and helped them fix it",
+        "url": "https://medium.freecodecamp.org/cache-deception-how-i-discovered-a-vulnerability-in-medium-and-helped-them-fix-it-31cec2a3938b",
+        "desc": "Web cache deception"
+      },
+      {
+        "name": "Detecting and exploiting mass-assignments in order to manipulate user columns and read private messages",
+        "url": "https://dannewitz.ninja/posts/detecting-and-exploiting-mass-assignments",
+        "desc": "Mass assignment"
+      },
+      {
+        "name": "Baking Flask cookies with your secrets",
+        "url": "https://blog.paradoxis.nl/defeating-flasks-session-management-65706ba9d3ce",
+        "desc": "Session management issue"
+      },
+      {
+        "name": "Bypass Content Security Policy framing restriction rule - OLX",
+        "url": "https://blog.ibrahimdraidia.com/bypass-csp-framing-restriction-rule-olx/",
+        "desc": "CSP bypass"
+      },
+      {
+        "name": "Stealing Side-Channel Attack Tokens in Facebook Account Switcher",
+        "url": "https://medium.com/@maxpasqua/stealing-side-channel-attack-tokens-in-facebook-account-switcher-90c5944e3b58",
+        "desc": "Token leak"
+      },
+      {
+        "name": "Reading ASP secrets for $17,000",
+        "url": "https://samcurry.net/reading-asp-secrets-for-17000/",
+        "desc": "Local file disclosure (LFD)"
+      },
+      {
+        "name": "[BBP系列三] Hijack the JS File of Uber's Website",
+        "url": "http://zhchbin.github.io/2018/12/03/Hijack-the-JS-File-of-Uber-s-Website/",
+        "desc": "JS file hijacking"
+      },
+      {
+        "name": "Exploiting post message to steal and replace user’s cookies",
+        "url": "https://medium.com/@yassergersy/exploiting-post-message-to-steal-users-cookies-7df43a00289a",
+        "desc": "postMessage"
+      },
+      {
+        "name": "#BugBounty — How I was able to download the Source Code of India’s Largest Telecom Service Provider including dozens of more popular websites!",
+        "url": "https://medium.com/@logicbomb_1/bugbounty-how-i-was-able-to-download-the-source-code-of-indias-largest-telecom-service-52cf5c5640a1",
+        "desc": ".git folder disclosure, Source code disclosure"
+      },
+      {
+        "name": "Google sites and exploiting same origin policy",
+        "url": "https://medium.com/@raushanraj_65039/google-sites-and-exploiting-same-origin-policy-d400bf569964",
+        "desc": "SOP bypass"
+      },
+      {
+        "name": "Brave Browser Script Blocker Bypass Vulnerability",
+        "url": "https://medium.com/bugbountywriteup/brave-browser-script-blocker-bypass-vulnerability-fffd659c5a7",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Bypassing Web Cache Poisoning Countermeasures",
+        "url": "https://portswigger.net/research/bypassing-web-cache-poisoning-countermeasures",
+        "desc": "Web cache poisoning"
+      },
+      {
+        "name": "How I could download the source code of an Indian e-commerce website!!",
+        "url": "https://medium.com/@aroraminali21/how-i-could-download-the-source-code-of-an-indian-e-commerce-website-30cb8310b6e4",
+        "desc": "File disclosure, Source code disclosure"
+      },
+      {
+        "name": "Practical Web Cache Poisoning",
+        "url": "https://portswigger.net/research/practical-web-cache-poisoning",
+        "desc": "Web cache poisoning"
+      },
+      {
+        "name": "This is how can I spoof ANY Sentry.Io log infinitely and create fake error-logs",
+        "url": "https://medium.com/@carlosdanielgiovanella/this-is-how-can-i-spoof-any-sentry-log-infinitely-and-create-fake-error-logs-74406367f4ba",
+        "desc": "Content spoofing"
+      },
+      {
+        "name": "Unclaimed Medium Publication takeover in WeTransfer",
+        "url": "https://medium.com/@prial261/unclaimed-medium-publication-takeover-in-wetransfer-c268cdb51e2f",
+        "desc": "Medium publication takeover, Broken link hijacking"
+      },
+      {
+        "name": "The call is coming from inside the house — DNS rebinding in EOSIO keosd wallet",
+        "url": "https://medium.com/@root_31068/the-call-is-coming-from-inside-the-house-dns-rebinding-in-eosio-keosd-wallet-e11deae05974",
+        "desc": "DNS rebinding"
+      },
+      {
+        "name": "I discovered a browser bug",
+        "url": "https://jakearchibald.com/2018/i-discovered-a-browser-bug/",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Are you sure this is a trusted email?",
+        "url": "https://medium.com/@khaled.hassan/are-you-sure-this-is-a-trusted-email-291121028320",
+        "desc": "Open mail relay"
+      },
+      {
+        "name": "Reading Your Emails With A Read&Write Chrome Extension Same Origin Policy Bypass (~8 Million Users Affected)",
+        "url": "https://thehackerblog.com/reading-your-emails-with-a-readwrite-chrome-extension-same-origin-policy-bypass-8-million-users-affected/index.html",
+        "desc": "SOP bypass, Browser extension hacking"
+      },
+      {
+        "name": "#Bug Bounty — How I booked a rental house for just 1.00 INR — Price Manipulation in Citrus Pay",
+        "url": "https://medium.com/@raghav2039/bug-bounty-how-i-booked-a-rental-house-for-just-1-00-inr-price-manipulation-in-citrus-pay-318ff6e0d8a8",
+        "desc": "Parameter tampering"
+      },
+      {
+        "name": "HSTS Bypass Vulnerability in IE Preview",
+        "url": "https://medium.com/bugbountywriteup/hsts-bypass-vulnerability-in-ie-preview-fa956161fa8",
+        "desc": "HSTS bypass"
+      },
+      {
+        "name": "How I Got Paid $0 From the India’s largest online gifting portal — Bug Bounty Program",
+        "url": "https://medium.com/bugbountywriteup/how-i-got-paid-0-from-the-indias-largest-online-gifting-portal-bug-bounty-program-fd9e14f9ca20",
+        "desc": "Payment tampering, Parameter tampering"
+      },
+      {
+        "name": "Google Bug: Posting on groups as any user’s behalf",
+        "url": "https://medium.com/@newp_th/google-bug-posting-on-groups-as-any-users-behalf-c24e7f524be5",
+        "desc": "Email spoofing"
+      },
+      {
+        "name": "Bypassing Captcha Like a Boss",
+        "url": "https://medium.com/bugbountywriteup/bypassing-captcha-like-a-boss-d0edcc3a1c1",
+        "desc": "Captcha bypass"
+      },
+      {
+        "name": "Creating Test Conversion using any App",
+        "url": "https://medium.com/bugbountywriteup/creating-test-conversion-using-any-app-8b32ee0a735",
+        "desc": "Parameter tampering"
+      },
+      {
+        "name": "#BugBounty — “How I was able to shop for free!”- Payment Price Manipulation",
+        "url": "https://medium.com/bugbountywriteup/bugbounty-how-i-was-able-to-shop-for-free-payment-price-manipulation-b29355a8e68e",
+        "desc": "Parameter tampering, Payment tampering"
+      },
+      {
+        "name": "Reflected File Download ( RFD ) in www.Google.com",
+        "url": "https://web.archive.org/web/20201022204145/https://www.mohamedharon.com/2018/01/reflected-file-download-rfd-in.html",
+        "desc": "Reflected File Download"
+      },
+      {
+        "name": "This domain is my domain — G Suite A record vulnerability",
+        "url": "https://medium.com/@rojanrijal/this-domain-is-my-domain-g-suite-a-record-vulnerability-b447a90a8de7",
+        "desc": "Domain takeover"
+      },
+      {
+        "name": "First bounty, time to step up my game",
+        "url": "https://kciredor.com/first-bounty-time-to-step-up-my-game.html",
+        "desc": "Same Origin Method Execution"
+      },
+      {
+        "name": "Backslash Powered Scanning: hunting unknown vulnerability classes",
+        "url": "https://portswigger.net/research/backslash-powered-scanning-hunting-unknown-vulnerability-classes",
+        "desc": "-"
+      },
+      {
+        "name": "How I got access to millions of [redacted] accounts",
+        "url": "https://bitquark.co.uk/blog/2016/02/09/how_i_got_access_to_millions_of_redacted_accounts",
+        "desc": "RFI"
+      },
+      {
+        "name": "Bypassing blacklists based on IPy",
+        "url": "https://www.agarri.fr/blog/archives/2014/10/15/bypassing_blacklists_based_on_ipy/index.html",
+        "desc": "IP address validation bypass"
+      },
+      {
+        "name": "Flickr XSRF to Change Photo Details",
+        "url": "https://ahussam.me/Flickr-CSRF/",
+        "desc": "XSRF"
+      },
+      {
         "name": "Miracle One Vulnerability To Rule Them All",
         "url": "https://peterjson.medium.com/miracle-one-vulnerability-to-rule-them-all-c3aed9edeea2",
         "desc": "Security research and bug bounty writeup"
