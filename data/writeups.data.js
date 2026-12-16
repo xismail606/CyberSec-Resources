@@ -21813,6 +21813,551 @@ window.__cyberData = [
     "theme": "cat-csrf",
     "links": [
       {
+        "name": "CSRF Bypass Using Domain Confusion Leads To ATO",
+        "url": "https://infosecwriteups.com/csrf-bypass-using-domain-confusion-leads-to-ato-ac682dd17722",
+        "desc": "CSRF, Account takeover"
+      },
+      {
+        "name": "JSON CSRF in Microsoft Bing Maps Collections",
+        "url": "https://infosecwriteups.com/json-csrf-in-microsoft-bing-maps-collections-74afc2b197d5",
+        "desc": "JSON CSRF"
+      },
+      {
+        "name": "LedgerSMB – CVE-2024-23831: Privilege escalation through CSRF attack on “setup.pl”",
+        "url": "https://twelvesec.com/2024/02/02/cve-2024-23831/",
+        "desc": "CSRF"
+      },
+      {
+        "name": "A web cache deception chained to a CSRF, the recipe",
+        "url": "https://infosecwriteups.com/a-web-cache-deception-chained-to-a-csrf-the-recipe-9e9a5b5f53aa",
+        "desc": "Web cache deception, CSRF"
+      },
+      {
+        "name": "Bypassing Samesite Cookie Restrictions with Method Override",
+        "url": "https://hazanasec.github.io/2023-07-30-Samesite-bypass-method-override.md/",
+        "desc": "Samesite cookie bypass, CSRF"
+      },
+      {
+        "name": "HTML Over the Wire",
+        "url": "https://bountyplz.xyz/bugbounty/2023/07/30/HTML-Over-The-Wire.html",
+        "desc": "CSRF, Token leak"
+      },
+      {
+        "name": "CSRFing VS Code's Debug Adapter Protocol",
+        "url": "https://www.mcnulty.blog/posts/dap-csrf",
+        "desc": "CSRF, RCE"
+      },
+      {
+        "name": "Multiple Vulnerabilities In Cockpit CMS <= V2.5.2",
+        "url": "https://www.ghostccamm.com/blog/multi_cockpit_vulns/",
+        "desc": "CSRF, Unrestricted file upload, RCE, XSS, IDOR"
+      },
+      {
+        "name": "My first two valid and rewarded Web Cache Deceptions, earning $2250",
+        "url": "https://medium.com/@hbenja47/my-first-two-valid-and-rewarded-web-cache-deceptions-earning-2250-c8d2a6968713",
+        "desc": "Web cache deception, CSRF"
+      },
+      {
+        "name": "Unveiling the Secrets: My Journey of Hacking Google’s OSS",
+        "url": "https://7h3h4ckv157.medium.com/unveiling-the-secrets-my-journey-of-hacking-googles-oss-cdd9ef3c7aa",
+        "desc": "CSRF, Self-XSS"
+      },
+      {
+        "name": "Bypassing SameSite=lax cookie restrictions to preform CSRF resulting to a horizontal privilege escalation via poor email verification mechanism",
+        "url": "https://medium.com/@deadoverflow/bypassing-samesite-lax-cookie-restrictions-to-preform-csrf-resulting-to-a-horizontal-privilege-1dfc8fb17b0a",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Chaining Bugs to get my First Bug Bounty",
+        "url": "https://infosecwriteups.com/chaining-bugs-to-get-my-first-bug-bounty-7e94afb704e7",
+        "desc": "CSRF, Open redirect, Clickjacking, Account takeover"
+      },
+      {
+        "name": "“2022: A Year of Fascinating Discoveries”",
+        "url": "https://dhakalbibek.medium.com/2022-a-year-of-fascinating-discoveries-d3277dfb006f",
+        "desc": "CSRF, SSRF, Blind XSS, Password reset, Hyperlink injection, IDOR, Weak credentials, AWS misconfiguration"
+      },
+      {
+        "name": "Advanced CSRF Exploitation",
+        "url": "https://medium.com/@sandro.einfeldt/advanced-csrf-exploitation-via-xss-4cd00c895ba",
+        "desc": "CSRF, Stored XSS"
+      },
+      {
+        "name": "[ GCP 2022 ] Few bugs in the google cloud shell",
+        "url": "https://obmiblog.blogspot.com/2022/12/gcp-2022-few-bugs-in-google-cloud-shell.html",
+        "desc": "CSRF, Stored XSS, File upload, OAuth"
+      },
+      {
+        "name": "CSRF Leads to Delete User Account",
+        "url": "https://medium.com/@omarbakrey90/csrf-leads-to-delete-user-account-fc362078be2f",
+        "desc": "CSRF"
+      },
+      {
+        "name": "CSRF Attack — 0 click account delete - 1st write-up",
+        "url": "https://medium.com/@bug_vs_me/csrf-attack-0-click-account-delete-1st-write-up-3d67b267b931",
+        "desc": "CSRF, HTML injection"
+      },
+      {
+        "name": "Bug Bounty - Cross-site request forgery is a thing",
+        "url": "https://hesec.de/posts/bbh-csrf/",
+        "desc": "CSRF, XSS"
+      },
+      {
+        "name": "CSRF Vulnerability In The NodeJS Ecosystem",
+        "url": "https://fortbridge.co.uk/research/csrf-vulnerability-in-nodejs-ecosystem/",
+        "desc": "CSRF"
+      },
+      {
+        "name": "CSRF leads to Account Takeover | Samsung",
+        "url": "https://bloggerrando.blogspot.com/2022/08/17-1.html",
+        "desc": "CSRF, Account takeover"
+      },
+      {
+        "name": "CSRF leads to account takeover in Yahoo!",
+        "url": "https://webs3c.com/t/csrf-leads-to-account-takeover-in-yahoo/93",
+        "desc": "CSRF, Account takeover"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://retr02332.medium.com/csrf-leads-to-account-takeover-in-yahoo-aa96c678d2aa",
+        "desc": "CSRF, Account takeover"
+      },
+      {
+        "name": "Stealing Google Drive OAuth tokens from Dropbox",
+        "url": "https://blog.stazot.com/stealing-google-drive-oauth-tokens-from-dropbox/",
+        "desc": "CSRF, SSRF, Account takeover"
+      },
+      {
+        "name": "Bug Bounty Adventures: A NodeBB 0-day",
+        "url": "https://blogs.opera.com/security/2022/03/bug-bounty-adventures-a-nodebb-0-day/",
+        "desc": "CSRF, Account takeover, SSO, Broken authentication"
+      },
+      {
+        "name": "What an injection into jQuery-selector can lead to",
+        "url": "https://systemweakness.com/what-an-injection-into-jquery-selector-can-lead-to-1fcaabfd51e5",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Abusing Facebooks `Call To Action` To Launch Internal Deeplinks",
+        "url": "https://www.ash-king.co.uk/blog/abusing-Facebooks-call-to-action-to-launch-internal-deeplinks",
+        "desc": "CSRF, Android, iOS"
+      },
+      {
+        "name": "Story of a weird CSRF bug",
+        "url": "https://infosecwriteups.com/story-of-a-weird-csrf-bug-bde1129c106e",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Exploitation of file’s download parameters to create potential risk of malware delivery: $200 bug!",
+        "url": "https://muhammad-aamir.medium.com/exploitation-of-files-download-parameters-to-create-potential-risk-of-malware-delivery-200-bug-e2bcce0e737",
+        "desc": "CSRF, RCE"
+      },
+      {
+        "name": "CSRF to one tray Red-bull",
+        "url": "https://medium.com/@saneem7/csrf-to-one-tray-red-bull-6564cd884a47",
+        "desc": "CSRF"
+      },
+      {
+        "name": "how to be popular",
+        "url": "https://blog.azuki.vip/csrf/",
+        "desc": "CSRF, Type confusion"
+      },
+      {
+        "name": "Part 2: Dive into Zoom Applications",
+        "url": "https://rakesh-thodupunoori.medium.com/part-2-dive-into-zoom-applications-1b01091345c1",
+        "desc": "CSRF, Account takeover, Information disclosure, Session expiration issue, Broken authorization, Logic flaw"
+      },
+      {
+        "name": "Oversightboard.com site-wide CSRF due to missing checking",
+        "url": "https://ysamm.com/?p=702",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Part-1 Dive into Zoom Applications",
+        "url": "https://rakesh-thodupunoori.medium.com/part-1-dive-into-zoom-applications-d70f3de53ec5",
+        "desc": "CSRF, Payment bypass, Logic flaw, Account takeover, Privilege escalation"
+      },
+      {
+        "name": "Executing CSRF With Phone Validation",
+        "url": "https://infosecwriteups.com/executing-csrf-with-phone-validation-103c525dd310",
+        "desc": "CSRF"
+      },
+      {
+        "name": "CSRF from which we can create a support ticket in Victim’s Account (500$)",
+        "url": "https://rohitcoder.medium.com/csrf-from-which-we-can-create-a-support-ticket-in-victims-account-500-c1aa61f99c17",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Deep Dive into Open Source Bug Bounty",
+        "url": "https://web.archive.org/web/20210728030437/https://ritiksahni.me/open-source-bug-bounty-tutorial",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Chaining CSRF with XSS to deactivate Mass user accounts by single click",
+        "url": "https://notifybugme.medium.com/chaining-csrf-with-xss-to-deactivate-mass-user-accounts-by-single-click-b463c0d26587",
+        "desc": "CSRF, XSS"
+      },
+      {
+        "name": "I Built a TV That Plays All of Your Private YouTube Videos",
+        "url": "https://bugs.xdavidhu.me/google/2021/04/05/i-built-a-tv-that-plays-all-of-your-private-youtube-videos/",
+        "desc": "CSRF"
+      },
+      {
+        "name": "CSRF in YouTube Leanback API",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0001",
+        "desc": "CSRF"
+      },
+      {
+        "name": "CSRF to Full Account Takeover",
+        "url": "https://medium.com/@ashrafharb997/csrf-to-full-account-takeover-5196cef9d166",
+        "desc": "CSRF, Account takeover"
+      },
+      {
+        "name": "CSRF through URL with # tag parameter",
+        "url": "https://web.archive.org/web/20210227092343/https://tommysuriel.medium.com/csrf-through-url-with-tag-parameter-c8ef585bded3",
+        "desc": "CSRF"
+      },
+      {
+        "name": "CSRF In JSF 2.0: Predicting CSRF Tokens For Apache MyFaces",
+        "url": "https://certitude.consulting/blog/en/csrf-myfaces-2/",
+        "desc": "CSRF, ViewState"
+      },
+      {
+        "name": "Stealing Chat session ID with CORS and execute CSRF attack",
+        "url": "https://sunilyedla.medium.com/stealing-chat-session-id-with-cors-and-execute-csrf-attack-f9f7ea229db1",
+        "desc": "CSRF, CORS misconfiguration"
+      },
+      {
+        "name": "Launching Internal & Non-Exported Deeplinks On Facebook",
+        "url": "https://ash-king.co.uk/blog/Launching-internal-non-exported-deeplinks-on-Facebook",
+        "desc": "CSRF"
+      },
+      {
+        "name": "CSRF Protection Bypass in Atlassian Confluence Server",
+        "url": "https://yeuchimse.com/csrf-protection-bypass-in-atlassian-confluence-server/",
+        "desc": "CSRF"
+      },
+      {
+        "name": "CSRF with IDOR - A Deadly Combo",
+        "url": "https://shahjerry33.medium.com/csrf-with-idor-a-deadly-combo-203e93967702",
+        "desc": "CSRF, IDOR"
+      },
+      {
+        "name": "Finding bugs on Chess.com",
+        "url": "https://medium.com/bugbountywriteup/finding-bugs-on-chess-com-739a71fbdb31",
+        "desc": "Lack of rate limiting, Bruteforce, CSRF"
+      },
+      {
+        "name": "How I Got My First Bounty & Hof From Google (CSRF Lead To Account Delete)",
+        "url": "https://bhupendra1238.medium.com/how-i-got-my-first-bounty-hof-from-google-csrf-lead-to-account-delete-85f9906ba9ec",
+        "desc": "CSRF"
+      },
+      {
+        "name": "TikTok Careers Portal Account Takeover",
+        "url": "https://security.lauritz-holtmann.de",
+        "desc": "CSRF, Open redirect, Account takeover"
+      },
+      {
+        "name": "Exploiting new-era of Request forgery on mobile applications",
+        "url": "https://web.archive.org/web/20210508050717/http://dphoeniixx.com/2020/12/13-2/",
+        "desc": "CSRF, Account takeover"
+      },
+      {
+        "name": "Site Wide CSRF On Glassdoor",
+        "url": "https://blog.witcoat.com/2020/12/03/site-wide-csrf-on-glassdoor/",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Research: The mass CSRFing of *.google.com/* products.",
+        "url": "http://www.missoumsai.com/google-csrfs.html",
+        "desc": "CSRF"
+      },
+      {
+        "name": "My First Bug Bounty From Bug Bounty Platform redstorm.io",
+        "url": "https://medium.com/@novan.rmd/my-first-bug-bounty-from-bug-bounty-platform-redstorm-io-50958f6adc90",
+        "desc": "CSRF"
+      },
+      {
+        "name": "My first bug in google and how i got CSRF token for victim account rather than bypass it ($1337)!",
+        "url": "https://medium.com/@odayalhalbe1/my-first-bug-in-google-and-how-i-got-csrf-token-for-victim-account-rather-than-bypass-it-1337-bf01261feb47",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Unhiding the hidden",
+        "url": "https://medium.com/bugbountywriteup/unhiding-the-hidden-2ef44192c10b",
+        "desc": "Client-side enforcement of server-side security, Broken authorization, CSRF"
+      },
+      {
+        "name": "Journey to my First Bug Hunt$$$$",
+        "url": "https://medium.com/@balapraneeth98/journey-to-my-first-bug-hunt-6dc5e4552128",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Refocusing in bug hunting, Bonus: An interestingly simple to test CSRF bypass",
+        "url": "https://medium.com/bugbountywriteup/refocusing-in-bug-hunting-bonus-an-interestingly-simple-to-test-csrf-bypass-8595b3312147",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Zoom Security Exploit – Cracking private meeting passwords",
+        "url": "https://www.tomanthony.co.uk/blog/zoom-security-exploit-crack-private-meeting-passwords/",
+        "desc": "CSRF, Lack of rate limiting"
+      },
+      {
+        "name": "CSRF + Open Redirect To Account Takeover",
+        "url": "https://www.r29k.com/articles/bb/csrf",
+        "desc": "CSRF, Open redirect, Account takeover"
+      },
+      {
+        "name": "Tenda AC15 AC1900 Vulnerabilities Discovered and Exploited",
+        "url": "https://blog.securityevaluators.com/tenda-ac1900-vulnerabilities-discovered-and-exploited-e8e26aa0bc68",
+        "desc": "CSRF, XSS, Hardcoded credentials, RCE"
+      },
+      {
+        "name": "CSRF Attack!!!",
+        "url": "https://balapraneeth.medium.com/csrf-attack-e7bb9f3f36e1",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Let’s Bypass CSRF Protection & Password Confirmation to Takeover Victim Accounts :D",
+        "url": "https://medium.com/bugbountywriteup/lets-bypass-csrf-protection-password-confirmation-to-takeover-victim-accounts-d-4a21297847ff",
+        "desc": "CSRF"
+      },
+      {
+        "name": "How i earned $500 from google by change one character .",
+        "url": "https://medium.com/@odayalhalbe1/how-i-earned-500-from-google-by-change-one-character-8350d2b618e5",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Hacking — Always Check the Cross-domain Policy",
+        "url": "https://medium.com/the-volatile-triad/hacking-always-check-the-cross-domain-policy-369940372de3",
+        "desc": "SOP bypass, CSRF"
+      },
+      {
+        "name": "Facebook CSRF bug which lead to Instagram Partial account takeover.",
+        "url": "https://ysamm.com/?p=379",
+        "desc": "CSRF, OAuth"
+      },
+      {
+        "name": "Exploiting Jira for Host Discovery",
+        "url": "https://medium.com/tenable-techblog/exploiting-jira-for-host-discovery-43be3cddf023",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Cross Site Request Forgery vulnerability Leads to User Profile Change in Microsoft Express Logic",
+        "url": "https://web.archive.org/web/20200819163234/https://medium.com/@adeshkolte/cross-site-request-forgery-vulnerability-leads-to-user-profile-change-in-microsoft-express-logic-dc3481ab47ba",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Bypass SameSite Cookies Default to Lax and get CSRF",
+        "url": "https://medium.com/@renwa/bypass-samesite-cookies-default-to-lax-and-get-csrf-343ba09b9f2b",
+        "desc": "CSRF, Samesite cookie bypass"
+      },
+      {
+        "name": "CSRF Token Bypasss — A Tale of my $2k bug",
+        "url": "https://web.archive.org/web/20200320111950/https://medium.com/@sainttobs/csrf-token-bypasss-a-tale-of-my-2k-bug-ff7f51166ea1",
+        "desc": "CSRF, Account takeover"
+      },
+      {
+        "name": "Cross Site Request Forgery Critical Exploitable IN Infected Site?",
+        "url": "https://medium.com/@Hossam.Mesbah/cross-site-request-forgery-critical-exploitable-in-infected-site-a271aedeed2f",
+        "desc": "CSRF"
+      },
+      {
+        "name": "How I made 1000$ with AT&T Bug Bounty(H1)",
+        "url": "https://web.archive.org/web/20201128230506/https://medium.com/@adeshkolte/how-i-made-1000-at-t-bug-bounty-h1-14e68b284e2f",
+        "desc": "CSRF, Account takeover"
+      },
+      {
+        "name": "CSRF Email Confirmation Vulnerability for Gmail & G-Suite in Facebook",
+        "url": "https://medium.com/@lokeshdlk77/csrf-email-confirmation-vulnerability-for-gmail-g-suite-in-facebook-5ab551a0a526",
+        "desc": "CSRF"
+      },
+      {
+        "name": "[TOKOPEDIA] Site-wide CSRF through GraphQL request",
+        "url": "https://yeraisci.com/tokopedia-site-wide-csrf-through-graphql-request",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Stealing Downloads from Slack Users",
+        "url": "https://medium.com/tenable-techblog/stealing-downloads-from-slack-users-be6829a55f63",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Account Takeover by chaining two vulnerabilities.",
+        "url": "https://web.archive.org/web/20191218195406/https://medium.com/@sherazkhalid_60362/account-takeover-by-chaining-two-vulnerabilities-bb447753b089",
+        "desc": "CSRF, Open redirect, Account takeover"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://blog.long.lat/2019/04/09/obtaining-xss-using-moodle-features-and-minor-bugs/",
+        "desc": "Login CSRF, XSS"
+      },
+      {
+        "name": "How I could have hijacked a victim’s YouTube notifications! (Google VRP Writeup)",
+        "url": "https://hackademic.co.in/youtube-bug/",
+        "desc": "CSRF"
+      },
+      {
+        "name": "WordPress 5.1 CSRF to Remote Code Execution",
+        "url": "https://www.sonarsource.com/blog/wordpress-csrf-to-rce/",
+        "desc": "CSRF, RCE, HTML injection"
+      },
+      {
+        "name": "Facebook CSRF protection bypass which leads to Account Takeover",
+        "url": "https://ysamm.com/?p=185",
+        "desc": "CSRF"
+      },
+      {
+        "name": "How I could have taken over any Pinterest account",
+        "url": "http://infosecflash.com/2019/01/05/how-i-could-have-taken-over-any-pinterest-account/",
+        "desc": "CSRF, Account takeover"
+      },
+      {
+        "name": "How i Found Information Disclosure on Scribd.com",
+        "url": "https://medium.com/@androgaming1912/how-i-found-password-bypass-vulnerability-on-private-document-at-scribd-com-c0905e8dcc9a",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Patched Facebook Vulnerability Could Have Exposed Private Information About You and Your Friends",
+        "url": "https://www.imperva.com/blog/facebook-privacy-bug",
+        "desc": "CSRF, Information disclosure"
+      },
+      {
+        "name": "CSRF 'protection' bypass on xvideos",
+        "url": "https://web.archive.org/web/20181030103042/https://zseano.com/blogs/4.html",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Improper CSRF token handling leads to site-wide CSRF issue, chained with clickjacking = woot! Multiple sites vulnerable",
+        "url": "https://zseano.medium.com/site-wide-csrf-issue-chained-with-clickjacking-multiple-sites-vulnerable-6201abab0d3e",
+        "desc": "CSRF, Clickjacking"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://blog.bugbountyhunter.com/improper-csrf-handling/",
+        "desc": "CSRF, Clickjacking"
+      },
+      {
+        "name": "CSRF account takeover Explained Automated/Manual — Bug Bounty",
+        "url": "https://web.archive.org/web/20191217012635/https://medium.com/bugbountywriteup/csrf-account-takeover-explained-automated-manual-bug-bounty-447e4b96485b",
+        "desc": "CSRF, Account takeover"
+      },
+      {
+        "name": "Microsoft CSRF Vulnerability",
+        "url": "https://web.archive.org/web/20200825165404/https://medium.com/@adeshkolte/how-i-got-500-from-microsoft-for-csrf-vulnerability-700accaf48b9",
+        "desc": "CSRF"
+      },
+      {
+        "name": "An interesting Google vulnerability that got me 3133.7 reward.",
+        "url": "https://www.sec-down.com/wordpress/?p=809",
+        "desc": "CSRF"
+      },
+      {
+        "name": "How I hijacked your account when you opened my cat picture",
+        "url": "https://medium.com/intigriti/how-i-hijacked-your-account-when-you-opened-my-cat-picture-9a0a0acca9e8",
+        "desc": "Logout CSRF"
+      },
+      {
+        "name": "Send request to Martians. Earthlings are already your friends.",
+        "url": "https://blog.sagarvd.me/2018/09/youtube-csrf.html",
+        "desc": "CSRF"
+      },
+      {
+        "name": "[PayPal BBP] I could’ve deleted All SMC messages. Using Brute-Force technique.",
+        "url": "https://blog.ayoubaitelmokhtar.com/2018/06/paypal-bbp-i-couldve-deleted-all-smc.html",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Leaking WordPress CSRF Tokens for Fun, $1337 bounty, and CVE-2017-5489",
+        "url": "https://ahussam.me/Leaking-WordPress-CSRF-Tokens/",
+        "desc": "CSRF"
+      },
+      {
+        "name": "$1800 in less than an hour.",
+        "url": "http://c0rni3sm.blogspot.com/2018/01/1800-in-less-than-hour.html",
+        "desc": "CSRF, XSS"
+      },
+      {
+        "name": "#BugBounty — How I was able to delete anyone’s account in an Online Car Rental Company",
+        "url": "https://medium.com/bugbountywriteup/bugbounty-how-i-was-able-to-delete-anyones-account-in-an-online-car-rental-company-8a4022cc611",
+        "desc": "CSRF, Parameter tampering"
+      },
+      {
+        "name": "Account Take Over Vulnerability in Google acquisition [Famebit]",
+        "url": "https://medium.com/bugbountywriteup/account-take-over-vulnerability-in-google-acquisition-famebit-e93b1a0a7af9",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Bypassing Crossdomain Policy and Hit Hundreds of Top Alexa Sites",
+        "url": "https://medium.com/bugbountywriteup/bypassing-crossdomain-policy-and-hit-hundreds-of-top-alexa-sites-af1944f6bbf5",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Luminate Store Basics defacement and potential takeover",
+        "url": "https://medium.com/@rojanrijal/luminate-store-basics-defacement-and-potential-takeover-3b53d1e45b4f",
+        "desc": "CSRF, Session management issue"
+      },
+      {
+        "name": "Let’s steal some tokens!",
+        "url": "https://www.seekurity.com/blog/general/lets-steal-some-tokens",
+        "desc": "CSRF, XSS, Account takeover"
+      },
+      {
+        "name": "Cross Site Request Forgery in Facebook",
+        "url": "https://medium.com/@zahidali_93675/cross-site-request-forgery-in-facebook-86087201d8c",
+        "desc": "CSRF"
+      },
+      {
+        "name": "CSRF in partners.facebook.com",
+        "url": "https://github.com/cymtrick/lol/blob/d17ed765129b26a1bf8060757e5aebd4e237c908/_posts/2016-09-20-Facebook-partners-CSRF.md",
+        "desc": "CSRF"
+      },
+      {
+        "name": "TopCoder.com Vulnerabilities – A tail of site-wide bugs leads to accounts compromise & payments hijacking",
+        "url": "https://www.seekurity.com/blog/general/topcoder-vulnerabilities-a-tail-of-site-wide-bugs-leads-to-accounts-compromise-payments-hijacking/",
+        "desc": "CSRF, Account takeover"
+      },
+      {
+        "name": "How I bypassed Facebook CSRF once again!",
+        "url": "https://blog.darabi.me/2016/05/how-i-bypassed-facebook-csrf-in-2016.html",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Fiverr.com Full Accounts Takeover – A Vulnerability Puts $50 Million Company At Risk",
+        "url": "https://www.seekurity.com/blog/general/fiverr-com-full-accounts-takeover-vulnerability/",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Obtaining Login Tokens for an Outlook, Office or Azure Account",
+        "url": "https://whitton.io/articles/obtaining-tokens-outlook-office-azure-account/",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Flickr API Explorer – Force users to execute any API request.",
+        "url": "https://buer.haus/2015/02/03/flickr-api-explorer-force-users-to-execute-any-api-request/",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Instagram's One-Click Privacy Switch",
+        "url": "https://whitton.io/articles/instagrams-one-click-privacy-switch/",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Facebook bug bounty: secondary damage (one report that leads to more bugs), fairness, and why I really like reporting to Facebook",
+        "url": "https://josipfranjkovic.blogspot.com/2013/11/facebook-bug-bounty-secondary-damage.html",
+        "desc": "CSRF"
+      },
+      {
+        "name": "Stealing Facebook Access Tokens with a Double Submit",
+        "url": "https://whitton.io/articles/stealing-facebook-access-tokens-with-a-double-submit/",
+        "desc": "CSRF, OAuth"
+      },
+      {
+        "name": "My Experience with the PayPal Bug Bounty Programme",
+        "url": "https://whitton.io/archive/my-experience-with-the-paypal-bug-bounty-programme/",
+        "desc": "CSRF"
+      },
+      {
         "name": "How a simple CSRF attack turned into a P1",
         "url": "https://ladysecspeare.wordpress.com/2020/04/05/how-a-simple-csrf-attack-turned-into-a-p1-level-bug/",
         "desc": "Cross-Site Request Forgery (CSRF)"
