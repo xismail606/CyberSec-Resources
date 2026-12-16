@@ -12635,6 +12635,201 @@ window.__cyberData = [
     "theme": "cat-components",
     "links": [
       {
+        "name": "Bypassing Imperva SecureSphere WAF (CVE-2023-50969)",
+        "url": "https://www.hoyahaxa.com/2024/03/imperva-waf-bypass-cve-2023-50969.html",
+        "desc": "WAF bypass"
+      },
+      {
+        "name": "How I secured the United Nations Hall of Fame",
+        "url": "https://medium.com/@kamilrahman32/how-i-secured-the-united-nations-hall-of-fame-67b036ff2620",
+        "desc": "Components with known vulnerabilities"
+      },
+      {
+        "name": "Remote Code Execution by Bypassing Cloudflare: CVE-2022–29464 Analysis",
+        "url": "https://medium.com/@alii76tt/remote-code-execution-by-bypassing-cloudflare-cve-2022-29464-analysis-02328e0e284a",
+        "desc": "Components with known vulnerabilities, RCE, WSO2, WAF bypass"
+      },
+      {
+        "name": "Critical Variable Mass Assignment Vulnerability in Adobe ColdFusion (CVE-2023-44350)",
+        "url": "https://www.hoyahaxa.com/2023/11/critical-variable-mass-assignment.html",
+        "desc": "Mass assignment"
+      },
+      {
+        "name": "New Vulnerability in protobufjs: Prototype Pollution - CVE-2023-36665",
+        "url": "https://www.code-intelligence.com/blog/cve-protobufjs-prototype-pollution-cve-2023-36665",
+        "desc": "Prototype pollution"
+      },
+      {
+        "name": "KeePass Master Password Exploit - CVE-2023-32784 - Proof Of Concept (POC)",
+        "url": "https://bleekseeks.com/blog/keepass-master-password-exploit-cve-2023-32784-poc",
+        "desc": "Plaintext Storage of a Password, Thick client"
+      },
+      {
+        "name": "TENDA–N301-v6–(CVE-2023–29680,CVE-2023–29681)",
+        "url": "https://medium.com/@0ta/tenda-n301-v6-cve-2023-29680-cve-2023-29681-a40f7ae6dc62",
+        "desc": "Sensitive Information Sent Over an Unencrypted Channel"
+      },
+      {
+        "name": "Turning Vulnerability into Bounty: How CVE-2020–17453 XSS Earned Me a $500 Bounty",
+        "url": "https://infosecwriteups.com/turning-vulnerability-into-bounty-how-cve-2020-17453-xss-earned-me-a-500-bounty-dcabc737fded",
+        "desc": "Components with known vulnerabilities, XSS"
+      },
+      {
+        "name": "Turning Vulnerability into Bounty: How CVE-2020–17453 XSS Earned Me a $500 Bounty",
+        "url": "https://medium.com/bugbountywriteup/turning-vulnerability-into-bounty-how-cve-2020-17453-xss-earned-me-a-500-bounty-dcabc737fded",
+        "desc": "Components with known vulnerabilities, XSS"
+      },
+      {
+        "name": "Uncovering a Critical Vulnerability: My Journey of Discovering CVE-2021–31589, a Reflected XSS in LinkedIn",
+        "url": "https://medium.com/bugbountywriteup/uncovering-a-critical-vulnerability-my-journey-of-discovering-cve-2021-31589-a-reflected-xss-in-1e13c0aa41b0",
+        "desc": "Components with known vulnerabilities, Reflected XSS"
+      },
+      {
+        "name": "SecurePwn Part 2: Leaking Remote Memory Contents (CVE-2023-22897)",
+        "url": "https://www.rcesecurity.com/2023/04/securepwn-part-2-leaking-remote-memory-contents-cve-2023-22897/",
+        "desc": "Memory leak"
+      },
+      {
+        "name": "SharePoint Webpart Property Traversal Vulnerability Analysis (CVE-2022–38053, CVE-2023–21742, CVE-2023–21717)",
+        "url": "https://testbnull.medium.com/phân-t%C3%ADch-lỗ-hổng-sharepoint-webpart-property-traversal-cve-2022-38053-cve-2023-21742-bc6931698a5f",
+        "desc": "Property traversal"
+      },
+      {
+        "name": "Discovering Headroll (CVE-2023–0704) in Chromium",
+        "url": "https://canvatechblog.com/discovering-headroll-cve-2023-0704-in-chromium-2e7f66fc130c",
+        "desc": "SOP bypass, Browser hacking"
+      },
+      {
+        "name": "Finding Initial Access on a real life Penetration Test",
+        "url": "https://medium.com/@warrenbutterworth/finding-initial-access-on-a-real-life-penetration-test-86ed5503ae48",
+        "desc": "Old components with known vulnerabilities, Internal pentest, RCE"
+      },
+      {
+        "name": "The Vulnerability That Exposed an UN Website to Remote Code Execution",
+        "url": "https://medium.com/@mullangisashank/the-vulnerability-that-exposed-an-un-website-to-remote-code-execution-dfe377b82049",
+        "desc": "Components with known vulnerabilities, OGNL injection, RCE"
+      },
+      {
+        "name": "Authentication Bypass in Nexus manager (version 3.37.3–02)",
+        "url": "https://sharanthehunter.medium.com/authentication-bypass-in-nexus-manager-version-3-37-3-02-712f0bdb2fb4",
+        "desc": "Components with known vulnerabilities, Authentication bypass, HTTP response manipulation"
+      },
+      {
+        "name": "CVE-2022-35256 - HTTP Request Smuggling in NodeJS",
+        "url": "https://www.preludesecurity.com/blog/cve-2022-35256-http-request-smuggling-in-nodejs",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "How I was able to Bypass Philips Authentication",
+        "url": "https://medium.com/@Parag_Bagul/how-i-was-able-to-bypass-philips-authentication-c3bd3e1df9ff",
+        "desc": "Outdated component with a known vulnerability, Authentication bypass"
+      },
+      {
+        "name": "CVE-2020-6519 - Chromium 83 Zero Day Full CSP Bypass Cross Platforms",
+        "url": "https://weizman.github.io/2020/09/02/csp-vuln/",
+        "desc": "CSP bypass"
+      },
+      {
+        "name": "CVE-2022-32208: FTP-KRB bad message verification",
+        "url": "https://curl.se/docs/CVE-2022-32208.html",
+        "desc": "MiTM"
+      },
+      {
+        "name": "CVE-2022-32207: Unpreserved file permissions",
+        "url": "https://curl.se/docs/CVE-2022-32207.html",
+        "desc": "Improper Preservation of Permissions"
+      },
+      {
+        "name": "How I found a GoldMine but got No Gold",
+        "url": "https://medium.com/@mahitman1/how-i-found-a-goldmine-but-got-no-gold-e912a89fa522",
+        "desc": "Old components with known vulnerabilities"
+      },
+      {
+        "name": "How I got a lousyT-Shirt from the Dutch Government.",
+        "url": "https://maxva.medium.com/how-i-got-a-lousyt-shirt-from-the-dutch-goverment-2a0d13fe7675",
+        "desc": "Old components with known vulnerabilities"
+      },
+      {
+        "name": "For the first Bounty, it takes a few challenging months, but only a few days for the second.",
+        "url": "https://medium.com/@interc3pt3r/for-the-first-bounty-it-takes-a-few-challenging-months-but-only-a-few-days-for-the-second-7b53259b0199",
+        "desc": "Old components with known vulnerabilities"
+      },
+      {
+        "name": "CVE-2020-24427: Adobe Reader CJK Codecs Memory Disclosure Vulnerability",
+        "url": "https://blog.haboob.sa/blog/adobe-reader-cjk-codecs-memory-disclosure-vulnerability",
+        "desc": "Memory disclosure"
+      },
+      {
+        "name": "CVE-2022-23835: A security analysis of Visual Voicemail",
+        "url": "https://gitlab.com/kop316/vvm-disclosure",
+        "desc": "Voicemail hacking"
+      },
+      {
+        "name": "How I bypassed PHP functions to read sensitive files on server",
+        "url": "https://kailashbohara.com.np/blog/2022/02/04/bypassing-PHP-functions-to-read-system-file-copy/",
+        "desc": "Components with known vulnerabilities, RCE"
+      },
+      {
+        "name": "A misconfigured Apache Airflow to AWS Account Compromise",
+        "url": "https://logicbomb.medium.com/a-misconfigured-apache-airflow-to-aws-account-compromise-c905dc49998d",
+        "desc": "Outdated component with a known vulnerability, Privilege escalation, Information disclosure"
+      },
+      {
+        "name": "Unauthenticated Sensitive Information Disclosure at [REDACTED]",
+        "url": "https://wahaz.medium.com/unauthenticated-sensitive-information-disclosure-at-redacted-2702224098c",
+        "desc": "Old components with known vulnerabilities, Information disclosure"
+      },
+      {
+        "name": "A Bug's Life: CVE-2021-21225",
+        "url": "https://tiszka.com/blog/CVE_2021_21225.html",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Exploiting CVE-2021-21225 and disabling W^X",
+        "url": "https://tiszka.com/blog/CVE_2021_21225_exploit.html",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "How I found my first Chrome bug (CVE-2021–21210)",
+        "url": "https://vovohelo.medium.com/how-i-found-my-first-chrome-bug-cve-2021-21210-248a21272248",
+        "desc": "NAT Slipstreaming"
+      },
+      {
+        "name": "Exploiting outdated Apache Airflow instances",
+        "url": "https://ian.sh/airflow",
+        "desc": "Session management issue"
+      },
+      {
+        "name": "Remote exploitation of a man-in-the-disk vulnerability in WhatsApp (CVE-2021-24027)",
+        "url": "https://census-labs.com/news/2021/04/14/whatsapp-mitd-remote-exploitation-CVE-2021-24027/",
+        "desc": "Man-in-the-Disk attack"
+      },
+      {
+        "name": "In Cloud we “Trust”: Wrong Kubernetes implementation by Google Cloud Platform & Microsoft Azure affecting customers",
+        "url": "https://faun.pub/in-cloud-we-trust-wrong-kubernetes-implementation-by-google-cloud-platform-microsoft-azure-a60f50ba943f",
+        "desc": "Old components with known vulnerabilities"
+      },
+      {
+        "name": "CVE-2018-20139 - Daikin Emura Series - Arbitrary Remote Control via DNS Rebinding",
+        "url": "https://voidzone.me/cve-2018-20139-daikin-emura-series-arbitrary-remote-control-via-dns-rebinding/",
+        "desc": "DNS rebinding"
+      },
+      {
+        "name": "Imagemagick GIF coder vulnerability leads to memory disclosure (Hackerone)",
+        "url": "https://medium.com/@kunal94/imagemagick-gif-coder-vulnerability-leads-to-memory-disclosure-hackerone-e9975a6a560e",
+        "desc": "Memory leak, Outdated component with a known vulnerability"
+      },
+      {
+        "name": "Hacking Imgur for Fun and Profit",
+        "url": "https://medium.freecodecamp.org/hacking-imgur-for-fun-and-profit-3b2ec30c9463",
+        "desc": "Outdated component with a known vulnerability, Information disclosure"
+      },
+      {
+        "name": "OpenProject Session Management Security Vulnerability aka CVE-2017-11667",
+        "url": "https://www.seekurity.com/blog/general/openproject-session-management-security-vulnerability/",
+        "desc": "Session management issue"
+      },
+      {
         "name": "Fuzzing Golang msgpack for fun and panic",
         "url": "https://redcanary.com/blog/testing-and-validation/fuzzing/",
         "desc": "Security research and bug bounty writeup"
@@ -18184,6 +18379,186 @@ window.__cyberData = [
     "icon": "🔌",
     "theme": "cat-api",
     "links": [
+      {
+        "name": "The Butterfly Effect: Turning Overlooked - Misconfigurations into Zero Click Account Takeover",
+        "url": "https://oussamarahali.com/blog/butterfly-effect-zero-click-account-takeover/",
+        "desc": "GraphQL, IDOR, Authentication bypass, Account takeover"
+      },
+      {
+        "name": "MeshCentral Cross-Site Websocket Hijacking Vulnerability (CVE-2024-26135)",
+        "url": "https://www.praetorian.com/blog/meshcentral-cross-site-websocket-hijacking-vulnerability/",
+        "desc": "Cross-Site WebSocket Hijacking (CSWH)"
+      },
+      {
+        "name": "Excessive Expansion: Uncovering Critical Security Vulnerabilities in Jenkins (CVE-2024-23897 & CVE-2024-23898)",
+        "url": "https://www.sonarsource.com/blog/excessive-expansion-uncovering-critical-security-vulnerabilities-in-jenkins/",
+        "desc": "Cross-Site WebSocket Hijacking (CSWH), Data leak, Arbitrary file read"
+      },
+      {
+        "name": "From Disclosure to High Severity: Leveraging Dyte API Key for Maximum Impact",
+        "url": "https://padsalatushal.medium.com/from-disclosure-to-high-severity-leveraging-dyte-api-key-for-maximum-impact-468c444963c6",
+        "desc": "Hardcoded API keys, Information disclosure"
+      },
+      {
+        "name": "My debut with a Critical Bug: How I found my first bug (API misconfiguration)",
+        "url": "https://medium.com/@jay_rana/my-debut-with-a-critical-bug-how-i-found-my-first-bug-api-misconfiguration-2f7cadc89669",
+        "desc": "Hardcoded API keys, Information disclosure"
+      },
+      {
+        "name": "How I was able to modify and delete any user’s data file (filestack API)",
+        "url": "https://spideynati.medium.com/how-i-was-able-to-modify-and-delete-any-users-data-file-filestack-api-7377bc52856f",
+        "desc": "Hardcoded API keys"
+      },
+      {
+        "name": "GraphQL API Hacking!",
+        "url": "https://medium.com/@mahmud0x/graphql-api-hacking-7cf6cd46ce4f",
+        "desc": "GraphQL, IDOR"
+      },
+      {
+        "name": "From Response To Request, Adding Your Own Variables Inside Of GraphQL Queries For Account Take Over",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/from-response-to-request-adding-your-own-variables-inside-of-graphql-queries-for-account-take-over/",
+        "desc": "GraphQL, IDOR, Mass assignment"
+      },
+      {
+        "name": "API Misconfiguration - Algolia API Key",
+        "url": "https://shahjerry33.medium.com/api-misconfiguration-algolia-api-key-b3f4a9f04f0d",
+        "desc": "Hardcoded API keys"
+      },
+      {
+        "name": "CVE-2022-37734: graphql-java Denial-of-Service",
+        "url": "https://checkmarx.com/blog/cve-2022-37734-graphql-java-denial-of-service/",
+        "desc": "GraphQL, DoS"
+      },
+      {
+        "name": "Hacking Admin Panel & Getting free subscription",
+        "url": "https://z-sec.co/hacking-admin-panel-getting-free-subscription",
+        "desc": "Exposed registration API, Privilege escalation, Account takeover"
+      },
+      {
+        "name": "CHECKMATE",
+        "url": "https://research.checkpoint.com/2023/checkmate/",
+        "desc": "Websockets, Logic flaw"
+      },
+      {
+        "name": "Exposing Users Table From a Leaky GraphQL Query",
+        "url": "https://rashahacks.com/exposing-users-table-from-a-leaky-graphql-query/",
+        "desc": "GraphQL, Broken authorization, Broken Access Control"
+      },
+      {
+        "name": "How Your NFTs Could Have Been Stolen in Just One Click",
+        "url": "https://www.permasecure.io/2023/03/03/how-your-nfts-could-have-been-stolen-in-just-one-click/",
+        "desc": "postMessage, GraphQL"
+      },
+      {
+        "name": "Using efficient tooling to hunt GraphQL security issues",
+        "url": "https://nishantjain.tech/#/blog",
+        "desc": "GraphQL"
+      },
+      {
+        "name": "Unauthenticated GraphQL Introspection and API calls",
+        "url": "https://medium.com/@osamaavvan/unauthenticated-graphql-introspection-and-api-calls-92f1d9d86bcf",
+        "desc": "GraphQL, Missing authentication"
+      },
+      {
+        "name": "Little bug, Big impact. 25k bounty",
+        "url": "https://blog.prodefense.io/little-bug-big-impact-25k-bounty-9e47773f959f",
+        "desc": "Hardcoded API keys"
+      },
+      {
+        "name": "Decoding BlazorPack",
+        "url": "https://sensepost.com/blog/2023/decoding-blazorpack/",
+        "desc": "Websockets"
+      },
+      {
+        "name": "Insufficient GraphQL API vulnerability due to lack of validation of Authorization Bearer token",
+        "url": "https://0x1int.gitbook.io/blogs/insufficient-graphql-api-vulnerability-due-to-lack-of-validation-of-authorization-bearer-token",
+        "desc": "GraphQL, IDOR"
+      },
+      {
+        "name": "CVE-2021-43444 to 43449: Exploiting ONLYOFFICE Web Sockets for Unauthenticated Remote Code Execution",
+        "url": "https://labs.nettitude.com/blog/exploiting-onlyoffice-web-sockets-for-unauthenticated-remote-code-execution/",
+        "desc": "Websockets, XSS, RCE, Arbitrary file write, Path traversal"
+      },
+      {
+        "name": "Firebase: Insecure by Default (feat. that one time our classmates tried to sue us)",
+        "url": "https://saligrama.io/blog/post/firebase-insecure-by-default/",
+        "desc": "Hardcoded API keys"
+      },
+      {
+        "name": "The easiest bug to get a Hall of fame from a Billion dollar company.",
+        "url": "https://debprasadbanerjee502.medium.com/the-easiest-bug-to-get-a-hall-of-fame-from-a-billion-dollar-company-8278fd7b3035",
+        "desc": "GraphQL, Information disclosure"
+      },
+      {
+        "name": "[socket.io] Cross-Site Websockets Hijacking",
+        "url": "https://sh1yo.art/post/websocket_hijacking/",
+        "desc": "Cross-Site Websocket Hijacking (CSWH)"
+      },
+      {
+        "name": "Peeping through a Web-Socket",
+        "url": "https://cirius.medium.com/peeping-through-a-web-socket-936ed55a2c31",
+        "desc": "Cross-Site Websocket Hijacking (CSWH)"
+      },
+      {
+        "name": "‘Websocket Hijacking’ to steal Session_ID of victim users",
+        "url": "https://sunilyedla.medium.com/websocket-hijacking-to-steal-session-id-of-victim-users-bca84243830",
+        "desc": "Cross-Site WebSocket Hijacking (CSWH)"
+      },
+      {
+        "name": "De-anonymize the members of a private Facebook Group as a non-member.",
+        "url": "https://baibhavjha.com.np/blogs/facebookgroupmemberdisclosure/",
+        "desc": "GraphQL, Information disclosure"
+      },
+      {
+        "name": "Let’s know How I have explored the buried secrets in Xamarin application",
+        "url": "https://secureitmania.medium.com/lets-know-how-i-have-explored-the-buried-secrets-in-xamarin-application-d6b8c5609c87",
+        "desc": "Hardcoded API keys, Information disclosure"
+      },
+      {
+        "name": "Stealing local files using Safari Web Share API",
+        "url": "https://blog.redteam.pl/2020/08/stealing-local-files-using-safari-web.html",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Firebase Cloud Messaging Service Takeover: A small research that led to 30k$+ in bounties",
+        "url": "https://abss.me/posts/fcm-takeover/",
+        "desc": "Hardcoded API keys, Information disclosure"
+      },
+      {
+        "name": "How I lost my followers on Medium",
+        "url": "https://medium.com/bugbountywriteup/how-i-lost-my-followers-on-medium-9fe10e9862aa",
+        "desc": "GraphQL, Broken authorization"
+      },
+      {
+        "name": "Bounty Tip !! Easiest way to bypass API’s Rate Limit.",
+        "url": "https://medium.com/bugbountywriteup/bounty-tip-easiest-way-to-bypass-apis-rate-limit-f984fad40093",
+        "desc": "Rate limiting bypass"
+      },
+      {
+        "name": "Cross-Site Websocket Hijacking bug in Facebook that leads to account takeover",
+        "url": "https://ysamm.com/?p=363",
+        "desc": "Cross-Site Websocket Hijacking (CSWH), Account takeover"
+      },
+      {
+        "name": "Web Cache Deception to API endpoint attack using cached token header",
+        "url": "https://medium.com/@kunal94/web-cache-deception-to-api-endpoint-attack-using-cached-token-header-b01a604a5ccd",
+        "desc": "Web cache deception"
+      },
+      {
+        "name": "Account Takeover Using Cross-Site WebSocket Hijacking (CSWH)",
+        "url": "https://medium.com/@sharan.panegav/account-takeover-using-cross-site-websocket-hijacking-cswh-99cf9cea6c50",
+        "desc": "Cross-Site WebSocket Hijacking (CSWH), Account takeover"
+      },
+      {
+        "name": "GraphQL abuse: Bypass account level permissions through parameter smuggling",
+        "url": "https://labs.detectify.com/2018/03/14/graphql-abuse/",
+        "desc": "GraphQL, Privilege escalation"
+      },
+      {
+        "name": "Hacking Slack using postMessage and WebSocket-reconnect to steal your precious token",
+        "url": "https://labs.detectify.com/2017/02/28/hacking-slack-using-postmessage-and-websocket-reconnect-to-steal-your-precious-token/",
+        "desc": "postMessage, Violation of secure design principles"
+      },
       {
         "name": "What is BOLA? 3digit bounty from Topcoder ($$$)",
         "url": "https://infosecwriteups.com/what-is-bola-3-digit-bounty-from-topcoder-a25e7fae0d64",
