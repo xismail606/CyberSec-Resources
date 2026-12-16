@@ -14445,6 +14445,856 @@ window.__cyberData = [
     "theme": "cat-pentest",
     "links": [
       {
+        "name": "Key and E: A Pentester’s Tale on How a Photo Opened Real Doors",
+        "url": "https://gosecure.ai/blog/2024/08/30/key-and-e-a-pentesters-tale-on-how-a-photo-opened-real-doors/",
+        "desc": "Red team"
+      },
+      {
+        "name": "NTLM Credential Theft in Python Windows Applications",
+        "url": "https://www.horizon3.ai/attack-research/disclosures/ntlm-credential-theft-in-python-windows-applications/",
+        "desc": "SSRF, NTLMv2 hash disclosure, NTLM"
+      },
+      {
+        "name": "Oops I UDL'd it Again",
+        "url": "https://trustedsec.com/blog/oops-i-udld-it-again",
+        "desc": "Phishing"
+      },
+      {
+        "name": "CVE-2024-38213: Copy2pwn Exploit Evades Windows Web Protections",
+        "url": "https://www.zerodayinitiative.com/blog/2024/8/14/cve-2024-38213-copy2pwn-exploit-evades-windows-web-protections",
+        "desc": "WebDAV"
+      },
+      {
+        "name": "SCCMSecrets.py: Exploiting SCCM Policies Distribution For Credentials Harvesting, Initial Access And Lateral Movement",
+        "url": "https://www.synacktiv.com/publications/sccmsecretspy-exploiting-sccm-policies-distribution-for-credentials-harvesting-initial.html",
+        "desc": "Active Directory, SCCM"
+      },
+      {
+        "name": "Living off the VPN — Exploring VPN Post-Exploitation Techniques",
+        "url": "https://www.akamai.com/blog/security-research/2024-august-vpn-post-exploitation-techniques-black-hat",
+        "desc": "Hardcoded secrets, Credentials sent over unencrypted channel"
+      },
+      {
+        "name": "Exploring Anti-Phishing Measures in Microsoft 365",
+        "url": "https://certitude.consulting/blog/en/o365-anti-phishing-measures/",
+        "desc": "Phishing"
+      },
+      {
+        "name": "Pwn2Own Miami: Aveva Edge Arbitrary DLL Loading Vulnerability",
+        "url": "https://piffd0s.medium.com/pwn2own-miami-aveva-edge-arbitrary-dll-loading-vulnerability-b2d10fc7d55c",
+        "desc": "Arbitrary DLL loading, RCE"
+      },
+      {
+        "name": "Drop the Mic (CVE-2019-1166)",
+        "url": "https://www.praetorian.com/blog/drop-the-mic-cve20191166/",
+        "desc": "NTLM, MiTM, Internal pentest"
+      },
+      {
+        "name": "Injecting Java In-memory Payloads For Post-exploitation",
+        "url": "https://www.synacktiv.com/publications/injecting-java-in-memory-payloads-for-post-exploitation.html",
+        "desc": "Post-exploitation"
+      },
+      {
+        "name": "Fickle PDFs: exploiting browser rendering discrepancies",
+        "url": "https://portswigger.net/research/fickle-pdfs-exploiting-browser-rendering-discrepancies",
+        "desc": "Phishing"
+      },
+      {
+        "name": "Dumping LSA secrets: a story about task decorrelation",
+        "url": "https://sensepost.com/blog/2024/dumping-lsa-secrets-a-story-about-task-decorrelation/",
+        "desc": "EDR bypass, Windows, Internal pentest, Red team"
+      },
+      {
+        "name": "From AngularJS CSTI to credentials theft",
+        "url": "https://bergee.it/blog/from-angularjs-csti-to-credentials-stealing/",
+        "desc": "CSTI"
+      },
+      {
+        "name": "Can I See Your “USER AGENT” Please?",
+        "url": "https://www.whiteoaksecurity.com/blog/user-agent-issue/",
+        "desc": "EDR bypass, Red team"
+      },
+      {
+        "name": "Old new email attacks",
+        "url": "https://blog.slonser.info/posts/email-attacks/",
+        "desc": "Email spoofing, Phishing"
+      },
+      {
+        "name": "TunnelVision (CVE-2024-3661): How Attackers Can Decloak Routing-Based VPNs For a Total VPN Leak",
+        "url": "https://www.leviathansecurity.com/blog/tunnelvision",
+        "desc": "Decloaking attack, DHCP, Privacy issue, VPN"
+      },
+      {
+        "name": "Why sneak when you can walk through the front door – A Love letter to Password Spraying against M365 in Red Team Engagements",
+        "url": "https://labs.jumpsec.com/why-sneak-when-you-can-walk-through-the-front-door/",
+        "desc": "Password spraying, Red team"
+      },
+      {
+        "name": "Hello: I’m your Domain Admin and I want to authenticate against you",
+        "url": "https://decoder.cloud/2024/04/24/hello-im-your-domain-admin-and-i-want-to-authenticate-against-you/",
+        "desc": "RCE, Privilege escalation, Authentication coercion, Active Directory, NTLM, Internal pentest"
+      },
+      {
+        "name": "Kobold Letters - Why HTML emails are a risk to your organization",
+        "url": "https://lutrasecurity.com/en/articles/kobold-letters/",
+        "desc": "Phishing"
+      },
+      {
+        "name": "Pwn Dat Domain: Becoming Domain Admin With A Little Help From Veeam Backup",
+        "url": "https://www.blazeinfosec.com/post/leveraging-veeam-to-become-domain-admin/",
+        "desc": "Active Directory, Red team, Internal pentest"
+      },
+      {
+        "name": "Breaking SIP With Apple-signed Packages",
+        "url": "https://www.l3harris.com/newsroom/editorial/2024/03/breaking-sip-apple-signed-packages",
+        "desc": "SIP bypass"
+      },
+      {
+        "name": "Hello: I’m your ADCS server and I want to authenticate against you",
+        "url": "https://decoder.cloud/2024/02/26/hello-im-your-adcs-server-and-i-want-to-authenticate-against-you/",
+        "desc": "ADCS, Authentication coercion, Active Directory Privilege Escalation, Internal pentest"
+      },
+      {
+        "name": "How Automation Detected Default Admin Credential Worth $500",
+        "url": "https://vijetareigns.medium.com/how-automation-detected-default-admin-credential-worth-500-d6c09719d307",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "The effectiveness of employing BChecks to uncover significant secrets",
+        "url": "https://xelkomy.medium.com/the-effectiveness-of-employing-bchecks-to-uncover-significant-secrets-788e15a8a952",
+        "desc": "Hardcoded credentials"
+      },
+      {
+        "name": "Mintty NTLM Leak - CVE-2023-50627",
+        "url": "https://blog.solidsnail.com/posts/mintty-hash-leak",
+        "desc": "NTLM, ANSI escape sequences"
+      },
+      {
+        "name": "ADCS ESC13 Abuse Technique",
+        "url": "https://posts.specterops.io/adcs-esc13-abuse-technique-fda4272fbd53",
+        "desc": "ADCS, Active Directory"
+      },
+      {
+        "name": "ALWAYS test 404 Not Found in Bug Bounties!",
+        "url": "https://medium.com/@mares.viktor/always-test-404-not-found-in-bug-bounties-2be47801b4c0",
+        "desc": "Hardcoded credentials, Reflected XSS"
+      },
+      {
+        "name": "How i was able to hack a Company via watching a YouTube video",
+        "url": "https://ahmadmansourr.medium.com/how-i-was-able-to-hack-a-company-via-watching-a-youtube-video-without-any-technical-pentesting-4941753a150a",
+        "desc": "Weak credentials"
+      },
+      {
+        "name": "Device Code Phishing – Add Your Own Sign-In Methods on Entra ID",
+        "url": "https://blog.compass-security.com/2024/01/device-code-phishing-add-your-own-sign-in-methods-on-entra-id/",
+        "desc": "Phishing"
+      },
+      {
+        "name": "Shipping your Private Key - CVE-2023-43870, Paxton do a Lenovo",
+        "url": "https://www.cryptic.red/post/shipping-your-private-key-cve-2023-43870-paxton-do-a-lenovo",
+        "desc": "Thick client, MiTM, Hardcoded credentials"
+      },
+      {
+        "name": "Outlook Vulnerability Discovery and New Ways to Leak NTLM Hashes (CVE-2023-35636)",
+        "url": "https://www.varonis.com/blog/outlook-vulnerability-new-ways-to-leak-ntlm-hashes",
+        "desc": "NTLM, Information disclosure"
+      },
+      {
+        "name": "Calling Home, Get Your Callbacks Through RBI",
+        "url": "https://posts.specterops.io/calling-home-get-your-callbacks-through-rbi-50633a233999",
+        "desc": "Red team, Phishing, Remote Browser Isolation (RBI), Command and Control (C2)"
+      },
+      {
+        "name": "DLS 2024 - RedTeam Fails - \"Oops my bad I ruined the operation\"",
+        "url": "https://swisskyrepo.github.io/Drink-Love-Share-Rump/",
+        "desc": "Red team"
+      },
+      {
+        "name": "CVE-2023-50916: Authentication Coercion Vulnerability in Kyocera Device Manager",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/cve-2023-50916-authentication-coercion-vulnerability-in-kyocera-device-manager/",
+        "desc": "Authentication coercion, NTLM"
+      },
+      {
+        "name": "Entra ID Connect Arbitrary Password Overwrite",
+        "url": "https://nullg0re.com/2024/01/entra-id-connect-arbitrary-password-overwrite/",
+        "desc": "Post-exploitation, Active Directory, Azure AD, Cloud"
+      },
+      {
+        "name": "Weaponizing DHCP DNS Spoofing — A Hands-On Guide",
+        "url": "https://www.akamai.com/blog/security-research/2023/dec/weaponizing-dhcp-dns-spoofing-hands-on-guide",
+        "desc": "DHCP, Active Directory, DNS spoofing"
+      },
+      {
+        "name": "Spamming Microsoft 365 Like It’s 1995",
+        "url": "https://www.blackhillsinfosec.com/spamming-microsoft-365-like-its-1995/",
+        "desc": "Phishing"
+      },
+      {
+        "name": "How I got $300 for Default Credential Login at Bugcrowd 🎉",
+        "url": "https://medium.com/@avbhijitdutta99/how-i-got-300-for-default-credential-login-at-bugcrowd-30368eb698f7",
+        "desc": "Default credentials"
+      },
+      {
+        "name": "Unraveling The Story of Multiple Admin Panel Compromises",
+        "url": "https://vedanttekale20.medium.com/unraveling-the-story-of-multiple-admin-panel-compromises-baac4444285f",
+        "desc": "Weak credentials, Authentication bypass, HTTP response manipulation"
+      },
+      {
+        "name": "Spoofing DNS Records by Abusing DHCP DNS Dynamic Updates",
+        "url": "https://www.akamai.com/blog/security-research/spoofing-dns-by-abusing-dhcp",
+        "desc": "DHCP, Active Directory, DNS spoofing"
+      },
+      {
+        "name": "From Akamai to F5 to NTLM... with love.",
+        "url": "https://blog.malicious.group/from-akamai-to-f5-to-ntlm/",
+        "desc": "HTTP request smuggling, Web cache poisoning"
+      },
+      {
+        "name": "The Nightmare of Apple's OTA Update: Bypassing the Signature Verification and Pwning the Kernel",
+        "url": "https://jhftss.github.io/The-Nightmare-of-Apple-OTA-Update/",
+        "desc": "Signature validation bypass, TOCTOU, SIP bypass, Downgrade attack, Kernel hacking, Reverse engineering"
+      },
+      {
+        "name": "EvilSln: Don't open .sln files",
+        "url": "https://github.com/cjm00n/EvilSln",
+        "desc": "Phishing, 1-click RCE"
+      },
+      {
+        "name": "Okta for Red Teamers",
+        "url": "https://blog.xpnsec.com/okta-for-redteamers/",
+        "desc": "Post-exploitation"
+      },
+      {
+        "name": "Exploiting stale ADIDNS entries",
+        "url": "https://blog.scrt.ch/2023/09/25/exploiting-stale-adidns-entries/",
+        "desc": "Internal pentest, Active Directory"
+      },
+      {
+        "name": "Okta For Red Teamers",
+        "url": "https://www.trustedsec.com/blog/okta-for-red-teamers/",
+        "desc": "Post-exploitation"
+      },
+      {
+        "name": "Hijacking Someone Else’s DCSync",
+        "url": "https://nullg0re.com/2023/09/hijacking-someone-else-dcsync/",
+        "desc": "Post-exploitation, Active Directory, Azure AD, Cloud"
+      },
+      {
+        "name": "Back to the 90s: Fujitsu “IP series”  Real-time Video Transmission Gear Hard Coded Credentials",
+        "url": "https://www.praetorian.com/blog/fujitsu-ip-series-hard-coded-credentials/",
+        "desc": "Hardcoded credentials"
+      },
+      {
+        "name": "From NTAuthCertificates to “Silver” Certificate",
+        "url": "https://decoder.cloud/2023/09/05/from-ntauthcertificates-to-silver-certificate/",
+        "desc": "ADCS, Active Directory, Persistence, Internal pentest"
+      },
+      {
+        "name": "GPOddity: Exploiting Active Directory GPOs Through NTLM Relaying, And More!",
+        "url": "https://www.synacktiv.com/en/publications/gpoddity-exploiting-active-directory-gpos-through-ntlm-relaying-and-more.html",
+        "desc": "Active Directory Privilege Escalation, NTLM, Internal pentest"
+      },
+      {
+        "name": "Leveraging VSCode Extensions for Initial Access",
+        "url": "https://www.mdsec.co.uk/2023/08/leveraging-vscode-extensions-for-initial-access/",
+        "desc": "Phishing"
+      },
+      {
+        "name": "Site Takeover via SCCM’s AdminService API",
+        "url": "https://posts.specterops.io/site-takeover-via-sccms-adminservice-api-d932e22b2bf",
+        "desc": "NTLM, SCCM site takeover"
+      },
+      {
+        "name": "My secret to API privesc: Tapping compromised web servers",
+        "url": "https://danaepp.com/my-secret-to-api-privesc-tapping-compromised-web-servers",
+        "desc": "Persistence, Post-exploitation"
+      },
+      {
+        "name": "Phishing the anti-phishers: Exploiting anti-phishing tools for internal access",
+        "url": "https://ophionsecurity.com/blog/phishing-the-anti-phishers",
+        "desc": "Phishing"
+      },
+      {
+        "name": "Hook, Line, and Phishlet: Conquering AD FS with Evilginx",
+        "url": "https://research.aurainfosec.io/pentest/hook-line-and-phishlet/",
+        "desc": "Phishing"
+      },
+      {
+        "name": "“PhishForce” — Vulnerability Uncovered in Salesforce’s Email Services Exploited for Phishing Facebook Accounts In-The-Wild",
+        "url": "https://labs.guard.io/phishforce-vulnerability-uncovered-in-salesforces-email-services-exploited-for-phishing-32024ad4b5fa",
+        "desc": "Phishing"
+      },
+      {
+        "name": "PenTales: Old Vulns, New Tricks",
+        "url": "https://www.rapid7.com/blog/post/2023/07/13/pentales-old-vulns-new-tricks/",
+        "desc": "Internal pentest"
+      },
+      {
+        "name": "Modeling Malicious Code: Hacking In 3D",
+        "url": "https://www.trustedsec.com/blog/modeling-malicious-code-hacking-in-3d/",
+        "desc": "Phishing, RCE, Initial access"
+      },
+      {
+        "name": "Domain Takeover Without Domain Admin Permissions",
+        "url": "https://medium.themayor.tech/domain-takeover-without-domain-admin-permissions-28a7bd330501",
+        "desc": "Active Directory Privilege Escalation, Internal pentest"
+      },
+      {
+        "name": "Using Dark Web in Bug Bounty",
+        "url": "https://realm3ter.medium.com/using-dark-web-in-bug-bounty-3a9530fd454c",
+        "desc": "Credential stuffing"
+      },
+      {
+        "name": "DLL Hijacking – Finding Vulnerabilities In pestudio 9.52",
+        "url": "https://securitycafe.ro/2023/06/19/dll-hijacking-finding-vulnerabilities-in-pestudio-9-52/",
+        "desc": "DLL Hijacking, Local Privilege Escalation"
+      },
+      {
+        "name": "Less SmartScreen More Caffeine: (Ab)Using ClickOnce for Trusted Code Execution",
+        "url": "https://posts.specterops.io/less-smartscreen-more-caffeine-ab-using-clickonce-for-trusted-code-execution-1446ea8051c5",
+        "desc": "Phishing"
+      },
+      {
+        "name": "Send email from anyone to any(user outlook Microsoft)",
+        "url": "https://infosecwriteups.com/send-email-from-anyone-to-any-user-outlook-microsoft-69fce333066d",
+        "desc": "Open mail relay, Email spoofing, SMTP, SPF bypass"
+      },
+      {
+        "name": "Anonymised Penetration Test Report",
+        "url": "https://handbook.volkis.com.au/assets/doc/Volkis%20-%20Anonymous%20Client%20-%20Penetration%20Test%20May%202023.pdf",
+        "desc": "Internal pentest, RCE, ADCS, Active Directory, Kerberos, DHCPv6, LLMNR"
+      },
+      {
+        "name": "Arbitrary email forgery in Webflow",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-05/Synacktiv-Webflow-Arbitrary-Email-Forgery.pdf",
+        "desc": "Email spoofing, Phishing"
+      },
+      {
+        "name": "DLL Hijacking Strikes Back: Exploiting Windows on ARM RDP Client (CVE-2023-24905)",
+        "url": "https://cyolo.io/blog/dll-hijacking-strikes-back-exploiting-windows-on-arm-rdp-client-cve-2023-24905/",
+        "desc": "DLL Hijacking, Local Privilege Escalation"
+      },
+      {
+        "name": "From DA to EA with ESC5",
+        "url": "https://posts.specterops.io/from-da-to-ea-with-esc5-f9f045aa105c",
+        "desc": "Active Directory Privilege Escalation, Internal pentest"
+      },
+      {
+        "name": "Imperva Red Team Discovers Vulnerability in TikTok That Can Reveal User Activity and Information",
+        "url": "https://www.imperva.com/blog/imperva-red-team-discovers-vulnerability-in-tiktok-that-can-reveal-user-activity-and-information/",
+        "desc": "postMessage"
+      },
+      {
+        "name": "From BitLocker-Suspended to Virtual Machine",
+        "url": "https://sensepost.com/blog/2023/from-bitlocker-suspended-to-virtual-machine/",
+        "desc": "Internal pentest"
+      },
+      {
+        "name": "XS-Leak: Deanonymize Microsoft Skype Users by any 3rd-party websites",
+        "url": "https://infosecwriteups.com/xs-leak-deanonymize-microsoft-skype-users-by-any-3rd-party-website-69849e4501a8",
+        "desc": "XSLeaks"
+      },
+      {
+        "name": "Bash Privileged-mode Vulnerabilities In Parallels Desktop And CDPATH Handling In MacOS",
+        "url": "https://www.zerodayinitiative.com/blog/2023/4/5/bash-privileged-mode-vulnerabilities-in-parallels-desktop-and-cdpath-handling-in-macos",
+        "desc": "MacOS, Local Privilege Escalation"
+      },
+      {
+        "name": "Protected Users: you thought you were safe uh?",
+        "url": "https://sensepost.com/blog/2023/protected-users-you-thought-you-were-safe-uh/",
+        "desc": "Active Directory, Kerberos, NTLM, Internal pentest"
+      },
+      {
+        "name": "Attacking Visual Studio for Initial Access",
+        "url": "https://www.outflank.nl/blog/2023/03/28/attacking-visual-studio-for-initial-access/",
+        "desc": "Phishing, 1-click RCE, Watering hole attack"
+      },
+      {
+        "name": "Dynamic Linking Injection and LOLBAS Fun",
+        "url": "https://www.praetorian.com/blog/dynamic-linking-injection/",
+        "desc": "DLL Hijacking, Dynamic-linking injection, Local Privilege Escalation"
+      },
+      {
+        "name": "AD Security Research: Breaking Trust Transitivity",
+        "url": "https://www.semperis.com/blog/ad-security-research-breaking-trust-transitivity/",
+        "desc": "Active Directory Privilege Escalation"
+      },
+      {
+        "name": "Default Credentials on Sony- Swag Time",
+        "url": "https://m7arm4n.medium.com/default-credentials-on-sony-swag-time-8e35681ad39e",
+        "desc": "Hardcoded credentials, Information disclosure"
+      },
+      {
+        "name": "The story of becoming a Super Admin",
+        "url": "https://medium.com/@omerkepenek/the-story-of-becoming-a-super-admin-ab32db7dd1b3",
+        "desc": "Hardcoded credentials, Account takeover, Information disclosure"
+      },
+      {
+        "name": "Assumed Breach Assessment Case Study: Uncovering WeSecureApp’s Approach",
+        "url": "https://wesecureapp-smm.medium.com/assumed-breach-assessment-case-study-uncovering-wesecureapps-approach-45a512c0bd63",
+        "desc": "Internal pentest, Missing authentication, Hardcoded credentials, Cloud"
+      },
+      {
+        "name": "CVE-2022-22655 - TCC - Location Services Bypass",
+        "url": "https://theevilbit.github.io/posts/cve-2022-22655/",
+        "desc": "MacOS, TCC bypass"
+      },
+      {
+        "name": "A tale of a full Business Takeover — Red Team Diaries",
+        "url": "https://infosecwriteups.com/a-tale-of-a-full-business-takeover-red-team-diaries-fe7a6a7acaef",
+        "desc": "MITM, Credential stuffing, Password spraying"
+      },
+      {
+        "name": "LocalPotato - When Swapping The Context Leads You To SYSTEM",
+        "url": "https://decoder.cloud/2023/02/13/localpotato-when-swapping-the-context-leads-you-to-system/",
+        "desc": "Windows, NTLM, Local Privilege Escalation"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://www.localpotato.com/localpotato_html/LocalPotato.html",
+        "desc": "Windows, NTLM, Local Privilege Escalation"
+      },
+      {
+        "name": "Azure Ad Kerberos Tickets: Pivoting To The Cloud",
+        "url": "https://www.trustedsec.com/blog/azure-ad-kerberos-tickets-pivoting-to-the-cloud/",
+        "desc": "Active Directory, Cloud, Lateral movement"
+      },
+      {
+        "name": "Exploiting a Critical Spoofing Vulnerability in Windows CryptoAPI",
+        "url": "https://www.akamai.com/blog/security-research/exploiting-critical-spoofing-vulnerability-microsoft-cryptoapi",
+        "desc": "Windows, Cryptographic issues"
+      },
+      {
+        "name": "CrossTalk and Secret Agent: Two Attack Vectors on Okta's Identity Suite",
+        "url": "https://www.varonis.com/blog/okta-attack-vectors",
+        "desc": "Insecure storage of sensitive information, Phishing"
+      },
+      {
+        "name": "Exploiting Application Logic to Phish Internal Mailing Lists",
+        "url": "https://medium.com/@cachemoney/exploiting-application-logic-to-phish-internal-mailing-lists-486b94fc2ef1",
+        "desc": "Phishing"
+      },
+      {
+        "name": "Unusual 403 Bypass to a full website takeover [External Pentest]",
+        "url": "https://medium.com/@mares.viktor/unusual-403-bypass-to-a-full-website-takeover-external-pentest-4970c788c6bf",
+        "desc": "403 bypass"
+      },
+      {
+        "name": "A Technical Analysis of CVE-2022-22583 and CVE-2022-32800",
+        "url": "https://www.trendmicro.com/en_us/research/22/l/a-technical-analysis-of-cve-2022-22583-and-cve-2022-32800.html",
+        "desc": "MacOS, Local Privilege Escalation, SIP bypass"
+      },
+      {
+        "name": "Diving into an Old Exploit Chain and Discovering 3 new SIP-Bypass Vulnerabilities",
+        "url": "https://www.trendmicro.com/en_us/research/22/l/diving-into-an-old-exploit-chain-and-discovering-3-new-sip-bypas.html",
+        "desc": "MacOS, Local Privilege Escalation, SIP bypass"
+      },
+      {
+        "name": "Better Make Sure Your Password Manager Is Secure",
+        "url": "https://www.modzero.com/modlog/archives/2022/12/19/better_make_sure_your_password_manager_is_secure/index.html",
+        "desc": "Hardcoded credentials, XSS, Cryptographic issues, Broken authorization, Authentication bypass"
+      },
+      {
+        "name": "You’ve Crossed the Line — Disturbing a Host’s Rest",
+        "url": "https://www.akamai.com/blog/security-research/msrpc-lsm-cve-disturbing-hosts-rest",
+        "desc": "Windows, MS-RPC, DoS"
+      },
+      {
+        "name": "Public Report – VPN by Google One Security Assessment",
+        "url": "https://research.nccgroup.com/2022/12/09/public-report-vpn-by-google-one-security-assessment/",
+        "desc": "Android, iOS, DoS, Windows, MacOS, Local Privilege Escalation"
+      },
+      {
+        "name": "macOS Sandbox Escape vulnerability via Terminal",
+        "url": "https://wojciechregula.blog/post/macos-sandbox-escape-via-terminal/",
+        "desc": "MacOS, Sandbox escape, Local Privilege Escalation"
+      },
+      {
+        "name": "[RE:SCRUTINY] Delay Then Migrate Your Meterpreter",
+        "url": "https://blog.rehack.xyz/2022/11/rescrutiny-delay-then-migrate-your.html",
+        "desc": "Internal pentest, Lateral movement"
+      },
+      {
+        "name": "Relaying to AD Certificate Services over RPC",
+        "url": "https://blog.compass-security.com/2022/11/relaying-to-ad-certificate-services-over-rpc/",
+        "desc": "Active Directory, ADCS, Windows"
+      },
+      {
+        "name": "CVE-2019-8561: A Hard-to-Banish PackageKit Framework Vulnerability in macOS",
+        "url": "https://www.trendmicro.com/en_us/research/22/k/cve-2019-8561-a-hard-to-banish-packagekit-framework-vulnerabilit.html",
+        "desc": "MacOS, Local Privilege Escalation, SIP bypass"
+      },
+      {
+        "name": "Every Signature is Broken: On the Insecurity of Microsoft Office’s OOXML Signatures",
+        "url": "https://www.usenix.org/system/files/sec23summer_235-rohlmann-prepub.pdf",
+        "desc": "Signature bypass, Signature forgery, Cryptographic issues, Windows"
+      },
+      {
+        "name": "Windows Kernel: Exploit CVE-2022-35803 in Common Log File System",
+        "url": "https://blog.northseapwn.top/2022/11/11/Windows-Kernel-Exploit-CVE-2022-35803-in-Common-Log-File-System/index.html",
+        "desc": "Windows, Local Privilege Escalation, Type confusion"
+      },
+      {
+        "name": "CVE-2022-26730 | ColorSync | Hoyt LLC",
+        "url": "https://srd.cx/cve-2022-26730/",
+        "desc": "MacOS, Memory corruption, RCE"
+      },
+      {
+        "name": "Auth Bypass Via Exposed Credentials",
+        "url": "https://crypt0g30rgy.github.io/post/AuthBypass",
+        "desc": "Hardcoded API keys"
+      },
+      {
+        "name": "Using Default Credential to Admin Account Takeover",
+        "url": "https://rohit443.medium.com/using-default-credential-to-admin-account-takeover-677e782ff2f2",
+        "desc": "Weak credentials"
+      },
+      {
+        "name": "Undermining Microsoft Teams Security by Mining Tokens",
+        "url": "https://www.vectra.ai/blogpost/undermining-microsoft-teams-security-by-mining-tokens",
+        "desc": "Insecure storage of sensitive information"
+      },
+      {
+        "name": "New technique 403 bypass lyncdiscover.microsoft.com",
+        "url": "https://medium.com/@abbasheybati1/403-bypass-lyncdiscover-microsoft-com-db2778458c33",
+        "desc": "403 bypass"
+      },
+      {
+        "name": "Baxter SIGMA Spectrum Infusion Pumps: Multiple Vulnerabilities (FIXED)",
+        "url": "https://www.rapid7.com/blog/post/2022/09/08/baxter-sigma-spectrum-infusion-pumps-multiple-vulnerabilities-fixed/",
+        "desc": "Hardcoded credentials, Memory corruption, MiTM, Information disclosure"
+      },
+      {
+        "name": "Hacking My Helium Crypto Miner",
+        "url": "https://zolder.io/hacking-my-helium-crypto-miner/",
+        "desc": "Hardcoded credentials, Missing authentication, RCE, Local Privilege Escalation"
+      },
+      {
+        "name": "Abusing Microsoft Teams Direct Routing",
+        "url": "https://blog.syss.com/posts/abusing-ms-teams-direct-routing/",
+        "desc": "Spoofing, Fraud attack"
+      },
+      {
+        "name": "“GIFShell” — Covert Attack Chain and C2 Utilizing Microsoft Teams GIFs",
+        "url": "https://medium.com/@bobbyrsec/gifshell-covert-attack-chain-and-c2-utilizing-microsoft-teams-gifs-1618c4e64ed7",
+        "desc": "Phishing"
+      },
+      {
+        "name": "Patch bypass for [CVE-2020-6369] Hard-coded Credentials in CA Introscope Enterprise Manager",
+        "url": "https://redrays.io/cve-2020-6369-patch-bypass/",
+        "desc": "Hardcoded credentials, Information disclosure"
+      },
+      {
+        "name": "CVE-2022-30216 - Authentication coercion of the Windows “Server” service",
+        "url": "https://www.akamai.com/blog/security/authentication-coercion-windows-server-service",
+        "desc": "Off-by-one Error, Authentication coercion"
+      },
+      {
+        "name": "SSD Advisory – Apple Safari IDN URL Spoofing",
+        "url": "https://ssd-disclosure.com/ssd-advisory-apple-safari-idn-url-spoofing/",
+        "desc": "URL spoofing"
+      },
+      {
+        "name": "CVE-2022-32223 Discovery: DLL Hijacking via npm CLI",
+        "url": "https://blog.aquasec.com/cve-2022-32223-dll-hijacking",
+        "desc": "DLL Hijacking, Privilege escalation"
+      },
+      {
+        "name": "Microsoft Azure Site Recovery DLL Hijacking",
+        "url": "https://medium.com/tenable-techblog/microsoft-azure-site-recovery-dll-hijacking-cd8cc34ef80c",
+        "desc": "DLL Hijacking, Privilege escalation"
+      },
+      {
+        "name": "Get root on macOS 12.3.1: proof-of-concepts for Linus Henze's CoreTrust and DriverKit bugs (CVE-2022-26766, CVE-2022-26763)",
+        "url": "https://worthdoingbadly.com/coretrust/",
+        "desc": "Signature validation bypass, Memory corruption, Local Privilege Escalation, MacOS"
+      },
+      {
+        "name": "Extracting Clear-Text Credentials Directly From Chromium’s Memory",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/extracting-clear-text-credentials-directly-from-chromium-s-memory",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Go BLUE! A Protection Plan for Credentials in Chromium-based Browsers",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/go-blue-a-protection-plan-for-credentials-in-chromium-based-browsers",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "How to find & access Admin Panel by digging into JS files…🥰",
+        "url": "https://medium.com/@ratnadip1998/how-to-find-access-admin-panel-by-digging-into-js-files-282d89391a2d",
+        "desc": "Weak credentials, WAF bypass"
+      },
+      {
+        "name": "Spoofing Microsoft 365 Like It’s 1995",
+        "url": "https://www.blackhillsinfosec.com/spoofing-microsoft-365-like-its-1995/",
+        "desc": "Spoofing, Phishing"
+      },
+      {
+        "name": "Diving Into Pre-created Computer Accounts",
+        "url": "https://www.trustedsec.com/blog/diving-into-pre-created-computer-accounts/",
+        "desc": "Active Directory, Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "Fuzzing and credentials leakage..awesome bug hunting writeup",
+        "url": "https://medium.com/@abdalrahman.alshammas/fuzzing-and-credentials-leakage-nice-bug-hunting-writeup-38b2e774b300",
+        "desc": "Hardcoded credentials, Information disclosure"
+      },
+      {
+        "name": "HTTP Request Smuggling on business.apple.com and Others.",
+        "url": "https://medium.com/@StealthyBugs/http-request-smuggling-on-business-apple-com-and-others-2c43e81bcc52",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "Write Up – Finapi (Open Banking API) Oauth Credentials Exposed In Plain Text In Android App",
+        "url": "https://omespino.com/write-up-finapi-open-banking-api-oauth-credentials-exposed-in-plain-text-in-android-app/",
+        "desc": "Hardcoded credentials, Android"
+      },
+      {
+        "name": "Debugging the undebuggable and finding a CVE in Microsoft Defender for Endpoint",
+        "url": "https://medium.com/falconforce/debugging-the-undebuggable-and-finding-a-cve-in-microsoft-defender-for-endpoint-ce36f50bb31",
+        "desc": "Endpoint spoofing"
+      },
+      {
+        "name": "A Large-scale and Longitudinal Measurement Study of DKIM Deployment",
+        "url": "https://shenkaiwen.com/publication/2022-dkim/",
+        "desc": "Email spoofing, Phishing"
+      },
+      {
+        "name": "Clipboard hazard with Google Sheets",
+        "url": "https://irsl.medium.com/clipboard-hazard-with-google-sheets-1c1f3d566907",
+        "desc": "Phishing"
+      },
+      {
+        "name": "CVE-2022-0337 System environment variables leak on Google Chrome, Microsoft Edge and Opera",
+        "url": "https://github.com/Puliczek/CVE-2022-0337-PoC-Google-Chrome-Microsoft-Edge-Opera",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "How a macOS bug could have allowed for a serious phishing attack against users",
+        "url": "https://rambo.codes/posts/2022-03-15-how-a-macos-bug-could-have-allowed-for-a-serious-phishing-attack-against-users",
+        "desc": "MacOS, Phishing"
+      },
+      {
+        "name": "From Recon via Censys and DNSdumpster, to Getting P1 by Login Using Weak Password – “password”",
+        "url": "http://www.firstsight.me/2022/03/from-recon-via-censys-and-dnsdumpster-to-getting-p1-by-login-using-weak-password-password/",
+        "desc": "WAF bypass, Weak credentials"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://medium.com/@YoKoKho/from-recon-via-censys-and-dnsdumpster-to-getting-p1-by-login-using-weak-password-password-504e617956ce",
+        "desc": "WAF bypass, Weak credentials"
+      },
+      {
+        "name": "Microsoft Team’s Unpatched URL Spoofing Vulnerability",
+        "url": "https://priyankraval.medium.com/microsoft-teams-unpatched-url-spoofing-vulnerability-c58f5949fac8",
+        "desc": "URL spoofing"
+      },
+      {
+        "name": "Stealing administrative JWT's through post auth SSRF (CVE-2021-22056)",
+        "url": "https://www.signal-labs.com/blog/vmware-driver-0day-reversing",
+        "desc": "Windows Driver hacking, Kernel DoS"
+      },
+      {
+        "name": "CVE-2020-0696 - Microsoft Outlook Security Feature Bypass Vulnerability",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/cve-2020-0696-microsoft-outlook-security-feature-bypass-vulnerability/",
+        "desc": "URL validation bypass"
+      },
+      {
+        "name": "Technical Analysis of CVE-2022-22583: Bypassing macOS System Integrity Protection (SIP)",
+        "url": "https://perception-point.io/technical-analysis-of-cve-2022-22583-bypassing-macos-system-integrity-protection/",
+        "desc": "MacOS, SIP bypass"
+      },
+      {
+        "name": "New macOS vulnerability, “powerdir,” could lead to unauthorized user data access",
+        "url": "https://www.microsoft.com/security/blog/2022/01/10/new-macos-vulnerability-powerdir-could-lead-to-unauthorized-user-data-access/",
+        "desc": "Privacy issue, MacOS"
+      },
+      {
+        "name": "A phishing document signed by Microsoft – part 2",
+        "url": "https://outflank.nl/blog/2022/01/07/a-phishing-document-signed-by-microsoft-part-2/",
+        "desc": "Phishing, RCE"
+      },
+      {
+        "name": "Don’t Reply: A Clever Phishing Method In Apple’s Mail App",
+        "url": "https://jonbottarini.com/2021/12/09/dont-reply-a-clever-phishing-method-in-apples-mail-app/",
+        "desc": "Phishing"
+      },
+      {
+        "name": "A phishing document signed by Microsoft – part 1",
+        "url": "https://outflank.nl/blog/2021/12/09/a-phishing-document-signed-by-microsoft/",
+        "desc": "Phishing, RCE"
+      },
+      {
+        "name": "SSD Advisory – Chrome Ad Heavy Bypass (via history.back())",
+        "url": "https://ssd-disclosure.com/ssd-advisory-chrome-ad-heavy-bypass-via-history-back/",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Bypass Chrome Ad-Heavy detection mechanism",
+        "url": "https://0x0021h.medium.com/bypass-chrome-ad-heavy-detection-mechanism-25c9e2e4a0c4",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Write Up – Google VRP N/A: Arbitrary Local File Read (Macos) Via &#x3c;&#x61;&#x3e; Tag And Null Byte (&#x25;&#x30;&#x30;) In Google Earth Pro Desktop App",
+        "url": "https://omespino.com/write-up-google-vrp-n-a-arbitrary-local-file-read-macos-via-a-tag-and-null-byte-in-google-earth-pro-desktop-app/",
+        "desc": "Local File Read"
+      },
+      {
+        "name": "ESET Endpoint Security credentials theft",
+        "url": "https://medium.com/@mehdi.alouache/eset-endpoint-security-credentials-theft-90082dfdf474",
+        "desc": "Credentials sent over unencrypted channel"
+      },
+      {
+        "name": "CVE-2021-39246 – Tor Browser through 10.5.6 and 11.x through 11.0a4 allows a correlation attack excessive verbose logging – Windows, macOS, Linux",
+        "url": "https://sick.codes/sick-2021-111/",
+        "desc": "Verbose logging"
+      },
+      {
+        "name": "Facebook Messenger for MacOS contained valid hardcoded FB access token (employee's token?)",
+        "url": "https://www.vulnano.com/2021/09/facebook-messenger-for-macos-contained.html",
+        "desc": "Hardcoded credentials"
+      },
+      {
+        "name": "Change home directory and bypass TCC aka CVE-2020-27937",
+        "url": "https://wojciechregula.blog/post/change-home-directory-and-bypass-tcc-aka-cve-2020-27937/",
+        "desc": "Privacy issue, MacOS"
+      },
+      {
+        "name": "Accessing Grofers Grafana Instance Using Shodan",
+        "url": "https://infosecwriteups.com/accessing-grofers-grafana-instance-using-shodan-52c585ada797",
+        "desc": "Weak credentials"
+      },
+      {
+        "name": "Play the music and bypass TCC aka CVE-2020-29621",
+        "url": "https://wojciechregula.blog/post/play-the-music-and-bypass-tcc-aka-cve-2020-29621/",
+        "desc": "Privacy issue, MacOS"
+      },
+      {
+        "name": "Credential stuffing in Bug bounty hunting",
+        "url": "https://krevetk0.medium.com/credential-stuffing-in-bug-bounty-hunting-7168dc1d3153",
+        "desc": "Credential stuffing"
+      },
+      {
+        "name": "Certified Pre-Owned",
+        "url": "https://posts.specterops.io/certified-pre-owned-d95910965cd2",
+        "desc": "Active Directory Privilege Escalation, ADCS, Windows"
+      },
+      {
+        "name": "Stealing tokens, emails, files and more in Microsoft Teams through malicious tabs",
+        "url": "https://medium.com/tenable-techblog/stealing-tokens-emails-files-and-more-in-microsoft-teams-through-malicious-tabs-a7e5ff07b138",
+        "desc": "postMessage, Token leak"
+      },
+      {
+        "name": "Harvesting Active Directory credentials via HTTP Request Smuggling",
+        "url": "https://tij.me/blog/harvesting-active-directory-credentials-via-http-request-smuggling/",
+        "desc": "HTTP request smuggling"
+      },
+      {
+        "name": "This Man Thought Opening A TXT File Is Fine, He Thought Wrong. MacOS CVE-2019-8761",
+        "url": "https://www.paulosyibelo.com/2021/04/this-man-thought-opening-txt-file-is.html",
+        "desc": "MacOS, HTML injection"
+      },
+      {
+        "name": "CVE-2021-23827: Sakura Samurai discover cleartext pictures in Keybase Desktop Client; Windows, macOS, Linux",
+        "url": "https://johnjhacking.com/blog/cve-2021-23827/",
+        "desc": "Unencrypted storage"
+      },
+      {
+        "name": "Smear phishing: a new Android vulnerability",
+        "url": "https://jameshfisher.com/2020/08/06/smear-phishing-how-to-scam-an-android-user/",
+        "desc": "Phishing, Android"
+      },
+      {
+        "name": "CVE-2020–9854: \"Unauthd\"",
+        "url": "https://objective-see.org/blog/blog_0x4D.html",
+        "desc": "MacOS, Local Privilege Escalation, SIP bypass"
+      },
+      {
+        "name": "One Click to Compromise -- Fun With ClickOnce Deployment Manifests",
+        "url": "http://blog.redxorblue.com/2020/07/one-click-to-compromise-fun-with.html",
+        "desc": "NTLMv2 hash disclosure, One-click execution of arbitrary .Net assemblies, Windows"
+      },
+      {
+        "name": "CVE-2020–9934: Bypassing the macOS Transparency, Consent, and Control (TCC) Framework for unauthorized access to sensitive user data",
+        "url": "https://medium.com/@mattshockl/cve-2020-9934-bypassing-the-os-x-transparency-consent-and-control-tcc-framework-for-4e14806f1de8",
+        "desc": "MacOS, Local Privilege Escalation, Broken authorization"
+      },
+      {
+        "name": "Exploiting popular macOS apps with a single “.terminal” file.",
+        "url": "https://medium.com/@metnew/exploiting-popular-macos-apps-with-a-single-terminal-file-f6c2efdfedaa",
+        "desc": "MacOS, File Quarantine bypass"
+      },
+      {
+        "name": "From N/A to Resolved For BackBlaze Android App[Hackerone Platform] Bucket Takeover",
+        "url": "https://medium.com/@pig.wig45/from-n-a-to-resolved-for-backblaze-android-app-hackerone-platform-bucket-takeover-f817692a590",
+        "desc": "Hardcoded credentials, Information disclosure"
+      },
+      {
+        "name": "Bug Bounty — Advanced Manual Penetration Testing Leading to Price Manipulation Vulnerability",
+        "url": "https://medium.com/@talatmehmood1995/bug-bounty-advanced-manual-penetration-testing-leading-to-price-manipulation-vulnerability-d935a3a5ddf6",
+        "desc": "Payment tampering"
+      },
+      {
+        "name": "Discord embed spoofing",
+        "url": "https://medium.com/@DarkMatterMatt/discord-embed-spoofing-c6d07ab1decc",
+        "desc": "Phishing"
+      },
+      {
+        "name": "Fullscreen API Attack’s Revisited and the FaceBook NA Story",
+        "url": "https://medium.com/bug-bounty-hunting/fullscreen-api-attacks-revisited-and-the-fb-na-story-cbea3ca383c5",
+        "desc": "Phishing"
+      },
+      {
+        "name": "Microsoft Edge Extensions Host Permission Bypass (CVE-2019-0678)",
+        "url": "https://payatu.com/microsoft-edge-extensions-host-permission-bypass-cve-2019-0678/",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Spoof All Domains Containing 'd' in Apple Products [CVE-2018-4277]",
+        "url": "https://xlab.tencent.com/en/2018/11/13/cve-2018-4277/",
+        "desc": "Browser hacking"
+      },
+      {
+        "name": "Thick Client — Attacking databases the fun/easy way",
+        "url": "https://medium.com/@mantissts/thick-client-attacking-databases-the-fun-easy-way-6e31162b1335",
+        "desc": "Thick client, Credentials sent over unencrypted channel"
+      },
+      {
+        "name": "Apple Safari & Microsoft Edge Browser Address Bar Spoofing - Writeup",
+        "url": "https://www.rafaybaloch.com/2018/09/apple-safari-microsoft-edge-browser.html",
+        "desc": "Address Bar Spoofing"
+      },
+      {
+        "name": "User credential are sent in clear text in Whatsapp web— FIXED | Facebook Bug Bounty",
+        "url": "https://medium.com/@Thuva11/user-credentials-are-sent-in-clear-text-fixed-facebook-bug-bounty-7f1e05ecedd9",
+        "desc": "Credentials sent over unencrypted channel"
+      },
+      {
+        "name": "Exploiting a Microsoft Edge Vulnerability to Steal Files",
+        "url": "https://www.netsparker.com/blog/web-security/stealing-local-files-with-simple-html-file/",
+        "desc": "SOP bypass"
+      },
+      {
+        "name": "How i was able to get admin panel on a private program",
+        "url": "http://cybristerboy.blogspot.com/2018/05/how-i-was-able-to-get-admin-panel-on.html",
+        "desc": "Weak credentials"
+      },
+      {
+        "name": "From an error message to DB disclosure",
+        "url": "https://medium.com/@YumiSec/from-an-error-message-to-db-diclosure-1af879c74474",
+        "desc": "Hardcoded credentials"
+      },
+      {
+        "name": "How I got $13337 bounty From Google",
+        "url": "https://twitter.com/kl_sree/status/953999305370607617",
+        "desc": "Weak credentials"
+      },
+      {
+        "name": "Compromising HP SAN appliances",
+        "url": "https://www.agarri.fr/blog/archives/2012/02/17/compromising_hp_san_appliances/index.html",
+        "desc": "Hardcoded credentials, Reverse engineering, Buffer Overflow"
+      },
+      {
         "name": "Top 10 Tips for Burp Suite",
         "url": "https://medium.com/r3d-buck3t/top-10-tips-for-burp-suite-72212d22328f",
         "desc": "Security research and bug bounty writeup"
