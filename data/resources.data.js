@@ -4856,5 +4856,162 @@ window.__cyberData = [
         "desc": "Detailed study notes for EWPTX v3 covering XSS, SQLi, SSRF, XXE, deserialization, SSTI, CSRF, auth bypass, and advanced web exploitation techniques."
       }
     ]
+  },
+  {
+    "name": "YouTube Channels",
+    "icon": "📺",
+    "theme": "cat-learn",
+    "links": [
+      {
+        "name": "NahamSec",
+        "url": "https://www.youtube.com/@NahamSec",
+        "desc": "Bug bounty tutorials, live hunting sessions & the NahamCon conference talks"
+      },
+      {
+        "name": "Jhaddix",
+        "url": "https://www.youtube.com/@jhaddix",
+        "desc": "Bug bounty methodology, recon deep-dives & live hacking content by Justin Haddix"
+      },
+      {
+        "name": "InsiderPhD",
+        "url": "https://www.youtube.com/@insiderphd",
+        "desc": "Beginner-friendly bug bounty & API security lessons from an ex-Bugcrowd triager"
+      },
+      {
+        "name": "Bug Bounty Reports Explained",
+        "url": "https://www.youtube.com/@BugBountyReportsExplained",
+        "desc": "Real bug bounty reports & vulnerabilities explained in short, practical videos"
+      },
+      {
+        "name": "Medusa0xf",
+        "url": "https://www.youtube.com/@medusa0xf",
+        "desc": "Web & API security: real writeups, obscure attack chains and hunting methodology"
+      },
+      {
+        "name": "For Bug Hunters",
+        "url": "https://www.youtube.com/@ForBugHunters",
+        "desc": "Bug bounty, web security & real-world vulnerability case studies"
+      },
+      {
+        "name": "rs0n Live",
+        "url": "https://www.youtube.com/@rs0n_live",
+        "desc": "Live hacking streams covering recon, OSINT & bug bounty methodology"
+      },
+      {
+        "name": "reconless",
+        "url": "https://www.youtube.com/@reconless",
+        "desc": "Security channel by Filedescriptor, Ron Chan & EdOverflow"
+      },
+      {
+        "name": "ZACK0X01",
+        "url": "https://www.youtube.com/@ZACK0X01",
+        "desc": "Bug bounty journey, practical tips & hands-on tutorials for beginners"
+      },
+      {
+        "name": "0xrood",
+        "url": "https://www.youtube.com/@0xrood",
+        "desc": "Live recon sessions on real targets, episode by episode"
+      },
+      {
+        "name": "Magn4",
+        "url": "https://www.youtube.com/@The-magn4",
+        "desc": "XSS, account takeover & web exploitation walkthroughs from live hacking events"
+      },
+      {
+        "name": "APT Spyder",
+        "url": "https://www.youtube.com/@aptspyder",
+        "desc": "Live recon, vulnerability analysis & bug bounty tooling"
+      },
+      {
+        "name": "Deepak Hack World",
+        "url": "https://www.youtube.com/@DeepakHackWorld",
+        "desc": "Real bug bounty tutorials, live hunting & recon content by Deepak Saini"
+      },
+      {
+        "name": "Lostsec",
+        "url": "https://www.youtube.com/@lostsec_ftw",
+        "desc": "Bug bounty hunting journey & web vulnerability walkthroughs"
+      },
+      {
+        "name": "BePractical",
+        "url": "https://www.youtube.com/@BePracticalTech",
+        "desc": "Cybersecurity, ethical hacking & bug bounty guides"
+      },
+      {
+        "name": "Virdoex",
+        "url": "https://www.youtube.com/@Virdoex",
+        "desc": "Pentesting & part-time bug bounty content from a security analyst"
+      },
+      {
+        "name": "BSides Ahmedabad",
+        "url": "https://www.youtube.com/@BSidesAhmedabad",
+        "desc": "Official talks from the BSides Ahmedabad security conference"
+      },
+      {
+        "name": "Linux by Vikku",
+        "url": "https://www.youtube.com/@LinuxbyVikku",
+        "desc": "Linux administration & security tutorials"
+      },
+      {
+        "name": "AKDK SQL Injection",
+        "url": "https://www.youtube.com/@akdksql",
+        "desc": "SQL injection tutorials: WAF & Cloudflare bypasses, login page injections & fixes"
+      },
+      {
+        "name": "AmrSec",
+        "url": "https://www.youtube.com/@amrsecofficial",
+        "desc": "Arabic channel: red teaming, bug bounty & full attack chains"
+      },
+      {
+        "name": "Binary Vault",
+        "url": "https://www.youtube.com/@binaryvaultarabic",
+        "desc": "Arabic hacking topics channel by Fady Mohamed Osman"
+      },
+      {
+        "name": "ARABSECLAB",
+        "url": "https://www.youtube.com/@Arabseclab",
+        "desc": "Arabic cybersecurity training: network defense & FortiWeb mitigation labs"
+      },
+      {
+        "name": "Karem Elsqary",
+        "url": "https://www.youtube.com/@KaremElsqary",
+        "desc": "Arabic bug bounty hunting & web security content"
+      },
+      {
+        "name": "OrwaGodFather",
+        "url": "https://www.youtube.com/@orwaatyat2958",
+        "desc": "Arabic bug bounty methodology series: deep recon, Shodan & SQL injection"
+      },
+      {
+        "name": "muh404med",
+        "url": "https://www.youtube.com/@muh404med",
+        "desc": "Arabic bug bounty writeups: privilege escalation, race conditions & info disclosure"
+      },
+      {
+        "name": "Khaled El Nabet",
+        "url": "https://www.youtube.com/@khaledelnabet5125",
+        "desc": "Real bug bounty case studies: account takeover, race conditions & plan restriction bypasses"
+      },
+      {
+        "name": "The Hunterz",
+        "url": "https://www.youtube.com/@LiveBughunting",
+        "desc": "Arabic live bug bounty hunting streams on real targets"
+      },
+      {
+        "name": "Ahmex000",
+        "url": "https://www.youtube.com/@Ahmex-Ali",
+        "desc": "Arabic hacking & cybersecurity content"
+      },
+      {
+        "name": "NahamCon2023: Bugs Exposed — Effective Strategies for Bug Bounty",
+        "url": "https://www.youtube.com/watch?v=G1RHa7l1Ys4",
+        "desc": "NahamSec conference talk on practical strategies for bug bounty programs"
+      },
+      {
+        "name": "Bug Hunting: Recon to Find Bugs (OrwaGodFather)",
+        "url": "https://www.youtube.com/watch?v=J3WjdXytvpc",
+        "desc": "Recon-focused bug hunting walkthrough following the OrwaGodFather methodology"
+      }
+    ]
   }
 ];
