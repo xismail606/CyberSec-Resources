@@ -22823,6 +22823,751 @@ window.__cyberData = [
     "theme": "cat-sqli",
     "links": [
       {
+        "name": "Breaking Down Barriers: Exploiting Pre-Auth SQL Injection In WhatsUp Gold - CVE-2024-6670",
+        "url": "https://summoning.team/blog/progress-whatsup-gold-sqli-cve-2024-6670/",
+        "desc": "SQL injection, Reverse engineering"
+      },
+      {
+        "name": "Bypassing airport security via SQL injection",
+        "url": "https://ian.sh/tsa",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "World of SELECT-only PostgreSQL Injections: (Ab)using the filesystem",
+        "url": "http://phrack.org/issues/71/8.html#article",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "From Long-Term Hacking to Instant Rewards: Finding SQLi in 3 Minutes Worth $3125",
+        "url": "https://medium.com/@gguzelkokar.mdbf15/from-long-term-hacking-to-instant-rewards-finding-sqli-in-3-minutes-worth-3125-ac36c6e950bf",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "MongoDB NoSQL Injection with Aggregation Pipelines",
+        "url": "https://soroush.me/blog/2024/06/mongodb-nosql-injection-with-aggregation-pipelines/",
+        "desc": "NoSQL injection"
+      },
+      {
+        "name": "Super Blind SQL Injection- $20000 bounty | Thousands of targets still vulnerable",
+        "url": "https://medium.com/@pranshux0x/super-blind-sql-injection-20000-bounty-thousands-of-targets-still-vulnerable-f9b013765448",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "How I Got My First €€€€ Bounty",
+        "url": "https://machiavellli.medium.com/how-i-got-my-first-bounty-65ad8a1763de",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Hacking Apple - SQL Injection to Remote Code Execution",
+        "url": "https://blog.projectdiscovery.io/hacking-apple-with-sql-injection/",
+        "desc": "SQL injection, RCE"
+      },
+      {
+        "name": "$20,300 Bounties from a 200 Hour Hacking Challenge",
+        "url": "https://blog.voorivex.team/20300-bounties-from-a-200-hour-hacking-challenge",
+        "desc": "SQL injection, Information disclosure, Stored XSS, IDOR, File disclosure"
+      },
+      {
+        "name": "Defeating Length Filters to Dump the Database - SQLi",
+        "url": "https://kuldeep.io/posts/defeating-length-filters-to-dump-the-database-sqli/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "CVE-2024-0685 Ninja Contact Forms Data Export SQLi",
+        "url": "https://sec.stealthcopter.com/ninja-contact-forms/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "SQL Injection on PostgreSQL",
+        "url": "https://medium.com/@yagizkocer/sql-injection-on-postgresql-8c8f823e44aa",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "A  Straight 5-hour Escalation! Exploiting Boolean-Based SQL Injection.👽",
+        "url": "https://medium.com/@Ajakcybersecurity/a-straight-5-hour-escalation-exploiting-boolean-based-sql-injection-5d828fd3dacf",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Blind Boolean Based SQLi By Manipulating URL",
+        "url": "https://medium.com/@zatikyan.sevada/blind-boolean-based-sqli-by-manipulating-url-96e1e086378c",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "How I Found SQL Injection worth of $4,000 bounty",
+        "url": "https://roberto99.medium.com/how-i-found-sql-injection-worth-of-4-000-bounty-16ca09cbf8ec",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Blog Post: Bypassing an Admin Panel with SQL Injection",
+        "url": "https://medium.com/@medz20876/blog-post-bypassing-an-admin-panel-with-sql-injection-20b844442711",
+        "desc": "SQL injection, Authentication bypass"
+      },
+      {
+        "name": "Behind the Query: Unearthing NTLM Hashes with SQL Injection",
+        "url": "https://shubhamchaskar.com/sqli-to-ntlm/",
+        "desc": "SQL injection, NTLM"
+      },
+      {
+        "name": "How I Got 4 SQLI Vulnerabilities At One Target Manually Using The Repeater Tab",
+        "url": "https://medium.com/@bug4y0u/how-i-got-4-sqli-vulnerabilities-at-one-target-manually-using-the-repeater-tab-ed4eb1f84147",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Hacking into gRPC-Web",
+        "url": "https://infosecwriteups.com/hacking-into-grpc-web-a54053757a45",
+        "desc": "gRPC, SQL injection"
+      },
+      {
+        "name": "Implement a Blind Error-Based SQLMap payload for SQLite",
+        "url": "https://sokarepo.github.io/web/2023/08/24/implement-blind-sqlite-sqlmap.html",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "InfluxDB NoSQL Injection",
+        "url": "https://rafa.hashnode.dev/influxdb-nosql-injection",
+        "desc": "NoSQL injection"
+      },
+      {
+        "name": "My first Critical on hackerone with a $6,400 bounty — SQL Injection",
+        "url": "https://aryasec.medium.com/my-first-critical-on-hackerone-with-a-6-400-bounty-sql-injection-913566a12c6b",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "CVE-2023-36934: Progress Software MOVEit Transfer SQL Injection Remote Code Execution Vulnerability",
+        "url": "https://www.zerodayinitiative.com/blog/2023/7/19/cve-2023-36934-progress-software-moveit-transfer-sql-injection-remote-code-execution-vulnerability",
+        "desc": "SQL injection, RCE"
+      },
+      {
+        "name": "Blind SQL injection with a little WAF",
+        "url": "https://kair0s3.medium.com/blind-sql-injection-with-a-little-waf-871e69d06e2c",
+        "desc": "Blind SQL injection, WAF bypass"
+      },
+      {
+        "name": "Unexpected Zero in MySQL Injection",
+        "url": "https://dimazarno.medium.com/unexpected-zero-in-mysql-injection-511f632714b0",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "CVE-2023-36934 Analysis: MOVEit Transfer SQL Injection",
+        "url": "https://blog.projectdiscovery.io/moveit-transfer-sql-injection/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Why ORMs and Prepared Statements Can't (Always) Win",
+        "url": "https://www.sonarsource.com/blog/why-orms-and-prepared-statements-cant-always-win/",
+        "desc": "SQL injection, RCE"
+      },
+      {
+        "name": "How I found a SQL Injection bug in using my cellphone.",
+        "url": "https://medium.com/@0xnaeem/how-i-found-a-sql-injection-bug-in-using-my-cellphone-5b5193fdc314",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "My First Bug is RCE via SQL injection!",
+        "url": "https://medium.com/@karimelsayed0x1/my-first-bug-is-rce-via-sql-injection-dfee9c4d4c01",
+        "desc": "SQL injection, RCE"
+      },
+      {
+        "name": "AWS WAF Clients Left Vulnerable to SQL Injection Due to Unorthodox MSSQL Design Choice",
+        "url": "https://www.gosecure.net/blog/2023/06/21/aws-waf-clients-left-vulnerable-to-sql-injection-due-to-unorthodox-mssql-design-choice/",
+        "desc": "SQL injection, WAF bypass"
+      },
+      {
+        "name": "SQL Injection in The HTTP Custom Header",
+        "url": "https://infosecwriteups.com/sql-injection-in-the-http-custom-header-fd117ba1435e",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Bypassing An Industry-Leading WAF and Exploiting SQLi",
+        "url": "https://blog.stratumsecurity.com/2023/06/01/sqli-the-road-to-bypassing-an-industry-leading-waf/",
+        "desc": "SQL injection, WAF bypass"
+      },
+      {
+        "name": "Utilizing Historical URLs of an Organization to successfully execute SQL queries — Blind SQLi",
+        "url": "https://medium.com/@ar_hawk/utilizing-historical-urls-of-an-organization-to-successfully-execute-sql-queries-blind-sqli-3526d9c3863d",
+        "desc": "Blind SQL injection"
+      },
+      {
+        "name": "I helped a top Indian health benefits management platform from major PII leak by hacking their SQL Servers, AWS instance, DCs etc.",
+        "url": "https://nav1n.medium.com/i-helped-a-top-indian-health-benefits-management-platform-from-major-pii-leak-by-hacking-their-sql-b42caeca9729",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Exploiting SQL Error SQLSTATE[42000] To Own MariaDB of A Large Online Media Leader",
+        "url": "https://nav1n.medium.com/exploiting-sql-error-sqlstate-42000-to-own-mariadb-of-a-large-eu-based-online-media-and-cf7396c43bbf",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Automating SQL Injection On Encrypted Request",
+        "url": "https://medium.com/@janirudransh/automating-sql-injection-on-encrypted-request-21a43aa2e7ef",
+        "desc": "SQL injection, Client-side encryption bypass"
+      },
+      {
+        "name": "How I Chained an Information Disclosure Bug with SQL Injection",
+        "url": "https://goziem.medium.com/how-i-chained-an-information-disclosure-bug-to-sql-injection-bca936d90fb1",
+        "desc": "SQL injection, .git folder disclosure"
+      },
+      {
+        "name": "IP spoofing and SQL injection in Textcube",
+        "url": "https://www.sjoerdlangkemper.nl/2023/03/15/textcube-sql-injection-session-ip-spoofing/",
+        "desc": "SQL injection, IP spoofing, HTTP header attack"
+      },
+      {
+        "name": "Dolibarr : unauthenticated contacts database theft",
+        "url": "https://www.dsecbypass.com/en/dolibarr-pre-auth-contact-database-dump/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "I Earned $3500 and 40 Points for A GraphQL Blind SQL Injection Vulnerability.",
+        "url": "https://nav1n.medium.com/i-earned-3500-and-40-points-for-a-graphql-blind-sql-injection-vulnerability-5b7e428c477d",
+        "desc": "SQL injection, GraphQL"
+      },
+      {
+        "name": "How I got Owned A Multi-Billion Dollar Retailer’s MySQL Databases Using Simple SQL Injection",
+        "url": "https://nav1n.medium.com/how-i-got-owned-a-multi-billion-dollar-retailers-mysql-databases-using-simple-sql-injection-30f8b0dfd9ce",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Vulnerability write-up - \"Dangerous assumptions\"",
+        "url": "https://www.codean.io/blog/vulnerability-write-up---%22dangerous-assumptions%22",
+        "desc": "Prototype pollution, SQL injection"
+      },
+      {
+        "name": "SQL Injection: Utilizing XML Functions in Oracle and PostgreSQL to bypass WAFs",
+        "url": "https://mahmoudsec.blogspot.com/2023/02/sql-injection-utilizing-xml-functions.html",
+        "desc": "SQL injection, WAF bypass"
+      },
+      {
+        "name": "Blind Time-based SQL injection vulnerability in an Indian government website",
+        "url": "https://medium.com/@kartikhunt3r/blind-time-based-sql-injection-vulnerability-in-an-indian-government-website-6bf3bb7daf25",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "thisclosed_#2 - PostgreSQL Database Exfiltration through the abuse of PostgREST requests",
+        "url": "https://blog.hckrt.com/blog/thisclosed_2/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Getting Secret Key to Building Custom Burp Extension",
+        "url": "https://medium.com/@ashlyn.lau_17206/hooking-secret-key-to-building-custom-burp-extension-c6aeb6fd312a",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Multiple authenticated blind SQL Injections in Sage XRT Business Exchange application",
+        "url": "https://www.synacktiv.com/sites/default/files/2022-12/sage_xrt_multiple_sqli_1.pdf",
+        "desc": "Blind SQL injection"
+      },
+      {
+        "name": "How I Hacked A Company (My First Red Team Engagement 🚩)Permalink",
+        "url": "https://aidenpearce369.github.io/offsec/My-First-RedTeam-Engagement/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Exploiting an SQL injection with WAF bypass",
+        "url": "https://www.vaadata.com/blog/exploiting-an-sql-injection-with-waf-bypass/",
+        "desc": "SQL injection, WAF bypass"
+      },
+      {
+        "name": "{JS-ON: Security-OFF}: Abusing JSON-Based SQL to Bypass WAF",
+        "url": "https://claroty.com/team82/research/js-on-security-off-abusing-json-based-sql-to-bypass-waf",
+        "desc": "WAF bypass, SQL injection"
+      },
+      {
+        "name": "Slides",
+        "url": "https://i.blackhat.com/EU-22/Thursday-Briefings/EU-22-Noam-Moshe-JS-ON-Security-off.pdf",
+        "desc": "WAF bypass, SQL injection"
+      },
+      {
+        "name": "A03:2021 — [Injection] SQL Injection through internal directory disclose",
+        "url": "https://tusharvaidya16.medium.com/a03-2021-injection-sql-injection-through-internal-directory-disclose-ecdef5230131",
+        "desc": "SQL injection, Information disclosure"
+      },
+      {
+        "name": "From Zero to Hero Part 2: From SQL Injection to RCE on Intel DCM (CVE-2022-21225)",
+        "url": "https://www.rcesecurity.com/2022/12/from-zero-to-hero-part-2-intel-dcm-sql-injection-to-rce-cve-2022-21225/",
+        "desc": "SQL injection, Kerberos, RCE, Privilege escalation"
+      },
+      {
+        "name": "A great weekend hack(worth $8k)",
+        "url": "https://infosecwriteups.com/a-great-weekend-hack-worth-8k-9bfda8ab65b9",
+        "desc": "SQL injection, IDOR, Stored XSS"
+      },
+      {
+        "name": "CVE-2022-40300: SQL Injection In Manageengine Privileged Access Management",
+        "url": "https://www.zerodayinitiative.com/blog/2022/11/22/cve-2022-40300-sql-injection-in-manageengine-privileged-access-management",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "How I get +10 SQLi and +30 XSS via Automation Tool",
+        "url": "https://medium.com/@0xelkot/how-i-get-10-sqli-and-30-xss-via-automation-tool-cebbd9104479",
+        "desc": "SQL injection, XSS"
+      },
+      {
+        "name": "SSD Advisory – Cisco Secure Manager Appliance remediation_request_utils SQL Injection Remote Code Execution",
+        "url": "https://ssd-disclosure.com/ssd-advisory-cisco-secure-manager-appliance-remediation_request_utils-sql-injection-remote-code-execution/",
+        "desc": "SQL injection, RCE"
+      },
+      {
+        "name": "Sleep SQL injection on Name Parameter While Updating Profile",
+        "url": "https://medium.com/@umeryousuf26/sleep-sql-injection-on-name-parameter-while-updating-profile-2bbac9f47336",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Fuzzing For Hidden Params",
+        "url": "https://medium.com/@calfcrusher/fuzzing-for-hidden-params-671724bf3fd7",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Blind SQL Injection on Delete Request",
+        "url": "https://medium.com/@jawadmahdi/blind-sql-injection-on-delete-request-486770af75a6",
+        "desc": "Blind SQL injection"
+      },
+      {
+        "name": "Remote Code Execution by Abusing Apache Spark SQL",
+        "url": "https://blog.stratumsecurity.com/2022/10/24/abusing-apache-spark-sql-to-get-code-execution/",
+        "desc": "SQL injection, RCE"
+      },
+      {
+        "name": "The Castle’s Latrine",
+        "url": "https://blog.infiltrateops.io/the-castles-latrine-10f9c16548bd",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Code Injection and SQLi in WP ALL Export Pro",
+        "url": "https://payatu.com/blog/p3n7a90n/wp-all-export-pro",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "SQL Injection in GraphQL",
+        "url": "https://0xgad.medium.com/sql-injection-in-graphql-2859c96547a8",
+        "desc": "SQL injection, GraphQL"
+      },
+      {
+        "name": "CVE-2022–36635 — A SQL Injection in ZKSecurityBio to RCE",
+        "url": "https://medium.com/stolabs/cve-2022-36635-a-sql-injection-in-zksecuritybio-to-rce-c5bde2962d47",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "How can i get SQL Injection",
+        "url": "https://xthemo.medium.com/how-can-i-get-sql-injection-b8337c2c2bef",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Found SQL Injection Vulnerability on Government Organization Website!",
+        "url": "https://mehedishakeel.medium.com/found-sql-injection-vulnerability-on-government-organization-website-3eb33c0c49a4",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Trust Me, I’m a Robot: Can We Trust RPA With Our Most Guarded Secrets?",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/trust-me-i-m-a-robot-can-we-trust-rpa-with-our-most-guarded-secrets",
+        "desc": "Robotic Process Automation, Insecure deserialization, SQL injection, MiTM"
+      },
+      {
+        "name": "(ZOHO) Manage Engine Desktop Central – SQL Injection / Arbitrary File Write",
+        "url": "https://labs.jumpsec.com/zoho-manage-engine-desktop-central-sql-injection-arbitrary-file-write/",
+        "desc": "SQL injection, Arbitrary file write, Path traversal"
+      },
+      {
+        "name": "Bug Bounty Collaboration and Manual Exploitation of an Interesting Boolean SQL Injection",
+        "url": "https://h3k.ro/2022/07/11/bsqli/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://medium.com/@basudev_18233/exploiting-sql-injection-at-authorization-token-8764a0dcac1a",
+        "desc": "SQL injection, Account takeover"
+      },
+      {
+        "name": "Advisory | GLPI Service Management Software Multiple Vulnerabilities and Remote Code Execution",
+        "url": "https://pentest.blog/advisory-glpi-service-management-software-sql-injection-remote-code-execution-and-local-file-inclusion/",
+        "desc": "SQL injection, RCE, LFI"
+      },
+      {
+        "name": "CVE-2022-34265",
+        "url": "https://github.com/aeyesec/CVE-2022-34265",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "CVE-2021-3779: Ruby-MySQL Gem Client File Read (FIXED)",
+        "url": "https://www.rapid7.com/blog/post/2022/06/28/cve-2021-3779-ruby-mysql-gem-client-file-read-fixed/",
+        "desc": "Client File Read"
+      },
+      {
+        "name": "SQL injection to Remote Command Execution (RCE)",
+        "url": "https://systemweakness.com/sql-injection-to-remote-command-execution-rce-dd9a75292d1d",
+        "desc": "SQL injection, RCE"
+      },
+      {
+        "name": "A Simple SQL Injection in an Air Force Website",
+        "url": "https://corben.io/blog/a-simple-sql-injection-in-an-air-force-website",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Research: Auditing WordPress Plugins",
+        "url": "https://cyllective.com/blog/posts/wordpress-audit-plugins",
+        "desc": "SQL injection, LFI, XSS, RCE"
+      },
+      {
+        "name": "Advanced sqlmap Case Study",
+        "url": "https://www.pmnh.site/post/advanced-sqlmap-case-study-1/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "SQL Injection in Harvard’s Subdomain",
+        "url": "https://medium.com/pentesternepal/sql-injection-in-harvards-subdomain-c3148f8be156",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "How a YouTube Video lead to pwning a web application via SQL Injection worth $4324 bounty",
+        "url": "https://infosecwriteups.com/how-a-youtube-video-lead-to-pwning-a-web-application-via-sql-injection-worth-4324-bounty-285f0a9b9f6c",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "CVE-2021-38159: MOVEit Transfer SQL Injection Analysis",
+        "url": "https://blog.viettelcybersecurity.com/moveit-transfer-cve/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "NoSQL Injection in Plain Sight",
+        "url": "https://kuldeep.io/posts/nosql-injection-in-plain-sight/",
+        "desc": "NoSQL injection"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://www.synack.com/blog/exploits-explained-nosql-injection-returns-private-information/",
+        "desc": "NoSQL injection"
+      },
+      {
+        "name": "My First Blind SQL Injection",
+        "url": "https://medium.com/@vamshivaran110/my-first-blind-sql-injection-7db4b5e5c66d",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "SQL Injection at Spotify",
+        "url": "https://web.archive.org/web/20220315141258/https://eslam3kl.medium.com/sql-injection-at-spotify-d19e0861ddf0",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Moodle 2nd Order Sqli",
+        "url": "https://muffsec.com/blog/moodle-2nd-order-sqli/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "How I Hacked the Dutch Government with SQLi and Won the Famous T-Shirt?",
+        "url": "https://goktugkaya.medium.com/how-i-hacked-the-dutch-government-and-won-the-famous-t-shirt-b45cdf5dfaa1",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "CVE-2022-0478 - WooCommerce Event-Manager Plugin SQL Injection",
+        "url": "https://web.archive.org/web/20220217212342/https://castilho101.github.io/posts/cve-2022-0478-woocommerce-event-manager-plugin-sql-injection/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "SQL Injection, Reflected XSS and Information Disclosure in one subdomain in just 10 minutes",
+        "url": "https://web.archive.org/web/20220214063345/https://7odamo.medium.com/sql-injection-reflected-xss-and-information-disclosure-in-one-subdomain-in-just-10-minutes-f2ce877b43d4",
+        "desc": "SQL injection, XSS, Information disclosure"
+      },
+      {
+        "name": "CVE-2022-21661: Exposing Database Info Via Wordpress SQL Injection",
+        "url": "https://www.zerodayinitiative.com/blog/2022/1/18/cve-2021-21661-exposing-database-info-via-wordpress-sql-injection",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Moodle: Blind SQL Injection (CVE-2021-36393) and Broken Access Control (CVE-2021-36397)",
+        "url": "https://0xkasper.com/articles/moodle-sql-injection-broken-access-control.html",
+        "desc": "SQL injection, Broken Access Control"
+      },
+      {
+        "name": "Gaining access through error-based SQLi using WebSockets",
+        "url": "https://blog.bitcrack.net/pwning-portals-error-based-sqli-using-websockets/",
+        "desc": "SQL injection, Websockets, Password reset"
+      },
+      {
+        "name": "Pwning the portal: from database dump to session hijacking",
+        "url": "https://www.bitcrack.net/pwning-the-portal-from-database-dump-to-session-hijacking/",
+        "desc": "SQL injection, XSS, CSRF"
+      },
+      {
+        "name": "How I Bypassed Incapsula WAF By Imperva",
+        "url": "https://medium.com/@daudmalik06/how-i-bypassed-incapsula-waf-db0498b3a021",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "How i was able to bypass Cloudflare WAF for SQLi payload",
+        "url": "https://cyberguy0xd1.medium.com/how-i-was-able-to-bypass-cloudflare-waf-for-sqli-payload-b9e7a4260026",
+        "desc": "SQL injection, WAF bypass"
+      },
+      {
+        "name": "My write-up in hacking IBM’s administration panel and getting SQLi on it",
+        "url": "https://cyberguy0xd1.medium.com/my-write-up-in-hacking-ibms-administration-panel-and-getting-sqli-on-it-51404c7bee27",
+        "desc": "SQL injection, Broken Access Control"
+      },
+      {
+        "name": "Moodle Blind SQL injection via MNet authentication",
+        "url": "https://r0.haxors.org/posts?id=26",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "How I Found multiple SQL Injection with FFUF and Sqlmap in a few minutes",
+        "url": "https://0xmahmoudjo0.medium.com/how-i-found-multiple-sql-injection-with-ffuf-and-sqlmap-in-a-few-minutes-9c3bb3780e8f",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "How i Got 3 SQL injection in just 10 minutes.",
+        "url": "https://xdev05.github.io/How-i-Got-3-SQLI-in-just-10-minutes/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "A Scientific Notation Bug in MySQL left AWS WAF Clients Vulnerable to SQL Injection",
+        "url": "https://www.gosecure.net/blog/2021/10/19/a-scientific-notation-bug-in-mysql-left-aws-waf-clients-vulnerable-to-sql-injection/",
+        "desc": "SQL injection, WAF bypass"
+      },
+      {
+        "name": "SQL injection in harvard subdomain",
+        "url": "https://tomorrowisnew.com/posts/sql-injection-in-harvard-subdomain/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "CVE-2021-39165: A Bug Bounty Journey from a Laravel SQL Injection Vulnerability",
+        "url": "https://translate.google.com/translate?hl=en&sl=zh-CN&u=https://www.leavesongs.com/PENETRATION/cachet-from-laravel-sqli-to-bug-bounty.html&prev=search&pto=aue",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "SSRF External Service Interaction for Find Real IP CloudFlare and Leads to SQL Injection",
+        "url": "https://caesarevan23.medium.com/ssrf-external-service-interaction-for-find-real-ip-cloudflare-and-leads-to-sql-injection-c22c02243299",
+        "desc": "WAF bypass, SSRF, SQL injection"
+      },
+      {
+        "name": "How I found Blind SQL Injection just by browsing and getting a unique URL",
+        "url": "https://medium.com/@jawadmahdi/how-i-found-blind-sql-injection-just-by-browsing-and-getting-a-unique-url-ed87fa1f35ed",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Hey WAF! Better Luck Next Time! 👽",
+        "url": "https://akashroxstarz.medium.com/hey-waf-better-luck-next-time-a1df7f444863",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "NoSQL Injections in Rocket.Chat 3.12.1: How A Small Leak Grounds A Rocket",
+        "url": "https://www.sonarsource.com/blog/nosql-injections-in-rocket-chat/",
+        "desc": "NoSQL injection, RCE"
+      },
+      {
+        "name": "How I Found Sql Injection on intensedebate.com (h1) in 5 minute $350",
+        "url": "https://ahmadaabdulla.medium.com/how-i-found-sql-injection-on-intensedebate-com-h1-in-5-minute-350-a36c2890882d",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "How I Found Sql Injection on 8x8 , Cengage,Comodo,Automattic,20 company",
+        "url": "https://ahmadaabdulla.medium.com/how-i-found-sql-injection-on-8x8-cengage-comodo-automattic-20-company-c296d1a09f63",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Admin Panel Accessed Via SQL Injection… (Ezy Boooom…😅)",
+        "url": "https://medium.com/@ratnadip1998/admin-panel-accessed-via-sql-injection-ezy-boooom-57dc60c2815f",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Sql Injection via hidden parameter",
+        "url": "https://hajarerutik9.medium.com/sql-injection-via-hidden-parameter-6da7699248fc",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "My Bug Bounty Journey and My First Critical Bug — Time Based Blind SQL Injection",
+        "url": "https://marxchryz.medium.com/my-bug-bounty-journey-and-my-first-critical-bug-time-based-blind-sql-injection-aa91d8276e41",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Exploiting Blind Postgresql Injection And Exfiltrating Data In Psycopg2",
+        "url": "https://www.shawarkhan.com/2020/11/exploiting-blind-postgresql-injection.html",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "The Story of my first critical bug",
+        "url": "https://shellbr3ak.medium.com/the-story-of-my-first-critical-bug-93a5920d6c43",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "How i got easy $$$ for SQL Injection Bug",
+        "url": "https://rafipiun.medium.com/how-i-got-easy-for-sql-injection-bug-7ff622236e4c",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Turning Blind Error Based SQL Injection into Exploitable Boolean One",
+        "url": "https://ozguralp.medium.com/turning-blind-error-based-sql-injection-into-an-exploitable-boolean-one-85d6be3ca23b",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Interesting case of SQLi",
+        "url": "https://medium.com/@mrnikhilsri/interesting-case-of-sqli-84cc3f4a5255",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Error-Based SQL Injection on a WordPress website and extract more than 150k user details",
+        "url": "https://ynoof.medium.com/error-based-sql-injection-on-a-wordpress-website-and-extract-more-than-150k-user-details-f65f987c2cc0",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Emoji error handling",
+        "url": "https://medium.com/@Sheshasai/emoji-error-handling-ba11f1bdb8a6",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "SQL Injection & Remote Code Execution - Double P1",
+        "url": "https://medium.com/@shahjerry33/sql-injection-remote-code-execution-double-p1-6038ca88a2ec",
+        "desc": "SQL injection, RCE"
+      },
+      {
+        "name": "Accessing the website directly through its IP address, a case of a poorly hidden sql injection",
+        "url": "https://medium.com/bugbountywriteup/accessing-the-website-directly-through-its-ip-address-a-case-of-a-poorly-hidden-sql-injection-82833defbbc3",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "From SQL Injection to Hall Of Fame",
+        "url": "https://medium.com/bugbountywriteup/from-sql-injection-to-hall-of-fame-96a08c869acd",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Blind SQL Injection at fasteditor.hema.com",
+        "url": "https://medium.com/@jonathanbouman/blind-sql-injection-at-fasteditor-hema-com-6ac140c0d1a3",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Patched Zoom Exploit: Altering Camera Settings via Remote SQL Injection",
+        "url": "https://medium.com/@keegan.ryan/patched-zoom-exploit-altering-camera-settings-via-remote-sql-injection-4fdf3de8a0d",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Bug Bounty in Lockdown (SQLi and Business Logic)",
+        "url": "https://medium.com/@abhishake100/bug-bounty-in-lockdown-sqli-and-business-logic-98ab8cb5f661",
+        "desc": "SQL injection, Logic flaw"
+      },
+      {
+        "name": "HUNT for SQL Injection- The Smart Way!",
+        "url": "https://medium.com/@mudassirsharief58/hunt-for-sql-injection-the-smart-way-db85243a4e90",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Utilizing Lockdown: Blind Sqli leads to Account Takeover & Data Extraction",
+        "url": "https://medium.com/@shakti.gtp/utilizing-lockdown-blind-sqli-leads-to-account-takeover-data-extraction-3705ce8bdb62",
+        "desc": "Blind SQL injection, Account takeover"
+      },
+      {
+        "name": "Story of Blind SQL with a typo error.",
+        "url": "https://medium.com/@amyrahm786/story-of-blind-sql-with-a-typo-error-43a21913c8d",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Lucky Bug Which Let Me Change Name of Every Accounts at a Single Click",
+        "url": "https://bugwriteups.tech/bug-bounty-write-up-lucky-vulnerability",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "[Bug Bounty Writeups] Exploiting SQL Injection Vulnerability",
+        "url": "https://medium.com/sud0root/bug-bounty-writeups-exploiting-sql-injection-vulnerability-20b019553716",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Hacking makes me forget my pain",
+        "url": "https://medium.com/@abidafahd/hacking-makes-me-forget-my-pain-b04bf51d0407",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "How we hacked one of the worlds largest Cryptocurrency Website",
+        "url": "https://web.archive.org/web/20210116173906/https://strynx.org/insecure-crypto-code-execution/",
+        "desc": "SQL injection, RCE"
+      },
+      {
+        "name": "Shodan is your friend!!! If you ignore him you will lose many…",
+        "url": "https://medium.com/@bathinivijaysimhareddy/shodan-is-your-friend-if-you-lose-him-you-will-lose-many-657d07472f75",
+        "desc": "SQL injection, Authentication bypass"
+      },
+      {
+        "name": "SQL Injection in private-site.com/login.php",
+        "url": "https://web.archive.org/web/20200928234656/https://www.mohamedharon.com/2019/07/sql-injection-in-private-sitecomloginphp.html",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Pwning child company to get access to ParentCompany's Slack Team",
+        "url": "https://blog.parthmalhotra.com/pwning-child-company-to-get-access-to-parentcompanys-slack-team/",
+        "desc": "SQL injection, Default credentials"
+      },
+      {
+        "name": "X Forwarded for SQL injection",
+        "url": "https://outpost24.com/blog/X-forwarded-for-SQL-injection",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Hacking a Crypto Debit Card Service",
+        "url": "https://medium.com/@mahitman1/hacking-a-crypto-debit-card-service-730f287aaee7",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "SQL Injection Vulnerability In University Of Cambridge",
+        "url": "https://web.archive.org/web/20200829220607/https://medium.com/@adeshkolte/sql-injection-vulnerability-in-university-of-cambridge-b4c8d0381e1",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Bug Bounty at Bangladeshi Site.",
+        "url": "https://medium.com/@SQLiBasic/bug-bounty-at-bangladeshi-site-21da8b7eb687",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "A Five Minute SQL-I",
+        "url": "https://web.archive.org/web/20200904133318/https://medium.com/bugbountywriteup/a-five-minute-sql-i-16ab75b20fe4",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "My Best Small Report Bounty Report in Private Program ( Django REST framework Admin Login ByPass )",
+        "url": "https://web.archive.org/web/20201022201335/https://www.mohamedharon.com/2018/04/my-best-small-report-bounty-report-in.html",
+        "desc": "SQL injection, Authentication bypass, Account takeover"
+      },
+      {
+        "name": "SQL Injection in rog.asus.com",
+        "url": "https://corben.io/blog/17-11-30-asus-sqli",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Multiple vulnerabilities in Oracle EBS",
+        "url": "https://guptashubham.com/multiple-vulnerabilities-in-oracle-ebs/",
+        "desc": "SQL injection, XXE, XSS"
+      },
+      {
+        "name": "Hacking the NHS for Fun and No Profit",
+        "url": "https://medium.com/@nmalcolm/hacking-the-nhs-for-fun-and-no-profit-90931029dcb4",
+        "desc": "SQL injection, LFI"
+      },
+      {
+        "name": "Time-based Blind SQLi on news.starbucks.com",
+        "url": "https://timeofcheck.com/time-based-blind-sqli-on-news-starbucks-com/",
+        "desc": "Blind SQL injection"
+      },
+      {
+        "name": "Practical Exploitation of Error Based Sql Injection",
+        "url": "https://eslam.io/posts/practical-exploitation-of-error-based-sql-injection",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "SQL injection in an UPDATE query - a bug bounty story!",
+        "url": "http://mahmoudsec.blogspot.com/2017/02/sql-injection-in-update-query-bug.html",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "SQL Injection On MEGA.NZ",
+        "url": "https://nareshlamgade.com.np/2016/03/sql-injection-on-mega/",
+        "desc": "SQL injection"
+      },
+      {
+        "name": "Popping a shell on the Oculus developer portal",
+        "url": "https://bitquark.co.uk/blog/2014/08/31/popping_a_shell_on_the_oculus_developer_portal",
+        "desc": "SQL injection, CSRF, RCE, IDOR"
+      },
+      {
+        "name": "How I Rewarded with USD?K Just With a Simple Search Form",
+        "url": "http://c0rni3sm.blogspot.com/2013/04/how-i-rewarded-with-usdk-just-with.html",
+        "desc": "SQL injection"
+      },
+      {
         "name": "Tricky oracle SQLI situation",
         "url": "https://blog.yappare.com/2020/04/tricky-oracle-sql-injection-situation.html",
         "desc": "SQL Injection (SQLi) vulnerability"
