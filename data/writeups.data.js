@@ -24213,6 +24213,536 @@ window.__cyberData = [
     "theme": "cat-dos",
     "links": [
       {
+        "name": "Canary Token OSS Security Audit Report (Q2 2024)",
+        "url": "https://doyensec.com/resources/Doyensec_ThinkstCanaryTokensOSS_Report_Q22024_WithRetesting.pdf",
+        "desc": "DoS, Stored XSS, SSRF"
+      },
+      {
+        "name": "How I Discovered Authentication Bypass That Blocks Users from Accessing the Website ?",
+        "url": "https://sayedv2.medium.com/how-i-discovered-authentication-bypass-that-blocks-users-from-accessing-the-website-93140fa180ac",
+        "desc": "Application-level DoS, Privilege escalation"
+      },
+      {
+        "name": "A Novel DoS Vulnerability affecting WebRTC Media Servers",
+        "url": "https://www.rtcsec.com/article/novel-dos-vulnerability-affecting-webrtc-media-servers/",
+        "desc": "DoS, VoIP hacking, WebRTC"
+      },
+      {
+        "name": "New 100$ Bug in My Methodology!",
+        "url": "https://medium.com/@rewmcode/new-100-bug-in-my-methodology-60d99f0dafe2",
+        "desc": "Application-level DoS"
+      },
+      {
+        "name": "CVE-2024-31735: LibEvent Library Memory Leak",
+        "url": "https://www.leviathansecurity.com/blog/cve-2024-31735-libevent-library-memory-leak",
+        "desc": "Memory leak, DoS"
+      },
+      {
+        "name": "Targeting an industrial protocol gateway",
+        "url": "https://sensepost.com/blog/2024/targeting-an-industrial-protocol-gateway/",
+        "desc": "Industrial system (OT), Gateway, DoS, Missing authentication"
+      },
+      {
+        "name": "Response Filter Denial of Service (RFDoS): shut down a website by triggering WAF rule",
+        "url": "https://blog.sicuranext.com/response-filter-denial-of-service-a-new-way-to-shutdown-a-website/",
+        "desc": "DoS, RFDoS"
+      },
+      {
+        "name": "Spoofing 802.11 Wireless Beacon Management Frames with Manipulated Power Values Resulting in Denial of Service for Wireless Clients",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/spoofing-802-11-wireless-beacon-management-frames-with-manipulated-power-values-resulting-in-denial-of-service-for-wireless-clients/",
+        "desc": "DoS, Wifi hacking"
+      },
+      {
+        "name": "*nix libX11: Uncovering and exploiting a 35-year-old vulnerability – Part 1 of 2",
+        "url": "https://jfrog.com/blog/xorg-libx11-vulns-cve-2023-43786-cve-2023-43787-part-one/",
+        "desc": "DoS"
+      },
+      {
+        "name": "HTTP Chunk Extension Processing Vulnerabilities",
+        "url": "https://nowotarski.info/http-chunk-extensions/",
+        "desc": "HTTP/2 CONTINUATION Flood, DoS"
+      },
+      {
+        "name": "TRAP; RESET; POISON; - Taking over a country Kaminsky style",
+        "url": "https://sec-consult.com/blog/detail/taking-over-a-country-kaminsky-style/",
+        "desc": "DNS cache poisoning, Kaminsky attack, DoS, Email spoofing"
+      },
+      {
+        "name": "A QUIC Shutdown: DoS Vulnerability in Windows Servers Running SMB over QUIC",
+        "url": "https://www.akamai.com/blog/security-research/2023/sep/smb-over-quic-dos-windows-servers",
+        "desc": "DoS, QUIC"
+      },
+      {
+        "name": "From MQTT Fundamentals to CVE",
+        "url": "https://blog.compass-security.com/2023/09/from-mqtt-fundamentals-to-cve/",
+        "desc": "DoS, Memory leak, IoT, MQTT"
+      },
+      {
+        "name": "DOS attack possible on Reset 2FA feature of #Hackerone",
+        "url": "https://medium.com/@lokesh.leads13/disallow-any-hackerone-user-permanent-access-to-his-her-own-hackerone-account-using-vulnerability-147ce9957692",
+        "desc": "Application-level DoS, Lack of rate limiting"
+      },
+      {
+        "name": "[CVE-2023-32695] Socket.IO DoS Trought Javascript Property Manipulation on WebSockets",
+        "url": "https://rafa.hashnode.dev/cve-2023-32695",
+        "desc": "DoS, Websockets"
+      },
+      {
+        "name": "DNS Recursion Leads to DoS Attack Vivo Play (IPTV) — CVE-2023–31893",
+        "url": "https://medium.com/@lukinha05farias/dns-recursion-leads-to-dos-attack-vivo-play-iptv-cve-2023-31893-b5ac45f38f",
+        "desc": "DoS"
+      },
+      {
+        "name": "DOS via cache poisoning",
+        "url": "https://medium.com/@zhero_/dos-via-cache-poisoning-38f3a87f997c",
+        "desc": "Web cache deception, DoS"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://zhero-web-sec.github.io/dos-via-cache-poisoning/",
+        "desc": "Web cache deception, DoS"
+      },
+      {
+        "name": "Linux IPv6 \"Route of Death\" 0day",
+        "url": "https://www.interruptlabs.co.uk/articles/linux-ipv6-route-of-death",
+        "desc": "DoS, Kernel hacking, IPv6"
+      },
+      {
+        "name": "New high-severity vulnerability (CVE-2023-29552) discovered in the Service Location Protocol (SLP)",
+        "url": "https://www.bitsight.com/blog/new-high-severity-vulnerability-cve-2023-29552-discovered-service-location-protocol-slp",
+        "desc": "DoS, UDP spoofing"
+      },
+      {
+        "name": "Curesec article",
+        "url": "https://curesec.com/blog/article/CVE-2023-29552-Service-Location-Protocol-Denial-of-Service-Amplification-Attack-212.html",
+        "desc": "DoS, UDP spoofing"
+      },
+      {
+        "name": "SQL Wildcard DoS - Hang Till Death",
+        "url": "https://shahjerry33.medium.com/sql-wildcard-dos-hang-till-death-adbae66d1f7b",
+        "desc": "DoS, File upload"
+      },
+      {
+        "name": "Expression DoS Vulnerability Found In Spring - CVE-2023-20861",
+        "url": "https://www.code-intelligence.com/blog/expression-dos-spring",
+        "desc": "DoS"
+      },
+      {
+        "name": "With a single request, you can kill any Gitea server",
+        "url": "https://medium.com/@knassar702/with-a-single-request-you-can-kill-any-gitea-server-1275c5f3b226",
+        "desc": "Application-level DoS"
+      },
+      {
+        "name": "Vulnerability Causing Deletion of All Users in CrushFTP Admin Area",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/vulnerability-causing-deletion-of-all-users-in-crushftp-admin-area/",
+        "desc": "Application-level DoS"
+      },
+      {
+        "name": "ImageMagick: The hidden vulnerability behind your online images",
+        "url": "https://www.metabaseq.com/imagemagick-zero-days/",
+        "desc": "Application-level DoS, Arbitrary file read"
+      },
+      {
+        "name": "Can't Wait to Shut You Down — Remote DoS Using Wininit.exe",
+        "url": "https://www.akamai.com/blog/security-research/cant-wait-to-shut-you-down-msrpc-wininit",
+        "desc": "DoS, MS-RPC, Windows"
+      },
+      {
+        "name": "2FA Bypass due to information disclosure & Improper access control.",
+        "url": "https://akashhamal0x01.medium.com/2fa-bypass-due-to-information-disclosure-improper-access-control-f9a5a8a4e0af",
+        "desc": "DoS, 2FA / MFA bypass"
+      },
+      {
+        "name": "The Logging Dead: Two Event Log Vulnerabilities Haunting Windows",
+        "url": "https://www.varonis.com/blog/the-logging-dead-two-windows-event-log-vulnerabilities",
+        "desc": "DoS"
+      },
+      {
+        "name": "Zoneminder – Web App Testing – Oct 2022",
+        "url": "https://www.trenchesofit.com/2022/09/30/zoneminder-web-app-testing/",
+        "desc": "DoS, Log injection, CSRF, Stored XSS"
+      },
+      {
+        "name": "Layer 2 network security bypass using VLAN 0, LLC/SNAP headers and invalid length",
+        "url": "https://blog.champtar.fr/VLAN0_LLC_SNAP/",
+        "desc": "Layer 2 networking vulnerability, Ethernet, MiTM, DoS"
+      },
+      {
+        "name": "TypeORM Prototype Pollution Leading To SQL Injection (CVE-2022-36531)",
+        "url": "https://doyensec.com/resources/Doyensec_Advisory_TypeORM_Q32022.pdf",
+        "desc": "DoS, SQL injection"
+      },
+      {
+        "name": "Apollo Router Security Audit Report (Q2 2022)",
+        "url": "https://doyensec.com/resources/Doyensec_Apollo_Report_Q22022_v4_AfterRetest.pdf",
+        "desc": "DoS, CSRF"
+      },
+      {
+        "name": "Pwn2Own Miami 2022: Unified Automation C++ Demo Server DoS",
+        "url": "https://sector7.computest.nl/post/2022-09-unified-automation-opcua-cpp/",
+        "desc": "DoS"
+      },
+      {
+        "name": "Avalanche remote network crash",
+        "url": "https://gist.github.com/karalabe/4d10a879e361bb5b85302d57c193f532",
+        "desc": "DoS"
+      },
+      {
+        "name": "A Bug That Was 23 Years Old Or Not",
+        "url": "https://daniel.haxx.se/blog/2022/09/05/a-bug-that-was-23-years-old-or-not/",
+        "desc": "DoS"
+      },
+      {
+        "name": "Crashing Industrial Control Systems at Pwn2Own Miami 2022",
+        "url": "https://jfrog.com/blog/crashing-industrial-control-systems-at-pwn2own-miami-2022/",
+        "desc": "DoS, Memory corruption, RCE"
+      },
+      {
+        "name": "2-byte DoS in freebsd-telnetd / netbsd-telnetd / netkit-telnetd / inetutils-telnetd / telnetd in Kerberos Version 5 Applications - Binary Golf Grand Prix 3",
+        "url": "https://pierrekim.github.io/blog/2022-08-24-2-byte-dos-freebsd-netbsd-telnetd-netkit-telnetd-inetutils-telnetd-kerberos-telnetd.html",
+        "desc": "DoS"
+      },
+      {
+        "name": "Outlook CVE-2022-35742",
+        "url": "https://blog.78researchlab.com/b9c80d00-d935-43b1-8805-969000df301d",
+        "desc": "DoS"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://github.com/78ResearchLab/PoC/tree/main/CVE-2022-35742",
+        "desc": "DoS"
+      },
+      {
+        "name": "Let's Dance in the Cache - Destabilizing Hash Table on Microsoft IIS!",
+        "url": "https://blog.orange.tw/2022/08/lets-dance-in-the-cache-destabilizing-hash-table-on-microsoft-iis.html",
+        "desc": "DoS, Web cache poisoning, Authentication bypass"
+      },
+      {
+        "name": "Multiple Denial of Service (DoS) Vulnerabilities in GoProxy, Smokescreen libraries",
+        "url": "https://doyensec.com/resources/Doyensec_Advisory_SmokescreenGoProxy_Q12022.pdf",
+        "desc": "DoS"
+      },
+      {
+        "name": "FRAMESHIFTER: Security Implications of HTTP/2-to-HTTP/1 Conversion Anomalies",
+        "url": "https://bahruz.me/publications/11844",
+        "desc": "HTTP request smuggling, DoS"
+      },
+      {
+        "name": "Biological Inspiration",
+        "url": "https://bahruz.me/posts/biological-inspiration",
+        "desc": "HTTP request smuggling, DoS"
+      },
+      {
+        "name": "DoS worth $650 ? Interesting right!",
+        "url": "https://sagarsajeev.medium.com/dos-worth-650-interesting-right-144ff45ccf3b",
+        "desc": "DoS, Pixel flood attack"
+      },
+      {
+        "name": "Un3xpected DoS Attack on Profile Pictur3",
+        "url": "https://infosecwriteups.com/un3xpected-dos-attack-on-profile-pictur3-b957979dcc7",
+        "desc": "DoS"
+      },
+      {
+        "name": "Permanent Crash Instagram Followers.",
+        "url": "https://www.yesnaveen.com/2022/07/permanently-crash-instagram-followers.html",
+        "desc": "DoS"
+      },
+      {
+        "name": "First Bug Bounty from DOS: Taking the service down",
+        "url": "https://medium.com/@faique/first-bug-bounty-from-dos-taking-the-service-down-30f9ad4e0246",
+        "desc": "DoS"
+      },
+      {
+        "name": "How I Got My First CVE",
+        "url": "https://medium.com/@tobydavenn/how-i-got-my-first-cve-a157606cc86e",
+        "desc": "Application-level DoS"
+      },
+      {
+        "name": "How I spammed a Google meet (But for good)",
+        "url": "https://medium.com/@shaunak007/how-i-spammed-a-google-meet-but-for-good-8bc5b328f1bb",
+        "desc": "DoS"
+      },
+      {
+        "name": "CVE-2022-29885 - Don't Open That Port - A Denial Of Service vulnerability on Apache Tomcat Cluster Service Listener",
+        "url": "https://voidzone.me/cve-2022-29885-apache-tomcat-cluster-service-dos/",
+        "desc": "DoS"
+      },
+      {
+        "name": "CVE-2022-30522 – Denial of Service (DoS) Vulnerability in Apache httpd “mod_sed” filter",
+        "url": "https://jfrog.com/blog/cve-2022-30522-denial-of-service-dos-vulnerability-in-apache-httpd-mod_sed-filter/",
+        "desc": "DoS"
+      },
+      {
+        "name": "CVE-2022-32206: HTTP compression denial of service",
+        "url": "https://curl.se/docs/CVE-2022-32206.html",
+        "desc": "DoS"
+      },
+      {
+        "name": "CVE-2022-32205: Set-Cookie denial of service",
+        "url": "https://curl.se/docs/CVE-2022-32205.html",
+        "desc": "DoS"
+      },
+      {
+        "name": "Denial of Service Vulnerability in Envoy Proxy – CVE-2022-29225",
+        "url": "https://jfrog.com/blog/denial-of-service-vulnerability-in-envoy-proxy-cve-2022-29225/",
+        "desc": "Zip bomb, DoS"
+      },
+      {
+        "name": "How I was able to down a service of Microsoft ? Denial of Service (DOS) Attack on Microsoft.",
+        "url": "https://medium.com/@harshbanshpal/how-i-was-able-to-down-a-service-of-microsoft-denial-of-service-dos-attack-on-microsoft-ec9d599ab3f8",
+        "desc": "DoS"
+      },
+      {
+        "name": "Remotely permanent crash any Instagram user via permanent DoS in user DM's.",
+        "url": "https://www.yesnaveen.com/remotely-permanent-crash-any-instagram",
+        "desc": "DoS"
+      },
+      {
+        "name": "Inside the Black Box | How We Fuzzed Microsoft Defender for IoT and Found Multiple Vulnerabilities",
+        "url": "https://www.sentinelone.com/labs/inside-the-black-box-how-we-fuzzed-microsoft-defender-for-iot-and-found-multiple-vulnerabilities/",
+        "desc": "DoS, Memory corruption"
+      },
+      {
+        "name": "How I managed to make a DDoS attack by exploiting a company’s service — Bug Bounty",
+        "url": "https://medium.com/@mrempy/how-i-managed-to-make-a-ddos-attack-by-exploiting-a-companys-service-bug-bounty-bfd25a178b45",
+        "desc": "DoS"
+      },
+      {
+        "name": "HDiff: A Semi-automatic Framework for Discovering Semantic Gap Attack in HTTP Implementations",
+        "url": "https://shenkaiwen.com/publication/2022-hdiff/",
+        "desc": "HTTP request smuggling, DoS, Semantic gap attacks"
+      },
+      {
+        "name": "ICMAD SAP Vulnerabilities (CVE-2022-22536, CVE-2022-22532 & CVE-2022-22533)",
+        "url": "https://onapsis.com/threat-report/icmad-sap-vulnerabilities",
+        "desc": "HTTP request smuggling, Memory leak, DoS, Memory corruption"
+      },
+      {
+        "name": "How I downed acronis.com in 2 minutes — Lucky bug write up",
+        "url": "https://medium.com/@veletisleri/how-i-downed-acronis-com-in-2-minutes-lucky-bug-write-up-a563bcdb563d",
+        "desc": "DoS"
+      },
+      {
+        "name": "doorLock: Apple HomeKit Denial of Service",
+        "url": "https://trevorspiniolas.com/doorlock/doorlock.html",
+        "desc": "DoS"
+      },
+      {
+        "name": "How I Am Able To Crash Anyone’s Mozilla Firefox Browser By Sending An Email",
+        "url": "https://medium.com/@sam0-0/how-i-am-able-to-crash-anyones-mozilla-firefox-browser-by-sending-an-email-a12563cc8d79",
+        "desc": "DoS"
+      },
+      {
+        "name": "ModSecurity DoS Vulnerability in JSON Parsing (CVE-2021-42717)",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/modsecurity-dos-vulnerability-in-json-parsing-cve-2021-42717/",
+        "desc": "DoS"
+      },
+      {
+        "name": "A common defect in java system-Memory DoS (include CVE-2021-2344, CVE-2021-2371, CVE-2021-2376, CVE-2021-2378)",
+        "url": "https://threedr3am.github.io/2021/11/18/一种普遍存在于java系统的缺陷-Memory%20DoS/",
+        "desc": "DoS"
+      },
+      {
+        "name": "DOS attack in Yahoo, How i was able to deny new users from service?",
+        "url": "https://hector0x.medium.com/dos-attack-in-yahoo-how-i-was-able-to-deny-new-users-from-service-6b222e744e61",
+        "desc": "DoS, Logic flaw"
+      },
+      {
+        "name": "This is how i was able to Permanently Crash all Mapillary users within minutes",
+        "url": "https://pathleax.medium.com/this-is-how-i-was-able-to-permanently-crash-all-mapillary-users-within-minutes-c7276def5a94",
+        "desc": "Application-level DoS"
+      },
+      {
+        "name": "Weaponizing Middleboxes for TCP Reflected Amplification",
+        "url": "https://www.usenix.org/conference/usenixsecurity21/presentation/bock",
+        "desc": "DoS"
+      },
+      {
+        "name": "Google Bug Bounty: $500 worth client-side DoS on Google Keep",
+        "url": "https://infosecwriteups.com/google-bug-bounty-500-worth-client-side-dos-on-google-keep-35aab6aef279",
+        "desc": "Application-level DoS"
+      },
+      {
+        "name": "Pre-Denial Of Service (set-up 2FA on unverified account)",
+        "url": "https://medium.com/@kalvik/pre-denial-of-service-set-up-2fa-on-unverified-account-8399af52ea2d",
+        "desc": "Application-level DoS"
+      },
+      {
+        "name": "Crashing your LinkedIn app with a connection request.",
+        "url": "https://infosecwriteups.com/crashing-your-linkedin-app-with-a-connection-request-257f9b484550",
+        "desc": "Application-level DoS"
+      },
+      {
+        "name": "DOS & Stored HTML Injection Bug Bounty Writeup",
+        "url": "https://blog.riotsecurityteam.com/dos-and-stored-html-injection-bug-bounty-writeup",
+        "desc": "DoS, HTML injection"
+      },
+      {
+        "name": "Cookie poisoning leads to DoS and Privacy Violation",
+        "url": "https://gatolouco.medium.com/cookie-poisoning-leads-to-dos-and-privacy-violation-8aa773547c96",
+        "desc": "DoS, SSRF"
+      },
+      {
+        "name": "[GITLAB] — Denial of service via “Login Panel” functionality.",
+        "url": "https://ltsirkov.medium.com/gitlab-denial-of-service-via-login-panel-functionality-684c8583706c",
+        "desc": "Application-level DoS"
+      },
+      {
+        "name": "Bug bounty failure stories to learn from: how we ended up to hack a bank with no reward",
+        "url": "https://www.redtimmy.com/bug-bounty-failure-stories-to-learn-from-how-we-ended-up-to-hack-a-bank-with-no-reward/",
+        "desc": "DoS, Default credentials"
+      },
+      {
+        "name": "Facebook bug bounty (500 USD) : A blocked fundraiser organizer would be unable to view or remove themselves from the fundraiser.",
+        "url": "https://medium.com/bugbountywriteup/facebook-bug-bounty-500-usd-a-blocked-fundraiser-organizer-would-be-unable-to-view-or-remove-5da9f86d2fa0",
+        "desc": "DoS, Logic flaw"
+      },
+      {
+        "name": "Cache-Key Normalization - What could go wrong?",
+        "url": "https://iustin24.github.io/Cache-Key-Normalization-Denial-of-Service/",
+        "desc": "Web cache poisoning, DoS"
+      },
+      {
+        "name": "Story of an interesting bug.",
+        "url": "https://medium.com/@vedanttekale20/story-of-an-interesting-bug-de07fbef4017",
+        "desc": "Lack of rate limiting, DoS"
+      },
+      {
+        "name": "Denial of Service in the protection service provided by Avast Security Premium.",
+        "url": "https://medium.com/stolabs/denial-of-service-in-the-protection-service-provided-by-avast-security-premium-284dfd5ab40",
+        "desc": "DoS"
+      },
+      {
+        "name": "Witnet Network Bug Bounty: DOS Bug from Harsh Jain",
+        "url": "https://medium.com/witnet/witnet-network-acknowledged-dos-bug-f7d55b709051",
+        "desc": "DoS"
+      },
+      {
+        "name": "Denial of Service(DoS) By Regex",
+        "url": "https://medium.com/@ashikbhaskar94/denial-of-service-dos-by-regex-205536c8dcd0",
+        "desc": "DoS"
+      },
+      {
+        "name": "DOS over wep application",
+        "url": "https://medium.com/@mohamedayad_72488/dos-over-wep-application-c5176dc29035",
+        "desc": "DoS"
+      },
+      {
+        "name": "Remote Denial-of-Service with Chrome",
+        "url": "https://medium.com/@danlyt74/remote-denial-of-service-with-chrome-82638507a87f",
+        "desc": "DoS"
+      },
+      {
+        "name": "DoS and BugBounties :A series of DoS attacks on HackerOne",
+        "url": "https://medium.com/@NinadMishra/dos-and-bugbounties-a-series-of-dos-attacks-on-hackerone-9c8316e192c9",
+        "desc": "DoS"
+      },
+      {
+        "name": "Abusing Microsoft Teams rate limiting for DDoS",
+        "url": "https://medium.com/swlh/abusing-microsoft-teams-rate-limiting-for-ddos-a8238958376a",
+        "desc": "DoS"
+      },
+      {
+        "name": "IP-in-IP protocol routes arbitrary traffic by default",
+        "url": "https://kb.cert.org/vuls/id/636397",
+        "desc": "DoS, Spoofing"
+      },
+      {
+        "name": "HackerOne report",
+        "url": "https://hackerone.com/reports/893922",
+        "desc": "DoS, Spoofing"
+      },
+      {
+        "name": "How I Reported a DoS Vulnerability to AWS",
+        "url": "https://techkranti.com/how-i-reported-a-dos-vulnerability-to-aws/",
+        "desc": "DoS"
+      },
+      {
+        "name": "$5,005 worth vulnerability Duplicated, How I loose $5,005 in a day? Denial of Service - Billion LAUGH Attack (XXE)",
+        "url": "https://web.archive.org/web/20200820030054/https://medium.com/@protector47/5-005-worth-vulnerability-duplicated-how-i-loose-5-005-in-a-day-831f5a064713",
+        "desc": "DoS, XXE"
+      },
+      {
+        "name": "Discord DoS with a single message",
+        "url": "https://medium.com/@DarkMatterMatt/breaking-a-discord-channel-with-a-single-message-5095eb7604f1",
+        "desc": "DoS"
+      },
+      {
+        "name": "An Unexpected Bounty — Email Bounce Issues",
+        "url": "https://medium.com/@keshavaarav22/an-unexpected-bounty-email-bounce-issues-b9f24a35eb68",
+        "desc": "DoS, Email Bounce Issue"
+      },
+      {
+        "name": "BreakingApp – WhatsApp Crash & Data Loss Bug",
+        "url": "https://research.checkpoint.com/2019/breakingapp-whatsapp-crash-data-loss-bug/",
+        "desc": "DoS"
+      },
+      {
+        "name": "Responsible denial of service with web cache poisoning",
+        "url": "https://portswigger.net/research/responsible-denial-of-service-with-web-cache-poisoning",
+        "desc": "DoS, Web cache poisoning, CPDoS"
+      },
+      {
+        "name": "CPDoS: Cache Poisoned Denial of Service",
+        "url": "https://cpdos.org",
+        "desc": "DoS, Web cache poisoning, CPDoS"
+      },
+      {
+        "name": "How two dead accounts allowed remote crash of any instagram android user",
+        "url": "https://www.valbrux.it/blog/2019/09/13/how-two-dead-users-allowed-remote-crash-of-any-instagram-android-user/",
+        "desc": "DoS"
+      },
+      {
+        "name": "Application Level Denial of Service [DoS] using SVG file in https://[REDACTED].com (Write Up)",
+        "url": "https://blog.evanricafort.com/2019/08/application-level-denial-of-service-dos.html",
+        "desc": "Application-level DoS"
+      },
+      {
+        "name": "How to lock a GitHub user out of their repos (bug or feature?)",
+        "url": "https://blog.teserakt.io/2019/07/18/how-to-lock-a-github-user-out-of-their-repos-bug-or-feature/",
+        "desc": "DoS"
+      },
+      {
+        "name": "Redstrom Denial Of Service — Write Up",
+        "url": "https://medium.com/@androgaming1912/redstrom-denial-of-service-write-up-d8fd97f18335",
+        "desc": "DoS"
+      },
+      {
+        "name": "Denial of Service using Cookie Bombing",
+        "url": "https://medium.com/@ronak_9889/denial-of-service-using-cookie-bombing-55c2d0ef808c",
+        "desc": "DoS, Cookie bomb"
+      },
+      {
+        "name": "An Unusual Bug 🐛 on Braintree [PayPal]",
+        "url": "https://blog.usejournal.com/an-unusal-bug-on-braintree-paypal-b8d3ec662414",
+        "desc": "DoS"
+      },
+      {
+        "name": "Twitter Denial of Service bug or How i could prevent all followers from reading or accessing literally ANY tweets!",
+        "url": "https://www.seekurity.com/blog/general/twitter-denial-of-service-bug-or-how-i-could-prevent-all-followers-from-reading-or-accessing-literally-any-tweets/",
+        "desc": "DoS"
+      },
+      {
+        "name": "Billion Laugh Attack in https://sites.google.com",
+        "url": "https://blog.intothesymmetry.com/2018/12/billion-laugh-attack-in.html",
+        "desc": "Billion laugh attack, DoS"
+      },
+      {
+        "name": "Breaking Appointments and Job Interview Schedules With Malformed Times",
+        "url": "https://medium.com/@maxpasqua/breaking-appointments-and-job-interview-schedules-with-malformed-times-edef103e46ba",
+        "desc": "DoS"
+      },
+      {
+        "name": "A Infinite Loop Story.",
+        "url": "https://medium.com/@D0rkerDevil/a-infinite-loop-story-f2bc05771a88",
+        "desc": "DoS"
+      },
+      {
+        "name": "WhatsApp — DoS Vulnerability In iOS & Android",
+        "url": "https://infosecwriteups.com/whatsapp-dos-vulnerability-in-ios-android-d896f76d3253",
+        "desc": "DoS"
+      },
+      {
         "name": "Long String DOS",
         "url": "https://medium.com/@shahjerry33/long-string-dos-6ba8ceab3aa0",
         "desc": "Denial of Service (DoS)"
