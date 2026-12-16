@@ -16560,6 +16560,21 @@ window.__cyberData = [
     "theme": "cat-chained",
     "links": [
       {
+        "name": "Introducing Wrapwrap: Using PHP Filters To Wrap A File With A Prefix And Suffix",
+        "url": "https://www.ambionics.io/blog/wrapwrap-php-filters-suffix",
+        "desc": "PHP filter chain, SSRF"
+      },
+      {
+        "name": "Chaining Multiple Requests to Achieve Rate Limiting Vulnerabilities",
+        "url": "https://ahmdhalabi.medium.com/chaining-multiple-requests-to-achieve-rate-limiting-vulnerabilities-96c1e8365c06",
+        "desc": "Rate limiting bypass"
+      },
+      {
+        "name": "Chaining rate limiting for account lockout",
+        "url": "https://web.archive.org/web/20201123204526/https://medium.com/@olisandip99/chaining-rate-limiting-for-account-lockout-6a2a7828dd24",
+        "desc": "Lack of rate limiting"
+      },
+      {
         "name": "A Tale of Open Redirection to Stored XSS",
         "url": "https://medium.com/@tushar.tilak.sharma/a-tale-of-open-redirection-to-stored-xss-6ad426ae9d43",
         "desc": "Cross-Site Scripting (XSS) vulnerability"
@@ -18672,6 +18687,16 @@ window.__cyberData = [
     "theme": "cat-web3",
     "links": [
       {
+        "name": "The forgotten IPFS vulnerabilities",
+        "url": "https://consensys.net/diligence/blog/2022/09/the-forgotten-ipfs-vulnerabilities/",
+        "desc": "Web3 hacking, Path traversal, CORS misconfiguration, HTML injection"
+      },
+      {
+        "name": "Stealing all your secrets using IPFS Mounts",
+        "url": "https://joranhonig.nl/stealing-info-using-ipfs-fuse/",
+        "desc": "Web3 hacking, Local Privilege Escalation"
+      },
+      {
         "name": "Exploiting Web3’s Hidden Attack Surface: Universal XSS on Netlify’s Next.js Library",
         "url": "https://samcurry.net/universal-xss-on-netlifys-next-js-library/",
         "desc": "Cross-Site Scripting (XSS) vulnerability"
@@ -18693,6 +18718,11 @@ window.__cyberData = [
     "icon": "⛓️",
     "theme": "cat-blockchain",
     "links": [
+      {
+        "name": "Free blockchain storage – Tale of a bug in Substrate’s FRAME runtime",
+        "url": "https://mudit.blog/free-blockchain-storage-bug-substrate/",
+        "desc": "Blockchain"
+      },
       {
         "name": "ChainWalker is a smart contract scraper which uses RCP/IPC calls to extract the information",
         "url": "https://github.com/0xsha/ChainWalker",
