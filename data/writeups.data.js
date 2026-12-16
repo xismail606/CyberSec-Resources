@@ -28637,6 +28637,736 @@ window.__cyberData = [
     "theme": "cat-bof",
     "links": [
       {
+        "name": "Ghost In The Ppl Part 1: Byovdll",
+        "url": "https://blog.scrt.ch/2024/08/09/ghost-in-the-ppl-part-1-byovdll/",
+        "desc": "Use-After-Free, Memory corruption, LSA Protection bypass"
+      },
+      {
+        "name": "Part 2: From Byovdll To Arbitrary Code Execution In Lsass",
+        "url": "https://blog.scrt.ch/2024/08/15/ghost-in-the-ppl-part-2-from-byovdll-to-arbitrary-code-execution-in-lsass/",
+        "desc": "Use-After-Free, Memory corruption, LSA Protection bypass"
+      },
+      {
+        "name": "Ghost in the PPL Part 3: LSASS Memory Dump",
+        "url": "https://blog.scrt.ch/2024/09/02/ghost-in-the-ppl-part-3-lsass-memory-dump/",
+        "desc": "Use-After-Free, Memory corruption, LSA Protection bypass"
+      },
+      {
+        "name": "CVE-2024-37079:",
+        "url": "https://www.zerodayinitiative.com/blog/2024/8/27/cve-2024-37079-vmware-vcenter-server-integer-underflow-code-execution-vulnerability",
+        "desc": "Integer underflow, Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "Vulnerabilities in NodeJS C/C++ add-on extensions",
+        "url": "https://snyk.io/blog/nodejs-add-on-extensions/",
+        "desc": "Memory corruption, Memory leak, Out-of-bounds Read, Buffer Overflow, Integer overflow, DoS"
+      },
+      {
+        "name": "SSD Advisory – Foscam R4M UDTMediaServer Buffer Overflow",
+        "url": "https://ssd-disclosure.com/ssd-advisory-foscam-r4m-udtmediaserver-buffer-overflow/",
+        "desc": "Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "17 vulnerabilities in Sharp Multi-Function Printers",
+        "url": "https://pierrekim.github.io/blog/2024-06-27-sharp-mfp-17-vulnerabilities.html",
+        "desc": "Printer hacking, RCE, Information disclosure, Memory corruption, Buffer Overflow, DoS, LFI, XSS, Hardcoded API keys, Default credentials"
+      },
+      {
+        "name": "Multiple vulnerabilities in Eclipse ThreadX",
+        "url": "https://security.humanativaspa.it/multiple-vulnerabilities-in-eclipse-threadx/",
+        "desc": "Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "CVE-2024-21115: An Oracle Virtualbox LPE Used To Win Pwn2Own",
+        "url": "https://www.zerodayinitiative.com/blog/2024/5/9/cve-2024-21115-an-oracle-virtualbox-lpe-used-to-win-pwn2own",
+        "desc": "Local Privilege Escalation, Out-of-bounds Write, Memory corruption"
+      },
+      {
+        "name": "Exploiting American Conquest",
+        "url": "https://www.synacktiv.com/en/publications/exploiting-american-conquest.html",
+        "desc": "Reverse engineering, Buffer Overflow, Memory corruption, Game hacking"
+      },
+      {
+        "name": "TP-Link TDDP Buffer Overflow Vulnerability",
+        "url": "https://boschko.ca/tp-link-tddp-bof/",
+        "desc": "Reverse engineering, Buffer Overflow, Memory corruption, DoS"
+      },
+      {
+        "name": "Qualys TRU Discovers Important Vulnerabilities in GNU C Library’s syslog()",
+        "url": "https://blog.qualys.com/vulnerabilities-threat-research/2024/01/30/qualys-tru-discovers-important-vulnerabilities-in-gnu-c-librarys-syslog",
+        "desc": "Memory corruption, Integer overflow, Heap buffer overflow"
+      },
+      {
+        "name": "Exploring Counter-strike: Global Offensive Attack Surface",
+        "url": "https://www.synacktiv.com/publications/exploring-counter-strike-global-offensive-attack-surface",
+        "desc": "Out-of-bounds Write, Memory corruption, Game hacking, Reverse engineering"
+      },
+      {
+        "name": "Hacking ISP CPE equipment: FiberHome",
+        "url": "https://gergelykalman.com/hacking-isp-cpe-equipment-fiberhome.html",
+        "desc": "Cryptographic issues, Weak credentials, Missing authentication, XSS, Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "OLE object are still dangerous today — Exploiting Microsoft Office",
+        "url": "https://github.com/edwardzpeng/presentations/blob/main/POC%202023/OLE%20object%20are%20still%20dangerous%20today%20%E2%80%94%20Exploiting%20Microsoft%20Office.pdf",
+        "desc": "Memory corruption, RCE"
+      },
+      {
+        "name": "Citrix Bleed: Leaking Session Tokens with CVE-2023-4966",
+        "url": "https://www.assetnote.io/resources/research/citrix-bleed-leaking-session-tokens-with-cve-2023-4966",
+        "desc": "Buffer over-read, Memory corruption"
+      },
+      {
+        "name": "How I Made A Heap Overflow In Curl",
+        "url": "https://daniel.haxx.se/blog/2023/10/11/how-i-made-a-heap-overflow-in-curl/",
+        "desc": "Heap buffer overflow, Memory corruption"
+      },
+      {
+        "name": "Rooting Xiaomi WiFi Routers",
+        "url": "https://blog.thalium.re/posts/rooting-xiaomi-wifi-routers/",
+        "desc": "OS command injection, Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "Uncursing the ncurses: Memory corruption vulnerabilities found in library",
+        "url": "https://www.microsoft.com/en-us/security/blog/2023/09/14/uncursing-the-ncurses-memory-corruption-vulnerabilities-found-in-library/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "CVE-2023-4039: GCC's -fstack-protector fails to guard dynamic stack allocations on ARM64",
+        "url": "https://rtx.meta.security/mitigation/2023/09/12/CVE-2023-4039.html#h-vulnerability-details",
+        "desc": "Memory corruption, Buffer Overflow"
+      },
+      {
+        "name": "Finding and Exploiting Citrix NetScaler Buffer Overflow (CVE-2023-3519) (Part 3)",
+        "url": "https://blog.assetnote.io/2023/08/09/exploiting-citrix-netscaler-cve-2023-3519/",
+        "desc": "Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "Shifting boundaries: Exploiting an Integer Overflow in Apple Safari",
+        "url": "https://blog.exodusintel.com/2023/07/20/shifting-boundaries-exploiting-an-integer-overflow-in-apple-safari/",
+        "desc": "Integer overflow, Memory corruption, Browser hacking"
+      },
+      {
+        "name": "SSD Advisory –  TP-Link TL-WR840N Stack Buffe Overflow DOSy",
+        "url": "https://ssd-disclosure.com/ssd-advisory-tp-link-tl-wr840n-stack-buffer-overflow-dos/",
+        "desc": "Buffer Overflow, Memory corruption, DoS"
+      },
+      {
+        "name": "Uncovering weaknesses in Apple macOS and VMWare vCenter: 12 vulnerabilities in RPC implementation",
+        "url": "https://blog.talosintelligence.com/weaknesses-mac-os-vmware-msrpc/",
+        "desc": "Kernel hacking, MS-RPC, DoS, Memory corruption, Use-After-Free, Heap overflow, Buffer Overflow"
+      },
+      {
+        "name": "Bee-yond Capacity: Unauthenticated RCE in Extreme Networks/Aerohive Wireless APs - CVE-2023-35803",
+        "url": "https://research.aurainfosec.io/pentest/bee-yond-capacity/",
+        "desc": "Memory corruption, Buffer Overflow, RCE"
+      },
+      {
+        "name": "Exploiting the HP Printer without the printer (Pwn2Own 2022)",
+        "url": "https://www.interruptlabs.co.uk/articles/pwn2own-2022-hp-printer",
+        "desc": "Printer hacking, Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "Multiple Vulnerabilities in Fortra Globalscape EFT Administration Server [FIXED]",
+        "url": "https://www.rapid7.com/blog/post/2023/06/22/multiple-vulnerabilities-in-fortra-globalscape-eft-administration-server-fixed/",
+        "desc": "Out-of-bounds Read, Memory corruption, DoS, Information disclosure, Credentials sent over unencrypted channel"
+      },
+      {
+        "name": "chonked pt.1: minidlna 1.3.2 http chunk parsing heap overflow (cve-2023-33476) root cause analysis",
+        "url": "https://blog.coffinsec.com/0day/2023/05/31/minidlna-heap-overflow-rca.html",
+        "desc": "Memory corruption, Heap overflow, Buffer Overflow, RCE"
+      },
+      {
+        "name": "chonked pt.2: exploiting cve-2023-33476 for remote code execution",
+        "url": "https://blog.coffinsec.com/0day/2023/06/19/minidlna-cve-2023-33476-exploits.html",
+        "desc": "Memory corruption, Heap overflow, Buffer Overflow, RCE"
+      },
+      {
+        "name": "Exploiting The Sonos One Speaker Three Different Ways: A Pwn2Own Toronto Highlight",
+        "url": "https://www.zerodayinitiative.com/blog/2023/5/24/exploiting-the-sonos-one-speaker-three-different-ways-a-pwn2own-toronto-highlight",
+        "desc": "Memory corruption, RCE, Out-of-bounds Read"
+      },
+      {
+        "name": "Blind OS Command Injection via Activation Request",
+        "url": "https://www.zerodayinitiative.com/blog/2023/5/17/cve-2023-2086920870-exploiting-vmware-workstation-at-pwn2own-vancouver",
+        "desc": "Memory corruption, Buffer Overflow, Out-of-bounds Read"
+      },
+      {
+        "name": "‘FriendlyName’ Buffer Overflow Vulnerability in Wemo Smart Plug V2",
+        "url": "https://sternumiot.com/iot-blog/mini-smart-plug-v2-vulnerability-buffer-overflow/",
+        "desc": "IoT, Buffer Overflow, Memory corruption, Reverse engineering"
+      },
+      {
+        "name": "The Printer Goes Brrrrr, Again!",
+        "url": "https://www.synacktiv.com/en/publications/the-printer-goes-brrrrr-again.html",
+        "desc": "Printer hacking, Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "The Art of Information Disclosure: A Deep Dive into CVE-2022-37985, a Unique Information Disclosure Vulnerability in Windows Graphics Component",
+        "url": "https://www.trellix.com/en-us/about/newsroom/stories/research/the-art-of-information-disclosure.html",
+        "desc": "Out-of-bounds Read, Memory corruption"
+      },
+      {
+        "name": "Compromising Garmin’s Sport Watches: A Deep Dive into GarminOS and its MonkeyC Virtual Machine",
+        "url": "https://www.anvilsecure.com/blog/compromising-garmins-sport-watches-a-deep-dive-into-garminos-and-its-monkeyc-virtual-machine.html",
+        "desc": "IoT, Memory corruption, Buffer Overflow, Integer overflow, Out-of-bounds Read, Out-of-bounds Write, Type confusion, Permission bypass"
+      },
+      {
+        "name": "The Fuzzing Guide to the Galaxy: An Attempt with Android System Services",
+        "url": "https://blog.thalium.re/posts/fuzzing-samsung-system-services/",
+        "desc": "Android, Fuzzing, Heap overflow, Integer overflow, Out-of-bounds Write, Memory corruption, Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2022-29844: A Classic Buffer Overflow On The Western Digital My Cloud Pro Series PR4100",
+        "url": "https://www.zerodayinitiative.com/blog/2023/4/19/cve-2022-29844-a-classic-buffer-overflow-on-the-western-digital-my-cloud-pro-series-pr4100",
+        "desc": "Buffer Overflow, Memory corruption, RCE"
+      },
+      {
+        "name": "CVE-2023-1906 - Heap-based Buffer Overflow in ImageMagick",
+        "url": "https://blog.agilehunt.com/blogs/security/cve-2023-1906-heap-based-buffer-overflow-in-imagemagick",
+        "desc": "Heap buffer overflow, Memory corruption, Fuzzing"
+      },
+      {
+        "name": "Escaping Adobe Sandbox: Exploiting an Integer Overflow in Microsoft Windows Crypto Provider",
+        "url": "https://blog.exodusintel.com/2023/04/06/escaping-adobe-sandbox-exploiting-an-integer-overflow-in-microsoft-windows/",
+        "desc": "Integer overflow, Memory corruption"
+      },
+      {
+        "name": "OpenSIPS Security Audit Report is fully disclosed and out there",
+        "url": "https://www.rtcsec.com/post/2023/03/opensips-security-audit-report/",
+        "desc": "SIP, Memory corruption, Memory leak, Buffer Overflow, Buffer over-read"
+      },
+      {
+        "name": "Producing a POC for CVE-2022-42475 (Fortinet RCE)",
+        "url": "https://blog.scrt.ch/2023/03/14/producing-a-poc-for-cve-2022-42475-fortinet-rce/",
+        "desc": "Memory corruption, RCE, Integer overflow, Heap overflow"
+      },
+      {
+        "name": "Vulnerabilities in the TPM 2.0 reference implementation code",
+        "url": "https://blog.quarkslab.com/vulnerabilities-in-the-tpm-20-reference-implementation-code.html",
+        "desc": "Memory corruption, Out-of-bounds Read, Out-of-bounds Write"
+      },
+      {
+        "name": "Microsoft Word RTF Font Table Heap Corruption",
+        "url": "https://qoop.org/publications/cve-2023-21716-rtf-fonttbl.md",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Hacking the Nintendo DSi Browser",
+        "url": "https://farlow.dev/2023/03/02/hacking-the-nintendo-dsi-browser",
+        "desc": "Memory corruption, Use-After-Free, Browser hacking"
+      },
+      {
+        "name": "cURL audit: How a joke led to significant findings",
+        "url": "https://blog.trailofbits.com/2023/02/14/curl-audit-fuzzing-libcurl-command-line-interface/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Exploiting A Remote Heap Overflow With A Custom TCP Stack",
+        "url": "https://www.synacktiv.com/publications/exploiting-a-remote-heap-overflow-with-a-custom-tcp-stack.html",
+        "desc": "Memory corruption, RCE"
+      },
+      {
+        "name": "CVE-2023-22374: F5 BIG-IP Format String Vulnerability",
+        "url": "https://www.rapid7.com/blog/post/2023/02/01/cve-2023-22374-f5-big-ip-format-string-vulnerability/",
+        "desc": "Format string vulnerability, Memory corruption"
+      },
+      {
+        "name": "Adobe Acrobat Reader - resetForm - CAgg UaF - RCE Exploit - CVE-2023-21608",
+        "url": "https://hacksys.io/blogs/adobe-reader-resetform-cagg-rce-cve-2023-21608",
+        "desc": "Memory corruption, Use-After-Free, RCE"
+      },
+      {
+        "name": "CVE-2022-44789",
+        "url": "https://github.com/alalng/CVE-2022-44789",
+        "desc": "Memory corruption, Use-After-Free, RCE"
+      },
+      {
+        "name": "Dissecting and Exploiting TCP/IP RCE Vulnerability “EvilESP”",
+        "url": "https://securityintelligence.com/posts/dissecting-exploiting-tcp-ip-rce-vulnerability-evilesp/?",
+        "desc": "Kernel hacking, Windows, RCE, Memory corruption, Buffer Overflow"
+      },
+      {
+        "name": "Security Audit of Git",
+        "url": "https://x41-dsec.de/security/research/news/2023/01/17/git-security-audit-ostif/",
+        "desc": "Memory corruption, Out-of-bounds Write, Out-of-bounds Read"
+      },
+      {
+        "name": "ENLBufferPwn (CVE-2022-47949)",
+        "url": "https://github.com/PabloMK7/ENLBufferPwn",
+        "desc": "Buffer Overflow, Memory corruption, RCE"
+      },
+      {
+        "name": "Foxit PDF Reader - Use after Free - Remote Code Execution Exploit - CVE-2022-28672",
+        "url": "https://hacksys.io/blogs/foxit-reader-uaf-rce-jit-spraying-cve-2022-28672",
+        "desc": "Memory corruption, Use-After-Free"
+      },
+      {
+        "name": "TheHole New World - how a small leak will sink a great browser (CVE-2021-38003)",
+        "url": "https://starlabs.sg/blog/2022/12-the-hole-new-world-how-a-small-leak-will-sink-a-great-browser-cve-2021-38003/",
+        "desc": "Memory corruption, RCE"
+      },
+      {
+        "name": "VLC : Integer overflow in vnc module <= 3.0.18 CVE-2022-41325",
+        "url": "https://www.synacktiv.com/sites/default/files/2022-11/vlc_vnc_int_overflow-CVE-2022-41325.pdf",
+        "desc": "Memory corruption, Integer overflow"
+      },
+      {
+        "name": "CVE-2022-32898: ANE_ProgramCreate() multiple kernel memory corruption",
+        "url": "https://0x36.github.io/CVE-2022-32898/",
+        "desc": "Memory corruption, iOS, Kernel hacking"
+      },
+      {
+        "name": "SSD Advisory – NETGEAR R7800 AFPD PreAuth",
+        "url": "https://ssd-disclosure.com/ssd-advisory-netgear-r7800-afpd-preauth/",
+        "desc": "Memory corruption, Buffer Overflow"
+      },
+      {
+        "name": "Netgear Nighthawk R7000P AWS_JSON Unauthenticated Double Stack Overflow Vulnerability",
+        "url": "https://hdwsec.fr/blog/20221109-netgear/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "CVE−2022-3602: Punycode buffer overflow in OpenSSL",
+        "url": "https://github.com/colmmacc/CVE-2022-3602",
+        "desc": "Memory corruption, DoS"
+      },
+      {
+        "name": "A tale of a simple Apple kernel bug",
+        "url": "https://pwning.systems/posts/easy-apple-kernel-bug/",
+        "desc": "Out-of-bounds Read, Memory corruption, MacOS, iOS"
+      },
+      {
+        "name": "Guest Blog Post - Memory corruption vulnerabilities in Edge",
+        "url": "https://microsoftedge.github.io/edgevr/posts/memory-corruption-vulnerabilities-in-edge/",
+        "desc": "Browser hacking, Memory corruption, Use-After-Free, Out-of-bounds Read, Out-of-bounds Write"
+      },
+      {
+        "name": "[CVE-2022-1786] A Journey To The Dawn",
+        "url": "https://blog.kylebot.net/2022/10/16/CVE-2022-1786/",
+        "desc": "Use-After-Free, Memory corruption, Local Privilege Escalation"
+      },
+      {
+        "name": "Adobe Reader - XFA - ANSI-Unicode Confusion Information Leak",
+        "url": "https://hacksys.io/blogs/adobe-reader-xfa-ansi-unicode-confusion-information-leak",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Apple CoreText - An Unexpected Journey to Learn about Failure",
+        "url": "https://starlabs.sg/blog/2022/09-apple-coretext-an-unexpected-journey-to-learn-about-failure/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "mast1c0re: Hacking the PS4 / PS5 through the PS2 Emulator - Part 1 - Escape",
+        "url": "https://cturt.github.io/mast1c0re.html",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "SSD Advisory – Linux CLOCK_THREAD_CPUTIME_ID LPE",
+        "url": "https://ssd-disclosure.com/ssd-advisory-linux-clock_thread_cputime_id-lpe/",
+        "desc": "Memory corruption, Race condition, Kernel hacking"
+      },
+      {
+        "name": "Attacking the Android kernel using the Qualcomm TrustZone",
+        "url": "https://tamirzb.com/attacking-android-kernel-using-qualcomm-trustzone",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Colorful Vulnerabilities",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/colorful-vulnerabilities",
+        "desc": "Memory corruption, Buffer Overflow"
+      },
+      {
+        "name": "Binarly Finds Six High Severity Firmware Vulnerabilities In HP Enterprise Devices",
+        "url": "https://www.binarly.io/posts/Binarly_Finds_Six_High_Severity_Firmware_Vulnerabilities_in_HP_Enterprise_Devices/index.html",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Step-by-Step Walkthrough of CVE-2022-32792 - WebKit B3ReduceStrength Out-of-Bounds Write",
+        "url": "https://starlabs.sg/blog/2022/09-step-by-step-walkthrough-of-cve-2022-32792/",
+        "desc": "Memory corruption, Browser hacking, Out-of-bounds Write"
+      },
+      {
+        "name": "SSD Advisory – Linux CONFIG_WATCH_QUEUE LPE",
+        "url": "https://ssd-disclosure.com/ssd-advisory-linux-config_watch_queue-lpe/",
+        "desc": "Memory corruption, Race condition, Local Privilege Escalation"
+      },
+      {
+        "name": "Your Amiibo’s Haunted",
+        "url": "https://vvx7.io/posts/2022/09/your-amiibos-haunted/",
+        "desc": "Memory corruption, Buffer Overflow, DoS"
+      },
+      {
+        "name": "SETTLERS OF NETLINK: Exploiting a limited UAF in nf_tables (CVE-2022-32250)",
+        "url": "https://research.nccgroup.com/2022/09/01/settlers-of-netlink-exploiting-a-limited-uaf-in-nf_tables-cve-2022-32250/",
+        "desc": "Memory corruption, Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2021-38297 – Analysis of a Go Web Assembly vulnerability",
+        "url": "https://jfrog.com/blog/cve-2021-38297-analysis-of-a-go-web-assembly-vulnerability/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "SATisfying our way into remote code execution in the OPC UA industrial stack",
+        "url": "https://jfrog.com/blog/satisfying-our-way-into-remote-code-execution-in-the-opc-ua-industrial-stack/",
+        "desc": "Memory corruption, RCE"
+      },
+      {
+        "name": "Paracosme - CVE-2022-33318 - Remote Code Execution in ICONICS Genesis64",
+        "url": "https://github.com/0vercl0k/paracosme",
+        "desc": "Memory corruption, RCE"
+      },
+      {
+        "name": "Uncovering a ChromeOS remote memory corruption vulnerability",
+        "url": "https://www.microsoft.com/security/blog/2022/08/19/uncovering-a-chromeos-remote-memory-corruption-vulnerability/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "FreeBSD 11.0-13.0 LPE via aio_aqueue Kernel Refcount Bug",
+        "url": "https://accessvector.net/2022/freebsd-aio-lpe",
+        "desc": "Memory corruption, Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2022-30211: Windows L2TP VPN Memory Leak and Use after Free Vulnerability",
+        "url": "https://labs.nettitude.com/blog/cve-2022-30211-windows-l2tp-vpn-memory-leak-and-use-after-free-vulnerability/",
+        "desc": "Memory corruption, RCE"
+      },
+      {
+        "name": "1day to 0day(CVE-2022-30024) on TP-Link TL-WR841N",
+        "url": "https://blog.viettelcybersecurity.com/1day-to-0day-on-tl-link-tl-wr841n/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Advanced Inter-Process Desynchronization in SAP’s HTTP Server",
+        "url": "https://i.blackhat.com/USA-22/Wednesday/US-22-Doyhenard-Internal-Server-Error-wp.pdf",
+        "desc": "Memory corruption, RCE, HTTP request smuggling, Web cache poisoning, Desync attack"
+      },
+      {
+        "name": "Slides",
+        "url": "https://i.blackhat.com/USA-22/Wednesday/US-22-Doyhenard-Internal-Server-Error.pdf",
+        "desc": "Memory corruption, RCE, HTTP request smuggling, Web cache poisoning, Desync attack"
+      },
+      {
+        "name": "The quantum state of Linux kernel garbage collection CVE-2021-0920 (Part I)",
+        "url": "https://googleprojectzero.blogspot.com/2022/08/the-quantum-state-of-linux-kernel.html",
+        "desc": "Memory corruption, Race condition, Local Privilege Escalation, Android"
+      },
+      {
+        "name": "SSD Advisory – Apple Safari ICU Out-Of-Bounds Write",
+        "url": "https://ssd-disclosure.com/ssd-advisory-apple-safari-icu-out-of-bounds-write/",
+        "desc": "Memory corruption, Out-of-bounds Write"
+      },
+      {
+        "name": "CVE-2022-29582 - An io_uring vulnerability",
+        "url": "https://ruia-ruia.github.io/2022/08/05/CVE-2022-29582-io-uring/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Analysis of Adobe Acrobat Reader Javascript Doc.print() Use-After-Free Vulnerability (CVE-2022-34233)",
+        "url": "https://www.zscaler.com/blogs/security-research/analysis-adobe-acrobat-reader-javascript-docprint-use-after-free",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Corrupting memory without memory corruption",
+        "url": "https://github.blog/2022-07-27-corrupting-memory-without-memory-corruption/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Technical Advisory – Multiple vulnerabilities in Nuki smart locks (CVE-2022-32509, CVE-2022-32504, CVE-2022-32502, CVE-2022-32507, CVE-2022-32503, CVE-2022-32510, CVE-2022-32506, CVE-2022-32508, CVE-2022-32505)",
+        "url": "https://research.nccgroup.com/2022/07/25/technical-advisory-multiple-vulnerabilities-in-nuki-smart-locks-cve-2022-32509-cve-2022-32504-cve-2022-32502-cve-2022-32507-cve-2022-32503-cve-2022-32510-cve-2022-32506-cve-2022-32508-cve-2/",
+        "desc": "Memory corruption, DoS, Broken Access Control, Sensitive Information Sent Over an Unencrypted Channel"
+      },
+      {
+        "name": "[CVE-2022-34918] A crack in the Linux firewall",
+        "url": "https://www.randorisec.fr/crack-linux-firewall/",
+        "desc": "Memory corruption, Local Privilege Escalation"
+      },
+      {
+        "name": "mysqlnd/pdo password buffer overflow leading to RCE (CVE 2022-31626)",
+        "url": "https://bugs.php.net/bug.php?id=81719",
+        "desc": "Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "@cyberguru007's analysis and PoC",
+        "url": "https://github.com/CFandR-github/PHP-binary-bugs/blob/main/cve_2022_31626_remote_exploit/cve_writeup.md",
+        "desc": "Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "The Android kernel mitigations obstacle race",
+        "url": "https://github.blog/2022-06-16-the-android-kernel-mitigations-obstacle-race/",
+        "desc": "Memory corruption, Android"
+      },
+      {
+        "name": "CVE-2022-23088: Exploiting A Heap Overflow In The Freebsd Wi-fi Stack",
+        "url": "https://www.zerodayinitiative.com/blog/2022/6/15/cve-2022-23088-exploiting-a-heap-overflow-in-the-freebsd-wi-fi-stack",
+        "desc": "Memory corruption, RCE"
+      },
+      {
+        "name": "Breaking Secure Boot on Google Nest Hub (2nd Gen) to run Ubuntu",
+        "url": "https://fredericb.info/2022/06/breaking-secure-boot-on-google-nest-hub-2nd-gen-to-run-ubuntu.html",
+        "desc": "Hardware hacking, Memory corruption"
+      },
+      {
+        "name": "[BugTales] UnZiploc: From 0-click To Platform Compromise",
+        "url": "https://labs.taszk.io/articles/post/unziploc/",
+        "desc": "Memory corruption, Logic flaw, RCE, Local Privilege Escalation"
+      },
+      {
+        "name": "Yet another bug into Netfilter",
+        "url": "https://www.randorisec.fr/yet-another-bug-netfilter/",
+        "desc": "Memory corruption, Local Privilege Escalation"
+      },
+      {
+        "name": "A Story of a Bug Found Fuzzing",
+        "url": "https://microsoftedge.github.io/edgevr/posts/a-story-of-a-bug-found-fuzzing/",
+        "desc": "Browser hacking, Memory corruption"
+      },
+      {
+        "name": "CVE-2022-26937: Microsoft Windows Network File System NLM Portmap Stack Buffer Overflow",
+        "url": "https://www.zerodayinitiative.com/blog/2022/6/7/cve-2022-26937-microsoft-windows-network-file-system-nlm-portmap-stack-buffer-overflow",
+        "desc": "Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "Is Exploiting A Null Pointer Deref For LPE Just A Pipe Dream?",
+        "url": "https://www.zerodayinitiative.com/blog/2022/6/1/is-exploiting-a-null-pointer-deref-for-lpe-just-a-pipe-dream",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "The Printer Goes BRRRRR!!!",
+        "url": "https://www.synacktiv.com/en/publications/the-printer-goes-brrrrr.html",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Slides",
+        "url": "https://twitter.com/Synacktiv/status/1529399465618153473",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Exploiting an Unbounded memcpy in Parallels Desktop: A Pwn2Own 2021 Guest-to-Host Virtualization Escape",
+        "url": "https://blog.ret2.io/2022/05/19/pwn2own-2021-parallels-desktop-exploit/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Blinding Snort: Breaking The Modbus OT Preprocessor",
+        "url": "https://claroty.com/2022/04/14/blog-research-blinding-snort-breaking-the-modbus-ot-preprocessor/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "How The Tables Have Turned: An analysis of two new Linux vulnerabilities in nf_tables",
+        "url": "https://blog.dbouman.nl/2022/04/02/How-The-Tables-Have-Turned-CVE-2022-1015-1016/",
+        "desc": "Memory corruption, Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2022-27643 - NETGEAR R6700v3 upnpd Buffer Overflow Remote Code Execution Vulnerability",
+        "url": "https://blog.relyze.com/2022/03/cve-2022-27643-netgear-r6700v3-upnpd.html",
+        "desc": "Memory corruption, RCE"
+      },
+      {
+        "name": "BrokenPrint: A Netgear stack overflow",
+        "url": "https://research.nccgroup.com/2022/02/28/brokenprint-a-netgear-stack-overflow/",
+        "desc": "Memory corruption, RCE"
+      },
+      {
+        "name": "Static Taint Analysis Using Binary Ninja: A Case Study Of MySQL Cluster Vulnerabilities",
+        "url": "https://www.zerodayinitiative.com/blog/2022/2/14/static-taint-analysis-using-binary-ninja-a-case-study-of-mysql-cluster-vulnerabilities",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "flashback_connects (Cisco RV340 SSL VPN Unauthenticated Remote Code Execution as root)",
+        "url": "https://twitter.com/FlashbackPwn/status/1492074441450397698",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Mindshare: When Mysql Cluster Encounters Taint Analysis",
+        "url": "https://www.zerodayinitiative.com/blog/2022/2/10/mindshare-when-mysql-cluster-encounters-taint-analysis",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "CVE-2021-44142: Details On A Samba Code Execution Bug Demonstrated At Pwn2Own Austin",
+        "url": "https://www.zerodayinitiative.com/blog/2022/2/1/cve-2021-44142-details-on-a-samba-code-execution-bug-demonstrated-at-pwn2own-austin",
+        "desc": "Memory corruption, RCE"
+      },
+      {
+        "name": "Exploiting: Buffer overflow in Xiongmai DVRs",
+        "url": "https://blog.ret2.me/post/2022-01-26-exploiting-xiongmai-dvrs/",
+        "desc": "Memory corruption, Buffer Overflow"
+      },
+      {
+        "name": "CVE-2021-44790: Code Execution On Apache Via An Integer Underflow",
+        "url": "https://www.zerodayinitiative.com/blog/2022/1/25/cve-2021-44790-code-execution-on-apache-via-an-integer-underflow",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Zooming in on Zero-click Exploits",
+        "url": "https://googleprojectzero.blogspot.com//2022/01/zooming-in-on-zero-click-exploits.html",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Remote Deserialization Bug in Microsoft's RDP Client through Smart Card Extension (CVE-2021-38666)",
+        "url": "https://thalium.github.io/blog/posts/deserialization-bug-through-rdp-smart-card-extension/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Remote ASLR Leak in Microsoft's RDP Client through Printer Cache Registry (CVE-2021-38665)",
+        "url": "https://thalium.github.io/blog/posts/leaking-aslr-through-rdp-printer-cache-registry/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "This shouldn't have happened: A vulnerability postmortem",
+        "url": "https://googleprojectzero.blogspot.com/2021/12/this-shouldnt-have-happened.html",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "This Microsoft Windows RCE Vulnerability Gives an Attacker Complete Control",
+        "url": "https://www.synack.com/blog/this-microsoft-windows-rce-vulnerability-gives-an-attacker-complete-control/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Price Manipulation Bypass Using Integer Overflow Method",
+        "url": "https://marxchryz.medium.com/price-manipulation-bypass-using-integer-overflow-method-36ff23ebe91d",
+        "desc": "Payment tampering, Memory corruption"
+      },
+      {
+        "name": "Fuzzing Microsoft's RDP Client using Virtual Channels: Overview & Methodology",
+        "url": "https://thalium.github.io/blog/posts/fuzzing-microsoft-rdp-client-using-virtual-channels/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Use-After-Free in Voice Control: CVE-2021-30902 Write-up",
+        "url": "https://blog.zecops.com/research/use-after-free-in-voice-control-cve-2021-30902/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Google Chrome Vulnerability Worth for $6K: Use After Free (CVE-2021-30573)",
+        "url": "https://securityforeveryone.com/blog/google-chrome-zero-day-vulnerability-cve-2021-30573",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Your Vulnerability Is In Another OEM!",
+        "url": "https://www.synacktiv.com/publications/your-vulnerability-is-in-another-oem.html",
+        "desc": "Memory corruption, RCE"
+      },
+      {
+        "name": "CVE-2021-2429: A Heap-based Buffer Overflow Bug In The Mysql Innodb Memcached Plugin",
+        "url": "https://www.zerodayinitiative.com/blog/2021/9/2/cve-2021-2429-a-heap-based-buffer-overflow-bug-in-the-mysql-innodb-memcached-plugin",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Now Patched Vulnerability in WhatsApp could have led to data exposure of users",
+        "url": "https://research.checkpoint.com/2021/now-patched-vulnerability-in-whatsapp-could-have-led-to-data-exposure-of-users/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Do you like to read? I can take over your Kindle with an e-book",
+        "url": "https://research.checkpoint.com/2021/i-can-take-over-your-kindle/",
+        "desc": "Memory corruption, RCE, Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2021-22555: Turning \\x00\\x00 into 10000$",
+        "url": "https://google.github.io/security-research/pocs/linux/cve-2021-22555/writeup.html",
+        "desc": "Memory corruption, Local Privilege Escalation"
+      },
+      {
+        "name": "Patch Gapping a Safari Type Confusion",
+        "url": "https://blog.theori.io/research/webkit-type-confusion/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Exploiting memory corruption vulnerabilities on Android",
+        "url": "https://blog.oversecured.com/Exploiting-memory-corruption-vulnerabilities-on-Android/",
+        "desc": "Memory corruption, Android"
+      },
+      {
+        "name": "Hunting for bugs in Telegram's animated stickers remote attack surface",
+        "url": "https://www.shielder.it/blog/2021/02/hunting-for-bugs-in-telegrams-animated-stickers-remote-attack-surface/",
+        "desc": "Memory corruption, DoS"
+      },
+      {
+        "name": "Game On – Finding vulnerabilities in Valve’s “Steam Sockets”",
+        "url": "https://research.checkpoint.com/2020/game-on-finding-vulnerabilities-in-valves-steam-sockets/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "VMware Workstation: Attack surface through Virtual Printer",
+        "url": "https://blog.khonggianmang.vn/vmware-workstation-attack-surface-through-virtual-printer/",
+        "desc": "Memory corruption, Integer overflow"
+      },
+      {
+        "name": "Attacking Firecracker: AWS' microVM Monitor Written in Rust",
+        "url": "https://www.graplsecurity.com/post/attacking-firecracker",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Microsoft's first bug",
+        "url": "https://ezqelusia.blogspot.com/2020/05/microsofts-first-bug.html",
+        "desc": "Memory corruption, File format vulnerability"
+      },
+      {
+        "name": "Multiple Kernel Vulnerabilities Affecting All Qualcomm Devices",
+        "url": "https://blog.zimperium.com/multiple-kernel-vulnerabilities-affecting-all-qualcomm-devices/",
+        "desc": "Memory corruption, Race condition"
+      },
+      {
+        "name": "The story of a fuzzing integration reward",
+        "url": "https://blog.doyensec.com/2020/04/08/libressl-fuzzer.html",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "Google Chrome display locking fuzzing",
+        "url": "https://blog.redteam.pl/2020/04/google-chrome-display-locking-fuzzing.html",
+        "desc": "Use-After-Free, Memory corruption"
+      },
+      {
+        "name": "Google Chrome portal element fuzzing",
+        "url": "https://blog.redteam.pl/2019/12/chrome-portal-element-fuzzing.html",
+        "desc": "RCE, Memory corruption, Buffer Overflow, Use-After-Free"
+      },
+      {
+        "name": "Filling in the Blanks: Exploiting Null Byte Buffer Overflow for a $40,000 Bounty",
+        "url": "https://samcurry.net/filling-in-the-blanks-exploiting-null-byte-buffer-overflow-for-a-40000-bounty/",
+        "desc": "Null byte buffer overflow, Memory corruption"
+      },
+      {
+        "name": "How a double-free bug in WhatsApp turns to RCE",
+        "url": "https://awakened1712.github.io/hacking/hacking-whatsapp-gif-rce/",
+        "desc": "Memory corruption, RCE, Android"
+      },
+      {
+        "name": "Don’t Follow The Masses: Bug Hunting in JavaScript Engines",
+        "url": "https://labs.bluefrostsecurity.de/blog/2019/04/29/dont-follow-the-masses-bug-hunting-in-javascript-engines/",
+        "desc": "Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "Facebook Fizz integer overflow vulnerability (CVE-2019-3560)",
+        "url": "https://securitylab.github.com/research/facebook-fizz-CVE-2019-3560/",
+        "desc": "Integer overflow, Memory corruption"
+      },
+      {
+        "name": "CVE-2018-9539: Use-after-free vulnerability in privileged Android service",
+        "url": "https://blog.zimperium.com/cve-2018-9539-use-free-vulnerability-privileged-android-service/",
+        "desc": "Memory corruption, Use-After-Free"
+      },
+      {
+        "name": "CVE-2018-9411: New critical vulnerability in multiple high-privileged Android services",
+        "url": "https://blog.zimperium.com/cve-2018-9411-new-critical-vulnerability-multiple-high-privileged-android-services/",
+        "desc": "Memory corruption"
+      },
+      {
+        "name": "CVE-2017-13253: Buffer overflow in multiple Android DRM services",
+        "url": "https://blog.zimperium.com/cve-2017-13253-buffer-overflow-multiple-android-drm-services/",
+        "desc": "Memory corruption, Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2014-7216: A Journey Through Yahoo’s Bug Bounty Program",
+        "url": "https://www.rcesecurity.com/2015/09/cve-2014-7216-a-journey-through-yahoos-bug-bounty-program/",
+        "desc": "Buffer Overflow, Memory corruption"
+      },
+      {
+        "name": "Mutation-based fuzzing of XSLT engines",
+        "url": "https://www.agarri.fr/blog/archives/2013/02/25/mutation-based_fuzzing_of_xslt_engines/index.html",
+        "desc": "Memory corruption, Fuzzing, Heap buffer overflow, Use-After-Free, NULL pointer dereference, Out-of-bounds Read"
+      },
+      {
         "name": "Buffer Overflow Attack Book pdf",
         "url": "https://www.cis.syr.edu/~wedu/seed/Book/book_sample_buffer.pdf",
         "desc": "Security research and bug bounty writeup"
