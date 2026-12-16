@@ -7303,6 +7303,58 @@ window.__cyberData = [
     ]
   },
   {
+    "name": "OSINT Challenges & CTFs",
+    "icon": "🚩",
+    "theme": "cat-ctf",
+    "links": [
+      {
+        "name": "Bellingcat Challenge",
+        "url": "https://challenge.bellingcat.com/",
+        "desc": "Bellingcat's official challenge platform with monthly OSINT puzzles to test geolocation and verification skills."
+      },
+      {
+        "name": "OSINT Industries",
+        "url": "https://ctf.osint.industries/challenges",
+        "desc": "Hands-on OSINT CTF challenges from OSINT Industries covering email, phone, and digital footprint investigations."
+      },
+      {
+        "name": "UK OSINT Community",
+        "url": "https://ctf.osint.uk/modules",
+        "desc": "UK OSINT Community platform with structured learning modules and practical OSINT challenges."
+      },
+      {
+        "name": "Sofia Santos | Gralhix",
+        "url": "https://gralhix.com/list-of-osint-exercises/",
+        "desc": "Curated list of OSINT exercises by Sofia Santos (Gralhix), from beginner to advanced, with writeups."
+      },
+      {
+        "name": "CTF OSINT",
+        "url": "https://ctf-osint.org/en/",
+        "desc": "Dedicated OSINT capture-the-flag platform with challenges for all skill levels."
+      },
+      {
+        "name": "Investiga OSINT",
+        "url": "https://investigaosint.io/dashboard/ctfs",
+        "desc": "OSINT CTF hub with a dashboard of challenges and practice investigations."
+      },
+      {
+        "name": "OSINT Newsletter",
+        "url": "https://ctf.osintnewsletter.com/challenges",
+        "desc": "Challenge platform by OSINT Newsletter featuring regular OSINT puzzles and CTF tasks."
+      },
+      {
+        "name": "Michael's OSINT CTF",
+        "url": "https://ctf.michweb.de/challenges",
+        "desc": "Free OSINT CTF challenges covering geolocation, identification, and verification tasks."
+      },
+      {
+        "name": "Mrs. OSINT",
+        "url": "https://www.mrsosint.com/where-in-the-world-is-mrs-osint/",
+        "desc": "\"Where in the World is Mrs. OSINT?\" geolocation challenge series from the Mrs. OSINT community."
+      }
+    ]
+  },
+  {
     "name": "OSINT & Reconnaissance",
     "icon": "🕵️",
     "theme": "cat-tools",
