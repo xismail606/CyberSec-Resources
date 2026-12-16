@@ -21460,6 +21460,583 @@ window.__cyberData = [
     ]
   },
   {
+    "name": "Open Redirect",
+    "icon": "↪️",
+    "theme": "cat-chained",
+    "links": [
+      {
+        "name": "Story of a 1000$ Open Redirect",
+        "url": "https://infosecwriteups.com/story-of-a-1000-open-redirect-1405fb8a0e7a",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "NCIIPC VDP Bug : Open Redirection Vulnerability In Govt. Site !!",
+        "url": "https://medium.com/@p.ra.dee.p_0xx01/nciipc-vdp-bug-open-redirection-vulnerability-in-govt-site-b048860f5d2d",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How I hacked NASA and got 8 bugs ?",
+        "url": "https://medium.com/@elsayedmohammed/how-i-hacked-nasa-and-get-8-bugs-e5cd397a6af9",
+        "desc": "Open redirect, XSS"
+      },
+      {
+        "name": "The Old, The New and The Bypass - One-click/Open-redirect to own Samsung S22 at Pwn2Own 2022",
+        "url": "https://starlabs.sg/blog/2023/06-the-old-the-new-and-the-bypass-one-clickopen-redirect-to-own-samsung-s22-at-pwn2own-2022/",
+        "desc": "Open redirect, Insecure deeplink, Android"
+      },
+      {
+        "name": "Bypassing open redirect protection site-wide on web2py applications",
+        "url": "https://web.archive.org/web/20230515045300/https://www.kaytaq.com/uncategorized/bypassing-open-redirect-protection-site-wide-on-web2py-applications/",
+        "desc": "Open redirect, Regex"
+      },
+      {
+        "name": "My First Bug, Open redirect at Epic Games → $500 Bounty",
+        "url": "https://medium.com/@bughuntar/my-first-bug-open-redirect-at-epic-games-500-bounty-d0c03de60fa7",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Bypassing Safe-Redirect in Rails 7.0",
+        "url": "https://bountyplz.xyz/bugbounty/2023/03/03/Bypassing-Safe-Redirect-in-Rails-7.0.html",
+        "desc": "Open redirect, URL validation bypass"
+      },
+      {
+        "name": "My First XSS",
+        "url": "https://medium.com/@AvyuktSyrine/my-first-xss-d88ee864df82",
+        "desc": "Open redirect, XSS"
+      },
+      {
+        "name": "Never underestimate the power of open redirect, a story of a full account takeover",
+        "url": "https://www.bugbounty.info/2022/08/never-underestimate-power-of-open.html",
+        "desc": "Open redirect, Account takeover, Token leak"
+      },
+      {
+        "name": "Open Redirect at Nvidia",
+        "url": "https://xthemo.medium.com/open-redirect-at-nvidia-62343b45f85b",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Escalating Open Redirect to XSS",
+        "url": "https://sagarsajeev.medium.com/escalating-open-redirect-to-xss-d2b9355e5f05",
+        "desc": "Open redirect, XSS"
+      },
+      {
+        "name": "Security Implications of URL Parsing Differentials",
+        "url": "https://blog.sonarsource.com/security-implications-of-url-parsing-differentials",
+        "desc": "Open redirect, Parsing differentials, URL parsing issue"
+      },
+      {
+        "name": "Simple Open Redirect Bypass.",
+        "url": "http://blog.h4rsh4d.com/2022/08/open-redirect-bypass.html",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Multiple Open URL Redirection Vulnerability on Facebook worth $1500",
+        "url": "https://arulkumar.in/multiple-open-url-redirection-vulnerability-in-facebook-worth-1500/",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How i was able to bypass Open Redirect 3 times on same program.",
+        "url": "https://hunter-55.medium.com/how-i-was-able-to-bypass-open-redirect-3-times-on-same-program-d78f9d2443f6",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "From Open Redirect to Reflected XSS manually",
+        "url": "https://medium.com/@rodricbr/from-open-redirect-to-reflected-xss-manually-64e633a3d23f",
+        "desc": "Open redirect, Reflected XSS"
+      },
+      {
+        "name": "How I find open redirect in Facebook",
+        "url": "https://medium.com/@abhinavsecondary/how-i-find-open-redirect-in-facebook-7e7aeb89535d",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How I found Open redirect on Bug crowd public program in 2 day",
+        "url": "https://medium.com/@ittipatjitrada_72022/how-i-found-open-redirect-on-bug-crowd-public-program-in-2-day-a217cfb70f3",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "A swag for a Open Redirect — Google Dork — Bug Bounty",
+        "url": "https://infosecwriteups.com/a-swag-for-a-open-redirect-google-dork-bug-bounty-2143b943f34e",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "From open redirect to RCE in one week",
+        "url": "https://medium.com/@byq/from-open-redirect-to-rce-in-one-week-66a7f73fd082",
+        "desc": "Open redirect, SSRF, Insecure deserialization, LFI, RCE"
+      },
+      {
+        "name": "How an Open Redirection Leads to an Account Takeover?",
+        "url": "https://infosecwriteups.com/how-an-open-redirection-leads-to-an-account-takeover-73ea883055d1",
+        "desc": "Open redirect, Account takeover"
+      },
+      {
+        "name": "Smashing the Modern Web Tech Stack — Part 1: The Evolving Threat Landscape in 2022 and DOM-based XSS in Cloud-Native React Apps.",
+        "url": "https://medium.com/@malwarejoe/smashing-the-modern-web-tech-stack-part-1-the-evolving-threat-landscape-in-2022-and-dom-based-324696684239",
+        "desc": "Open redirect, XSS"
+      },
+      {
+        "name": "Open Redirect via Sendgrid Email Misconfiguration",
+        "url": "https://medium.com/@rifqihz/open-redirect-via-sendgrid-email-misconfiguration-cec4ccb07f9a",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Open Redirection - QR Code Magic",
+        "url": "https://shahjerry33.medium.com/open-redirection-qr-code-magic-18ace1a0170f",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Open Redirect Vulnerability On Zapier: An Accidental Find",
+        "url": "https://monish-basaniwal.medium.com/open-redirect-vulnerability-on-zapier-an-accidental-find-4cbbf029956c",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "SONY Hunting I: Discovering Hidden Parameters (5x SWAG)",
+        "url": "https://infosecwriteups.com/sony-hunting-i-discovering-hidden-parameters-5x-swag-c3396c0064bc",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How I got $500 with Open redirect",
+        "url": "https://medium.com/@mamunwhh/how-i-got-500-with-open-redirect-48fd80c82631",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Eye for an eye: Unusual single click JWT token takeover",
+        "url": "https://infosecwriteups.com/eye-for-an-eye-unusual-single-click-jwt-token-takeover-2e58f88cf44d",
+        "desc": "Open redirect, JWT, Account takeover"
+      },
+      {
+        "name": "1st Bug Bounty WriteUp: Open Redirect To XSS on Login Page",
+        "url": "https://nassimchami.medium.com/1st-bug-bounty-writeup-open-redirect-to-xss-on-login-page-313221da2879",
+        "desc": "Open redirect, XSS"
+      },
+      {
+        "name": "How I found Open Redirect on Hashnode.com",
+        "url": "https://gonzx.medium.com/how-i-found-open-redirect-on-hashnode-com-5f3e9ecb8dc6",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How I could have hacked your medium account by phishing your FB, Twitter & Google credentials.",
+        "url": "https://infosecwriteups.com/how-i-could-have-hacked-your-medium-account-by-phishing-your-fb-twitter-google-credentials-d53bf7096da7",
+        "desc": "Open redirect, OAuth"
+      },
+      {
+        "name": "Chaining Open Redirect with XSS to Account Takeover",
+        "url": "https://radianid.medium.com/chaining-open-redirect-with-xss-to-account-takeover-36acf218a6d5",
+        "desc": "Open redirect, XSS, Account takeover"
+      },
+      {
+        "name": "Exploiting Open Redirect - Whitelist Bypass Using Salesforce Environment",
+        "url": "https://payatu.com/blog/gaurav/exploiting-open-redirect",
+        "desc": "Open redirect, Token theft, Salesforce"
+      },
+      {
+        "name": "XSS Through Parameter Pollution",
+        "url": "https://infosecwriteups.com/xss-through-parameter-pollution-9a55da150ab2",
+        "desc": "Open redirect, XSS, HTTP parameter pollution"
+      },
+      {
+        "name": "From Wayback Machine To Account Takeover",
+        "url": "https://r29k.com/articles/bb/ato",
+        "desc": "Open redirect, Account takeover"
+      },
+      {
+        "name": "Playing With iframes: Bypassing Content-Security-Policy",
+        "url": "https://jmrcsnchz.medium.com/playing-with-iframes-bypassing-content-security-policy-987c2f0b8e8a",
+        "desc": "CSP bypass, Open redirect, HTML injection"
+      },
+      {
+        "name": "How I made to Paypal Bug Bounty $750",
+        "url": "https://www.pethuraj.com/blog/paypal-bug-bounty-writeup/",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Stealing user passwords through a VPN’s SSO",
+        "url": "https://blog.scrt.ch/2021/02/25/stealing-user-passwords-through-a-vpns-sso/",
+        "desc": "Open redirect, SSTI"
+      },
+      {
+        "name": "Open Redirect vulnerability found using link parameter",
+        "url": "https://muhammad-aamir.medium.com/open-redirect-vulnerability-found-using-link-parameter-5fc43e2ea8fd",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How I chained P4 To P2 [Open Redirection To Full Account Takeover]",
+        "url": "https://medium.com/bugbountywriteup/how-i-chained-p4-to-p2-open-redirection-to-full-account-takeover-a28b09a94bf7",
+        "desc": "Open redirect, Account takeover"
+      },
+      {
+        "name": "Open-redirect [in email]",
+        "url": "https://inakcf.medium.com/open-redirect-in-email-c658c248eec1",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Stealing User Information Via XSS Via Parameter Pollution",
+        "url": "https://levelup.gitconnected.com/stealing-user-information-via-xss-via-parameter-pollution-7d99b3379e7d",
+        "desc": "Open redirect, XSS"
+      },
+      {
+        "name": "Facebook: Linkshim protection bypass using fb://webview",
+        "url": "https://servicenger.com/blog/mobile/facebook-linkshim-protection-bypass-using-fb-webview/",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Facebook leak referrer data",
+        "url": "https://nmochea.medium.com/facebook-leak-referrer-data-in-every-sub-domain-48da5e505cf6",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Facebook push notification linkshim bypassed",
+        "url": "https://infosecwriteups.com/facebook-push-notification-linkshim-bypassed-385fe471516",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How Redirects work on Facebook? Technical breakdown",
+        "url": "https://abhisek3122.medium.com/how-redirects-work-on-facebook-technical-breakdown-6699de52996c",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Bypassing the Redirect filters with 7 ways",
+        "url": "https://elmahdi.tistory.com/m/4",
+        "desc": "Open redirect, OAuth"
+      },
+      {
+        "name": "Evading Filters to perform the Arbitrary URL Redirection Attack",
+        "url": "https://medium.com/bugbountywriteup/evading-filters-to-perform-the-arbitrary-url-redirection-attack-cce628b9b6a0",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "1000$ for Open redirect via unknown technique [BugBounty writeup]",
+        "url": "https://ruvlol.medium.com/1000-for-open-redirect-via-unknown-technique-675f5815e38a",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "GitHub Gist - Account takeover via open redirect - $10,000 Bounty",
+        "url": "https://devcraft.io/2020/10/19/github-gist-account-takeover.html",
+        "desc": "Open redirect, Account takeover"
+      },
+      {
+        "name": "How recon helped me to find an interesting bug…",
+        "url": "https://medium.com/@vedanttekale20/how-recon-helped-me-to-find-an-interesting-bug-17a2d8cf1778",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Open Sesame: Escalating Open Redirect to RCE with Electron Code Review",
+        "url": "https://spaceraccoon.dev/open-sesame-escalating-open-redirect-to-rce-with-electron-code-review",
+        "desc": "Open redirect, RCE"
+      },
+      {
+        "name": "Crowdsource Success Story: From an Out-of-Scope Open Redirect to CVE-2020-1323",
+        "url": "https://blog.detectify.com/2020/08/14/crowdsource-success-story-from-an-out-of-scope-open-redirect-to-cve-2020-1323/",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How I made $2000 with URL REDIRECTION?",
+        "url": "https://medium.com/@singh.simran7838/how-i-made-2000-with-url-redirection-b1b5f4e7a678",
+        "desc": "Open redirect, SQL injection"
+      },
+      {
+        "name": "An unreproducable bug due to the load balancer, an unusual Open Redirect bug",
+        "url": "https://tolo7010note.blogspot.com/2020/07/an-unreproducable-bug-due-to-load.html",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Bug Bounty Experience: Unvalidated Redirection Vulnerability",
+        "url": "https://medium.com/@letssimplysecure/bug-bounty-experience-unvalidated-redirection-vulnerability-eed40d91da27",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Don’t stop at one bug $$$$",
+        "url": "https://medium.com/bugbountywriteup/dont-stop-at-one-bug-d3c56806b5",
+        "desc": "Open redirect, XSS, LFI"
+      },
+      {
+        "name": "How i got 200$ with an out of the box open redirect vulnerability",
+        "url": "https://medium.com/@tarek.tix/how-i-got-200-with-an-out-of-the-box-open-redirect-vulnerability-809e91270",
+        "desc": "Open redirect, Token leak"
+      },
+      {
+        "name": "How I Bypassed open redirect and i have get reward from yandex",
+        "url": "https://medium.com/@minometidji/how-i-bypassed-open-redirect-and-i-have-get-reward-from-yandex-5df5de836718",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Weak Cryptography Leads To Open Redirect",
+        "url": "https://medium.com/bugbountywriteup/weak-cryptography-leads-to-open-redirect-3fe052c12995",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "DOM based open redirect to the leak of a JWT token",
+        "url": "https://medium.com/@adam.adreleve/dom-based-open-redirect-to-the-leak-of-a-jwt-token-1b1dd2ced9a1",
+        "desc": "Open redirect, DOM-based open redirect, Token leak"
+      },
+      {
+        "name": "Abusing HTTP Path Normalization and Cache Poisoning to steal Rocket League accounts",
+        "url": "https://samcurry.net/abusing-http-path-normalization-and-cache-poisoning-to-steal-rocket-league-accounts/",
+        "desc": "HTTP cache poisoning, Open redirect"
+      },
+      {
+        "name": "Strange Redirect (Fixed but no bounty)",
+        "url": "https://medium.com/@abhishake100/strange-redirect-fixed-but-no-bounty-54425aea7f19",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "1st Bug Bounty Write-Up — Open Redirect Vulnerability on Login Page",
+        "url": "https://medium.com/@nnez/1st-bug-bounty-write-up-open-redirect-vulnerability-on-login-page-5e0dd9a6eb69",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Open-redirect Vulnerability on Facebook",
+        "url": "https://medium.com/@dwi.siswanto98/open-redirect-on-facebook-bypass-linkshim-4050f680d45c",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Hunting Good Bugs with only <HTML>",
+        "url": "https://medium.com/@know.0nix/hunting-good-bugs-with-only-html-d8fd40d17b38",
+        "desc": "Open redirect, HTML injection, SSRF"
+      },
+      {
+        "name": "From POST to GET Open redirect",
+        "url": "https://medium.com/sourav-sahana/from-post-to-get-open-redirect-e91f4f4206a",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Download this tool and you win",
+        "url": "https://medium.com/@z0id/finding-open-redirects-like-a-pro-3b87fa474cfd",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "OnePlus Open/Unvalidated Redirects & Forwards",
+        "url": "https://web.archive.org/web/20191217020747/https://medium.com/@tech96bot/oneplus-open-unvalidated-redirects-forwards-234185215f33",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Business ID leak via Creative Hub redirect",
+        "url": "https://philippeharewood.com/business-id-leak-via-creative-hub-redirect/",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How does my recon win $250 in 15 minutes",
+        "url": "https://medium.com/@heinthantzin/how-does-my-recon-win-250-in-15-minutes-a1992508b911",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "break and bypass verification email",
+        "url": "https://medium.com/@protostar0/break-and-bypass-verification-email-ac3359041272",
+        "desc": "Open redirect, Email verification bypass, Weak crypto"
+      },
+      {
+        "name": "Microsoft ID Open Redirect",
+        "url": "https://burninatorsec.blogspot.com/2019/07/microsoft-id-open-redirect.html",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "OAuth authentication bypass on Airbnb acquisition using 1-char Open Redirect",
+        "url": "https://xp.ht/oauth-authentication-bypass-on-airbnb-acquisition-using-weird-1-char-open-redirect/",
+        "desc": "Open redirect, Token leak, Account takeover"
+      },
+      {
+        "name": "Leaking OpenID tokens with “ — the bug right infront of you",
+        "url": "https://medium.com/@zseano/leaking-openid-tokens-with-the-bug-right-infront-of-you-95c1fb4a86e9",
+        "desc": "OIDC, Open redirect, Token leak"
+      },
+      {
+        "name": "Alternative link",
+        "url": "https://blog.bugbountyhunter.com/leaking-openid-tokens/",
+        "desc": "OIDC, Open redirect, Token leak"
+      },
+      {
+        "name": "Open-redirect to Account Takeover.",
+        "url": "https://medium.com/@__rishabh__/open-redirect-to-account-takeover-e939006a9f24",
+        "desc": "Open redirect, Account takeover"
+      },
+      {
+        "name": "You do not need to run 80 reconnaissance tools to get access to user accounts",
+        "url": "https://gist.github.com/stefanocoding/8cdc8acf5253725992432dedb1c9c781",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Open Redirect in SLACK",
+        "url": "https://medium.com/@abaykandotcom/open-redirect-in-slack-385eb34b7c5f",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Jumping Over The Fence",
+        "url": "https://medium.com/@albeckshahar/jumping-over-the-fence-ce0fe5f9a3a2",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Hijacking accounts by retrieving JWT tokens via unvalidated redirects",
+        "url": "https://www.shawarkhan.com/2019/01/hijacking-accounts-by-retrieving-jwt.html",
+        "desc": "Open redirect, Token leak"
+      },
+      {
+        "name": "How I hacked Altervista.org",
+        "url": "https://medium.com/@jacopotediosi/how-i-hacked-altervista-org-f23d011cdb96",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "A Tricky Open Redirect",
+        "url": "https://www.hackerinside.me/2019/01/a-tricky-open-redirect.html",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "[Open redirect] Developers are lazy(or maybe busy)",
+        "url": "https://medium.com/bugbountywriteup/open-redirect-developers-are-lazy-or-maybe-busy-6c51718b10e4",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "My Journey To The Google Hall Of Fame",
+        "url": "https://www.secjuice.com/google-hall-of-fame/",
+        "desc": "Open redirect, XSS"
+      },
+      {
+        "name": "Youtube - Open redirection",
+        "url": "https://quitten.github.io/Youtube/",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Microsoft BingPlaces Business - (url) Redirect Vulnerability",
+        "url": "https://www.vulnerability-db.com/?q=articles/2018/11/16/microsoft-bingplaces-business-url-redirect-vulnerability",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Full Account Takeover via Referer Header (OAuth token Steal, Open Redirect Vulnerability Chaining)",
+        "url": "https://web.archive.org/web/20201030131757/https://medium.com/@protector47/full-account-takeover-via-referrer-header-oauth-token-steal-open-redirect-vulnerability-chaining-324a14a1567",
+        "desc": "Open redirect, Token leak, Account takeover"
+      },
+      {
+        "name": "Facebook hidden redirection vulnerability",
+        "url": "https://medium.com/@egeken/facebook-hidden-redirection-vulnerability-aeaaac0b9d73",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Just another tale of severe bugs on a private program.",
+        "url": "https://medium.com/@sivakrishnasamireddi/just-another-tale-of-severe-bugs-on-a-private-program-405870b03532",
+        "desc": "Open redirect, SSRF, IDOR, Logic flaw"
+      },
+      {
+        "name": "Open-Redirect Vulnerability in udacity.com",
+        "url": "https://medium.com/@aniltom/open-redirect-vulnerability-in-udacity-com-7cba7abcfd48",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Making the Facebook app more secure - $8500 bounty",
+        "url": "https://ash-king.co.uk/facebook-bug-bounty-09-18.html",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How I find Open-Redirect Vulnerability in redacted.com (One of the top online payment processing service website)",
+        "url": "https://web.archive.org/web/20200904145527/https://medium.com/@protector47/how-i-find-open-redirect-vulnerability-in-redacted-com-one-of-the-top-payment-gateway-e9b92afdc114",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Vulnerability in Hangouts Chat a.k.a. how Electron makes open redirect great again",
+        "url": "https://blog.bentkowski.info/2018/07/vulnerability-in-hangouts-chat-aka-how.html",
+        "desc": "Open redirect, RCE"
+      },
+      {
+        "name": "Unvalidated Open Redirect Bol.com",
+        "url": "https://medium.com/@jonathanbouman/unvalidated-open-redirect-bol-com-b270151380e6",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How I earned 60K+ from private program",
+        "url": "https://medium.com/@sivakrishnasamireddi/how-i-earned-60k-from-private-program-71bd51554490",
+        "desc": "Open redirect, Subdomain takeover, XSS, HTTP parameter pollution"
+      },
+      {
+        "name": "Three Cases, Three Open Redirect Bypasses",
+        "url": "https://medium.com/@malcolmx0x/three-cases-three-open-redirect-bypasses-887bda60b38c",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How I bypassed Ebay process on redirect",
+        "url": "https://medium.com/@flex0geek/how-i-bypassed-ebay-process-on-redirect-98739384b4bc",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "#BugBounty @ Linkedln-How I was able to bypass Open Redirection Protection",
+        "url": "https://medium.com/bugbountywriteup/bugbounty-linkedln-how-i-was-able-to-bypass-open-redirection-protection-2e143eb36941",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Story of bypassing Referer Header to make open redirect",
+        "url": "https://medium.com/@malcolmx0x/story-of-bypassing-referer-header-to-make-open-redirect-94f938b9d032",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Amazon Bypass Open Redirect",
+        "url": "https://medium.com/@honcbb/amazon-bypass-open-redirect-12609c879dff",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Transforming a Domain into the Matrix (an open redirect story)",
+        "url": "https://medium.com/bugbountywriteup/transforming-a-domain-into-the-matrix-an-open-redirect-story-4bd87c3a8caa",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Multiple Intel Vulnerabilities-Adesh Kolte",
+        "url": "https://web.archive.org/web/20201013141953/https://medium.com/@adeshkolte/multiple-intel-vulnerabilities-adesh-kolte-9f74372db34c",
+        "desc": "Open redirect, Directory listing"
+      },
+      {
+        "name": "URL Whitelist Bypass - Accounts Google (accounts.google.com) - VRP",
+        "url": "http://manuel-sousa.blogspot.com/2017/09/url-whitelist-bypass-accounts-google.html",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Phishing with history.back() open redirect",
+        "url": "https://medium.com/@0xHyde/exploiting-history-back-3ec789c124dd",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Rolling around and Bypassing Facebook’s Linkshim protection on iOS",
+        "url": "https://www.seekurity.com/blog/general/rolling-around-and-bypassing-facebook-linkshim-protection-on-ios",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "pen Redirect In Flock | My First Swag pack",
+        "url": "https://bugbaba.blogspot.com/2017/07/open-redirect-in-flock-my-first-swag.html",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Bypassing Safe Links in Exchange Online Advanced Threat Protection",
+        "url": "https://emtunc.org/blog/03/2017/bypassing-safe-links-exchange-online-advanced-threat-protection/",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Open Redirect Scanner with Uber.com",
+        "url": "https://medium.com/bugbountywriteup/open-redirect-scanner-c72cd60d0bf",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Open Redirect in Linkedin and Yahoo",
+        "url": "https://medium.com/@r0t1v/open-redirect-in-linkedin-and-yahoo-a3ffd2a9cc48",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Google.com – Mobile Feedback URL Redirect Regex/Validation Flaw",
+        "url": "https://buer.haus/2015/02/03/google-com-mobile-feedback-url-redirect-regexvalidation-flaw/",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How I discovered a 1000$ open redirect in Facebook",
+        "url": "https://www.yassineaboukir.com/blog/how-I-discovered-a-1000$-open-redirect-in-facebook/",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "Malicious redirect on mailroom.prezi.com",
+        "url": "https://wss.sh/en/blog/bugbounty-malicious-redirect-on-mailroom-prezi-com/",
+        "desc": "Open redirect"
+      },
+      {
+        "name": "How I hacked Github again.",
+        "url": "http://homakov.blogspot.com/2014/02/how-i-hacked-github-again.html",
+        "desc": "Open redirect, Account takeover, Information disclosure"
+      }
+    ]
+  },
+  {
     "name": "Clickjacking",
     "icon": "🖱️",
     "theme": "cat-clickjack",
