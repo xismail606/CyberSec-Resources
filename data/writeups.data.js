@@ -4684,6 +4684,1293 @@ window.__cyberData = [
     ]
   },
   {
+    "name": "Privilege Escalation",
+    "icon": "⬆️",
+    "theme": "cat-pentest",
+    "links": [
+      {
+        "name": "Escalating From Reader To Contributor In Azure API Management",
+        "url": "https://binarysecurity.no/posts/2024/09/apim-privilege-escalation",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Microsoft Windows MSI Installer - Repair to SYSTEM - A detailed journey",
+        "url": "https://sec-consult.com/blog/detail/msi-installer-repair-to-system-a-detailed-journey/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Hijacking SQL Server Credentials using Agent Jobs for Domain Privilege Escalation",
+        "url": "https://www.netspi.com/blog/technical-blog/network-pentesting/hijacking-sql-server-credentials-with-agent-jobs-for-domain-privilege-escalation/",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "3CX Phone System Local Privilege Escalation Vulnerability",
+        "url": "https://www.praetorian.com/blog/3cx-phone-system-local-privilege-escalation-vulnerability/",
+        "desc": "Local Privilege Escalation, Arbitrary file read"
+      },
+      {
+        "name": "How I Earned $469 Bounty: Bypassing Plan Restriction",
+        "url": "https://medium.com/@a13h1/how-i-earned-469-bounty-bypassing-plan-restriction-58f6d3120b6e",
+        "desc": "Privilege escalation, Broken Access Control"
+      },
+      {
+        "name": "Bypass Plan Restriction & Get 350$ Bounty",
+        "url": "https://medium.com/@a13h1/bypass-plan-restriction-get-350-bounty-2df24f406462",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "I hacked a card printer software (CVE-2024-34329)",
+        "url": "https://p0pcycle.com/2024/07/21/i-hacked-a-card-printer-software/",
+        "desc": "Local Privilege Escalation, DLL Hijacking, Windows"
+      },
+      {
+        "name": "Exploiting GCP Cloud Build for Privilege Escalation",
+        "url": "https://blog.pwnedlabs.io/blog.pwnedlabs.io/exploiting-gcp-cloud-build-for-privilege-escalation",
+        "desc": "Privilege escalation, Cloud, CI/CD"
+      },
+      {
+        "name": "Windows Installer, Exploiting Custom Actions",
+        "url": "https://blog.doyensec.com/2024/07/18/custom-actions.html",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Identity Crisis: The Curious Case of a Delinea Local Privilege Escalation Vulnerability",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/identity-crisis-the-curious-case-of-a-delinea-local-privilege-escalation-vulnerability",
+        "desc": "Local Privilege Escalation, DLL Search Order Hijacking"
+      },
+      {
+        "name": "WhatsUp Gold SetAdminPassword Privilege Escalation (CVE-2024-5009)",
+        "url": "https://summoning.team/blog/progress-whatsup-gold-privesc-setadminpassword-cve-2024-5009/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2024-20693: Windows cached code signature manipulation",
+        "url": "https://sector7.computest.nl/post/2024-06-cve-2024-20693-windows-cached-code-signature-manipulation/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "How Twitch Helper Can Be Used for Privilege Escalation",
+        "url": "https://www.kandji.io/blog/twitch-privileged-helper",
+        "desc": "Local Privilege Escalation, MacOS"
+      },
+      {
+        "name": "CVE-2024-27822: macOS PackageKit Privilege Escalation",
+        "url": "https://khronokernel.com/macos/2024/06/03/CVE-2024-27822.html",
+        "desc": "Local Privilege Escalation, Reverse engineering"
+      },
+      {
+        "name": "Abusing the SeRelabelPrivilege",
+        "url": "https://decoder.cloud/2024/05/30/abusing-the-serelabelprivilege/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Lateral movement and on-prem NT hash dumping with Microsoft Entra Temporary Access Passes",
+        "url": "https://dirkjanm.io/lateral-movement-and-hash-dumping-with-temporary-access-passes-microsoft-entra/",
+        "desc": "Lateral movement, Persistence, Post-exploitation"
+      },
+      {
+        "name": "Local Privilege Escalation Vulnerability in Ant Media Server (CVE-2024-32656)",
+        "url": "https://www.praetorian.com/blog/local-privilege-escalation-vulnerability-ant-media-server-cve202432656/",
+        "desc": "Local Privilege Escalation, JMX"
+      },
+      {
+        "name": "CVE-2024-21111 – Local Privilege Escalation in Oracle VirtualBox",
+        "url": "https://www.mdsec.co.uk/2024/04/cve-2024-21111-local-privilege-escalation-in-oracle-virtualbox/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Why you shouldn't use a commercial VPN: Amateur hour with Windscribe",
+        "url": "https://gergelykalman.com/why-you-shouldnt-use-a-commercial-vpn-amateur-hour-with-windscribe.html",
+        "desc": "Local Privilege Escalation, Race condition"
+      },
+      {
+        "name": "Galactical Bug Hunting: How we discovered new issues in CD Projekt Red’s Gaming Platform",
+        "url": "https://www.anvilsecure.com/blog/galactical-bug-hunting-how-we-discovered-new-issues-in-cd-projekt-reds-gaming-platform.html",
+        "desc": "Local Privilege Escalation, DoS, Arbitrary file overwrite"
+      },
+      {
+        "name": "Hacking Terraform State for Privilege Escalation",
+        "url": "https://blog.plerion.com/hacking-terraform-state-privilege-escalation/",
+        "desc": "Privilege escalation, Terraform"
+      },
+      {
+        "name": "How I Got Multiple Privilege Escalations - The Easy Trick?",
+        "url": "https://rashahacks.com/how-i-got-multiple-privilege-escalations/",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "The UI Slip I Hit 750$: UI Manipulation Leading to Unauthorized Permission Changes",
+        "url": "https://medium.com/bugbountywriteup/the-ui-slip-i-hit-750-ui-manipulation-leading-to-unauthorized-permission-changes-d65621d8dd96",
+        "desc": "Privilege escalation, Client-side enforcement of server-side security"
+      },
+      {
+        "name": "macOS AUHelperService Full TCC Bypass",
+        "url": "https://jhftss.github.io/macOS-AUHelperService-Full-TCC-Bypass/",
+        "desc": "TCC bypass, Local Privilege Escalation"
+      },
+      {
+        "name": "Local Privilege Escalation in Lenovo UDC",
+        "url": "https://blog.advact.ch/local-privilege-escalation-in-lenovo-udc-19dc86d72142",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Response Manipulation Lead To Premium Feature By Normal User Reward of $500",
+        "url": "https://medium.com/@zikola1/response-manipulation-lead-to-premium-feature-by-normal-user-reward-of-500-43381f769ab1",
+        "desc": "HTTP response manipulation, Privilege escalation, Payment bypass"
+      },
+      {
+        "name": "ELECTRONizing macOS privacy",
+        "url": "https://wojciechregula.blog/post/electroniz3r/",
+        "desc": "TCC bypass, Electron, Local Privilege Escalation"
+      },
+      {
+        "name": "Do not trust this Group Policy!",
+        "url": "https://decoder.cloud/2024/01/23/do-not-trust-this-group-policy/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "A Practical Guide to PrintNightmare in 2024",
+        "url": "https://itm4n.github.io/printnightmare-exploitation/",
+        "desc": "Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "Linux Kernel GSM Multiplexing Race Condition Local Privilege Escalation Vulnerability (CVE-2023-6546)",
+        "url": "https://github.com/Nassim-Asrir/ZDI-24-020/",
+        "desc": "Local Privilege Escalation, Use-After-Free, Kernel hacking"
+      },
+      {
+        "name": "CVE-2024-20656 – Local Privilege Escalation in the VSStandardCollectorService150 Service",
+        "url": "https://www.mdsec.co.uk/2024/01/cve-2024-20656-local-privilege-escalation-in-vsstandardcollectorservice150-service/",
+        "desc": "Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "Privilege escalation using the XAML diagnostics API (CVE-2023-36003)",
+        "url": "https://m417z.com/Privilege-escalation-using-the-XAML-diagnostics-API-CVE-2023-36003/",
+        "desc": "Local Privilege Escalation, DLL injection"
+      },
+      {
+        "name": "Roles allowing to abuse Entra ID federation for persistence and privilege escalation",
+        "url": "https://medium.com/tenable-techblog/roles-allowing-to-abuse-entra-id-federation-for-persistence-and-privilege-escalation-df9ca6e58360",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Bypassing a noexec by elf roping",
+        "url": "https://blog.xilokar.info/bypassing-a-noexec-by-elf-roping.html",
+        "desc": "noexec bypass, Local Privilege Escalation"
+      },
+      {
+        "name": "sqlol (CVE-2023-32422) - a macOS TCC bypass",
+        "url": "https://gergelykalman.com/sqlol-CVE-2023-32422-a-macos-tcc-bypass.html",
+        "desc": "TCC bypass, Local Privilege Escalation"
+      },
+      {
+        "name": "lateralus (CVE-2023-32407) - a macOS TCC bypass",
+        "url": "https://gergelykalman.com/lateralus-CVE-2023-32407-a-macos-tcc-bypass.html",
+        "desc": "TCC bypass, Local Privilege Escalation"
+      },
+      {
+        "name": "Turning a boring file move into a privilege escalation on Mac",
+        "url": "https://pwn.win/2023/10/28/file-move-privesc-mac.html",
+        "desc": "Local Privilege Escalation, MacOS"
+      },
+      {
+        "name": "CVE-2023–4632: Local Privilege Escalation in Lenovo System Updater",
+        "url": "https://posts.specterops.io/cve-2023-4632-local-privilege-escalation-in-lenovo-system-updater-2762e9667120",
+        "desc": "Local Privilege Escalation, Arbitrary file write"
+      },
+      {
+        "name": "root with a single command: sudo logrotate",
+        "url": "https://joshua.hu/gaining-root-with-logrotate-sudo-ubuntu",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "A Easy Vertical Privilege Escalation via Session Storage",
+        "url": "https://amjadali110.medium.com/a-easy-vertical-privilege-escalation-via-session-storage-cfa9f558c94",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "SSD Advisory – File History Service (FHSVC.DLL) Elevation Of Privilege",
+        "url": "https://ssd-disclosure.com/ssd-advisory-file-history-service-fhsvc-dll-elevation-of-privilege/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Technical Details of CVE-2023-30988 - IBM Facsimile Support Privilege Escalation",
+        "url": "https://blog.silentsignal.eu/2023/08/22/2023-08-22-Facsimile-Support-CVE-2023-30988/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Privilege Escalation In Ibm Spectrum Virtualize",
+        "url": "https://certitude.consulting/blog/en/privilege-escalation-in-ibm-spectrum-virtualize/",
+        "desc": "Privilege escalation, Information disclosure"
+      },
+      {
+        "name": "GameOver(lay): Easy-to-exploit local privilege escalation vulnerabilities in Ubuntu Linux affect 40% of Ubuntu cloud workloads",
+        "url": "https://www.wiz.io/blog/ubuntu-overlayfs-vulnerability",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Escalating Privileges via Third-Party Windows Installers",
+        "url": "https://www.mandiant.com/resources/blog/privileges-third-party-windows-installers",
+        "desc": "Local Privilege Escalation, DLL Hijacking"
+      },
+      {
+        "name": "Lenovo Update Your Privileges",
+        "url": "https://blog.compass-security.com/2023/07/lenovo-update-your-privileges/",
+        "desc": "Local Privilege Escalation, DLL Hijacking, Windows"
+      },
+      {
+        "name": "Poch, Poch, is this thing on? Bypass AMSI with Divide & Conquer",
+        "url": "https://badoption.eu/blog/2023/07/15/divideconqer.html",
+        "desc": "AMSI bypass, Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "Performance, Diagnostics, and WMI",
+        "url": "https://posts.specterops.io/performance-diagnostics-and-wmi-21f3e01790d3",
+        "desc": "Lateral movement, Windows"
+      },
+      {
+        "name": "Windows Installer arbitrary content manipulation Elevation of Privilege (CVE-2020-0911)",
+        "url": "https://offsec.almond.consulting/windows-msiexec-eop-cve-2020-0911.html",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Technical Advisory – Nullsoft Scriptable Installer System (NSIS) – Insecure Temporary Directory Usage",
+        "url": "https://research.nccgroup.com/2023/07/03/technical-advisory-nullsoft-scriptable-installer-system-nsis-insecure-temporary-directory-usage/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2023-33298 - Perimeter81 Local Privilege Escalation",
+        "url": "https://www.ns-echo.com/posts/cve_2023_33298.html",
+        "desc": "Local Privilege Escalation, MacOS, Reverse engineering"
+      },
+      {
+        "name": "Netskope Client Service Local Privilege Escalation",
+        "url": "https://hdwsec.fr/blog/20230622-netskope/",
+        "desc": "Local Privilege Escalation, DLL Hijacking, Zip Slip attack"
+      },
+      {
+        "name": "KeePass Triggers Are Dead, Long Live KeePass Triggers!",
+        "url": "https://d3lb3.github.io/keepass_triggers_arent_dead/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "MSSQL linked servers: abusing ADSI for password retrieval",
+        "url": "https://www.tarlogic.com/blog/linked-servers-adsi-passwords/",
+        "desc": "ADSI, Active Directory, Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2022-32902: Patch One Issue and Introduce Two",
+        "url": "https://jhftss.github.io/CVE-2022-32902-Patch-One-Issue-and-Introduce-Two/",
+        "desc": "TCC bypass, Local Privilege Escalation"
+      },
+      {
+        "name": "LOLBINed — Finding “LOLBINs” In AV Uninstallers",
+        "url": "https://nasbench.medium.com/lolbined-finding-lolbins-in-av-uninstallers-bf29427d3cd8",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Finding and reporting a Gatekeeper bypass exploit with help from Mac Monitor",
+        "url": "https://redcanary.com/blog/gatekeeper-bypass-vulnerabilities/",
+        "desc": "GateKeeper bypass, Local Privilege Escalation, MacOS"
+      },
+      {
+        "name": "CVE-2023-26818 - Bypass TCC with Telegram in macOS",
+        "url": "https://danrevah.github.io/2023/05/15/CVE-2023-26818-Bypass-TCC-with-Telegram/",
+        "desc": "TCC bypass, Local Privilege Escalation"
+      },
+      {
+        "name": "From One Vulnerability to Another: Outlook Patch Analysis Reveals Important Flaw in Windows API",
+        "url": "https://www.akamai.com/blog/security-research/important-outlook-vulnerability-bypass-windows-api",
+        "desc": "Privilege escalation, NTLM"
+      },
+      {
+        "name": "Escaping Parallels Desktop with Plist Injection",
+        "url": "https://pwn.win/2023/05/08/parallels-escape.html",
+        "desc": "Local Privilege Escalation, Plist injection, TOCTOU"
+      },
+      {
+        "name": "Bullied by Bugcrowd over Kape CyberGhost disclosure",
+        "url": "https://www.pentestpartners.com/security-blog/bullied-by-bugcrowd-over-kape-cyberghost-disclosure/",
+        "desc": "Local Privilege Escalation, OS command injection"
+      },
+      {
+        "name": "Privilege Escalations through Integrations",
+        "url": "https://blog.stratumsecurity.com/2023/05/04/integration-fails/",
+        "desc": "Privilege escalation, Amazon cognito misconfiguration, JWT, Account takeover"
+      },
+      {
+        "name": "CVE-2023-25394 - VideoStream Local Privilege Escalation",
+        "url": "https://danrevah.github.io/2023/05/03/CVE-2023-25394-VideoStream-LPE/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Securing Databricks cluster init scripts",
+        "url": "https://sec-consult.com/blog/detail/securing-databricks-cluster-init-scripts/",
+        "desc": "Privilege escalation, Cloud"
+      },
+      {
+        "name": "AWS Identity Center (formerly known as AWS SSO): A Guide to Privilege Escalation and Identity and Access Management",
+        "url": "https://www.cloudquery.io/blog/aws-priv-esc-identity-center",
+        "desc": "Privilege escalation, Cloud"
+      },
+      {
+        "name": "Privilege Escalation in Microsoft Windows",
+        "url": "https://herolab.usd.de/security-advisories/usd-2022-0034/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2023-23525: Get Root via A Fake Installer",
+        "url": "https://jhftss.github.io/CVE-2023-23525-Get-Root-via-A-Fake-Installer/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Breaking Docker Named Pipes SYSTEMatically: Docker Desktop Privilege Escalation – Part 2",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/breaking-docker-named-pipes-systematically-docker-desktop-privilege-escalation-part-2",
+        "desc": "Local Privilege Escalation, TOCTOU, Arbitrary file write"
+      },
+      {
+        "name": "CVE-2023-29383: Abusing Linux chfn to Misrepresent /etc/passwd",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/cve-2023-29383-abusing-linux-chfn-to-misrepresent-etc-passwd/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Microsoft Intune, Version 1.55.48.0 Advisory",
+        "url": "https://bishopfox.com/blog/microsoft-intune-version-1-55-48-0-advisory",
+        "desc": "Unquoted search path, Local Privilege Escalation"
+      },
+      {
+        "name": "Windows Task Scheduler Application, Version 19044.1706 Advisory",
+        "url": "https://bishopfox.com/blog/windows-task-scheduler-19044-advisory",
+        "desc": "Unquoted search path, Local Privilege Escalation"
+      },
+      {
+        "name": "Windows Installer EOP (CVE-2023-21800)",
+        "url": "https://blog.doyensec.com//2023/03/21/windows-installer.html",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "External Trusts Are Evil",
+        "url": "https://exploit.ph/external-trusts-are-evil.html",
+        "desc": "Active Directory Privilege Escalation"
+      },
+      {
+        "name": "Exploiting CVE-2023-23397: Microsoft Outlook Elevation of Privilege Vulnerability",
+        "url": "https://www.mdsec.co.uk/2023/03/exploiting-cve-2023-23397-microsoft-outlook-elevation-of-privilege-vulnerability/",
+        "desc": "Privilege escalation, NTLM"
+      },
+      {
+        "name": "Your Browser is Not a Safe Space",
+        "url": "https://www.blackhillsinfosec.com/your-browser-is-not-a-safe-space/",
+        "desc": "Local Privilege Escalation, Lateral movement"
+      },
+      {
+        "name": "Veeam Backup and Replication CVE-2023-27532 Deep Dive",
+        "url": "https://www.horizon3.ai/veeam-backup-and-replication-cve-2023-27532-deep-dive/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Leveraging ssh-keygen for Arbitrary Execution (and Privilege Escalation)",
+        "url": "https://seanpesce.blogspot.com/2023/03/leveraging-ssh-keygen-for-arbitrary.html",
+        "desc": "Local Privilege Escalation, IoT"
+      },
+      {
+        "name": "Bypass TCC via iCloud",
+        "url": "https://wojciechregula.blog/post/bypass-tcc-via-icloud/",
+        "desc": "TCC bypass, Local Privilege Escalation"
+      },
+      {
+        "name": "Give me a browser, I’ll give you a Shell",
+        "url": "https://systemweakness.com/give-me-a-browser-ill-give-you-a-shell-de19811defa0",
+        "desc": "Local Privilege Escalation, Kiosk hacking"
+      },
+      {
+        "name": "From CVE-2022-33679 to Unauthenticated Kerberoasting",
+        "url": "https://www.horizon3.ai/from-cve-2022-33679-to-unauthenticated-kerberoasting/",
+        "desc": "Kerberos, MiTM, Local Privilege Escalation, Downgrade attack"
+      },
+      {
+        "name": "Trellix Advanced Research Center Discovers a New Privilege Escalation Bug Class on macOS and iOS",
+        "url": "https://www.trellix.com/en-us/about/newsroom/stories/research/trellix-advanced-research-center-discovers-a-new-privilege-escalation-bug-class-on-macos-and-ios.html",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Disabling ClamAV as an Unprivileged User",
+        "url": "https://www.archcloudlabs.com/projects/disabling-clamav-as-unprivileged-user/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Readline crime: exploiting a SUID logic bug",
+        "url": "https://blog.trailofbits.com/2023/02/16/suid-logic-bug-linux-readline/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "EoP via Arbitrary File Write/Overwite in Group Policy Client “gpsvc” – CVE-2022-37955",
+        "url": "https://decoder.cloud/2023/02/16/eop-via-arbitrary-file-write-overwite-in-group-policy-client-gpsvc-cve-2022-37955/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "LPE via StorSvc",
+        "url": "https://github.com/blackarrowsec/redteam-research/tree/master/LPE%20via%20StorSvc",
+        "desc": "Local Privilege Escalation, DLL Hijacking"
+      },
+      {
+        "name": "CVE-2023–0759 / Privilege Escalation in the Cockpit CMS",
+        "url": "https://cupc4k3.medium.com/cve-2023-0759-privilege-escalation-in-the-cockpit-cms-6a4a28685f8e",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Elevation of privileges from Everyone through Avast Sandbox to System AmPPL (CVE-2021-45335, CVE-2021-45336 and CVE-2021-45337)",
+        "url": "https://the-deniss.github.io/posts/2023/02/09/elevation-of-privileges-from-everyone-through-avast-av-sandbox-to-system-amppl.html",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Post-Exploitation: Abusing the KeePass Plugin Cache",
+        "url": "https://blog.quarkslab.com/post-exploitation-abusing-the-keepass-plugin-cache.html",
+        "desc": "Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "Breaking Docker Named Pipes SYSTEMatically: Docker Desktop Privilege Escalation – Part 1",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/breaking-docker-named-pipes-systematically-docker-desktop-privilege-escalation-part-1",
+        "desc": "Local Privilege Escalation, Windows, Thick client"
+      },
+      {
+        "name": "Jumping into SOCKS",
+        "url": "https://sensepost.com/blog/2023/jumping-into-socks/",
+        "desc": "Lateral movement"
+      },
+      {
+        "name": "Activation Context Cache Poisoning: Exploiting CSRSS For Privilege Escalation",
+        "url": "https://www.zerodayinitiative.com/blog/2023/1/23/activation-context-cache-poisoning-exploiting-csrss-for-privilege-escalation",
+        "desc": "Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "CVE-2023-24068 && CVE-2023-24069: Abusing Signal Desktop Client for fun and for Espionage",
+        "url": "https://johnjhacking.com/blog/cve-2023-24068-cve-2023-24069/",
+        "desc": "Thick client, Insecure data storage, Local Privilege Escalation"
+      },
+      {
+        "name": "Sudoedit bypass in Sudo <= 1.9.12p1 (CVE-2023-22809)",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-01/sudo-CVE-2023-22809.pdf",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Bad things come in large packages: .pkg signature verification bypass on macOS",
+        "url": "https://sector7.computest.nl/post/2023-01-xar/",
+        "desc": "Local Privilege Escalation, GateKeeper bypass, SIP bypass, MacOS"
+      },
+      {
+        "name": "Google Chrome “SymStealer” Vulnerability: How to Protect Your Files from Being Stolen",
+        "url": "https://www.imperva.com/blog/google-chrome-symstealer-vulnerability/",
+        "desc": "Local Privilege Escalation, Browser hacking, Symbolic link following"
+      },
+      {
+        "name": "SSD Advisory – MacOS Mozilla Firefox Download Protections Were Bypassed By .atloc / .ftploc Files",
+        "url": "https://ssd-disclosure.com/ssd-advisory-macos-mozilla-firefox-download-protections-were-bypassed-by-atloc-ftploc-files/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Gatekeeper’s Achilles heel: Unearthing a macOS vulnerability",
+        "url": "https://www.microsoft.com/en-us/security/blog/2022/12/19/gatekeepers-achilles-heel-unearthing-a-macos-vulnerability/",
+        "desc": "Local Privilege Escalation, GateKeeper bypass"
+      },
+      {
+        "name": "Privilege escalation leads to deleting other user’s account and company Workspace [Access Control]",
+        "url": "https://medium.com/@h4ck3rp4tik/privilege-escalation-leads-to-deleting-other-users-account-and-company-workspace-access-control-7b709eb88ef",
+        "desc": "Privilege escalation, Broken Access Control"
+      },
+      {
+        "name": "Privilege Escalation to remove the owner from the organization",
+        "url": "https://medium.com/@kashyapherry147/privilege-escalation-to-remove-the-owner-from-the-organization-c029292a5d55",
+        "desc": "Privilege escalation, Mass assignment"
+      },
+      {
+        "name": "SysmonEoP",
+        "url": "https://github.com/Wh04m1001/SysmonEoP",
+        "desc": "Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "CertPotato – Using ADCS to privesc from virtual and network service accounts to local system",
+        "url": "https://sensepost.com/blog/2022/certpotato-using-adcs-to-privesc-from-virtual-and-network-service-accounts-to-local-system/",
+        "desc": "Local Privilege Escalation, ADCS"
+      },
+      {
+        "name": "Brocade Fabric OS ≤ v8.0.2c rbash escape to read system files",
+        "url": "https://blog.bitcrack.net/fabric-os-8-0-2cs-rbash-escape-to-read-system-files/",
+        "desc": "rbash escape, Local Privilege Escalation"
+      },
+      {
+        "name": "discord.exe – Improper Input Validation",
+        "url": "https://letshack.xyz/offensive/general-research/discord-exe-improper-input-validation",
+        "desc": "Local Privilege Escalation, Phishing"
+      },
+      {
+        "name": "Exploring ZIP Mark-of-the-Web Bypass Vulnerability (CVE-2022-41049)",
+        "url": "https://breakdev.org/zip-motw-bug-analysis/",
+        "desc": "Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "The power of adaptability through experience.",
+        "url": "https://redsiege.com/blog/2022/11/the-power-of-adaptability-through-experience/",
+        "desc": "Lateral movement, Active Directory Privilege Escalation"
+      },
+      {
+        "name": "Technical Analysis of Windows CLFS Zero-Day Vulnerability CVE-2022-37969 - Part 1: Root Cause Analysis",
+        "url": "https://www.zscaler.com/blogs/security-research/technical-analysis-windows-clfs-zero-day-vulnerability-cve-2022-37969-part",
+        "desc": "Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "Part 2: Exploit Analysis",
+        "url": "https://www.zscaler.com/blogs/security-research/technical-analysis-windows-clfs-zero-day-vulnerability-cve-2022-37969-part2-exploit-analysis",
+        "desc": "Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "Partially disable Cybereason EDR as low privileges user on Windows",
+        "url": "https://medium.com/@mehdi.alouache/partially-disable-cybereason-edr-as-low-privileges-user-on-windows-1405fd53e90e",
+        "desc": "EDR bypass, Local Privilege Escalation"
+      },
+      {
+        "name": "Abusing Windows’ tokens to compromise Active Directory without touching LSASS",
+        "url": "https://sensepost.com/blog/2022/abusing-windows-tokens-to-compromise-active-directory-without-touching-lsass/",
+        "desc": "Local Privilege Escalation, Windows, Active Directory Privilege Escalation"
+      },
+      {
+        "name": "RC4 Is Still Considered Harmful",
+        "url": "https://googleprojectzero.blogspot.com/2022/10/rc4-is-still-considered-harmful.html",
+        "desc": "Kerberos, MiTM, Local Privilege Escalation, Downgrade attack"
+      },
+      {
+        "name": "Code flaws leads to Org/Admin Account Takeover",
+        "url": "https://mr23r0.medium.com/code-flaws-leads-to-org-admin-account-takeover-ad9515a96eab",
+        "desc": "Privilege escalation, Account takeover"
+      },
+      {
+        "name": "Cold Hard Cache — Bypassing RPC Interface Security with Cache Abuse",
+        "url": "https://www.akamai.com/blog/security-research/cold-hard-cache-bypassing-rpc-with-cache-abuse",
+        "desc": "Privilege escalation, Windows"
+      },
+      {
+        "name": "Two RCEs are better than one: write-up of an interesting lateral movement",
+        "url": "https://medium.com/@seeu-inspace/two-rces-are-better-than-one-write-up-of-an-interesting-lateral-movement-66a52d42e075",
+        "desc": "Local Privilege Escalation, RCE"
+      },
+      {
+        "name": "Another Tale Of IBM I (AS/400) Hacking",
+        "url": "https://blog.silentsignal.eu/2022/09/28/another-tale-of-ibm-i-as-400-hacking/",
+        "desc": "Local Privilege Escalation, Midrange system, Menu security"
+      },
+      {
+        "name": "New Attack Paths? AS Requested Service Tickets",
+        "url": "https://www.semperis.com/blog/new-attack-paths-as-requested-sts/",
+        "desc": "Local Privilege Escalation, Windows, Kerberos, Active Directory"
+      },
+      {
+        "name": "Microsoft Windows Shift F10 Bypass and Autopilot privilge escalation",
+        "url": "https://k4m1ll0.com/ShiftF10Bypass-and-privesc.html",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Skype for Business Audit Part 1 - SKYPErsistence",
+        "url": "https://frycos.github.io/vulns4free/2022/09/22/skype-audit-part1.html",
+        "desc": "Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "Privilege Escalation Leads to making authenticated actions (payment processing, creating invoices.. etc)",
+        "url": "https://x-vector.medium.com/privilege-escalation-leads-to-making-authenticated-actions-payment-processing-creating-invoices-2cf808d517ed",
+        "desc": "Privilege escalation, Broken authorization"
+      },
+      {
+        "name": "Exploiting a Seagate service to create a SYSTEM shell (CVE-2022-40286)",
+        "url": "https://www.x86matthew.com/view_post?id=windows_seagate_lpe",
+        "desc": "Local Privilege Escalation, Windows, Driver hacking"
+      },
+      {
+        "name": "Quasar: Compromising Electron Apps",
+        "url": "https://taggart-tech.com/quasar-electron/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Simple IBM I (AS/400) Hacking",
+        "url": "https://blog.silentsignal.eu/2022/09/05/simple-ibm-i-as-400-hacking/",
+        "desc": "Local Privilege Escalation, Midrange system, Menu security"
+      },
+      {
+        "name": "Google & Apache Found Vulnerable to GitHub Environment Injection",
+        "url": "https://www.legitsecurity.com/blog/github-privilege-escalation-vulnerability-0",
+        "desc": "Privilege escalation, CI/CD"
+      },
+      {
+        "name": "SSD Advisory – VhdmpiValidateVirtualDiskSurface LPE",
+        "url": "https://ssd-disclosure.com/ssd-advisory-vhdmpivalidatevirtualdisksurface-lpe/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Break Me Out Of Sandbox In Old Pipe - CVE-2022-22715 Windows Dirty Pipe",
+        "url": "https://whereisk0shl.top/post/break-me-out-of-sandbox-in-old-pipe-cve-2022-22715-windows-dirty-pipe",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Vulnerability in Linux containers – investigation and mitigation",
+        "url": "https://www.benthamsgaze.org/2022/08/22/vulnerability-in-linux-containers-investigation-and-mitigation/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Process injection: breaking all macOS security layers with a single vulnerability",
+        "url": "https://sector7.computest.nl/post/2022-08-process-injection-breaking-all-macos-security-layers-with-a-single-vulnerability/",
+        "desc": "Local Privilege Escalation, Process injection"
+      },
+      {
+        "name": "The cloud has an isolation problem: PostgreSQL vulnerabilities affect multiple cloud vendors",
+        "url": "https://www.wiz.io/blog/the-cloud-has-an-isolation-problem-postgresql-vulnerabilities",
+        "desc": "Privilege escalation, Cross-tenant vulnerability, OS command injection, Local Privilege Escalation, Cloud"
+      },
+      {
+        "name": "Revisiting OMI: Analysis of CVE-2022-29149, a privilege escalation vulnerability in Azure OMI",
+        "url": "https://www.wiz.io/blog/omi-returns-lpe-technical-analysis",
+        "desc": "Local Privilege Escalation, Cloud"
+      },
+      {
+        "name": "CVE-2022-31660 and CVE-2022-31661 (FIXED): VMware Workspace ONE Access, Identity Manager, and vRealize Automation LPE",
+        "url": "https://www.rapid7.com/blog/post/2022/08/05/cve-2022-31660-and-cve-2022-31661-fixed-vmware-workspace-one-access-identity-manager-and-vrealize-automation-lpe/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Hijacking email with Cloudflare Email Routing",
+        "url": "https://albertpedersen.com/blog/hijacking-email-with-cloudflare-email-routing/",
+        "desc": "HTTP response manipulation, Privilege escalation"
+      },
+      {
+        "name": "Multiple bugs in one program leads to 1500€",
+        "url": "https://canmustdie.medium.com/multiple-bugs-in-one-program-leads-to-1500-c35fcde06bc7",
+        "desc": "Privilege escalation, IDOR, Broken authorization"
+      },
+      {
+        "name": "Deep understand ASPX file handling and some related attack vectors",
+        "url": "https://blog.viettelcybersecurity.com/deep-understand-aspx-file-handling-and-some-related-attack-vector/",
+        "desc": "Local Privilege Escalation, WAF bypass"
+      },
+      {
+        "name": "CVE-2022-30526 (Fixed): Zyxel Firewall Local Privilege Escalation",
+        "url": "https://www.rapid7.com/blog/post/2022/07/19/cve-2022-30526-fixed-zyxel-firewall-local-privilege-escalation/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Pwn2Own Miami 2022: OPC UA .NET Standard Trusted Application Check Bypass",
+        "url": "https://sector7.computest.nl/post/2022-07-opc-ua-net-standard-trusted-application-check-bypass/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Ability to login as google staff in Google Cloud Community",
+        "url": "https://medium.com/@bhatiagaurav1211/ability-to-login-as-google-staff-in-google-cloud-community-57c45809de05",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Uncovering a macOS App Sandbox escape vulnerability: A deep dive into CVE-2022-26706",
+        "url": "https://www.microsoft.com/security/blog/2022/07/13/uncovering-a-macos-app-sandbox-escape-vulnerability-a-deep-dive-into-cve-2022-26706/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Interesting Privilege Escalation In an Old Private Program",
+        "url": "https://ivreznap.medium.com/interesting-privilege-escalation-in-an-old-private-program-225d27253e13",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Rediscovering Epic Games 0-Days (Forever Unpatched?)",
+        "url": "https://www.signal-labs.com/blog/rediscovering-epic-games-0-days",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Vertical Privilege Escalation: The user can takeover an admin account via response manipulation",
+        "url": "https://janmuhammadzaidi.medium.com/vertical-privilege-escalation-the-user-can-takeover-an-admin-account-via-response-manipulation-9237c8b2fefa",
+        "desc": "Privilege escalation, HTTP response manipulation"
+      },
+      {
+        "name": "Chaining MFA-Enabled IAM Users with IAM Roles for Potential Privilege Escalation in AWS",
+        "url": "https://www.praetorian.com/blog/stsgetsessiontoken-role-chaining-in-aws/",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Amazon Linux \"log4j hotpatch\" <1.3-5 local privilege escalation to root (race condition)",
+        "url": "https://github.com/justinsteven/advisories/blob/main/2022_amazon_log4j-cve-2021-44228-hotpatch_local_privesc.md",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Privilege Escalation in AKS Clusters",
+        "url": "https://www.securesystems.de/blog/privilege-escalation-in-aks-clusters/",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Microsoft Azure Synapse Pwnalytics",
+        "url": "https://medium.com/tenable-techblog/microsoft-azure-synapse-pwnalytics-87c99c036291",
+        "desc": "Privilege escalation, Cloud"
+      },
+      {
+        "name": "CVE-2022-22977: VMware Guest Authentication Service LPE (FIXED)",
+        "url": "https://www.rapid7.com/blog/post/2022/05/24/cve-2022-22977-vmware-guest-authentication-service-lpe-fixed/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "I Obtained ADMIN access via the Account Activation link [In 30 seconds]",
+        "url": "https://systemweakness.com/i-obtained-admin-access-via-account-activation-link-in-30-seconds-dd7f115ae1d2",
+        "desc": "Privilege escalation, Amazon cognito misconfiguration"
+      },
+      {
+        "name": "Kubernetes Privilege Escalation: Excessive Permissions in Popular Platforms",
+        "url": "https://www.paloaltonetworks.com/resources/whitepapers/kubernetes-privilege-escalation-excessive-permissions-in-popular-platforms",
+        "desc": "Privilege escalation, Broken Access Control, Kubernetes"
+      },
+      {
+        "name": "Mitigating RBAC-Based Privilege Escalation in Popular Kubernetes Platforms",
+        "url": "https://unit42.paloaltonetworks.com/kubernetes-privilege-escalation/#post-126770-_5e5x5pdas37n",
+        "desc": "Privilege escalation, Broken Access Control, Kubernetes"
+      },
+      {
+        "name": "Certifried: Active Directory Domain Privilege Escalation (CVE-2022–26923)",
+        "url": "https://research.ifcr.dk/certifried-active-directory-domain-privilege-escalation-cve-2022-26923-9e098fe298f4",
+        "desc": "Active Directory Privilege Escalation"
+      },
+      {
+        "name": "Vulnerable GitHub Actions Workflows Part 2: Actions That Open the Door to CI/CD Pipeline Attacks",
+        "url": "https://www.legitsecurity.com/blog/github-actions-that-open-the-door-to-cicd-pipeline-attacks",
+        "desc": "Privilege escalation, CI/CD"
+      },
+      {
+        "name": "Azure Monitor – Malicious KQL Query",
+        "url": "https://securecloud.blog/2022/04/27/azure-monitor-malicious-kql-query/",
+        "desc": "Privilege escalation, Cloud"
+      },
+      {
+        "name": "AWS's Log4Shell Hot Patch Vulnerable to Container Escape and Privilege Escalation",
+        "url": "https://unit42.paloaltonetworks.com/aws-log4shell-hot-patch-vulnerabilities/",
+        "desc": "Privilege escalation, Container escape"
+      },
+      {
+        "name": "Abusing Azure Hybrid Workers for Privilege Escalation – Part 2: An Azure PrivSec Story",
+        "url": "https://www.netspi.com/blog/technical/cloud-penetration-testing/abusing-azure-hybrid-workers-part-2/",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "CVE-2022-25165: Privilege Escalation to SYSTEM in AWS VPN Client",
+        "url": "https://rhinosecuritylabs.com/aws/cve-2022-25165-aws-vpn-client/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2022-24527: Microsoft Connected Cache Local Privilege Escalation (Fixed)",
+        "url": "https://www.rapid7.com/blog/post/2022/04/12/cve-2022-24527-microsoft-connected-cache-local-privilege-escalation-fixed/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "MacOS SUHelper Root Privilege Escalation Vulnerability: A Deep Dive Into CVE-2022-22639",
+        "url": "https://www.trendmicro.com/en_us/research/22/d/macos-suhelper-root-privilege-escalation-vulnerability-a-deep-di.html",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "PoC",
+        "url": "https://github.com/jhftss/CVE-2022-22639",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Vulnerable GitHub Actions Workflows Part 1: Privilege Escalation Inside Your CI/CD Pipeline",
+        "url": "https://www.legitsecurity.com/blog/github-privilege-escalation-vulnerability",
+        "desc": "Privilege escalation, CI/CD"
+      },
+      {
+        "name": "Pwning a Cisco RV340 with a 4 bug chain exploit",
+        "url": "https://blog.relyze.com/2022/04/pwning-cisco-rv340-with-4-bug-chain.html",
+        "desc": "Local Privilege Escalation, OS command injection, RCE, Session management issue"
+      },
+      {
+        "name": "ABC-Code Execution for Veeam (CVE-2022-26503)",
+        "url": "https://www.mdsec.co.uk/2022/03/abc-code-execution-for-veeam/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Targeting Visual Studio Code for macOS: File Discovery and a TCC bypass (kinda)",
+        "url": "https://ajpc500.github.io/macos/Targeting-Visual-Studio-Code-For-macOS/",
+        "desc": "Local Privilege Escalation, TCC bypass, MacOS"
+      },
+      {
+        "name": "PoC",
+        "url": "https://twitter.com/patch1t/status/1511210634939023360",
+        "desc": "Local Privilege Escalation, TCC bypass, MacOS"
+      },
+      {
+        "name": "Abusing Arbitrary File Deletes To Escalate Privilege And Other Great Tricks",
+        "url": "https://www.zerodayinitiative.com/blog/2022/3/16/abusing-arbitrary-file-deletes-to-escalate-privilege-and-other-great-tricks",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Abusing Azure Hybrid Workers for Privilege Escalation – Part 1",
+        "url": "https://www.netspi.com/blog/technical/cloud-penetration-testing/abusing-azure-hybrid-workers-for-privilege-escalation/",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Securing Developer Tools: Git Integrations",
+        "url": "https://blog.sonarsource.com/securing-developer-tools-git-integrations",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2022-22616: Simple way to bypass GateKeeper, hidden for years",
+        "url": "https://jhftss.github.io/CVE-2022-22616-Gatekeeper-Bypass/",
+        "desc": "Local Privilege Escalation, GateKeeper bypass, MacOS"
+      },
+      {
+        "name": "CVE-2022-24696 – Glance By Mirametrix Privilege Escalation",
+        "url": "https://www.trustedsec.com/blog/cve-2022-24696-glance-by-mirametrix-privilege-escalation/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Escalating from Logic App Contributor to Root Owner in Azure",
+        "url": "https://www.netspi.com/blog/technical/cloud-penetration-testing/azure-logic-app-contributor-escalation-to-root-owner/",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "webOS Revisited - Even More Mistaken Identities",
+        "url": "https://blog.recurity-labs.com/2022-03-02/webOS_Pt2.html",
+        "desc": "Local Privilege Escalation, Browser hacking"
+      },
+      {
+        "name": "SpoolFool: Windows Print Spooler Privilege Escalation (CVE-2022-21999)",
+        "url": "https://research.ifcr.dk/spoolfool-windows-print-spooler-privilege-escalation-cve-2022-22718-bf7752b68d81",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "How Docker Made Me More Capable and the Host Less Secure",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/how-docker-made-me-more-capable-and-the-host-less-secure",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Microsoft OneDrive For Macos Local Privilege Escalation",
+        "url": "https://www.offensive-security.com/offsec/microsoft-onedrive-macos-local-privesc/",
+        "desc": "Local Privilege Escalation, MacOS"
+      },
+      {
+        "name": "Sandbox escape + privilege escalation in StorePrivilegedTaskService",
+        "url": "https://sector7.computest.nl/post/2021-12-storeprivilegedtaskservice/",
+        "desc": "Local Privilege Escalation, MacOS"
+      },
+      {
+        "name": "Bypassing the macOS Gatekeeper",
+        "url": "https://breakpoint.sh/posts/bypassing-the-macos-gatekeeper",
+        "desc": "Local Privilege Escalation, Gatekeeper bypass, MacOS"
+      },
+      {
+        "name": "Privilege Escalation in Microsoft Teams",
+        "url": "https://blog.agilehunt.com/blogs/security/privilege-escalation-in-microsoft-teams-2021",
+        "desc": "Privilege escalation, Broken Access Control"
+      },
+      {
+        "name": "Hacking into Admin Panel of U.S Federal government system C.A.R.S — without credentials.",
+        "url": "https://medium.com/@7azimo/hacking-into-admin-panel-of-u-s-federal-government-system-c-a-r-s-without-credentials-9117b865ba58",
+        "desc": "Client-side enforcement of server-side security, Privilege escalation"
+      },
+      {
+        "name": "vScalation (CVE-2021-22015)- Local Privilege Escalation in VMware vCenter",
+        "url": "https://pentera.io/blog/vscalation-cve-2021-22015-local-privilege-escalation-in-vmware-vcenter-pentera-labs/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Multiple Vulnerabilities In Concrete CMS – Part2 (PrivEsc/SSRF/etc)",
+        "url": "https://fortbridge.co.uk/research/multiple-vulnerabilities-in-concrete-cms-part2/",
+        "desc": "Privilege escalation, SSRF"
+      },
+      {
+        "name": "GoSecure Investigates Abusing Windows Server Update Services (WSUS) to Enable NTLM Relaying Attacks",
+        "url": "https://www.gosecure.net/blog/2021/11/22/gosecure-investigates-abusing-windows-server-update-services-wsus-to-enable-ntlm-relaying-attacks/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "URL whitelist bypass in https://cxl-services.appspot.com",
+        "url": "https://feed.bugs.xdavidhu.me/bugs/0008",
+        "desc": "Privilege escalation, URL validation bypass, SSRF"
+      },
+      {
+        "name": "Reacting to myself finding an SSRF vulnerability in Google Cloud",
+        "url": "https://www.youtube.com/watch?v=UyemBjyQ4qA",
+        "desc": "Privilege escalation, URL validation bypass, SSRF"
+      },
+      {
+        "name": "4 Crits in 48 hours: Unicorn Programs",
+        "url": "https://web.archive.org/web/20211106100048/https://monke.ie/unicorn-programs/",
+        "desc": "Privilege escalation, Information disclosure, IDOR"
+      },
+      {
+        "name": "A Technical Analysis of CVE-2021-30864: Bypassing App Sandbox Restrictions",
+        "url": "https://perception-point.io/a-technical-analysis-of-cve-2021-30864-bypassing-app-sandbox-restrictions/",
+        "desc": "Local Privilege Escalation, MacOS"
+      },
+      {
+        "name": "Microsoft finds new macOS vulnerability, Shrootless, that could bypass System Integrity Protection",
+        "url": "https://www.microsoft.com/security/blog/2021/10/28/microsoft-finds-new-macos-vulnerability-shrootless-that-could-bypass-system-integrity-protection/",
+        "desc": "SIP bypass, Local Privilege Escalation"
+      },
+      {
+        "name": "Zimbra “zmslapd” Local Root Exploit.",
+        "url": "https://darrenmartyn.ie/2021/10/27/zimbra-zmslapd-local-root-exploit/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Zimbra “nginx” Local Root Exploit",
+        "url": "https://darrenmartyn.ie/2021/10/25/zimbra-nginx-local-root-exploit/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Privilege Escalation to stored XSS",
+        "url": "https://rohit443.medium.com/privilege-escalation-to-stored-xss-dff01314bc7e",
+        "desc": "Privilege escalation, HTTP response manipulation, Stored XSS"
+      },
+      {
+        "name": "DeepSurface Security Advisory: LPE in Firefox on Windows",
+        "url": "https://deepsurface.com/deepsurface-security-advisory-lpe-in-firefox-on-windows/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Bug-Bounty | FASTMAIL [topicbox.com: Privileges Escalation > Organization Takeover]",
+        "url": "https://medium.com/@the.white.soul.0/bug-bounty-fastmail-topicbox-com-privileges-escalation-organization-takeover-815466876ad4",
+        "desc": "Privilege escalation, Logic flaw"
+      },
+      {
+        "name": "Admin access !!",
+        "url": "https://dewangpanchal98.medium.com/admin-access-799b50694965",
+        "desc": "Privilege escalation, Broken Access Control"
+      },
+      {
+        "name": "OMIGOD: Critical Vulnerabilities in OMI Affecting Countless Azure Customers",
+        "url": "https://www.wiz.io/blog/omigod-critical-vulnerabilities-in-omi-azure",
+        "desc": "Local Privilege Escalation, RCE"
+      },
+      {
+        "name": "Full PoC | Metasploit Pro Trial License Request Limit Bypass",
+        "url": "https://cho0k.com/wp-content/uploads/2021/08/FullPoC.pdf",
+        "desc": "Privilege escalation, Logic flaw"
+      },
+      {
+        "name": "Broken Access Control Leads To Change Of Admin Details",
+        "url": "https://v3d.medium.com/broken-access-control-leads-to-change-of-admin-details-a783e31729c4",
+        "desc": "Privilege escalation, Client-side enforcement of server-side security"
+      },
+      {
+        "name": "How we was able to takeover whole organization via Privilege Escalation",
+        "url": "https://infosecwriteups.com/how-we-was-able-to-takeover-whole-organization-via-privilege-escalation-4f74b31a84a6",
+        "desc": "Privilege escalation, Broken authorization"
+      },
+      {
+        "name": "CVE-2021-0090: Intel Driver & Support Assistant (DSA) Elevation Of Privilege (EOP)",
+        "url": "https://bohops.com/2021/08/07/cve-2021-0090-intel-driver-support-assistant-dsa-elevation-of-privilege-eop/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Size Matters — CVE-2021–0485 (High)",
+        "url": "https://valsamaras.medium.com/size-matters-cve-2021-0485-cfa0a291f903",
+        "desc": "Local Privilege Escalation, Android"
+      },
+      {
+        "name": "Discovering Zero-Day Vulnerabilities in McAfee Products",
+        "url": "https://mrd0x.com/discovering-mcafee-products-zero-day-vulnerabilities/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Unprivileged User with Read/Write permission to `User Access` can escalate their role to ADMIN — Privilege Escalation",
+        "url": "https://ertugrull.medium.com/unprivileged-user-with-read-write-permission-to-user-access-can-escalate-their-role-to-admin-a217d2d280a8",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "M1 Macs GateKeeper bypass aka CVE-2021-30658",
+        "url": "https://wojciechregula.blog/post/m1-macs-gatekeeper-bypass-aka-cve-2021-30658/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Huawei LTE USB Stick E3372: From File Overwrite to Code Execution",
+        "url": "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/huawei-lte-usb-stick-e3372-file-overwrite-to-code-execution/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Mass Assignment exploitation in the wild - Escalating privileges in style",
+        "url": "https://web.archive.org/web/20221001135941/https://galnagli.com/Mass_Assignment/",
+        "desc": "Mass assignment, Privilege escalation"
+      },
+      {
+        "name": "CVE-2021-27075: Microsoft Azure Vulnerability Allows Privilege Escalation and Leak of Private Data",
+        "url": "https://www.intezer.com/blog/cloud-security/cve-2021-27075-microsoft-azure-vulnerability-allows-privilege-escalation-and-leak-of-data/",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "CVE-2021-1815 – MacOS Local Privilege Escalation Via Preferences",
+        "url": "https://www.offensive-security.com/offsec/macos-preferences-priv-escalation/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Relaying Potatoes: Another Unexpected Privilege Escalation Vulnerability in Windows RPC Protocol",
+        "url": "https://labs.sentinelone.com/relaying-potatoes-dce-rpc-ntlm-relay-eop/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "DMCA.COM Hack, Full Disclosure (With Proof-of-Concept)",
+        "url": "https://websec.nl/blog/606ecfec2f798a048269340e/dmcacom%20hack%20full%20disclosure%20with%20proof-of-concept",
+        "desc": "Privilege escalation, Client-side enforcement of server-side security, Stored XSS, Broken Access Control"
+      },
+      {
+        "name": "Who Contains the Containers?",
+        "url": "https://googleprojectzero.blogspot.com/2021/04/who-contains-containers.html",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Any Account Takeover Through Privilege Escalation",
+        "url": "https://shubhamchaskar.com/ato-through-pe/",
+        "desc": "Privilege escalation, Account takeover"
+      },
+      {
+        "name": "I Own your Cloud Shell: Taking over “Azure Cloud Shell” Kubernetes Cluster Through Unsecured Kubelet API 30,000$ Bounty",
+        "url": "https://hencohen10.medium.com/i-own-your-cloud-shell-taking-over-azure-cloud-shell-kubernetes-cluster-through-unsecured-558621519cf9",
+        "desc": "Privilege escalation, RCE"
+      },
+      {
+        "name": "How I Gain Access to the Server Administration of a Million-Dollar Company",
+        "url": "https://marxchryz.medium.com/how-i-gain-access-to-the-server-administration-of-a-million-dollar-company-14da68c7a9dd",
+        "desc": "Privilege escalation, Mass assignment"
+      },
+      {
+        "name": "CVE-2020-9759 - Getting root on webOS",
+        "url": "https://blog.recurity-labs.com/2021-02-03/webOS_Pt1.html",
+        "desc": "Local Privilege Escalation, Browser hacking"
+      },
+      {
+        "name": "How We Escaped Docker in Azure Functions",
+        "url": "https://www.intezer.com/blog/research/how-we-escaped-docker-in-azure-functions/",
+        "desc": "Privilege escalation, Cloud"
+      },
+      {
+        "name": "BitLocker Lockscreen bypass",
+        "url": "https://secret.club/2021/01/15/bitlocker-bypass.html",
+        "desc": "Lock screen bypass, Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "A 'Novel' Way to Bypass Executable Signature Checks with Electron",
+        "url": "https://parsiya.net/blog/2021-01-08-a-novel-way-to-bypass-executable-signature-checks-with-electron/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Each and every request make sense…",
+        "url": "https://akshartank.medium.com/each-and-every-request-make-sense-4572b3205382",
+        "desc": "Privilege escalation, Exposed JWT generation endpoint, JWT"
+      },
+      {
+        "name": "Privilege Escalation: From being a normal user to admin",
+        "url": "https://parasarora06.medium.com/privilege-escalation-from-being-a-normal-user-to-admin-3f86896f1c93",
+        "desc": "Privilege escalation, Broken Access Control"
+      },
+      {
+        "name": "Fixing a Google Vulnerability",
+        "url": "https://security.love/blog/gcp/2020/11/22/lateral-movement-and-privesc-in-GCP.html",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Local Privilege Escalation Vulnerability Discovered in VMware Fusion",
+        "url": "https://www.cyberonesecurity.com/blog/local-privilege-escalation-vulnerability-discovered-in-vmware-fusion",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "IBM HMC Exploit CVE-2021-29707",
+        "url": "https://tomcope.com/exploit/2021/07/19/ibm-hmc-exploit-cve-2021-29707.html",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Guest Blog Post: Rollback Attack",
+        "url": "https://blog.mozilla.org/attack-and-defense/2020/10/12/guest-blog-post-rollback-attack/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Kud I Enter Your Server? New Vulnerabilities in Microsoft Azure",
+        "url": "https://www.intezer.com/blog/cloud-security/kud-i-enter-your-server-new-vulnerabilities-in-microsoft-azure/",
+        "desc": "Privilege escalation, RCE, Cloud"
+      },
+      {
+        "name": "Our Experiences Participating in Microsoft’s Azure Sphere Bounty Program",
+        "url": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/our-experiences-participating-in-microsofts-azure-sphere-bounty-program/",
+        "desc": "Local Privilege Escalation, RCE, Security Feature bypass"
+      },
+      {
+        "name": "90 days, 16 bugs, and an Azure Sphere Challenge",
+        "url": "https://blog.talosintelligence.com/2020/10/Azure-Sphere-Challenge.html",
+        "desc": "Local Privilege Escalation, RCE, DoS, Information disclosure"
+      },
+      {
+        "name": "suPHP - The vulnerable ghost in your shell",
+        "url": "https://vulnerable.af/posts/suphp-ghost-in-your-shell/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Dropbox Escalation of Privileges to SYSTEM on Windows",
+        "url": "https://dreamlab.net/en/blog/post/dropbox-escalation-of-privileges-to-system-on-windows-1/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Windows AppX Deployment Service Local Privilege Escalation (CVE-2020-1488",
+        "url": "https://www.activecyber.us/activelabs/windows-appx-deployment-service-local-privilege-escalation-cve-2020-1488",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "False2True, Match and Replace bug hunting — A cautionary tale",
+        "url": "https://medium.com/bugbountywriteup/false2true-match-and-replace-bug-hunting-a-cautionary-tale-fbe7020f02ad",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "CVE-2020-1337 – PrintDemon is dead, long live PrintDemon!",
+        "url": "https://voidsec.com/cve-2020-1337-printdemon-is-dead-long-live-printdemon/",
+        "desc": "Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "Amazon AWS Bastion - Logger Bypass",
+        "url": "https://pulsesecurity.co.nz/advisories/AWS-Bastion-Logger-Bypass",
+        "desc": "Logging bypass, Local Privilege Escalation"
+      },
+      {
+        "name": "CVE-2020–9854: \"Unauthd\" - (three) logic bugs ftw!",
+        "url": "https://objective-see.com/blog/blog_0x4D.html",
+        "desc": "Local Privilege Escalation, Logic flaw"
+      },
+      {
+        "name": "Privilege escalation in Partners Portal to Admin access",
+        "url": "https://ysamm.com/?p=460",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Privilege Escalation by Changing HTTP Response (Admin Access)",
+        "url": "https://medium.com/@bachrudinashari/privilege-escalation-by-changing-http-response-admin-access-5e67c44713f6",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Local Privilege Escalation Discovered in VMware Fusion",
+        "url": "https://www.cyberonesecurity.com/blog/local-privilege-escalation-discovered-in-vmware-fusion",
+        "desc": "Local Privilege Escalation, MacOS"
+      },
+      {
+        "name": "From 3,99 to 1,650 USD (Part I) – Simple Vertical Privilege Escalation by Changing HTTP Response",
+        "url": "http://www.firstsight.me/2020/06/from-399-to-1650-usd-part-i-simple-vertical-privilege-escalation-by-changing-http-response/",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Three Privilege Escalation Bugs in Google Cloud Platform’s OS Login",
+        "url": "https://initblog.com/2020/oslogin-privesc/",
+        "desc": "Local Privilege Escalation, Cloud"
+      },
+      {
+        "name": "Privilege Escalation in Google Cloud Platform's OS Login",
+        "url": "https://gitlab.com/gitlab-com/gl-security/gl-redteam/red-team-tech-notes/-/tree/master/oslogin-privesc-june-2020",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Analysis and Discovery of CVE-2020-13693",
+        "url": "https://blog.raphael.karger.is/articles/2020-05/CVE-2020-13693",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "CVE-2020–1088 — Yet another arbitrary delete EoP",
+        "url": "https://medium.com/csis-techblog/cve-2020-1088-yet-another-arbitrary-delete-eop-a00b97d8c3e2",
+        "desc": "Local Privilege Escalation, Windows"
+      },
+      {
+        "name": "Messenger Rooms Bug Bounty Write-up",
+        "url": "https://wongmjane.com/blog/messenger-rooms-writeup",
+        "desc": "Privilege escalation, Broken authorization"
+      },
+      {
+        "name": "Privilege Escalation - Hello Admin",
+        "url": "https://medium.com/@shahjerry33/privilege-escalation-hello-admin-a53ac14fd388",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Restriction is not a promise : Privilege escalation on Google.",
+        "url": "https://medium.com/@hariharan21/restriction-is-not-a-promise-privilege-escalation-on-google-2a35104ded5a",
+        "desc": "Privilege escalation, Broken authorization"
+      },
+      {
+        "name": "EN | Administrator level Privilege Escalation story",
+        "url": "https://web.archive.org/web/20201004092711/https://sametsahin.net/posts/administrator-level-privilege-escalation-story/",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "How I found a Privilege Escalation Bug in a private Ecommerce?",
+        "url": "https://medium.com/nassec-cybersecurity-writeups/an-interesting-story-of-privilege-escalation-1da021e7fd0",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Admin capabilities around your ears",
+        "url": "https://markus-krell.de/admin-capabilities-around-your-ears/",
+        "desc": "Local Privilege Escalation"
+      },
+      {
+        "name": "Privilege Escalation with simple recon",
+        "url": "https://medium.com/@Rising_Hunter/privilege-escalation-with-simple-recon-da4e50fea9e5",
+        "desc": "Privilege escalation, Blind XSS"
+      },
+      {
+        "name": "Escalating Privileges like a Pro",
+        "url": "https://gauravnarwani.com/escalating-privileges-like-a-pro/",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Facebook Workplace Privilege Escalation Vulnerability To Change The Post Privacy As Public",
+        "url": "https://medium.com/bugbountywriteup/facebook-workplace-privilege-escalation-vulnerability-to-change-the-post-privacy-as-public-634f1c995780",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "How I upgraded my privileges to the administrator of Odnoklassniki’s url shortener",
+        "url": "https://medium.com/@iframe_h1/how-i-upgraded-my-privileges-to-the-administrator-of-odnoklassnikis-url-shortener-2c58f996d02c",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Privilege Escalation using Api endpoint",
+        "url": "https://medium.com/@ronak_9889/privilege-escalation-using-api-endpoint-fce841caaff3",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "Google Adwords(Privilege Escalation): Read-only user able to add YouTube channels via Linked accounts",
+        "url": "https://whitehatfamilyguy.blogspot.com/2019/06/google-adwordsprivilege-escalation-read.html",
+        "desc": "Privilege escalation, Broken authorization"
+      },
+      {
+        "name": "Privilege escalation on private program.",
+        "url": "https://medium.com/@imranparray/privilege-escalation-on-private-program-a2a5548cde09",
+        "desc": "Privilege escalation, Information disclosure"
+      },
+      {
+        "name": "Horizontal Privilege Escalation on Quora which can compromise all users on Quora",
+        "url": "https://spyclub.tech/2019/02/26/horizontal-privilege-escalation-on-quora/",
+        "desc": "Privilege escalation"
+      },
+      {
+        "name": "WordPress Privilege Escalation through Post Types",
+        "url": "https://www.sonarsource.com/blog/wordpress-post-type-privilege-escalation/",
+        "desc": "Privilege escalation, Stored XSS, Object injection"
+      },
+      {
+        "name": "Creating unauthorized comments on Facebook Live Stream!",
+        "url": "https://publish.whoisbinit.me/unauthorized-comments-on-facebook-live-stream",
+        "desc": "Privilege escalation, Broken authorization"
+      },
+      {
+        "name": "Privileged Escalation in Facebook Messenger Rooms",
+        "url": "https://medium.com/@UpdateLap/privileged-escalation-in-facebook-messenger-rooms-e71cb7275101",
+        "desc": "Privilege escalation, IDOR"
+      },
+      {
+        "name": "Discovering and Exploiting a Vulnerability in Android’s Personal Dictionary (CVE-2018-9375)",
+        "url": "https://ioactive.com/discovering-and-exploiting-a-vulnerability-in-androids-personal-dictionary/",
+        "desc": "Privilege escalation, Android"
+      },
+      {
+        "name": "CVE-2018-13784: PrestaShop 1.6.x Privilege Escalation",
+        "url": "https://www.ambionics.io/blog/prestashop-privilege-escalation",
+        "desc": "Privilege escalation, Session management issue"
+      },
+      {
+        "name": "Django Privilege Escalation – Zero To Superuser",
+        "url": "https://seanmelia.files.wordpress.com/2017/06/django-privilege-escalation-e28093-zero-to-superuser.pdf",
+        "desc": "Privilege escalation"
+      }
+    ]
+  },
+  {
     "name": "Cryptographic Issues / Bugs",
     "icon": "🔐",
     "theme": "cat-crypto",
