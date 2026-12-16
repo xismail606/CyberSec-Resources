@@ -8750,6 +8750,313 @@ window.__cyberData = [
     ]
   },
   {
+    "name": "XXE Injection",
+    "icon": "📄",
+    "theme": "cat-injection",
+    "links": [
+      {
+        "name": "The Hunt for XXE to LFI: How I Uncovered CVE-2019–9670 in a Bug Bounty Program",
+        "url": "https://infosecwriteups.com/the-hunt-for-xxe-to-lfi-how-i-uncovered-cve-2019-9670-in-a-bug-bounty-program-5668e4afa806",
+        "desc": "XXE, LFI, Components with known vulnerabilities"
+      },
+      {
+        "name": "Getting XXE in Web Browsers using ChatGPT",
+        "url": "https://swarm.ptsecurity.com/xxe-chrome-safari-chatgpt/",
+        "desc": "XXE"
+      },
+      {
+        "name": "OpenOlat - XML external entity (XXE) injection (CVE-2024-28198)",
+        "url": "https://secfault-security.com/blog/openolat-xxe.html",
+        "desc": "XXE"
+      },
+      {
+        "name": "Azure HDInsight: The Sequel – Unveiling 3 New Vulnerabilities That Could Have Led to Privilege Escalations and Denial of Service",
+        "url": "https://orca.security/resources/blog/azure-hd-insight-vulnerabilities-privilege-escalation/",
+        "desc": "XXE, Privilege escalation, ReDoS"
+      },
+      {
+        "name": "XML External Entity injection with error-based data exfiltration",
+        "url": "https://infosecwriteups.com/xml-external-entity-injection-with-error-based-data-exfiltration-985b063ec820",
+        "desc": "XXE"
+      },
+      {
+        "name": "Exploiting a difficult Out-Of-Band XXE via FTP connections.",
+        "url": "https://medium.com/@p0lyxena/exploiting-a-difficult-out-of-band-xxe-via-ftp-connections-c8506f799e8b",
+        "desc": "XXE"
+      },
+      {
+        "name": "That time I broke into an API and became a billionaire",
+        "url": "https://danaepp.com/that-time-i-broke-into-an-api-and-became-a-billionaire",
+        "desc": "XXE"
+      },
+      {
+        "name": "Discovering and Exploiting a XML External Entity (XXE) Vulnerability in a Public Bug Bounty Program",
+        "url": "https://medium.com/@medz20876/discovering-and-exploiting-a-xml-external-entity-xxe-vulnerability-in-a-public-bug-bounty-program-88bd35dd1095",
+        "desc": "XXE"
+      },
+      {
+        "name": "Exploiting CVE-2017-11286 Six Years Later: XXE in ColdFusion via WDDX Packet",
+        "url": "https://www.hoyahaxa.com/2023/09/exploiting-cve-2017-11286.html",
+        "desc": "XXE"
+      },
+      {
+        "name": "Kirby < 3.9.6 XML External Entity (XXE) vulnerability — CVE-2023-38490",
+        "url": "https://www.acceis.fr/kirby-3-9-6-xml-external-entity-xxe-vulnerability-cve-2023-38490/",
+        "desc": "XXE"
+      },
+      {
+        "name": "can I speak to your manager? hacking root EPP servers to take control of zones",
+        "url": "https://hackcompute.com/hacking-epp-servers/",
+        "desc": "XXE, LFI, EPP protocol"
+      },
+      {
+        "name": "Authenticated XXE vulnerability in IBM Tivoli Workload Scheduler CVE-2022-38389",
+        "url": "https://www.synacktiv.com/sites/default/files/2023-02/Synacktiv-IBM-TWS-CVE-2022-38389.pdf",
+        "desc": "XXE"
+      },
+      {
+        "name": "LogicalDOC Vulnerability Disclosure",
+        "url": "https://www.whiteoaksecurity.com/blog/logicaldoc-vulnerability-disclosure/",
+        "desc": "XXE, RCE, Command injection, Privilege escalation"
+      },
+      {
+        "name": "XXE with Auto-Update in install4j",
+        "url": "https://frycos.github.io/vulns4free/2023/02/12/install4j-xxe.html",
+        "desc": "XXE"
+      },
+      {
+        "name": "Vulnerabilities due to XML files processing: XXE in C# applications in theory and in practice",
+        "url": "https://pvs-studio.com/en/blog/posts/csharp/0918/",
+        "desc": "XXE"
+      },
+      {
+        "name": "XML Security in Java",
+        "url": "https://semgrep.dev/blog/2022/xml-security-in-java",
+        "desc": "XXE, Billion laugh attack, DoS"
+      },
+      {
+        "name": "Second Order XXE Exploitation",
+        "url": "https://kuldeep.io/posts/second-order-xxe-exploitation/",
+        "desc": "XXE, Arbitrary file read"
+      },
+      {
+        "name": "Data Exfiltration through Blind XXE on PDF Generator",
+        "url": "https://arben.sh/bugbounty/Blind-XXE-CVE-2019-12154/",
+        "desc": "Blind XXE, WAF bypass"
+      },
+      {
+        "name": "Exploiting Out-of-Band XXE in the Wild",
+        "url": "https://0xmahmoudjo0.medium.com/exploiting-out-of-band-xxe-in-the-wild-16fc6dad9ee2",
+        "desc": "XXE, SSRF"
+      },
+      {
+        "name": "CVE-2022-28219: Unauthenticated XXE to RCE and Domain Compromise in ManageEngine ADAudit Plus",
+        "url": "https://www.horizon3.ai/red-team-blog-cve-2022-28219/",
+        "desc": "XXE, SSRF, RCE"
+      },
+      {
+        "name": "Autodesk Fusion 360 <= 2.0.12887 “Insert SVG” Blind XXE",
+        "url": "https://www.shielder.com/advisories/autodesk-fusion-import-svg-blind-xxe/",
+        "desc": "XXE"
+      },
+      {
+        "name": "SSD Advisory – Exchange Server GetWacInfo Information Disclosure Vulnerability",
+        "url": "https://ssd-disclosure.com/ssd-advisory-exchange-server-getwacinfo-information-disclosure-vulnerability/",
+        "desc": "XXE, Information disclosure"
+      },
+      {
+        "name": "XXE in SAML SSO Writeup - Bug Bounty",
+        "url": "https://www.cyberick.com/post/xxe-in-saml-sso-writeup-bug-bounty",
+        "desc": "XXE"
+      },
+      {
+        "name": "A journey from XML External Entity (XXE) to NTLM hashes!",
+        "url": "https://shubhamchaskar.com/xxe-to-ntlm/",
+        "desc": "XXE"
+      },
+      {
+        "name": "CVE-2021-2471 MySQL JDBC XXE",
+        "url": "https://pyn3rd.github.io/2021/10/22/mysql-jdbc-xxe/",
+        "desc": "XXE"
+      },
+      {
+        "name": "Ping'ing XMLSec",
+        "url": "https://blog.tint0.com/2021/09/pinging-xmlsec.html",
+        "desc": "XSLT, XXE"
+      },
+      {
+        "name": "Multiple Vulnerabilities In cPanel/WHM",
+        "url": "https://www.fortbridge.co.uk/research/multiple-vulnerabilities-in-cpanel-whm/",
+        "desc": "XXE, Stored XSS, Privilege escalation, CSRF, Cross-Site WebSocket Hijacking (CSWH)"
+      },
+      {
+        "name": "Blind XXE Leads to Internal Port Scanning Through SSRF",
+        "url": "https://coffeejunkie.me/Blind-XXE-Port-Scanning/",
+        "desc": "XXE, SSRF"
+      },
+      {
+        "name": "XXE in Public Transport Ticketing Mobile APP",
+        "url": "https://blog.niksthehacker.com/xxe-in-public-transport-ticketing-mobile-app-81ae245c01a1",
+        "desc": "XXE, RCE"
+      },
+      {
+        "name": "XXE Case Studies",
+        "url": "https://cinzinga.com/XXE-Case-Studies/",
+        "desc": "XXE"
+      },
+      {
+        "name": "Full Local File Read via Error Based XXE using XLIFF File",
+        "url": "https://pwn.vg/articles/2021-06/local-file-read-via-error-based-xxe",
+        "desc": "XXE"
+      },
+      {
+        "name": "My first OOB XXE exploitation",
+        "url": "https://www.jomar.fr/posts/2021/my_first_oob_xxe_exploitation/",
+        "desc": "XXE"
+      },
+      {
+        "name": "WordPress 5.7 XXE Vulnerability",
+        "url": "https://blog.sonarsource.com/wordpress-xxe-security-vulnerability/",
+        "desc": "XXE"
+      },
+      {
+        "name": "HackerOne report",
+        "url": "https://hackerone.com/reports/1095645",
+        "desc": "XXE"
+      },
+      {
+        "name": "XXE To AWS Metadata Disclosure",
+        "url": "http://almadj.us/infosec/xxe-to-aws-metadata-disclosure/",
+        "desc": "XXE"
+      },
+      {
+        "name": "Out of Band XXE in an E-commerce IOS app",
+        "url": "https://0xgaurang.medium.com/out-of-band-xxe-in-an-e-commerce-ios-app-e22981f7b59b",
+        "desc": "XXE"
+      },
+      {
+        "name": "Why I paid 3.5K to become a TLD registrar reseller when doing bug bounty",
+        "url": "https://medium.com/@hgreal/why-i-paid-3-5k-to-become-a-tld-registrar-reseller-when-doing-bug-bounty-d9d407911dce",
+        "desc": "XXE"
+      },
+      {
+        "name": "h1{Error based XXE - bug bounty writeup}",
+        "url": "https://f4d3.io/xxe_wild/",
+        "desc": "XXE"
+      },
+      {
+        "name": "Bug Hunting Stories: Schneider Electric & The Andover Continuum Web.Client",
+        "url": "https://www.cyberark.com/resources/threat-research-blog/bug-hunting-stories-schneider-electric-the-andover-continuum-web-client",
+        "desc": "XXE, Reflected XSS"
+      },
+      {
+        "name": "XXE-scape through the front door: circumventing the firewall with HTTP request smuggling",
+        "url": "https://honoki.net/2020/03/18/xxe-scape-through-the-front-door-circumventing-the-firewall-with-http-request-smuggling/",
+        "desc": "XXE"
+      },
+      {
+        "name": "A Tale of Two Formats: Exploiting Insecure XML and ZIP File Parsers to Create a Web Shell",
+        "url": "https://spaceraccoon.dev/a-tale-of-two-formats-exploiting-insecure-xml-and-zip-file-parsers-to-create-a",
+        "desc": "XXE, RCE, Directory Traversal"
+      },
+      {
+        "name": "External XML Entity via File Upload (SVG)",
+        "url": "https://web.archive.org/web/20200305081812/https://0xatul.github.io/posts/2020/02/external-xml-entity-via-file-upload-svg/",
+        "desc": "XXE, Unrestricted file upload"
+      },
+      {
+        "name": "Spilling Local Files via XXE when HTTP OOB fails",
+        "url": "https://blog.noob.ninja/spilling-local-files-via-xxe-when/",
+        "desc": "XXE"
+      },
+      {
+        "name": "Exploiting Out Of Band XXE using internal network and php wrappers",
+        "url": "http://mahmoudsec.blogspot.com/2019/08/exploiting-out-of-band-xxe-using.html",
+        "desc": "XXE"
+      },
+      {
+        "name": "Exploiting XXE with local DTD files",
+        "url": "https://mohemiv.com/all/exploiting-xxe-with-local-dtd-files/",
+        "desc": "XXE"
+      },
+      {
+        "name": "From blind XXE to root-level file read access",
+        "url": "https://honoki.net/2018/12/from-blind-xxe-to-root-level-file-read-access/",
+        "desc": "Blind XXE"
+      },
+      {
+        "name": "An interesting XXE in SAP.",
+        "url": "https://medium.com/@zain.sabahat/an-interesting-xxe-in-sap-8b35fec6ef33",
+        "desc": "XXE"
+      },
+      {
+        "name": "OOB XXE in PrizmDoc (CVE-2018–15805)",
+        "url": "https://medium.com/@mrnikhilsri/oob-xxe-in-prizmdoc-cve-2018-15805-dfb1e474345c",
+        "desc": "OOB XXE"
+      },
+      {
+        "name": "SOAP- Based Unauthenticated Out-of-Band XML External Entity (OOB-XXE) in a Help Desk Software",
+        "url": "https://medium.com/@mrnikhilsri/soap-based-unauthenticated-out-of-band-xml-external-entity-oob-xxe-in-a-help-desk-software-c27a6abf182a",
+        "desc": "XXE"
+      },
+      {
+        "name": "XXE in IBM’s MaaS360 Platform",
+        "url": "https://blog.netspi.com/xxe-in-ibms-maas360-platform/",
+        "desc": "XXE"
+      },
+      {
+        "name": "Blind XML External Entities Out-Of-Band Channel Vulnerability : PayPal Case Study",
+        "url": "https://r00thunt.com/2018/10/05/blind-xml-external-entities-out-of-band-channel-vulnerability-paypal-case-study/",
+        "desc": "Blind XXE"
+      },
+      {
+        "name": "XXE at Bol.com",
+        "url": "https://medium.com/@jonathanbouman/xxe-at-bol-com-7d331186de54",
+        "desc": "XXE"
+      },
+      {
+        "name": "CVE-2018-8819",
+        "url": "https://hateshape.github.io/general/2018/06/07/CVE-2018-8819.html",
+        "desc": "XXE"
+      },
+      {
+        "name": "CVE-2016-3473",
+        "url": "https://hateshape.github.io/general/2018/07/05/CVE-2016-3473.html",
+        "desc": "XXE"
+      },
+      {
+        "name": "How I Found CVE-2018-8819: Out-of-Band (OOB) XXE in WebCTRL",
+        "url": "https://www.coalfire.com/The-Coalfire-Blog/June-2018/How-I-Found-CVE-2018-8819-Out-of-Band-(OOB)-XXE",
+        "desc": "XXE"
+      },
+      {
+        "name": "0day writeup: XXE in uber.com",
+        "url": "https://httpsonly.blogspot.com/2017/01/0day-writeup-xxe-in-ubercom.html",
+        "desc": "XXE"
+      },
+      {
+        "name": "Critical LinkedIn vulnerability proactively resolved by Wallarm (XXE in application server)",
+        "url": "https://lab.wallarm.com/critical-linkedin-vulnerability-proactively-resolved-by-wallarm-xxe-in-application-server-239bba28e415",
+        "desc": "XXE"
+      },
+      {
+        "name": "AMF parsing and XXE",
+        "url": "https://www.agarri.fr/blog/archives/2015/12/17/amf_parsing_and_xxe/index.html",
+        "desc": "XXE"
+      },
+      {
+        "name": "Compromising an unreachable Solr server with CVE-2013-6397",
+        "url": "https://www.agarri.fr/blog/archives/2013/11/27/compromising_an_unreachable_solr_server_with_cve-2013-6397/index.html",
+        "desc": "XXE, Path traversal, XSLT injection, RCE"
+      },
+      {
+        "name": "All your PostgreSQL databases are belong to us",
+        "url": "https://www.agarri.fr/blog/archives/2012/08/28/all_your_postgresql_databases_are_belong_to_us/index.html",
+        "desc": "XXE, Privilege escalation"
+      }
+    ]
+  },
+  {
     "name": "Insecure Design",
     "icon": "🏗️",
     "theme": "cat-design",
